@@ -1,0 +1,706 @@
+{
+  "version": 1,
+  "description": "Neutral discovery benchmark; expected relevance is a hypothesis, not a required citation.",
+  "queries": [
+    {
+      "id": "Q001",
+      "cluster": "Identifiability",
+      "query": "hyperelastic parameter identifiability",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q002",
+      "cluster": "Identifiability",
+      "query": "structural versus practical identifiability in hyperelasticity",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q003",
+      "cluster": "Identifiability",
+      "query": "nonunique constitutive parameter estimates",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q004",
+      "cluster": "Identifiability",
+      "query": "local identifiability Mooney Rivlin",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q005",
+      "cluster": "Identifiability",
+      "query": "Ogden parameter sensitivity",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q006",
+      "cluster": "Identifiability",
+      "query": "identifiability from uniaxial tension",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q007",
+      "cluster": "Identifiability",
+      "query": "parameter correlation in nonlinear elasticity",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q008",
+      "cluster": "Identifiability",
+      "query": "ill conditioning in hyperelastic curve fitting",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q009",
+      "cluster": "Identifiability",
+      "query": "identifiability under measurement noise",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q010",
+      "cluster": "Identifiability",
+      "query": "methods for assessing hyperelastic model parameter uniqueness",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q011",
+      "cluster": "Optimal experimental design",
+      "query": "optimal experimental design for hyperelastic characterization",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q012",
+      "cluster": "Optimal experimental design",
+      "query": "optimal load selection in soft tissue mechanics",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q013",
+      "cluster": "Optimal experimental design",
+      "query": "D optimal design for constitutive identification",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q014",
+      "cluster": "Optimal experimental design",
+      "query": "stress material Jacobian hyperelasticity",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q015",
+      "cluster": "Optimal experimental design",
+      "query": "Fisher information in nonlinear material testing",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q016",
+      "cluster": "Optimal experimental design",
+      "query": "condition number for constitutive parameter estimation",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q017",
+      "cluster": "Optimal experimental design",
+      "query": "optimal stretch sampling hyperelastic materials",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q018",
+      "cluster": "Optimal experimental design",
+      "query": "designing complementary loading modes",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q019",
+      "cluster": "Optimal experimental design",
+      "query": "experimental design under heteroscedastic noise",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q020",
+      "cluster": "Optimal experimental design",
+      "query": "cost constrained material characterization protocols",
+      "expected_relevance": "OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q021",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "Mooney Rivlin versus Neo Hookean identification",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q022",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "identifying two term Ogden models",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q023",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "uniaxial versus biaxial hyperelastic testing",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q024",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "simple shear for hyperelastic parameter identification",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q025",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "multiaxial experimental protocols for soft tissues",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q026",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "identification of Yeoh models from mechanical tests",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q027",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "Gent model parameter identifiability",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q028",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "incompressible isotropic hyperelastic law calibration",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q029",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "parameter effects of deformation invariants",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q030",
+      "cluster": "Constitutive models and deformation modes",
+      "query": "predicting held out loading modes in hyperelasticity",
+      "expected_relevance": "OED; Atlas",
+      "negative_control": false
+    },
+    {
+      "id": "Q031",
+      "cluster": "Model discrimination",
+      "query": "hyperelastic constitutive model selection",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q032",
+      "cluster": "Model discrimination",
+      "query": "distinguishing hyperelastic material laws",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q033",
+      "cluster": "Model discrimination",
+      "query": "constitutive model equivalence under finite data",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q034",
+      "cluster": "Model discrimination",
+      "query": "set valued constitutive model identification",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q035",
+      "cluster": "Model discrimination",
+      "query": "noise aware hyperelastic model compatibility",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q036",
+      "cluster": "Model discrimination",
+      "query": "designing tests to discriminate hyperelastic laws",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q037",
+      "cluster": "Model discrimination",
+      "query": "multiple compatible constitutive models",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q038",
+      "cluster": "Model discrimination",
+      "query": "nested hyperelastic model families",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q039",
+      "cluster": "Model discrimination",
+      "query": "model misspecification in hyperelastic fitting",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q040",
+      "cluster": "Model discrimination",
+      "query": "absolute adequacy versus relative model ranking",
+      "expected_relevance": "Atlas; OED",
+      "negative_control": false
+    },
+    {
+      "id": "Q041",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "uncertainty quantification in hyperelastic inverse problems",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q042",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "bounded noise constitutive identification",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q043",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "noise sensitivity of nonlinear tissue parameters",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q044",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "model form uncertainty in soft tissue mechanics",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q045",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "robust constitutive parameter estimation",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q046",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "regularization of hyperelastic inverse problems",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q047",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "propagation of displacement noise into material properties",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q048",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "uncertainty in spatial constitutive maps",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q049",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "reproducibility of hyperelastic parameters",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q050",
+      "cluster": "Uncertainty and inverse problems",
+      "query": "validation under unseen deformation conditions",
+      "expected_relevance": "OED; Atlas; PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q051",
+      "cluster": "Inverse elastography",
+      "query": "nonlinear inverse elastography",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q052",
+      "cluster": "Inverse elastography",
+      "query": "multiparameter elastography for soft tissue",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q053",
+      "cluster": "Inverse elastography",
+      "query": "hyperelastic parameter reconstruction from displacement fields",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q054",
+      "cluster": "Inverse elastography",
+      "query": "finite deformation inverse elasticity medical imaging",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q055",
+      "cluster": "Inverse elastography",
+      "query": "nonlinear stiffness mapping from volumetric displacement",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q056",
+      "cluster": "Inverse elastography",
+      "query": "constitutive inversion with internal displacement measurements",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q057",
+      "cluster": "Inverse elastography",
+      "query": "heterogeneous soft tissue inverse mechanics",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q058",
+      "cluster": "Inverse elastography",
+      "query": "voxel wise Mooney Rivlin parameter reconstruction",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q059",
+      "cluster": "Inverse elastography",
+      "query": "quasistatic full field inverse elasticity",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q060",
+      "cluster": "Inverse elastography",
+      "query": "mechanical characterization beyond scalar stiffness",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q061",
+      "cluster": "Physics-informed learning",
+      "query": "physics informed neural networks for nonlinear inverse elasticity",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q062",
+      "cluster": "Physics-informed learning",
+      "query": "physics informed UNet for material characterization",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q063",
+      "cluster": "Physics-informed learning",
+      "query": "stress constrained deep learning in elastography",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q064",
+      "cluster": "Physics-informed learning",
+      "query": "equilibrium residual loss for hyperelastic inversion",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q065",
+      "cluster": "Physics-informed learning",
+      "query": "traction constrained physics informed inverse problems",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q066",
+      "cluster": "Physics-informed learning",
+      "query": "mechanics informed learning of spatial constitutive parameters",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q067",
+      "cluster": "Physics-informed learning",
+      "query": "3D UNet for inverse biomechanics",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q068",
+      "cluster": "Physics-informed learning",
+      "query": "boundary reaction constraints in inverse mechanics",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q069",
+      "cluster": "Physics-informed learning",
+      "query": "constitutive parameter fields from differentiable mechanics",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q070",
+      "cluster": "Physics-informed learning",
+      "query": "physics constrained neural networks for heterogeneous tissues",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q071",
+      "cluster": "Volumetric imaging and validation",
+      "query": "3D displacement field inversion biomechanics",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q072",
+      "cluster": "Volumetric imaging and validation",
+      "query": "MRI based nonlinear tissue characterization",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q073",
+      "cluster": "Volumetric imaging and validation",
+      "query": "finite element synthetic benchmarks inverse elastography",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q074",
+      "cluster": "Volumetric imaging and validation",
+      "query": "brain gray white matter mechanical property reconstruction",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q075",
+      "cluster": "Volumetric imaging and validation",
+      "query": "tumor like inclusion localization mechanical imaging",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q076",
+      "cluster": "Volumetric imaging and validation",
+      "query": "voxelwise hyperelastic imaging validation",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q077",
+      "cluster": "Volumetric imaging and validation",
+      "query": "material contrast reconstruction from volumetric data",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q078",
+      "cluster": "Volumetric imaging and validation",
+      "query": "strain based inputs for inverse tissue mechanics",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q079",
+      "cluster": "Volumetric imaging and validation",
+      "query": "effect of smoothing on nonlinear elastography",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q080",
+      "cluster": "Volumetric imaging and validation",
+      "query": "spatial resolution and accuracy in mechanical property maps",
+      "expected_relevance": "PI-UNet",
+      "negative_control": false
+    },
+    {
+      "id": "Q081",
+      "cluster": "Experimental translation",
+      "query": "designing repeatable soft tissue mechanical tests",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q082",
+      "cluster": "Experimental translation",
+      "query": "validation of nonlinear mechanical imaging using phantoms",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q083",
+      "cluster": "Experimental translation",
+      "query": "mechanics based soft tissue lesion characterization",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q084",
+      "cluster": "Experimental translation",
+      "query": "experimental feasibility of multiaxial tissue loading",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q085",
+      "cluster": "Experimental translation",
+      "query": "effect of load diversity on inverse elastography",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q086",
+      "cluster": "Experimental translation",
+      "query": "identifiability in heterogeneous biological tissues",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q087",
+      "cluster": "Experimental translation",
+      "query": "constitutive characterization with limited experimental observations",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q088",
+      "cluster": "Experimental translation",
+      "query": "finite element inverse modeling of soft tissue",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q089",
+      "cluster": "Experimental translation",
+      "query": "comparison of mechanical characterization methods",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q090",
+      "cluster": "Experimental translation",
+      "query": "reproducible protocols for nonlinear biomechanics",
+      "expected_relevance": "OED; PI-UNet; Atlas (conditional)",
+      "negative_control": false
+    },
+    {
+      "id": "Q091",
+      "cluster": "Negative controls",
+      "query": "linear elastic beam buckling classical theory",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q092",
+      "cluster": "Negative controls",
+      "query": "plasticity yield surfaces in metals",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q093",
+      "cluster": "Negative controls",
+      "query": "fracture toughness of ceramics",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q094",
+      "cluster": "Negative controls",
+      "query": "turbulent pipe flow pressure drop",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q095",
+      "cluster": "Negative controls",
+      "query": "crystal plasticity slip systems",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q096",
+      "cluster": "Negative controls",
+      "query": "electromagnetic waveguide design",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q097",
+      "cluster": "Negative controls",
+      "query": "thermoelectric material efficiency",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q098",
+      "cluster": "Negative controls",
+      "query": "viscoelastic frequency domain characterization without hyperelastic inversion",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q099",
+      "cluster": "Negative controls",
+      "query": "rigid body robotic kinematics",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    },
+    {
+      "id": "Q100",
+      "cluster": "Negative controls",
+      "query": "clinical diagnostic performance of mammography",
+      "expected_relevance": "None expected",
+      "negative_control": true
+    }
+  ]
+}
