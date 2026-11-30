@@ -38,4 +38,6 @@ The 2025 inverse elasticity PINN study reconstructs heterogeneous linear elastic
 
 Related: [noise-aware inversion](/research/library/noise-aware-inversion/) and [biomechanical imaging benchmarks](/research/library/biomechanical-imaging-benchmarks/).
 
+For a worked example of incomplete through-plane measurements, see [2D ultrasound plane motion and volumetric inversion](/research/library/ultrasound-plane-motion-elastography/).
+
 [All research guides](/research/library/)
