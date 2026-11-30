@@ -22,6 +22,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Noise-aware hyperelastic inverse problems](/research/library/noise-aware-inversion/)
 - [Benchmarks for voxel-wise nonlinear biomechanical imaging](/research/library/biomechanical-imaging-benchmarks/)
 
+## Scientific machine learning and inverse mechanics
+
+- [Physics-informed AI for inverse problems in solid mechanics](/research/library/physics-informed-ai-solid-mechanics/)
+- [Why a low physics-informed loss does not guarantee identifiable material parameters](/research/library/physics-informed-loss-identifiability/)
+- [Linear versus nonlinear physics-informed elastography](/research/library/linear-vs-nonlinear-ai-elastography/)
+- [Fisher information and optimal loading for hyperelastic parameter estimation](/research/library/fisher-information-hyperelasticity/)
+
 ## Primary studies
 
 - Asadi & Laksari. [Optimal Experimental Design for Repeatable Hyperelastic Material Characterization](/publications/optimal-experimental-design/). 2025, JMBBM. [DOI](https://doi.org/10.1016/j.jmbbm.2025.107104) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40614648/).
