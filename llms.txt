@@ -1,0 +1,11 @@
+# Amirreza Asadi — computational biomechanics
+
+> Technical reference pages and original publications about hyperelasticity, inverse elastography and constitutive identification. Educational summaries are not peer-reviewed publications; cite the original DOI for scientific claims.
+
+## Research library
+- [Technical reference library](https://amirreza-asadi.com/research/library/): Eight guides with equations, assumptions, limitations and primary references.
+
+## Publications
+- [Optimal experimental design (2025)](https://doi.org/10.1016/j.jmbbm.2025.107104): Loading selection and stress–material Jacobian.
+- [PI-UNet (2026)](https://doi.org/10.1007/s10439-026-04321-4): Stress-constrained voxel-wise nonlinear inversion in synthetic volumetric benchmarks.
+- [Constitutive compatibility atlas (2026 preprint)](https://doi.org/10.64898/2026.10.12.758616): Noise-aware set-valued family identification, not peer reviewed.

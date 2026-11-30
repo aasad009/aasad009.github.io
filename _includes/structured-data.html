@@ -73,8 +73,8 @@
   "@id":"{{ page.url | absolute_url }}#article",
   "headline":{{ page.title | jsonify }},
   "description":{{ page.description | jsonify }},
-  "image":{{ page.graphical_abstract | absolute_url | jsonify }},
-  "primaryImageOfPage":{{ page.graphical_abstract | absolute_url | jsonify }},
+  {% if page.graphical_abstract %}"image":{{ page.graphical_abstract | absolute_url | jsonify }},
+  "primaryImageOfPage":{{ page.graphical_abstract | absolute_url | jsonify }},{% endif %}
   "author":[{"@type":"Person","@id":"{{ person_id }}","name":"Amirreza Asadi","alternateName":["Amir Asadi","A. Asadi","امیررضا اسدی"]},{"@type":"Person","name":"Kaveh Laksari"}],
   {% if page.publication_date %}"datePublished":{{ page.publication_date | jsonify }},{% endif %}
   "inLanguage":"en",
