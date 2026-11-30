@@ -1,0 +1,29 @@
+---
+layout: research-topic
+permalink: /research/library/
+lang: en
+dir: ltr
+title: "Computational mechanics reference library"
+description: "Research guides to hyperelastic identification, constitutive model comparison and nonlinear inverse elastography."
+kicker: Mechanics reference library
+lede: "Research guides to hyperelastic identification, constitutive model comparison and nonlinear inverse elastography."
+---
+
+Educational summaries, not peer-reviewed publications. The site author coauthored the featured studies. Consult the original literature for evidence.
+
+## Technical guides
+
+- [Optimal experimental design and hyperelastic parameter identifiability](/research/library/optimal-experimental-design/)
+- [Mooney–Rivlin parameter identifiability](/research/library/mooney-rivlin-identifiability/)
+- [Hyperelastic constitutive model selection and adequacy](/research/library/constitutive-model-selection/)
+- [Discriminating hyperelastic laws through additional loading](/research/library/model-discrimination/)
+- [Physics-informed nonlinear inverse elastography](/research/library/nonlinear-inverse-elastography/)
+- [Stress-constrained physics-informed UNets for inverse mechanics](/research/library/stress-constrained-unet/)
+- [Noise-aware hyperelastic inverse problems](/research/library/noise-aware-inversion/)
+- [Benchmarks for voxel-wise nonlinear biomechanical imaging](/research/library/biomechanical-imaging-benchmarks/)
+
+## Primary studies
+
+- Asadi & Laksari. [Optimal Experimental Design for Repeatable Hyperelastic Material Characterization](/publications/optimal-experimental-design/). 2025, JMBBM. [DOI](https://doi.org/10.1016/j.jmbbm.2025.107104) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40614648/).
+- Asadi & Laksari. [Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging](/publications/pi-unet/). 2026, Annals of Biomedical Engineering. [DOI](https://doi.org/10.1007/s10439-026-04321-4) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42542989/).
+- Asadi & Laksari. [Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization](/publications/constitutive-compatibility-atlas/). 2026, bioRxiv preprint (not peer reviewed). [DOI](https://doi.org/10.64898/2026.10.12.758616) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42999324/).
