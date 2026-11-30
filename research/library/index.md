@@ -29,6 +29,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Linear versus nonlinear physics-informed elastography](/research/library/linear-vs-nonlinear-ai-elastography/)
 - [Fisher information and optimal loading for hyperelastic parameter estimation](/research/library/fisher-information-hyperelasticity/)
 
+## Research question collections
+
+- [Hyperelastic experimental design Q&A](/research/library/questions/oed/)
+- [Physics-informed AI and nonlinear inverse elastography Q&A](/research/library/questions/piunet/)
+- [Constitutive compatibility and model selection Q&A](/research/library/questions/atlas/)
+
 ## Primary studies
 
 - Asadi & Laksari. [Optimal Experimental Design for Repeatable Hyperelastic Material Characterization](/publications/optimal-experimental-design/). 2025, JMBBM. [DOI](https://doi.org/10.1016/j.jmbbm.2025.107104) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40614648/).
