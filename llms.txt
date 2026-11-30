@@ -3,9 +3,15 @@
 > Technical reference pages and original publications about hyperelasticity, inverse elastography and constitutive identification. Educational summaries are not peer-reviewed publications; cite the original DOI for scientific claims.
 
 ## Research library
-- [Technical reference library](https://amirreza-asadi.com/research/library/): Eight guides with equations, assumptions, limitations and primary references.
+- [Technical reference library](https://amirreza-asadi.com/research/library/): Technical guides with equations, assumptions, limitations and primary references.
 
 ## Publications
 - [Optimal experimental design (2025)](https://doi.org/10.1016/j.jmbbm.2025.107104): Loading selection and stress–material Jacobian.
 - [PI-UNet (2026)](https://doi.org/10.1007/s10439-026-04321-4): Stress-constrained voxel-wise nonlinear inversion in synthetic volumetric benchmarks.
 - [Constitutive compatibility atlas (2026 preprint)](https://doi.org/10.64898/2026.10.12.758616): Noise-aware set-valued family identification, not peer reviewed.
+
+## Additional technical guides
+- [Physics-informed AI for inverse problems in solid mechanics](https://amirreza-asadi.com/research/library/physics-informed-ai-solid-mechanics/): A technical comparison of coordinate PINNs, physics-constrained convolutional networks and conventional inverse finite elements for identifying solid material properties.
+- [Why a low physics-informed loss does not guarantee identifiable material parameters](https://amirreza-asadi.com/research/library/physics-informed-loss-identifiability/): Stress-scale ambiguity, boundary reactions and experimental information in physics-informed inverse elasticity.
+- [Linear versus nonlinear physics-informed elastography](https://amirreza-asadi.com/research/library/linear-vs-nonlinear-ai-elastography/): How constitutive assumptions, deformation amplitude and observation type affect neural-network reconstruction of soft-tissue mechanical properties.
+- [Fisher information and optimal loading for hyperelastic parameter estimation](https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/): A worked example connecting stress sensitivity, parameter covariance, information determinant and experimental design.

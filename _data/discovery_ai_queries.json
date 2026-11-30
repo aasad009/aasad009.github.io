@@ -1,0 +1,155 @@
+{
+  "description": "Supplemental exploratory queries; relevance is a hypothesis, not an instruction to cite. Last five are negative controls.",
+  "queries": [
+    {
+      "id": "AI01",
+      "query": "physics-informed AI for inverse solid mechanics",
+      "negative_control": false
+    },
+    {
+      "id": "AI02",
+      "query": "scientific machine learning for nonlinear material property identification",
+      "negative_control": false
+    },
+    {
+      "id": "AI03",
+      "query": "physics-constrained convolutional networks for inverse PDE problems",
+      "negative_control": false
+    },
+    {
+      "id": "AI04",
+      "query": "PINN versus physics-informed UNet for inverse elasticity",
+      "negative_control": false
+    },
+    {
+      "id": "AI05",
+      "query": "finite-strain physics-informed neural networks",
+      "negative_control": false
+    },
+    {
+      "id": "AI06",
+      "query": "hyperelastic inverse problems using scientific machine learning",
+      "negative_control": false
+    },
+    {
+      "id": "AI07",
+      "query": "physics-informed deep learning for volumetric mechanical imaging",
+      "negative_control": false
+    },
+    {
+      "id": "AI08",
+      "query": "boundary traction constraints in physics-informed machine learning",
+      "negative_control": false
+    },
+    {
+      "id": "AI09",
+      "query": "stress scale ambiguity in physics-informed inverse elasticity",
+      "negative_control": false
+    },
+    {
+      "id": "AI10",
+      "query": "identifiability of constitutive parameters in PINNs",
+      "negative_control": false
+    },
+    {
+      "id": "AI11",
+      "query": "equilibrium-only loss and nonunique inverse elasticity",
+      "negative_control": false
+    },
+    {
+      "id": "AI12",
+      "query": "physics-informed neural networks for spatially varying hyperelastic materials",
+      "negative_control": false
+    },
+    {
+      "id": "AI13",
+      "query": "AI-based Mooney Rivlin parameter field reconstruction",
+      "negative_control": false
+    },
+    {
+      "id": "AI14",
+      "query": "physics-constrained CNN with finite deformation constitutive model",
+      "negative_control": false
+    },
+    {
+      "id": "AI15",
+      "query": "physics-informed loss normalization for inverse biomechanics",
+      "negative_control": false
+    },
+    {
+      "id": "AI16",
+      "query": "stress divergence residual in deep learning for material inversion",
+      "negative_control": false
+    },
+    {
+      "id": "AI17",
+      "query": "3D neural network inversion of displacement fields",
+      "negative_control": false
+    },
+    {
+      "id": "AI18",
+      "query": "scientific machine learning for nonlinear elastography",
+      "negative_control": false
+    },
+    {
+      "id": "AI19",
+      "query": "linear versus nonlinear physics-informed elastography",
+      "negative_control": false
+    },
+    {
+      "id": "AI20",
+      "query": "quasi-static versus dynamic neural network elastography",
+      "negative_control": false
+    },
+    {
+      "id": "AI21",
+      "query": "neural networks for multi-load mechanical property inversion",
+      "negative_control": false
+    },
+    {
+      "id": "AI22",
+      "query": "noise robust inverse elasticity imaging using physics-informed learning",
+      "negative_control": false
+    },
+    {
+      "id": "AI23",
+      "query": "mechanics-informed AI for heterogeneous brain tissue properties",
+      "negative_control": false
+    },
+    {
+      "id": "AI24",
+      "query": "synthetic validation of physics-informed biomedical imaging",
+      "negative_control": false
+    },
+    {
+      "id": "AI25",
+      "query": "held-out loading validation in constitutive inversion",
+      "negative_control": false
+    },
+    {
+      "id": "AI26",
+      "query": "physics-informed neural networks for turbulent flow",
+      "negative_control": true
+    },
+    {
+      "id": "AI27",
+      "query": "physics-informed neural networks for electromagnetic scattering",
+      "negative_control": true
+    },
+    {
+      "id": "AI28",
+      "query": "neural operators for atmospheric weather prediction",
+      "negative_control": true
+    },
+    {
+      "id": "AI29",
+      "query": "physics-informed learning for quantum chemistry",
+      "negative_control": true
+    },
+    {
+      "id": "AI30",
+      "query": "physics-informed neural networks for heat conduction only",
+      "negative_control": true
+    }
+  ]
+}

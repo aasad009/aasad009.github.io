@@ -1,0 +1,4288 @@
+{
+  "version": 1,
+  "created": "2026-11-30",
+  "purpose": "Editorial backlog for 600 candidate research questions. Candidates are not validated claims and are not individually indexed. Draft answers require review prior to merge.",
+  "papers": [
+    {
+      "paper": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "source_scope": "Homogeneous incompressible isotropic constitutive calibration; synthetic experiment data",
+      "questions": [
+        {
+          "id": "OED-001",
+          "topic": "stress–material Jacobian",
+          "angle": "core",
+          "question": "How does the stress–material Jacobian quantify information in a hyperelastic experiment?",
+          "status": "draft_answered",
+          "answer": "Differentiate predicted measured stresses with respect to constitutive parameters. Each row corresponds to an observation; each column describes sensitivity to a parameter. Asadi and Laksari evaluate this object to select loading configurations. Full column rank is a local criterion, not proof of global uniqueness.",
+          "answer_path": "/research/library/questions/oed/#oed-1"
+        },
+        {
+          "id": "OED-002",
+          "topic": "stress–material Jacobian",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using stress–material Jacobian in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-003",
+          "topic": "stress–material Jacobian",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess stress–material Jacobian?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-004",
+          "topic": "stress–material Jacobian",
+          "angle": "mathematics",
+          "question": "How can stress–material Jacobian be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-005",
+          "topic": "stress–material Jacobian",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate stress–material Jacobian?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-006",
+          "topic": "stress–material Jacobian",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about stress–material Jacobian?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-007",
+          "topic": "stress–material Jacobian",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying stress–material Jacobian?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-008",
+          "topic": "stress–material Jacobian",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about stress–material Jacobian?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-009",
+          "topic": "stress–material Jacobian",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing stress–material Jacobian?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-010",
+          "topic": "stress–material Jacobian",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of stress–material Jacobian in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-011",
+          "topic": "Jacobian rank",
+          "angle": "core",
+          "question": "How can rank deficiency reveal non-identifiable hyperelastic material parameters?",
+          "status": "draft_answered",
+          "answer": "A rank-deficient sensitivity matrix has parameter directions that are invisible to first order in the measurements. Adding a genuinely independent observation may restore rank. The paper formalizes this issue in experimental configuration design, but full rank does not eliminate nonlinear global ambiguities.",
+          "answer_path": "/research/library/questions/oed/#oed-2"
+        },
+        {
+          "id": "OED-012",
+          "topic": "Jacobian rank",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Jacobian rank in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-013",
+          "topic": "Jacobian rank",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Jacobian rank?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-014",
+          "topic": "Jacobian rank",
+          "angle": "mathematics",
+          "question": "How can Jacobian rank be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-015",
+          "topic": "Jacobian rank",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Jacobian rank?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-016",
+          "topic": "Jacobian rank",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Jacobian rank?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-017",
+          "topic": "Jacobian rank",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Jacobian rank?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-018",
+          "topic": "Jacobian rank",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Jacobian rank?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-019",
+          "topic": "Jacobian rank",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Jacobian rank?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-020",
+          "topic": "Jacobian rank",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Jacobian rank in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-021",
+          "topic": "condition number",
+          "angle": "core",
+          "question": "Why does the condition number matter for hyperelastic material calibration?",
+          "status": "draft_answered",
+          "answer": "Small singular values amplify perturbations in estimated parameters; the ratio of largest to smallest singular value quantifies relative conditioning. The study uses conditioning alongside a determinant criterion. Interpret conditioning with consistent units and parameter scaling.",
+          "answer_path": "/research/library/questions/oed/#oed-3"
+        },
+        {
+          "id": "OED-022",
+          "topic": "condition number",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using condition number in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-023",
+          "topic": "condition number",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess condition number?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-024",
+          "topic": "condition number",
+          "angle": "mathematics",
+          "question": "How can condition number be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-025",
+          "topic": "condition number",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate condition number?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-026",
+          "topic": "condition number",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about condition number?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-027",
+          "topic": "condition number",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying condition number?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-028",
+          "topic": "condition number",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about condition number?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-029",
+          "topic": "condition number",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing condition number?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-030",
+          "topic": "condition number",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of condition number in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-031",
+          "topic": "determinant-based design",
+          "angle": "core",
+          "question": "What does a determinant criterion measure in optimal experimental design for hyperelasticity?",
+          "status": "draft_answered",
+          "answer": "For a full-rank, noise-weighted sensitivity matrix, the determinant of the information matrix measures local information volume. The paper uses determinant and conditioning to compare candidate configurations. A determinant alone does not identify the weakest parameter direction.",
+          "answer_path": "/research/library/questions/oed/#oed-4"
+        },
+        {
+          "id": "OED-032",
+          "topic": "determinant-based design",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using determinant-based design in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-033",
+          "topic": "determinant-based design",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess determinant-based design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-034",
+          "topic": "determinant-based design",
+          "angle": "mathematics",
+          "question": "How can determinant-based design be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-035",
+          "topic": "determinant-based design",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate determinant-based design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-036",
+          "topic": "determinant-based design",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about determinant-based design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-037",
+          "topic": "determinant-based design",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying determinant-based design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-038",
+          "topic": "determinant-based design",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about determinant-based design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-039",
+          "topic": "determinant-based design",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing determinant-based design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-040",
+          "topic": "determinant-based design",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of determinant-based design in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-041",
+          "topic": "Fisher information",
+          "angle": "core",
+          "question": "How is the Fisher information matrix related to the stress–material Jacobian?",
+          "status": "draft_answered",
+          "answer": "For independent Gaussian errors with common variance σ², local information is JᵀJ/σ²; with known general covariance Σ, it is JᵀΣ⁻¹J. The paper motivates its sensitivity-based criteria through Fisher information. This general expression assumes a specified observation and noise model.",
+          "answer_path": "/research/library/questions/oed/#oed-5"
+        },
+        {
+          "id": "OED-042",
+          "topic": "Fisher information",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Fisher information in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-043",
+          "topic": "Fisher information",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Fisher information?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-044",
+          "topic": "Fisher information",
+          "angle": "mathematics",
+          "question": "How can Fisher information be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-045",
+          "topic": "Fisher information",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Fisher information?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-046",
+          "topic": "Fisher information",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Fisher information?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-047",
+          "topic": "Fisher information",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Fisher information?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-048",
+          "topic": "Fisher information",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Fisher information?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-049",
+          "topic": "Fisher information",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Fisher information?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-050",
+          "topic": "Fisher information",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Fisher information in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-051",
+          "topic": "loading mode selection",
+          "angle": "core",
+          "question": "How should loading modes be selected for repeatable hyperelastic characterization?",
+          "status": "draft_answered",
+          "answer": "Select feasible modes whose stress responses provide complementary sensitivities, rather than repeating redundant measurements. The 2025 study compares deformation modes and levels using the stress–material Jacobian. The best design depends on constitutive law, feasible domain and measurement conditions.",
+          "answer_path": "/research/library/questions/oed/#oed-6"
+        },
+        {
+          "id": "OED-052",
+          "topic": "loading mode selection",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using loading mode selection in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-053",
+          "topic": "loading mode selection",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess loading mode selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-054",
+          "topic": "loading mode selection",
+          "angle": "mathematics",
+          "question": "How can loading mode selection be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-055",
+          "topic": "loading mode selection",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate loading mode selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-056",
+          "topic": "loading mode selection",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about loading mode selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-057",
+          "topic": "loading mode selection",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying loading mode selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-058",
+          "topic": "loading mode selection",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about loading mode selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-059",
+          "topic": "loading mode selection",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing loading mode selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-060",
+          "topic": "loading mode selection",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of loading mode selection in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-061",
+          "topic": "loading level selection",
+          "angle": "core",
+          "question": "Why do stretch levels affect hyperelastic parameter identification?",
+          "status": "draft_answered",
+          "answer": "Stress derivatives change with deformation. Near undeformed states, measurements may contain weak or nearly redundant information about nonlinear terms. The paper studies deformation-level selection as well as mode selection; an informative stretch must also be experimentally feasible.",
+          "answer_path": "/research/library/questions/oed/#oed-7"
+        },
+        {
+          "id": "OED-062",
+          "topic": "loading level selection",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using loading level selection in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-063",
+          "topic": "loading level selection",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess loading level selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-064",
+          "topic": "loading level selection",
+          "angle": "mathematics",
+          "question": "How can loading level selection be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-065",
+          "topic": "loading level selection",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate loading level selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-066",
+          "topic": "loading level selection",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about loading level selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-067",
+          "topic": "loading level selection",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying loading level selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-068",
+          "topic": "loading level selection",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about loading level selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-069",
+          "topic": "loading level selection",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing loading level selection?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-070",
+          "topic": "loading level selection",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of loading level selection in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-071",
+          "topic": "measurement count",
+          "angle": "core",
+          "question": "Can optimal experimental design reduce the number of hyperelastic tests?",
+          "status": "draft_answered",
+          "answer": "The number of observations must support the unknown parameter dimension, but count alone is insufficient if sensitivities are redundant. The paper evaluates synthetic measurements to identify efficient configurations; it does not prescribe a universal minimum for arbitrary tissues or constitutive models.",
+          "answer_path": "/research/library/questions/oed/#oed-8"
+        },
+        {
+          "id": "OED-072",
+          "topic": "measurement count",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using measurement count in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-073",
+          "topic": "measurement count",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess measurement count?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-074",
+          "topic": "measurement count",
+          "angle": "mathematics",
+          "question": "How can measurement count be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-075",
+          "topic": "measurement count",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate measurement count?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-076",
+          "topic": "measurement count",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about measurement count?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-077",
+          "topic": "measurement count",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying measurement count?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-078",
+          "topic": "measurement count",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about measurement count?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-079",
+          "topic": "measurement count",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing measurement count?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-080",
+          "topic": "measurement count",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of measurement count in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-081",
+          "topic": "Neo-Hookean calibration",
+          "angle": "core",
+          "question": "How does experimental design differ for a Neo-Hookean law and a multiparameter law?",
+          "status": "draft_answered",
+          "answer": "A one-coefficient incompressible Neo-Hookean model can be locally identified from a nonzero stress sensitivity, whereas multiparameter models require independent sensitivity directions. The paper evaluates Neo-Hookean, Mooney–Rivlin and Ogden laws; the same design need not be optimal for all.",
+          "answer_path": "/research/library/questions/oed/#oed-9"
+        },
+        {
+          "id": "OED-082",
+          "topic": "Neo-Hookean calibration",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Neo-Hookean calibration in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-083",
+          "topic": "Neo-Hookean calibration",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Neo-Hookean calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-084",
+          "topic": "Neo-Hookean calibration",
+          "angle": "mathematics",
+          "question": "How can Neo-Hookean calibration be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-085",
+          "topic": "Neo-Hookean calibration",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Neo-Hookean calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-086",
+          "topic": "Neo-Hookean calibration",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Neo-Hookean calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-087",
+          "topic": "Neo-Hookean calibration",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Neo-Hookean calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-088",
+          "topic": "Neo-Hookean calibration",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Neo-Hookean calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-089",
+          "topic": "Neo-Hookean calibration",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Neo-Hookean calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-090",
+          "topic": "Neo-Hookean calibration",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Neo-Hookean calibration in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-091",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "core",
+          "question": "Why can Mooney–Rivlin parameter identification be poorly conditioned?",
+          "status": "draft_answered",
+          "answer": "The two invariant coefficients contribute differently to the nonlinear stress response, but small or narrowly sampled stretches can make their effects difficult to separate. The paper analyzes this through loading-dependent sensitivities. Multiple feasible deformations can improve separation without guaranteeing it.",
+          "answer_path": "/research/library/questions/oed/#oed-10"
+        },
+        {
+          "id": "OED-092",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Mooney–Rivlin calibration in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-093",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Mooney–Rivlin calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-094",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "mathematics",
+          "question": "How can Mooney–Rivlin calibration be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-095",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Mooney–Rivlin calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-096",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Mooney–Rivlin calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-097",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Mooney–Rivlin calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-098",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Mooney–Rivlin calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-099",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Mooney–Rivlin calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-100",
+          "topic": "Mooney–Rivlin calibration",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Mooney–Rivlin calibration in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-101",
+          "topic": "Ogden calibration",
+          "angle": "core",
+          "question": "Why is Ogden parameter identification sensitive to the deformation protocol?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-102",
+          "topic": "Ogden calibration",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Ogden calibration in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-103",
+          "topic": "Ogden calibration",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Ogden calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-104",
+          "topic": "Ogden calibration",
+          "angle": "mathematics",
+          "question": "How can Ogden calibration be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-105",
+          "topic": "Ogden calibration",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Ogden calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-106",
+          "topic": "Ogden calibration",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Ogden calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-107",
+          "topic": "Ogden calibration",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Ogden calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-108",
+          "topic": "Ogden calibration",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Ogden calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-109",
+          "topic": "Ogden calibration",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Ogden calibration?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-110",
+          "topic": "Ogden calibration",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Ogden calibration in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-111",
+          "topic": "uniaxial stress measurements",
+          "angle": "core",
+          "question": "Can uniaxial stress data alone identify a multiparameter hyperelastic law?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-112",
+          "topic": "uniaxial stress measurements",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using uniaxial stress measurements in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-113",
+          "topic": "uniaxial stress measurements",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess uniaxial stress measurements?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-114",
+          "topic": "uniaxial stress measurements",
+          "angle": "mathematics",
+          "question": "How can uniaxial stress measurements be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-115",
+          "topic": "uniaxial stress measurements",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate uniaxial stress measurements?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-116",
+          "topic": "uniaxial stress measurements",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about uniaxial stress measurements?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-117",
+          "topic": "uniaxial stress measurements",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying uniaxial stress measurements?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-118",
+          "topic": "uniaxial stress measurements",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about uniaxial stress measurements?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-119",
+          "topic": "uniaxial stress measurements",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing uniaxial stress measurements?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-120",
+          "topic": "uniaxial stress measurements",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of uniaxial stress measurements in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-121",
+          "topic": "equibiaxial tests",
+          "angle": "core",
+          "question": "When does equibiaxial loading add information to uniaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-122",
+          "topic": "equibiaxial tests",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using equibiaxial tests in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-123",
+          "topic": "equibiaxial tests",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess equibiaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-124",
+          "topic": "equibiaxial tests",
+          "angle": "mathematics",
+          "question": "How can equibiaxial tests be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-125",
+          "topic": "equibiaxial tests",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate equibiaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-126",
+          "topic": "equibiaxial tests",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about equibiaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-127",
+          "topic": "equibiaxial tests",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying equibiaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-128",
+          "topic": "equibiaxial tests",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about equibiaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-129",
+          "topic": "equibiaxial tests",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing equibiaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-130",
+          "topic": "equibiaxial tests",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of equibiaxial tests in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-131",
+          "topic": "general biaxial tests",
+          "angle": "core",
+          "question": "What makes general biaxial loading useful in hyperelastic experimental design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-132",
+          "topic": "general biaxial tests",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using general biaxial tests in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-133",
+          "topic": "general biaxial tests",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess general biaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-134",
+          "topic": "general biaxial tests",
+          "angle": "mathematics",
+          "question": "How can general biaxial tests be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-135",
+          "topic": "general biaxial tests",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate general biaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-136",
+          "topic": "general biaxial tests",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about general biaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-137",
+          "topic": "general biaxial tests",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying general biaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-138",
+          "topic": "general biaxial tests",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about general biaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-139",
+          "topic": "general biaxial tests",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing general biaxial tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-140",
+          "topic": "general biaxial tests",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of general biaxial tests in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-141",
+          "topic": "pure shear tests",
+          "angle": "core",
+          "question": "How does pure shear loading contribute to hyperelastic characterization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-142",
+          "topic": "pure shear tests",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using pure shear tests in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-143",
+          "topic": "pure shear tests",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess pure shear tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-144",
+          "topic": "pure shear tests",
+          "angle": "mathematics",
+          "question": "How can pure shear tests be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-145",
+          "topic": "pure shear tests",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate pure shear tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-146",
+          "topic": "pure shear tests",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about pure shear tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-147",
+          "topic": "pure shear tests",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying pure shear tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-148",
+          "topic": "pure shear tests",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about pure shear tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-149",
+          "topic": "pure shear tests",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing pure shear tests?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-150",
+          "topic": "pure shear tests",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of pure shear tests in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-151",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "core",
+          "question": "How does the choice of stress measure affect the calibration sensitivity matrix?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-152",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using engineering versus Cauchy stress in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-153",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess engineering versus Cauchy stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-154",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "mathematics",
+          "question": "How can engineering versus Cauchy stress be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-155",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate engineering versus Cauchy stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-156",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about engineering versus Cauchy stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-157",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying engineering versus Cauchy stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-158",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about engineering versus Cauchy stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-159",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing engineering versus Cauchy stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-160",
+          "topic": "engineering versus Cauchy stress",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of engineering versus Cauchy stress in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-161",
+          "topic": "noise propagation",
+          "angle": "core",
+          "question": "How does stress measurement noise propagate to constitutive parameter estimates?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-162",
+          "topic": "noise propagation",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using noise propagation in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-163",
+          "topic": "noise propagation",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess noise propagation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-164",
+          "topic": "noise propagation",
+          "angle": "mathematics",
+          "question": "How can noise propagation be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-165",
+          "topic": "noise propagation",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate noise propagation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-166",
+          "topic": "noise propagation",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about noise propagation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-167",
+          "topic": "noise propagation",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying noise propagation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-168",
+          "topic": "noise propagation",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about noise propagation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-169",
+          "topic": "noise propagation",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing noise propagation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-170",
+          "topic": "noise propagation",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of noise propagation in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-171",
+          "topic": "parameter scaling",
+          "angle": "core",
+          "question": "Why should material parameter scales be considered in sensitivity-based experimental design?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-172",
+          "topic": "parameter scaling",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using parameter scaling in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-173",
+          "topic": "parameter scaling",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess parameter scaling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-174",
+          "topic": "parameter scaling",
+          "angle": "mathematics",
+          "question": "How can parameter scaling be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-175",
+          "topic": "parameter scaling",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate parameter scaling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-176",
+          "topic": "parameter scaling",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about parameter scaling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-177",
+          "topic": "parameter scaling",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying parameter scaling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-178",
+          "topic": "parameter scaling",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about parameter scaling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-179",
+          "topic": "parameter scaling",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing parameter scaling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-180",
+          "topic": "parameter scaling",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of parameter scaling in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-181",
+          "topic": "repeatability and precision",
+          "angle": "core",
+          "question": "How can experimental design improve the reproducibility of nonlinear tissue parameters?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-182",
+          "topic": "repeatability and precision",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using repeatability and precision in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-183",
+          "topic": "repeatability and precision",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess repeatability and precision?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-184",
+          "topic": "repeatability and precision",
+          "angle": "mathematics",
+          "question": "How can repeatability and precision be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-185",
+          "topic": "repeatability and precision",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate repeatability and precision?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-186",
+          "topic": "repeatability and precision",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about repeatability and precision?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-187",
+          "topic": "repeatability and precision",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying repeatability and precision?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-188",
+          "topic": "repeatability and precision",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about repeatability and precision?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-189",
+          "topic": "repeatability and precision",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing repeatability and precision?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-190",
+          "topic": "repeatability and precision",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of repeatability and precision in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-191",
+          "topic": "heterogeneous material identification",
+          "angle": "core",
+          "question": "How could optimal loading design be extended to heterogeneous material inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-192",
+          "topic": "heterogeneous material identification",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using heterogeneous material identification in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-193",
+          "topic": "heterogeneous material identification",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess heterogeneous material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-194",
+          "topic": "heterogeneous material identification",
+          "angle": "mathematics",
+          "question": "How can heterogeneous material identification be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-195",
+          "topic": "heterogeneous material identification",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate heterogeneous material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-196",
+          "topic": "heterogeneous material identification",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about heterogeneous material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-197",
+          "topic": "heterogeneous material identification",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying heterogeneous material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-198",
+          "topic": "heterogeneous material identification",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about heterogeneous material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-199",
+          "topic": "heterogeneous material identification",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing heterogeneous material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "OED-200",
+          "topic": "heterogeneous material identification",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of heterogeneous material identification in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        }
+      ]
+    },
+    {
+      "paper": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "doi": "10.1007/s10439-026-04321-4",
+      "source_scope": "Controlled synthetic three-dimensional quasi-static Mooney–Rivlin inversion, not clinical validation",
+      "questions": [
+        {
+          "id": "PIUNET-001",
+          "topic": "nonlinear inverse elastography",
+          "angle": "core",
+          "question": "What is nonlinear inverse elastography in volumetric medical imaging?",
+          "status": "draft_answered",
+          "answer": "It seeks material parameters from measured deformation and a mechanical model, rather than estimating only a scalar stiffness. The PI-UNet study evaluates local Mooney–Rivlin coefficients in controlled three-dimensional synthetic data. It is not a demonstrated in vivo clinical imaging method.",
+          "answer_path": "/research/library/questions/piunet/#piunet-1"
+        },
+        {
+          "id": "PIUNET-002",
+          "topic": "nonlinear inverse elastography",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using nonlinear inverse elastography in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-003",
+          "topic": "nonlinear inverse elastography",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess nonlinear inverse elastography?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-004",
+          "topic": "nonlinear inverse elastography",
+          "angle": "mathematics",
+          "question": "How can nonlinear inverse elastography be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-005",
+          "topic": "nonlinear inverse elastography",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate nonlinear inverse elastography?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-006",
+          "topic": "nonlinear inverse elastography",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about nonlinear inverse elastography?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-007",
+          "topic": "nonlinear inverse elastography",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying nonlinear inverse elastography?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-008",
+          "topic": "nonlinear inverse elastography",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about nonlinear inverse elastography?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-009",
+          "topic": "nonlinear inverse elastography",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing nonlinear inverse elastography?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-010",
+          "topic": "nonlinear inverse elastography",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of nonlinear inverse elastography in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-011",
+          "topic": "physics-informed UNet",
+          "angle": "core",
+          "question": "How can a physics-informed UNet recover heterogeneous hyperelastic properties?",
+          "status": "draft_answered",
+          "answer": "The network represents spatial parameter fields from strain-derived volume inputs. The predicted fields enter a nonlinear stress calculation and a mechanics-based objective. The study evaluates this architecture using finite-element-generated observations; the published abstract does not establish generalization to arbitrary clinical images.",
+          "answer_path": "/research/library/questions/piunet/#piunet-2"
+        },
+        {
+          "id": "PIUNET-012",
+          "topic": "physics-informed UNet",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using physics-informed UNet in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-013",
+          "topic": "physics-informed UNet",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess physics-informed UNet?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-014",
+          "topic": "physics-informed UNet",
+          "angle": "mathematics",
+          "question": "How can physics-informed UNet be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-015",
+          "topic": "physics-informed UNet",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate physics-informed UNet?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-016",
+          "topic": "physics-informed UNet",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about physics-informed UNet?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-017",
+          "topic": "physics-informed UNet",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying physics-informed UNet?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-018",
+          "topic": "physics-informed UNet",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about physics-informed UNet?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-019",
+          "topic": "physics-informed UNet",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing physics-informed UNet?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-020",
+          "topic": "physics-informed UNet",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of physics-informed UNet in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-021",
+          "topic": "static equilibrium residual",
+          "angle": "core",
+          "question": "How is mechanical equilibrium incorporated into a physics-informed inverse elasticity loss?",
+          "status": "draft_answered",
+          "answer": "In the quasi-static reference configuration with negligible body forces, equilibrium requires Div P = 0, where P is first Piola–Kirchhoff stress. The PI-UNet paper penalizes its violation. A low residual is necessary for consistency under these assumptions but not sufficient for parameter uniqueness.",
+          "answer_path": "/research/library/questions/piunet/#piunet-3"
+        },
+        {
+          "id": "PIUNET-022",
+          "topic": "static equilibrium residual",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using static equilibrium residual in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-023",
+          "topic": "static equilibrium residual",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess static equilibrium residual?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-024",
+          "topic": "static equilibrium residual",
+          "angle": "mathematics",
+          "question": "How can static equilibrium residual be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-025",
+          "topic": "static equilibrium residual",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate static equilibrium residual?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-026",
+          "topic": "static equilibrium residual",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about static equilibrium residual?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-027",
+          "topic": "static equilibrium residual",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying static equilibrium residual?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-028",
+          "topic": "static equilibrium residual",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about static equilibrium residual?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-029",
+          "topic": "static equilibrium residual",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing static equilibrium residual?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-030",
+          "topic": "static equilibrium residual",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of static equilibrium residual in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-031",
+          "topic": "boundary reactions",
+          "angle": "core",
+          "question": "Why do boundary reaction measurements help constrain physics-informed hyperelastic inversion?",
+          "status": "draft_answered",
+          "answer": "Interior equilibrium is homogeneous in stress, so scaling stress may preserve equilibrium when displacement is prescribed. Reaction measurements provide information about stress magnitude. The paper uses face-averaged stress or equivalent resultant force; an integrated reaction is not a full local traction map.",
+          "answer_path": "/research/library/questions/piunet/#piunet-4"
+        },
+        {
+          "id": "PIUNET-032",
+          "topic": "boundary reactions",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using boundary reactions in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-033",
+          "topic": "boundary reactions",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess boundary reactions?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-034",
+          "topic": "boundary reactions",
+          "angle": "mathematics",
+          "question": "How can boundary reactions be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-035",
+          "topic": "boundary reactions",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate boundary reactions?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-036",
+          "topic": "boundary reactions",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about boundary reactions?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-037",
+          "topic": "boundary reactions",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying boundary reactions?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-038",
+          "topic": "boundary reactions",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about boundary reactions?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-039",
+          "topic": "boundary reactions",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing boundary reactions?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-040",
+          "topic": "boundary reactions",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of boundary reactions in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-041",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "core",
+          "question": "Why use first Piola–Kirchhoff stress in finite-deformation inverse mechanics?",
+          "status": "draft_answered",
+          "answer": "First Piola–Kirchhoff stress maps reference-oriented area elements to current force and appears in reference-configuration equilibrium. It permits constitutive stress evaluation from finite deformation. The paper uses its divergence in the loss; spatial and reference derivatives must not be interchanged.",
+          "answer_path": "/research/library/questions/piunet/#piunet-5"
+        },
+        {
+          "id": "PIUNET-042",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using first Piola–Kirchhoff stress in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-043",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess first Piola–Kirchhoff stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-044",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "mathematics",
+          "question": "How can first Piola–Kirchhoff stress be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-045",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate first Piola–Kirchhoff stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-046",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about first Piola–Kirchhoff stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-047",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying first Piola–Kirchhoff stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-048",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about first Piola–Kirchhoff stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-049",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing first Piola–Kirchhoff stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-050",
+          "topic": "first Piola–Kirchhoff stress",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of first Piola–Kirchhoff stress in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-051",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "core",
+          "question": "Why use multiple loading cases in voxel-wise material parameter inversion?",
+          "status": "draft_answered",
+          "answer": "Different deformation states can probe different constitutive sensitivities. Multiple cases constrain the same spatial parameter field from complementary data. The PI-UNet study uses multi-loading strain-derived inputs; this improves the information available but does not automatically prove identifiability.",
+          "answer_path": "/research/library/questions/piunet/#piunet-6"
+        },
+        {
+          "id": "PIUNET-052",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using multi-loading volumetric inputs in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-053",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess multi-loading volumetric inputs?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-054",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "mathematics",
+          "question": "How can multi-loading volumetric inputs be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-055",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate multi-loading volumetric inputs?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-056",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about multi-loading volumetric inputs?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-057",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying multi-loading volumetric inputs?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-058",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about multi-loading volumetric inputs?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-059",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing multi-loading volumetric inputs?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-060",
+          "topic": "multi-loading volumetric inputs",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of multi-loading volumetric inputs in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-061",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "core",
+          "question": "How can physics-informed inversion estimate two Mooney–Rivlin coefficients at each voxel?",
+          "status": "draft_answered",
+          "answer": "For incompressible isotropic Mooney–Rivlin elasticity, W = C10(I1−3) + C01(I2−3). Treat C10 and C01 as spatial unknowns and evaluate constitutive stress using the measured deformation. The paper estimates both maps in controlled benchmarks; it does not identify arbitrary constitutive laws.",
+          "answer_path": "/research/library/questions/piunet/#piunet-7"
+        },
+        {
+          "id": "PIUNET-062",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Mooney–Rivlin parameter fields in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-063",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Mooney–Rivlin parameter fields?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-064",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "mathematics",
+          "question": "How can Mooney–Rivlin parameter fields be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-065",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Mooney–Rivlin parameter fields?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-066",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Mooney–Rivlin parameter fields?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-067",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Mooney–Rivlin parameter fields?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-068",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Mooney–Rivlin parameter fields?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-069",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Mooney–Rivlin parameter fields?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-070",
+          "topic": "Mooney–Rivlin parameter fields",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Mooney–Rivlin parameter fields in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-071",
+          "topic": "displacement-derived strain",
+          "angle": "core",
+          "question": "What imaging-derived information does the stress-constrained PI-UNet use?",
+          "status": "draft_answered",
+          "answer": "The reported network inputs are volumetric strain quantities derived from displacements across loading cases; boundary reaction data enter the physics objective. This is not direct inference from raw MRI intensity. Accurate registration and deformation gradients are important prerequisites.",
+          "answer_path": "/research/library/questions/piunet/#piunet-8"
+        },
+        {
+          "id": "PIUNET-072",
+          "topic": "displacement-derived strain",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using displacement-derived strain in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-073",
+          "topic": "displacement-derived strain",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess displacement-derived strain?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-074",
+          "topic": "displacement-derived strain",
+          "angle": "mathematics",
+          "question": "How can displacement-derived strain be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-075",
+          "topic": "displacement-derived strain",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate displacement-derived strain?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-076",
+          "topic": "displacement-derived strain",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about displacement-derived strain?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-077",
+          "topic": "displacement-derived strain",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying displacement-derived strain?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-078",
+          "topic": "displacement-derived strain",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about displacement-derived strain?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-079",
+          "topic": "displacement-derived strain",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing displacement-derived strain?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-080",
+          "topic": "displacement-derived strain",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of displacement-derived strain in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-081",
+          "topic": "noise and smoothing",
+          "angle": "core",
+          "question": "Why does Gaussian smoothing help noisy displacement-based hyperelastic inversion?",
+          "status": "draft_answered",
+          "answer": "Spatial differentiation amplifies high-frequency displacement errors. Smoothing trades noise reduction against interface resolution. In the synthetic spherical-inclusion benchmark the paper reports benefits from moderate smoothing while preserving inclusion geometry; the best setting is data-dependent.",
+          "answer_path": "/research/library/questions/piunet/#piunet-9"
+        },
+        {
+          "id": "PIUNET-082",
+          "topic": "noise and smoothing",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using noise and smoothing in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-083",
+          "topic": "noise and smoothing",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess noise and smoothing?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-084",
+          "topic": "noise and smoothing",
+          "angle": "mathematics",
+          "question": "How can noise and smoothing be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-085",
+          "topic": "noise and smoothing",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate noise and smoothing?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-086",
+          "topic": "noise and smoothing",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about noise and smoothing?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-087",
+          "topic": "noise and smoothing",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying noise and smoothing?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-088",
+          "topic": "noise and smoothing",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about noise and smoothing?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-089",
+          "topic": "noise and smoothing",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing noise and smoothing?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-090",
+          "topic": "noise and smoothing",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of noise and smoothing in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-091",
+          "topic": "spherical inclusion benchmark",
+          "angle": "core",
+          "question": "What can a stiff spherical inclusion benchmark establish about inverse elastography?",
+          "status": "draft_answered",
+          "answer": "Known inclusion geometry and assigned material properties permit direct assessment of spatial localization and parameter recovery under controlled perturbations. The study uses this test alongside more complex synthetic cases. It cannot by itself establish experimental or clinical performance.",
+          "answer_path": "/research/library/questions/piunet/#piunet-10"
+        },
+        {
+          "id": "PIUNET-092",
+          "topic": "spherical inclusion benchmark",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using spherical inclusion benchmark in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-093",
+          "topic": "spherical inclusion benchmark",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess spherical inclusion benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-094",
+          "topic": "spherical inclusion benchmark",
+          "angle": "mathematics",
+          "question": "How can spherical inclusion benchmark be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-095",
+          "topic": "spherical inclusion benchmark",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate spherical inclusion benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-096",
+          "topic": "spherical inclusion benchmark",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about spherical inclusion benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-097",
+          "topic": "spherical inclusion benchmark",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying spherical inclusion benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-098",
+          "topic": "spherical inclusion benchmark",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about spherical inclusion benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-099",
+          "topic": "spherical inclusion benchmark",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing spherical inclusion benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-100",
+          "topic": "spherical inclusion benchmark",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of spherical inclusion benchmark in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-101",
+          "topic": "gray and white matter benchmark",
+          "angle": "core",
+          "question": "How was gray and white matter heterogeneity evaluated in the PI-UNet study?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-102",
+          "topic": "gray and white matter benchmark",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using gray and white matter benchmark in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-103",
+          "topic": "gray and white matter benchmark",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess gray and white matter benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-104",
+          "topic": "gray and white matter benchmark",
+          "angle": "mathematics",
+          "question": "How can gray and white matter benchmark be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-105",
+          "topic": "gray and white matter benchmark",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate gray and white matter benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-106",
+          "topic": "gray and white matter benchmark",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about gray and white matter benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-107",
+          "topic": "gray and white matter benchmark",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying gray and white matter benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-108",
+          "topic": "gray and white matter benchmark",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about gray and white matter benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-109",
+          "topic": "gray and white matter benchmark",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing gray and white matter benchmark?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-110",
+          "topic": "gray and white matter benchmark",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of gray and white matter benchmark in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-111",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "core",
+          "question": "Can reconstructed hyperelastic parameters improve localization of a synthetic lesion-like region?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-112",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using tumor-like mechanical inclusion in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-113",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess tumor-like mechanical inclusion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-114",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "mathematics",
+          "question": "How can tumor-like mechanical inclusion be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-115",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate tumor-like mechanical inclusion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-116",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about tumor-like mechanical inclusion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-117",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying tumor-like mechanical inclusion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-118",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about tumor-like mechanical inclusion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-119",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing tumor-like mechanical inclusion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-120",
+          "topic": "tumor-like mechanical inclusion",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of tumor-like mechanical inclusion in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-121",
+          "topic": "scalar material maps",
+          "angle": "core",
+          "question": "How can reconstructed constitutive coefficients be converted into interpretable scalar maps?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-122",
+          "topic": "scalar material maps",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using scalar material maps in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-123",
+          "topic": "scalar material maps",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess scalar material maps?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-124",
+          "topic": "scalar material maps",
+          "angle": "mathematics",
+          "question": "How can scalar material maps be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-125",
+          "topic": "scalar material maps",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate scalar material maps?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-126",
+          "topic": "scalar material maps",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about scalar material maps?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-127",
+          "topic": "scalar material maps",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying scalar material maps?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-128",
+          "topic": "scalar material maps",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about scalar material maps?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-129",
+          "topic": "scalar material maps",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing scalar material maps?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-130",
+          "topic": "scalar material maps",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of scalar material maps in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-131",
+          "topic": "finite-element synthetic observations",
+          "angle": "core",
+          "question": "Why use finite-element-generated displacement fields to benchmark inverse mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-132",
+          "topic": "finite-element synthetic observations",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using finite-element synthetic observations in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-133",
+          "topic": "finite-element synthetic observations",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess finite-element synthetic observations?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-134",
+          "topic": "finite-element synthetic observations",
+          "angle": "mathematics",
+          "question": "How can finite-element synthetic observations be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-135",
+          "topic": "finite-element synthetic observations",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate finite-element synthetic observations?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-136",
+          "topic": "finite-element synthetic observations",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about finite-element synthetic observations?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-137",
+          "topic": "finite-element synthetic observations",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying finite-element synthetic observations?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-138",
+          "topic": "finite-element synthetic observations",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about finite-element synthetic observations?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-139",
+          "topic": "finite-element synthetic observations",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing finite-element synthetic observations?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-140",
+          "topic": "finite-element synthetic observations",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of finite-element synthetic observations in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-141",
+          "topic": "spatial resolution",
+          "angle": "core",
+          "question": "How should spatial resolution be evaluated in voxel-wise nonlinear inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-142",
+          "topic": "spatial resolution",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using spatial resolution in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-143",
+          "topic": "spatial resolution",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess spatial resolution?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-144",
+          "topic": "spatial resolution",
+          "angle": "mathematics",
+          "question": "How can spatial resolution be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-145",
+          "topic": "spatial resolution",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate spatial resolution?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-146",
+          "topic": "spatial resolution",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about spatial resolution?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-147",
+          "topic": "spatial resolution",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying spatial resolution?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-148",
+          "topic": "spatial resolution",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about spatial resolution?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-149",
+          "topic": "spatial resolution",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing spatial resolution?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-150",
+          "topic": "spatial resolution",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of spatial resolution in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-151",
+          "topic": "equilibrium versus traction losses",
+          "angle": "core",
+          "question": "How do interior equilibrium and boundary constraints complement each other?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-152",
+          "topic": "equilibrium versus traction losses",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using equilibrium versus traction losses in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-153",
+          "topic": "equilibrium versus traction losses",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess equilibrium versus traction losses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-154",
+          "topic": "equilibrium versus traction losses",
+          "angle": "mathematics",
+          "question": "How can equilibrium versus traction losses be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-155",
+          "topic": "equilibrium versus traction losses",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate equilibrium versus traction losses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-156",
+          "topic": "equilibrium versus traction losses",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about equilibrium versus traction losses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-157",
+          "topic": "equilibrium versus traction losses",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying equilibrium versus traction losses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-158",
+          "topic": "equilibrium versus traction losses",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about equilibrium versus traction losses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-159",
+          "topic": "equilibrium versus traction losses",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing equilibrium versus traction losses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-160",
+          "topic": "equilibrium versus traction losses",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of equilibrium versus traction losses in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-161",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "core",
+          "question": "What distinguishes a physics-informed UNet from a coordinate-based PINN for inverse elasticity?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-162",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using physics-informed CNN versus fully connected PINN in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-163",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess physics-informed CNN versus fully connected PINN?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-164",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "mathematics",
+          "question": "How can physics-informed CNN versus fully connected PINN be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-165",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate physics-informed CNN versus fully connected PINN?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-166",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about physics-informed CNN versus fully connected PINN?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-167",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying physics-informed CNN versus fully connected PINN?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-168",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about physics-informed CNN versus fully connected PINN?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-169",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing physics-informed CNN versus fully connected PINN?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-170",
+          "topic": "physics-informed CNN versus fully connected PINN",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of physics-informed CNN versus fully connected PINN in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-171",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "core",
+          "question": "What changes when physics-informed elasticity inversion moves from linear to finite strain?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-172",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using linear versus finite-strain inversion in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-173",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess linear versus finite-strain inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-174",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "mathematics",
+          "question": "How can linear versus finite-strain inversion be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-175",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate linear versus finite-strain inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-176",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about linear versus finite-strain inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-177",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying linear versus finite-strain inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-178",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about linear versus finite-strain inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-179",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing linear versus finite-strain inversion?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-180",
+          "topic": "linear versus finite-strain inversion",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of linear versus finite-strain inversion in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-181",
+          "topic": "phantom validation",
+          "angle": "core",
+          "question": "What additional experiments are needed to validate stress-constrained inverse elastography?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-182",
+          "topic": "phantom validation",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using phantom validation in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-183",
+          "topic": "phantom validation",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess phantom validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-184",
+          "topic": "phantom validation",
+          "angle": "mathematics",
+          "question": "How can phantom validation be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-185",
+          "topic": "phantom validation",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate phantom validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-186",
+          "topic": "phantom validation",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about phantom validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-187",
+          "topic": "phantom validation",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying phantom validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-188",
+          "topic": "phantom validation",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about phantom validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-189",
+          "topic": "phantom validation",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing phantom validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-190",
+          "topic": "phantom validation",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of phantom validation in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-191",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "core",
+          "question": "Can a quasi-static PI-UNet be directly interpreted as a dynamic MRE inversion method?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-192",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using dynamic MRE versus quasi-static imaging in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-193",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess dynamic MRE versus quasi-static imaging?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-194",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "mathematics",
+          "question": "How can dynamic MRE versus quasi-static imaging be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-195",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate dynamic MRE versus quasi-static imaging?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-196",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about dynamic MRE versus quasi-static imaging?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-197",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying dynamic MRE versus quasi-static imaging?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-198",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about dynamic MRE versus quasi-static imaging?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-199",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing dynamic MRE versus quasi-static imaging?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "PIUNET-200",
+          "topic": "dynamic MRE versus quasi-static imaging",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of dynamic MRE versus quasi-static imaging in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        }
+      ]
+    },
+    {
+      "paper": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "doi": "10.64898/2026.10.12.758616",
+      "source_scope": "Seven incompressible isotropic families and bounded deformation-response comparisons; preprint",
+      "questions": [
+        {
+          "id": "ATLAS-001",
+          "topic": "constitutive family compatibility",
+          "angle": "core",
+          "question": "What does it mean for a hyperelastic constitutive family to be compatible with measured behavior?",
+          "status": "draft_answered",
+          "answer": "Compatibility is feasibility: at least one admissible parameter instance must reproduce the observations within a stated tolerance. The atlas preprint retains all such families, subject to its configured supports and comparison metric. This is distinct from choosing the least-error family.",
+          "answer_path": "/research/library/questions/atlas/#atlas-1"
+        },
+        {
+          "id": "ATLAS-002",
+          "topic": "constitutive family compatibility",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using constitutive family compatibility in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-003",
+          "topic": "constitutive family compatibility",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess constitutive family compatibility?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-004",
+          "topic": "constitutive family compatibility",
+          "angle": "mathematics",
+          "question": "How can constitutive family compatibility be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-005",
+          "topic": "constitutive family compatibility",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate constitutive family compatibility?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-006",
+          "topic": "constitutive family compatibility",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about constitutive family compatibility?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-007",
+          "topic": "constitutive family compatibility",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying constitutive family compatibility?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-008",
+          "topic": "constitutive family compatibility",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about constitutive family compatibility?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-009",
+          "topic": "constitutive family compatibility",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing constitutive family compatibility?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-010",
+          "topic": "constitutive family compatibility",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of constitutive family compatibility in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-011",
+          "topic": "set-valued identification",
+          "angle": "core",
+          "question": "Why report a set of hyperelastic constitutive models instead of a single best fit?",
+          "status": "draft_answered",
+          "answer": "Finite measurements may leave multiple models consistent with error bounds. A set reports this ambiguity rather than forcing a winner. The preprint develops a hierarchy-closed compatibility formulation; its conclusion is conditional on the candidate library and tolerance.",
+          "answer_path": "/research/library/questions/atlas/#atlas-2"
+        },
+        {
+          "id": "ATLAS-012",
+          "topic": "set-valued identification",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using set-valued identification in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-013",
+          "topic": "set-valued identification",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess set-valued identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-014",
+          "topic": "set-valued identification",
+          "angle": "mathematics",
+          "question": "How can set-valued identification be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-015",
+          "topic": "set-valued identification",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate set-valued identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-016",
+          "topic": "set-valued identification",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about set-valued identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-017",
+          "topic": "set-valued identification",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying set-valued identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-018",
+          "topic": "set-valued identification",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about set-valued identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-019",
+          "topic": "set-valued identification",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing set-valued identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-020",
+          "topic": "set-valued identification",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of set-valued identification in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-021",
+          "topic": "bounded discrepancy",
+          "angle": "core",
+          "question": "How does a bounded-error tolerance influence constitutive model adequacy?",
+          "status": "draft_answered",
+          "answer": "Increasing the admissible discrepancy generally expands the feasible set for a fixed metric and candidate domain. A tolerance needs a physically defensible noise model. The atlas preprint uses a stated 3% tolerance in its reported atlas; this is not a universal statistical confidence level.",
+          "answer_path": "/research/library/questions/atlas/#atlas-3"
+        },
+        {
+          "id": "ATLAS-022",
+          "topic": "bounded discrepancy",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using bounded discrepancy in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-023",
+          "topic": "bounded discrepancy",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess bounded discrepancy?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-024",
+          "topic": "bounded discrepancy",
+          "angle": "mathematics",
+          "question": "How can bounded discrepancy be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-025",
+          "topic": "bounded discrepancy",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate bounded discrepancy?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-026",
+          "topic": "bounded discrepancy",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about bounded discrepancy?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-027",
+          "topic": "bounded discrepancy",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying bounded discrepancy?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-028",
+          "topic": "bounded discrepancy",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about bounded discrepancy?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-029",
+          "topic": "bounded discrepancy",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing bounded discrepancy?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-030",
+          "topic": "bounded discrepancy",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of bounded discrepancy in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-031",
+          "topic": "empty compatible set",
+          "angle": "core",
+          "question": "What does it mean when no candidate hyperelastic family is compatible?",
+          "status": "draft_answered",
+          "answer": "An empty set signals that none of the configured families has been found adequate under the chosen domain, parameter support and tolerance. It can motivate checking observations, bounds, solver accuracy or model class. The preprint explicitly permits this result rather than always returning a nearest model.",
+          "answer_path": "/research/library/questions/atlas/#atlas-4"
+        },
+        {
+          "id": "ATLAS-032",
+          "topic": "empty compatible set",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using empty compatible set in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-033",
+          "topic": "empty compatible set",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess empty compatible set?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-034",
+          "topic": "empty compatible set",
+          "angle": "mathematics",
+          "question": "How can empty compatible set be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-035",
+          "topic": "empty compatible set",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate empty compatible set?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-036",
+          "topic": "empty compatible set",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about empty compatible set?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-037",
+          "topic": "empty compatible set",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying empty compatible set?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-038",
+          "topic": "empty compatible set",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about empty compatible set?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-039",
+          "topic": "empty compatible set",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing empty compatible set?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-040",
+          "topic": "empty compatible set",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of empty compatible set in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-041",
+          "topic": "exact family nesting",
+          "angle": "core",
+          "question": "How does exact nesting affect constitutive family identification?",
+          "status": "draft_answered",
+          "answer": "If a restricted constitutive family is exactly embedded in a richer family with corresponding admissible bounds, compatibility of the restricted family implies compatibility of the richer one. The preprint enforces this relation through hierarchy closure. A larger family need not be preferred for parsimony.",
+          "answer_path": "/research/library/questions/atlas/#atlas-5"
+        },
+        {
+          "id": "ATLAS-042",
+          "topic": "exact family nesting",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using exact family nesting in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-043",
+          "topic": "exact family nesting",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess exact family nesting?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-044",
+          "topic": "exact family nesting",
+          "angle": "mathematics",
+          "question": "How can exact family nesting be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-045",
+          "topic": "exact family nesting",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate exact family nesting?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-046",
+          "topic": "exact family nesting",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about exact family nesting?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-047",
+          "topic": "exact family nesting",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying exact family nesting?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-048",
+          "topic": "exact family nesting",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about exact family nesting?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-049",
+          "topic": "exact family nesting",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing exact family nesting?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-050",
+          "topic": "exact family nesting",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of exact family nesting in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-051",
+          "topic": "deformation-response space",
+          "angle": "core",
+          "question": "Why compare constitutive models across a common deformation domain?",
+          "status": "draft_answered",
+          "answer": "Two laws can match along one test yet diverge elsewhere. A common deformation domain provides a consistent target for comparing responses under different admissible states. The preprint constructs its atlas over a bounded parent domain; it does not claim adequacy outside that domain.",
+          "answer_path": "/research/library/questions/atlas/#atlas-6"
+        },
+        {
+          "id": "ATLAS-052",
+          "topic": "deformation-response space",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using deformation-response space in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-053",
+          "topic": "deformation-response space",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess deformation-response space?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-054",
+          "topic": "deformation-response space",
+          "angle": "mathematics",
+          "question": "How can deformation-response space be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-055",
+          "topic": "deformation-response space",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate deformation-response space?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-056",
+          "topic": "deformation-response space",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about deformation-response space?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-057",
+          "topic": "deformation-response space",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying deformation-response space?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-058",
+          "topic": "deformation-response space",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about deformation-response space?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-059",
+          "topic": "deformation-response space",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing deformation-response space?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-060",
+          "topic": "deformation-response space",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of deformation-response space in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-061",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "core",
+          "question": "Why use principal stress differences in an incompressible constitutive response fingerprint?",
+          "status": "draft_answered",
+          "answer": "The unknown hydrostatic pressure contributes equally to principal Kirchhoff stresses; their differences remove that common term. The atlas preprint retains two independent differences at each parent-domain state. This construction is tailored to its isotropic incompressible setting.",
+          "answer_path": "/research/library/questions/atlas/#atlas-7"
+        },
+        {
+          "id": "ATLAS-062",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using pressure-free stress fingerprints in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-063",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess pressure-free stress fingerprints?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-064",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "mathematics",
+          "question": "How can pressure-free stress fingerprints be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-065",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate pressure-free stress fingerprints?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-066",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about pressure-free stress fingerprints?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-067",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying pressure-free stress fingerprints?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-068",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about pressure-free stress fingerprints?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-069",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing pressure-free stress fingerprints?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-070",
+          "topic": "pressure-free stress fingerprints",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of pressure-free stress fingerprints in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-071",
+          "topic": "standard loading projections",
+          "angle": "core",
+          "question": "Why can uniaxial, biaxial and shear data conceal constitutive differences?",
+          "status": "draft_answered",
+          "answer": "Each protocol observes only a restricted path in the broader deformation-response domain. The preprint compares the information retained by these projections while keeping full-domain compatibility labels fixed. Projection classification metrics are diagnostic, not a substitute for refitting or compatibility testing.",
+          "answer_path": "/research/library/questions/atlas/#atlas-8"
+        },
+        {
+          "id": "ATLAS-072",
+          "topic": "standard loading projections",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using standard loading projections in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-073",
+          "topic": "standard loading projections",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess standard loading projections?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-074",
+          "topic": "standard loading projections",
+          "angle": "mathematics",
+          "question": "How can standard loading projections be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-075",
+          "topic": "standard loading projections",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate standard loading projections?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-076",
+          "topic": "standard loading projections",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about standard loading projections?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-077",
+          "topic": "standard loading projections",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying standard loading projections?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-078",
+          "topic": "standard loading projections",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about standard loading projections?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-079",
+          "topic": "standard loading projections",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing standard loading projections?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-080",
+          "topic": "standard loading projections",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of standard loading projections in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-081",
+          "topic": "separating deformation witnesses",
+          "angle": "core",
+          "question": "How can additional deformations distinguish competing hyperelastic models?",
+          "status": "draft_answered",
+          "answer": "A candidate separating deformation is one at which competing responses differ sufficiently relative to measurement error. The preprint uses frozen witnesses to select available held-out measurements. The separation is conditional on eligible candidate states, the tolerance, and the admissible deformation domain.",
+          "answer_path": "/research/library/questions/atlas/#atlas-9"
+        },
+        {
+          "id": "ATLAS-082",
+          "topic": "separating deformation witnesses",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using separating deformation witnesses in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-083",
+          "topic": "separating deformation witnesses",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess separating deformation witnesses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-084",
+          "topic": "separating deformation witnesses",
+          "angle": "mathematics",
+          "question": "How can separating deformation witnesses be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-085",
+          "topic": "separating deformation witnesses",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate separating deformation witnesses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-086",
+          "topic": "separating deformation witnesses",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about separating deformation witnesses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-087",
+          "topic": "separating deformation witnesses",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying separating deformation witnesses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-088",
+          "topic": "separating deformation witnesses",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about separating deformation witnesses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-089",
+          "topic": "separating deformation witnesses",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing separating deformation witnesses?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-090",
+          "topic": "separating deformation witnesses",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of separating deformation witnesses in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-091",
+          "topic": "Treloar rubber validation",
+          "angle": "core",
+          "question": "What does the atlas preprint demonstrate using Treloar rubber data?",
+          "status": "draft_answered",
+          "answer": "After uniaxial calibration and a training-only screen, the example retained Mooney–Rivlin and one-term Ogden. An atlas-selected equibiaxial measurement favored Mooney–Rivlin. This is a particular held-out data test, not evidence that Mooney–Rivlin is universally preferable for rubber.",
+          "answer_path": "/research/library/questions/atlas/#atlas-10"
+        },
+        {
+          "id": "ATLAS-092",
+          "topic": "Treloar rubber validation",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Treloar rubber validation in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-093",
+          "topic": "Treloar rubber validation",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Treloar rubber validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-094",
+          "topic": "Treloar rubber validation",
+          "angle": "mathematics",
+          "question": "How can Treloar rubber validation be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-095",
+          "topic": "Treloar rubber validation",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Treloar rubber validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-096",
+          "topic": "Treloar rubber validation",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Treloar rubber validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-097",
+          "topic": "Treloar rubber validation",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Treloar rubber validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-098",
+          "topic": "Treloar rubber validation",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Treloar rubber validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-099",
+          "topic": "Treloar rubber validation",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Treloar rubber validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-100",
+          "topic": "Treloar rubber validation",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Treloar rubber validation in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-101",
+          "topic": "brain cortex validation",
+          "angle": "core",
+          "question": "What does the atlas preprint demonstrate using withheld human cortex loading data?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-102",
+          "topic": "brain cortex validation",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using brain cortex validation in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-103",
+          "topic": "brain cortex validation",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess brain cortex validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-104",
+          "topic": "brain cortex validation",
+          "angle": "mathematics",
+          "question": "How can brain cortex validation be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-105",
+          "topic": "brain cortex validation",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate brain cortex validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-106",
+          "topic": "brain cortex validation",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about brain cortex validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-107",
+          "topic": "brain cortex validation",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying brain cortex validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-108",
+          "topic": "brain cortex validation",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about brain cortex validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-109",
+          "topic": "brain cortex validation",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing brain cortex validation?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-110",
+          "topic": "brain cortex validation",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of brain cortex validation in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-111",
+          "topic": "stiffness scale and response shape",
+          "angle": "core",
+          "question": "Why separate initial shear modulus from constitutive response shape?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-112",
+          "topic": "stiffness scale and response shape",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using stiffness scale and response shape in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-113",
+          "topic": "stiffness scale and response shape",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess stiffness scale and response shape?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-114",
+          "topic": "stiffness scale and response shape",
+          "angle": "mathematics",
+          "question": "How can stiffness scale and response shape be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-115",
+          "topic": "stiffness scale and response shape",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate stiffness scale and response shape?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-116",
+          "topic": "stiffness scale and response shape",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about stiffness scale and response shape?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-117",
+          "topic": "stiffness scale and response shape",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying stiffness scale and response shape?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-118",
+          "topic": "stiffness scale and response shape",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about stiffness scale and response shape?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-119",
+          "topic": "stiffness scale and response shape",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing stiffness scale and response shape?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-120",
+          "topic": "stiffness scale and response shape",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of stiffness scale and response shape in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-121",
+          "topic": "Fisher arc-length sampling",
+          "angle": "core",
+          "question": "How can sensitivity-aware sampling construct a constitutive response library?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-122",
+          "topic": "Fisher arc-length sampling",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Fisher arc-length sampling in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-123",
+          "topic": "Fisher arc-length sampling",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Fisher arc-length sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-124",
+          "topic": "Fisher arc-length sampling",
+          "angle": "mathematics",
+          "question": "How can Fisher arc-length sampling be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-125",
+          "topic": "Fisher arc-length sampling",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Fisher arc-length sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-126",
+          "topic": "Fisher arc-length sampling",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Fisher arc-length sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-127",
+          "topic": "Fisher arc-length sampling",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Fisher arc-length sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-128",
+          "topic": "Fisher arc-length sampling",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Fisher arc-length sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-129",
+          "topic": "Fisher arc-length sampling",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Fisher arc-length sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-130",
+          "topic": "Fisher arc-length sampling",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Fisher arc-length sampling in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-131",
+          "topic": "Sobol pilot sampling",
+          "angle": "core",
+          "question": "Why use a low-discrepancy pilot design for higher-dimensional family parameters?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-132",
+          "topic": "Sobol pilot sampling",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using Sobol pilot sampling in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-133",
+          "topic": "Sobol pilot sampling",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess Sobol pilot sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-134",
+          "topic": "Sobol pilot sampling",
+          "angle": "mathematics",
+          "question": "How can Sobol pilot sampling be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-135",
+          "topic": "Sobol pilot sampling",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate Sobol pilot sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-136",
+          "topic": "Sobol pilot sampling",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about Sobol pilot sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-137",
+          "topic": "Sobol pilot sampling",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying Sobol pilot sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-138",
+          "topic": "Sobol pilot sampling",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about Sobol pilot sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-139",
+          "topic": "Sobol pilot sampling",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing Sobol pilot sampling?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-140",
+          "topic": "Sobol pilot sampling",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of Sobol pilot sampling in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-141",
+          "topic": "candidate-centered observation score",
+          "angle": "core",
+          "question": "Why distinguish observation-centered inference from symmetric response comparison?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-142",
+          "topic": "candidate-centered observation score",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using candidate-centered observation score in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-143",
+          "topic": "candidate-centered observation score",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess candidate-centered observation score?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-144",
+          "topic": "candidate-centered observation score",
+          "angle": "mathematics",
+          "question": "How can candidate-centered observation score be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-145",
+          "topic": "candidate-centered observation score",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate candidate-centered observation score?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-146",
+          "topic": "candidate-centered observation score",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about candidate-centered observation score?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-147",
+          "topic": "candidate-centered observation score",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying candidate-centered observation score?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-148",
+          "topic": "candidate-centered observation score",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about candidate-centered observation score?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-149",
+          "topic": "candidate-centered observation score",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing candidate-centered observation score?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-150",
+          "topic": "candidate-centered observation score",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of candidate-centered observation score in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-151",
+          "topic": "near-zero stress normalization",
+          "angle": "core",
+          "question": "How can stress discrepancy measures avoid instability near zero stress?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-152",
+          "topic": "near-zero stress normalization",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using near-zero stress normalization in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-153",
+          "topic": "near-zero stress normalization",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess near-zero stress normalization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-154",
+          "topic": "near-zero stress normalization",
+          "angle": "mathematics",
+          "question": "How can near-zero stress normalization be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-155",
+          "topic": "near-zero stress normalization",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate near-zero stress normalization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-156",
+          "topic": "near-zero stress normalization",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about near-zero stress normalization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-157",
+          "topic": "near-zero stress normalization",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying near-zero stress normalization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-158",
+          "topic": "near-zero stress normalization",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about near-zero stress normalization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-159",
+          "topic": "near-zero stress normalization",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing near-zero stress normalization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-160",
+          "topic": "near-zero stress normalization",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of near-zero stress normalization in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-161",
+          "topic": "parameter support bounds",
+          "angle": "core",
+          "question": "How do parameter bounds affect whether a hyperelastic family is deemed adequate?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-162",
+          "topic": "parameter support bounds",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using parameter support bounds in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-163",
+          "topic": "parameter support bounds",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess parameter support bounds?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-164",
+          "topic": "parameter support bounds",
+          "angle": "mathematics",
+          "question": "How can parameter support bounds be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-165",
+          "topic": "parameter support bounds",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate parameter support bounds?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-166",
+          "topic": "parameter support bounds",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about parameter support bounds?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-167",
+          "topic": "parameter support bounds",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying parameter support bounds?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-168",
+          "topic": "parameter support bounds",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about parameter support bounds?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-169",
+          "topic": "parameter support bounds",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing parameter support bounds?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-170",
+          "topic": "parameter support bounds",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of parameter support bounds in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-171",
+          "topic": "numerical certification",
+          "angle": "core",
+          "question": "How should a precomputed compatibility atlas be certified before use?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-172",
+          "topic": "numerical certification",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using numerical certification in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-173",
+          "topic": "numerical certification",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess numerical certification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-174",
+          "topic": "numerical certification",
+          "angle": "mathematics",
+          "question": "How can numerical certification be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-175",
+          "topic": "numerical certification",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate numerical certification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-176",
+          "topic": "numerical certification",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about numerical certification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-177",
+          "topic": "numerical certification",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying numerical certification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-178",
+          "topic": "numerical certification",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about numerical certification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-179",
+          "topic": "numerical certification",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing numerical certification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-180",
+          "topic": "numerical certification",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of numerical certification in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-181",
+          "topic": "PCA diagnostic visualization",
+          "angle": "core",
+          "question": "Can a low-dimensional PCA plot establish constitutive family compatibility?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-182",
+          "topic": "PCA diagnostic visualization",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using PCA diagnostic visualization in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-183",
+          "topic": "PCA diagnostic visualization",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess PCA diagnostic visualization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-184",
+          "topic": "PCA diagnostic visualization",
+          "angle": "mathematics",
+          "question": "How can PCA diagnostic visualization be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-185",
+          "topic": "PCA diagnostic visualization",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate PCA diagnostic visualization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-186",
+          "topic": "PCA diagnostic visualization",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about PCA diagnostic visualization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-187",
+          "topic": "PCA diagnostic visualization",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying PCA diagnostic visualization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-188",
+          "topic": "PCA diagnostic visualization",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about PCA diagnostic visualization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-189",
+          "topic": "PCA diagnostic visualization",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing PCA diagnostic visualization?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-190",
+          "topic": "PCA diagnostic visualization",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of PCA diagnostic visualization in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-191",
+          "topic": "material fingerprinting comparison",
+          "angle": "core",
+          "question": "How does set-valued compatibility differ from nearest-fingerprint model identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-192",
+          "topic": "material fingerprinting comparison",
+          "angle": "assumptions",
+          "question": "What assumptions are required when using material fingerprinting comparison in hyperelastic material identification?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-193",
+          "topic": "material fingerprinting comparison",
+          "angle": "observations",
+          "question": "Which measured quantities or computational inputs are needed to assess material fingerprinting comparison?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-194",
+          "topic": "material fingerprinting comparison",
+          "angle": "mathematics",
+          "question": "How can material fingerprinting comparison be expressed or evaluated mathematically in a nonlinear mechanics inverse problem?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-195",
+          "topic": "material fingerprinting comparison",
+          "angle": "design",
+          "question": "How should a study protocol be designed to investigate material fingerprinting comparison?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-196",
+          "topic": "material fingerprinting comparison",
+          "angle": "noise",
+          "question": "How could measurement uncertainty or numerical error affect conclusions about material fingerprinting comparison?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-197",
+          "topic": "material fingerprinting comparison",
+          "angle": "comparison",
+          "question": "What alternative approaches should be compared when studying material fingerprinting comparison?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-198",
+          "topic": "material fingerprinting comparison",
+          "angle": "validation",
+          "question": "What independent validation would establish the reliability of conclusions about material fingerprinting comparison?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-199",
+          "topic": "material fingerprinting comparison",
+          "angle": "limits",
+          "question": "What limitations should be disclosed in a manuscript discussing material fingerprinting comparison?",
+          "status": "candidate_needs_review"
+        },
+        {
+          "id": "ATLAS-200",
+          "topic": "material fingerprinting comparison",
+          "angle": "literature",
+          "question": "Which primary research studies are relevant to a literature review of material fingerprinting comparison in nonlinear solid mechanics?",
+          "status": "candidate_needs_review"
+        }
+      ]
+    }
+  ]
+}
