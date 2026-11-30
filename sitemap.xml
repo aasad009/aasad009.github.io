@@ -4,7 +4,7 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-{% assign all_pages = site.pages | concat: site.publications %}
+{% assign all_pages = site.pages | concat: site.publications | uniq: 'url' %}
 {% for item in all_pages %}{% unless item.url contains '/assets/' or item.url == '/sitemap.xml' or item.url == '/robots.txt' or item.sitemap == false %}
   <url>
     <loc>{{ item.url | absolute_url }}</loc>

@@ -52,3 +52,8 @@ Active directions include inverse tissue mechanics, deformation-informed medical
 ## Research tools and methods
 
 The research program combines finite-element analysis, continuum mechanics, optimal experimental design, sensitivity analysis, medical-image processing, three-dimensional convolutional neural networks, and GPU-accelerated scientific computing. The objective is to build methods that are physically interpretable, reproducible, and suitable for future experimental and imaging applications.
+
+
+## Further reading
+
+[Technical reference library: methods, assumptions and related literature](/research/library/).

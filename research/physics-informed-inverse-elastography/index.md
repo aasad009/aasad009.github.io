@@ -47,3 +47,8 @@ In the PI-UNet study, multi-loading strain-derived inputs and boundary reaction 
 ## Future experimental applications
 
 Future work includes physical phantom validation, direct integration with MRI or ultrasound deformation measurements, uncertainty quantification, richer constitutive models, incomplete-boundary-data analysis, and evaluation across unseen geometries and loading protocols. The long-term goal is quantitative mechanics-based imaging that complements conventional image intensity with spatially resolved nonlinear tissue properties.
+
+
+## Further reading
+
+[Technical reference library: methods, assumptions and related literature](/research/library/).

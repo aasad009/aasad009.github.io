@@ -51,3 +51,8 @@ Reported soft-tissue parameters often vary substantially across studies, even fo
 ## Explore conditioning interactively
 
 The interactive example below isolates the central experimental-design idea in a simple quadratic parameter-estimation problem. Move the measurement locations, change the noise level, and compare how information volume and conditioning affect the recovered parameters. The same principle motivates the stress–material Jacobian used in the hyperelastic characterization framework.
+
+
+## Further reading
+
+[Technical reference library: methods, assumptions and related literature](/research/library/).
