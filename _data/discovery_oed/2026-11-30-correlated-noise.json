@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "resource_id": "oed-correlated-observation-noise",
+  "intent": "Explain why repeated measurements sharing calibration uncertainty do not yield independent information",
+  "url": "https://amirreza-asadi.com/research/library/optimal-experimental-design/",
+  "status": "staged_pending_coordinator",
+  "indexing": {
+    "state": "previous_request_reported_2026-11-30_pending_verification",
+    "new_request": false,
+    "reason": "Existing canonical URL; centralized auditor owns requests."
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "source": "Published article, volume 170, 107104, PDF pp. 2–3, Section 2.2 Eq. 6",
+      "claim": "Stress-material Jacobian and diagonal-noise Fisher information; homogeneous incompressible examples",
+      "limitations": "Correlated-offset model is independently derived, not tested in paper"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.12365",
+      "date": "2026-03-12",
+      "status": "preprint",
+      "claim": "Bayesian design for history-dependent constitutive laws; viscoelastic numerical studies",
+      "limitations": "Separate work; not demonstrated extension of OED paper"
+    }
+  ],
+  "checks": {
+    "primary_doi_in_source": true,
+    "computed_variances": [
+      [
+        1,
+        1.25,
+        1.25
+      ],
+      [
+        4,
+        0.5,
+        0.3125
+      ],
+      [
+        16,
+        0.3125,
+        0.078125
+      ],
+      [
+        64,
+        0.265625,
+        0.01953125
+      ]
+    ],
+    "overlap_review": "Existing OED and Fisher information guides inspected; extended existing canonical instead of new URL",
+    "build": "Not executed; coordinator to validate",
+    "live_updated": false
+  },
+  "next": "Coordinator review, batch merge, verify live page and sitemap; no repeat indexing request."
+}
