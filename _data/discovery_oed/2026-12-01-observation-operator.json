@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01",
+  "resource_id": "oed-observation-operator",
+  "url": "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/",
+  "status": "source_verified_pending_merge",
+  "base_commit": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "author_association": "Author-site educational guide; original paper coauthored by site owner",
+  "intent": "Choose the correct observation Jacobian and noise model for nominal stress, force, and full-field inverse data.",
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "source": "Published OED_ASADI.pdf p.2 Table 2 and section 2.2; PubMed PMID 40614648 verifies authors, publication, venue and DOI",
+      "claim": "Nominal and Cauchy stress formulations for ideal homogeneous tests and stress-material sensitivity design.",
+      "limits": "Force-unit invariance example and full-field design guidance are tutorial extensions, not paper results."
+    },
+    {
+      "doi": "10.1111/str.70031",
+      "source": "Wiley Strain 62(1), e70031, published 2026-02-19, abstract, sections 1 and 2.1",
+      "claim": "Sensitivity-based virtual fields and kinematic richness; virtual work uses full-field kinematics and global force.",
+      "limits": "Independent work; simulated noisy volumetric data; no assertion of validation of OED extension."
+    }
+  ],
+  "scholarly_discovery": {
+    "pubmed": {
+      "id": "40614648",
+      "status": "verified existing published record"
+    },
+    "openalex": {
+      "id": "W4411507806",
+      "url": "https://openalex.org/W4411507806",
+      "status": "verified API record DOI/title/authors",
+      "reported_oa": "green",
+      "reported_pmc": "PMC13128257"
+    },
+    "pmc": {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+      "status": "linked by PubMed/OpenAlex; direct browser fetch blocked by CAPTCHA; no full-text availability or license verified"
+    },
+    "crossref": {
+      "status": "OpenAlex reports Crossref; not independently checked"
+    },
+    "europe_pmc": {
+      "status": "request timed out"
+    },
+    "next": "Metadata lead reconcile existing repository record and access before any deposit. No new deposit."
+  },
+  "scouting": {
+    "journal": "Strain",
+    "quartile": "not verified",
+    "annual_article_volume": "not verified",
+    "other_relevant_preprint": "https://arxiv.org/abs/2611.34310 (2026-11-25; heterogeneous inverse parameter fields, backlog only)"
+  },
+  "checks": {
+    "primary_doi": true,
+    "unchanged_front_matter": true,
+    "example_information": 400,
+    "overlap": "Updated existing Fisher guide; distinct from correlated-offset example; no new URL",
+    "build": "not executed; coordinator check",
+    "deployment": "pending",
+    "indexing": "existing URL; auditor verify prior request and actual index; no producer request"
+  },
+  "next": "PI-UNet coordinator batch review/merge and verify live update; auditor reconcile indexing."
+}
