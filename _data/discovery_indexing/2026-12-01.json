@@ -1,0 +1,259 @@
+{
+  "audit_date": "2026-12-01",
+  "observation_local_time": "approximately 11 AM Pacific",
+  "property": "https://amirreza-asadi.com/",
+  "property_authorization": "historical authorized requests reported; current session not tested",
+  "repository": "aasad009/aasad009.github.io",
+  "main_at_audit": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "verified_merged_prs": [
+    {
+      "number": 2,
+      "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+    },
+    {
+      "number": 4,
+      "sha": "7c8c7416b97c4d74b6c135df24f1869bac02243c"
+    }
+  ],
+  "open_producer_prs": [
+    5,
+    6
+  ],
+  "live_sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 30,
+    "observed_primary_landings": 3,
+    "lastmod": "source omits lastmod; no fabricated dates; omission valid"
+  },
+  "robots": {
+    "url": "https://amirreza-asadi.com/robots.txt",
+    "allows_general_crawlers": true,
+    "explicit_search_agents": [
+      "OAI-SearchBot",
+      "Claude-SearchBot"
+    ],
+    "note": "robots directives do not prove bot access or retrieval"
+  },
+  "primary_landing_checks": [
+    {
+      "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "doi": "10.64898/2026.10.12.758616",
+      "live": true,
+      "canonical_matches": true,
+      "robots_index_follow": true,
+      "visible_doi_link": true,
+      "linked_from_homepage": true,
+      "in_sitemap": true,
+      "scholarly_index_status": "not checked by web indexing auditor; delegated to metadata lead"
+    },
+    {
+      "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "live": true,
+      "canonical_matches": true,
+      "robots_index_follow": true,
+      "visible_doi_link": true,
+      "linked_from_homepage": true,
+      "in_sitemap": true,
+      "scholarly_index_status": "not checked by web indexing auditor; delegated to metadata lead"
+    },
+    {
+      "url": "https://amirreza-asadi.com/publications/pi-unet/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "live": true,
+      "canonical_matches": true,
+      "robots_index_follow": true,
+      "visible_doi_link": true,
+      "linked_from_homepage": true,
+      "in_sitemap": true,
+      "scholarly_index_status": "not checked by web indexing auditor; delegated to metadata lead"
+    }
+  ],
+  "indexing_access": {
+    "last_successful_request_date": "2026-11-30",
+    "last_successful_request_time": null,
+    "previous_day_accepted_count": 11,
+    "source": "historical audit instructions; not independently revalidated today",
+    "last_reported_restriction": "Google Scholar automated-query block, distinct from Search Console; date/time unverified",
+    "search_console_restriction_today": "not tested",
+    "attempts_today": 0,
+    "reason": "11 historical accepted requests on Nov 30 with unknown times. Hold until outside full rolling 24h window; earliest conservative eligibility Dec 2 local, subject to intervening requests, authorization and provider protections.",
+    "next_review_for_accepted": "2026-12-07 through 2026-12-14; no repeat unchanged requests"
+  },
+  "queue": [
+    {
+      "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "priority": "primary",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/model-discrimination/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/optimal-experimental-design/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/nonlinear-inverse-elastography/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/noise-aware-inversion/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/stress-constrained-unet/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/mooney-rivlin-identifiability/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/constitutive-model-selection/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/biomechanical-imaging-benchmarks/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "priority": "primary",
+      "in_live_sitemap": true,
+      "request_status": "accepted historically",
+      "request_date": "2026-11-30",
+      "request_time": null,
+      "index_status_at_prior_inspection": "not indexed",
+      "current_index_status": "unverified",
+      "next_action": "recheck indexed status Dec 7–14; do not resubmit unchanged"
+    },
+    {
+      "url": "https://amirreza-asadi.com/publications/pi-unet/",
+      "priority": "primary",
+      "in_live_sitemap": true,
+      "request_status": "no verified prior request",
+      "current_index_status": "unverified",
+      "next_action": "inspect history and submit only if eligible after conservative cooldown; prioritize PI-UNet"
+    },
+    {
+      "url": "https://amirreza-asadi.com/",
+      "priority": "homepage",
+      "in_live_sitemap": true,
+      "request_status": "no verified prior request",
+      "current_index_status": "unverified",
+      "next_action": "inspect history and submit only if eligible after conservative cooldown; prioritize PI-UNet"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/ultrasound-plane-motion-elastography/",
+      "priority": "supporting",
+      "in_live_sitemap": true,
+      "request_status": "no verified prior request",
+      "current_index_status": "unverified",
+      "next_action": "add library navigation link via coordinator before prioritizing individual request; sitemap discovery preferred"
+    }
+  ],
+  "secondary_queue": [
+    {
+      "title": "Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment",
+      "type": "conference abstract",
+      "canonical_url": null,
+      "status": "not found in current main tree or live sitemap; wait for producer's verified landing",
+      "source": "https://event.asme.org/Events/media/library/resources/sb3c/SBC-2025-Final-Program.pdf"
+    },
+    {
+      "title": "Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging",
+      "type": "research poster",
+      "canonical_url": null,
+      "status": "not found in current main tree or live sitemap; wait for producer's verified landing",
+      "source": "https://msmegsa.engr.ucr.edu/event-list/2026/05/12/first-annual-research-symposium"
+    }
+  ],
+  "coordinator_actions": [
+    {
+      "priority": "normal",
+      "finding": "Ultrasound through-plane motion guide is live and in sitemap, but absent from both current source and live reference library hub navigation; add descriptive internal link during next shared site edit.",
+      "url": "https://amirreza-asadi.com/research/library/ultrasound-plane-motion-elastography/",
+      "source_file": "research/library/index.md",
+      "suggested_link": "[Can 2D ultrasound displacement measurements support 3D hyperelastic inversion?](/research/library/ultrasound-plane-motion-elastography/)",
+      "avoid": "No separate deployment for audit; shared navigation owned by coordinator."
+    }
+  ],
+  "indexnow": "not submitted; Bing ownership/authorization not verified",
+  "rss": "no need to add redundant RSS for current mostly evergreen pages; no claim of new feeds",
+  "notes": "Live metadata extractor returned first citation_author only; source template iterates page.authors and atlas has both authors. No demonstrated missing author; do not change based solely on extraction."
+}

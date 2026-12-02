@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "role": "Atlas",
+  "primary": {
+    "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint",
+    "pubmed": {
+      "id": "42999324",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "status": "record verified 2026-12-01"
+    },
+    "pmc": {
+      "id": "PMC13742692",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "status": "record metadata verified; direct full text browser challenge, no bypass"
+    },
+    "license": "PMC metadata indicates CC BY 4.0; no new deposit attempted",
+    "publication_date": "2026-10-14",
+    "orcid": "0009-0004-6941-8808"
+  },
+  "scholarly_action": "Already has DOI and PubMed/PMC records; avoid duplicate deposit. Metadata lead to check OpenAlex, Semantic Scholar and eScholarship against original DOI and determine whether a further archive adds value. No new publication status inferred.",
+  "source": {
+    "doi": "10.1007/s11340-026-01290-6",
+    "title": "Discovery of Hyperelastic Constitutive Laws from Experimental Data with EUCLID",
+    "date": "2026-04-21",
+    "journal": "Experimental Mechanics",
+    "volume": 66,
+    "pages": "877–908",
+    "checked_sections": [
+      "Experimental Campaign",
+      "Coverage of the State Space",
+      "Results of Material Model Identification and Discovery on Experimental Data"
+    ],
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658330/",
+    "claim": "Natural-rubber experiments compare global/local data and simple/complex geometries; state diversity and stretch range may complement one another.",
+    "limitations": "Not an Atlas test or a proof of global uniqueness; no quartile or annual journal output claim."
+  },
+  "resource": {
+    "path": "research/library/model-discrimination/index.md",
+    "url": "https://amirreza-asadi.com/research/library/model-discrimination/",
+    "change": "Improve existing guide rather than add duplicate page; general workflow and independent experimental evidence; no new atlas-specific experimental claims.",
+    "status": "staged for coordinator",
+    "indexing": "Existing URL; wait for verified deployment before considering significant update queue; no request sent.",
+    "priority": "primary Atlas"
+  },
+  "base_sha": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "validation": "Preserved front matter, permalink, and existing content; checked direct original DOI and independent source; no shared files touched."
+}

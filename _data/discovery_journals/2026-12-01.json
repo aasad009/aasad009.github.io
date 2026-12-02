@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-01",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "publication_status": "draft_pending_coordinator_review",
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "year": 2025,
+    "status": "published journal article",
+    "evidence": "Published OED_ASADI.pdf pp. 2–3 Table 2, section 2.2, equations 1–6; p. 4 section 2.5. Homogeneous incompressible examples, conditional sensitivity, synthetic verification. No claim of experimental validation of the new diagnostic."
+  },
+  "journal": {
+    "title": "Materials",
+    "issn": "1996-1944",
+    "publisher": "MDPI",
+    "scope": "Materials science and engineering; Mechanics of Materials, Soft Matter, Polymeric Materials sections",
+    "scope_url": "https://www.mdpi.com/journal/materials",
+    "quartile": {
+      "system": "Clarivate JCR (publisher-reported)",
+      "metric_year": 2025,
+      "release_year": 2026,
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/journal/materials/history"
+    },
+    "output": {
+      "period": "2026 volume 19 issues 21 and 22 (November issues)",
+      "count": 502,
+      "breakdown": [
+        {
+          "issue": 21,
+          "publisher_listed_articles": 331
+        },
+        {
+          "issue": 22,
+          "publisher_listed_articles": 171
+        }
+      ],
+      "definition": "Publisher-listed articles, all categories; not a count of research articles alone, not annual output.",
+      "source": "https://www.mdpi.com/journal/materials",
+      "observed": "2026-12-01"
+    },
+    "note": "Scope and publication output indicate recurring relevant literature, not acceptance probability, demand, AI authorship or search traffic."
+  },
+  "scouted": [
+    {
+      "doi": "10.3390/ma19132789",
+      "date": "2026-07-01",
+      "title": "Piecewise Parameter Optimization of the Neo-Hookean Model for Hyperelastic Silicone Rubber with Large Deformation",
+      "authors": "Fan et al.",
+      "source": "https://www.mdpi.com/1996-1944/19/13/2789",
+      "evidence": "Publisher abstract; direct article open returned 429; no retry. Segmented calibration and weighted uniaxial/equibiaxial observations. No claim beyond abstract."
+    },
+    {
+      "doi": "10.3390/ma15113776",
+      "date": "2022-05-25",
+      "title": "Parameters Identification of Rubber-like Hyperelastic Material Based on General Regression Neural Network",
+      "authors": "Hou et al.",
+      "source": "https://www.mdpi.com/1996-1944/15/11/3776",
+      "evidence": "Publisher abstract, introduction and conclusions; GRNN plus finite element training samples and tensile experiment. Historical recurrence, not recent publication."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "Does a stretch-dependent apparent Neo-Hookean coefficient indicate varying intrinsic material properties?",
+      "existing_page": "/research/library/mooney-rivlin-identifiability/",
+      "benchmark_overlap": [
+        "Q004",
+        "Q021"
+      ],
+      "state": "draft_answered_by_extension"
+    },
+    {
+      "intent": "When is segmented hyperelastic calibration energy-consistent and suitable for nonlinear FE?",
+      "state": "candidate_needs_review",
+      "related_primary": "OED only for sensitivity and test selection; not a claim of energy-consistency analysis",
+      "priority": "medium"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/mooney-rivlin-identifiability/",
+    "existing_canonical": true,
+    "priority": "normal",
+    "merged": false,
+    "deployed_update_verified": false,
+    "sitemap": "existing URL; not reverified in this run",
+    "indexing_request": "no new request; auditor owns queue",
+    "indexed": "not measured",
+    "reason": "Substantive improvement to existing canonical; no duplicate page."
+  },
+  "validation": {
+    "front_matter_preserved": true,
+    "primary_doi_present": true,
+    "example_values": [
+      {
+        "lambda": 1.02,
+        "C_app_kPa": 0.9921568627450981
+      },
+      {
+        "lambda": 1.5,
+        "C_app_kPa": 0.8666666666666667
+      },
+      {
+        "lambda": 2,
+        "C_app_kPa": 0.8
+      }
+    ],
+    "open_pr_paths_checked": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "new_urls": 0,
+    "site_build": "not run; coordinator validation required"
+  }
+}

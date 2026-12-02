@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-01",
+  "role": "mechanics_digital_twins",
+  "base_commit": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "resource": "research/library/biomechanical-imaging-benchmarks/index.md",
+  "url": "https://amirreza-asadi.com/research/library/biomechanical-imaging-benchmarks/",
+  "status": "source_reviewed_pending_merge",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "status": "published journal article",
+    "evidence": "Published version, PDF p. 5 synthetic data and strain stack; pp. 13–14 discussion and limitations. MRI-derived geometry, synthetic mechanical observations, benchmark-specific optimization; no unseen-subject or clinical validation."
+  },
+  "independent": [
+    {
+      "doi": "10.1007/s10439-026-04304-5",
+      "source": "PubMed 42521963, 2026-07-28 abstract, static versus gait comparison",
+      "limitations": "Abstract-level evidence only; different anatomy and method."
+    },
+    {
+      "doi": "10.1007/s11548-025-03553-4",
+      "source": "PubMed 41326894 and publisher abstract, online 2025-12-01, 2026 volume 21 pp735–745",
+      "limitations": "Motion and model stress assessment, not direct internal stress measurements."
+    }
+  ],
+  "checks": {
+    "front_matter_preserved": true,
+    "original_doi_retained": true,
+    "force_example_newtons": [
+      0.1,
+      0.2
+    ],
+    "existing_canonical": true,
+    "no_new_urls": true,
+    "overlap": "Existing imaging benchmark guide expanded; distinct from open PRs #5–8 (OED, atlas, audit, SciML).",
+    "build": "Not run; central coordinator owns merge/build."
+  },
+  "indexing": {
+    "state": "existing canonical; updated content not deployed",
+    "new_request": false,
+    "confirmed_indexed": null,
+    "owner": "Search Visibility Auditor"
+  },
+  "next": "Coordinator review/merge, then confirm public section, DOI, canonical and existing navigation; auditor decides whether request warranted."
+}
