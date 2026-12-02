@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-02",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "e5b70122fe69efc82bff50a4cb89880133e5d07f",
+  "resource": {
+    "title": "Gent hyperelasticity: locking limits under uniaxial, biaxial and shear loading",
+    "path": "research/library/gent-locking-domain/index.md",
+    "url": "https://amirreza-asadi.com/research/library/gent-locking-domain/",
+    "type": "new standalone canonical technical guide",
+    "status": "staged, pending coordinator merge/deployment",
+    "priority": "primary Atlas",
+    "gap": "No standalone Gent locking-domain guide in verified 30-URL live sitemap, existing question collection or pending PR titles. PR15 concerns bounded nesting with MR, not Gent singularity and loading-mode admissibility.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Gent hyperelasticity: locking limits under uniaxial, biaxial and shear loading",
+      "sitemap": "include canonical after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment and sitemap verification"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint; PubMed 42999324",
+      "checked": "Public full text, sections 2.1–2.2 and Table 1, parsed PDF; screenshot endpoint unavailable. Relevant equations and locking exclusion explicitly available in text.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    },
+    {
+      "doi": "10.5254/1.3538357",
+      "checked": "Gent original bibliographic record and abstract; standard incompressible law independently checked against atlas Table 1"
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.07120",
+      "checked": "2025 preprint abstract; independent membrane-calibration context only"
+    }
+  ],
+  "validation": {
+    "calculated": [
+      {
+        "lambda": 1.1,
+        "uniaxial_A": 0.028181818181818308,
+        "equibiaxial_A": 0.10301345536507078,
+        "uniaxial_amplification": 1.009483022330988,
+        "equibiaxial_amplification": 1.0355588311432948
+      },
+      {
+        "lambda": 1.25,
+        "uniaxial_A": 0.1625000000000001,
+        "equibiaxial_A": 0.5346000000000002,
+        "uniaxial_amplification": 1.0572687224669604,
+        "equibiaxial_amplification": 1.2168410805548795
+      },
+      {
+        "lambda": 1.5,
+        "uniaxial_A": 0.583333333333333,
+        "equibiaxial_A": 1.6975308641975309,
+        "uniaxial_amplification": 1.2413793103448274,
+        "equibiaxial_amplification": 2.3033175355450237
+      }
+    ],
+    "Jm": 3,
+    "parent_continuous_Amax": 2.25,
+    "illustrative_minimum_margin": 0.1,
+    "required_Jm": 2.5,
+    "derivation": "Convex sum of exponentials over hexagonal log-stretch domain; maximum vertex permutation (2,1,0.5). Stress ratio 1/(1-A/Jm) for same mu and nonzero stress difference.",
+    "checks": "Numerical table evaluated using JS; front matter/permalink match existing layout; primary DOI present; links to existing library paths. No shared files changed. Rendering and build pending coordinator."
+  },
+  "new_scholarly_deposits": 0
+}
