@@ -1,0 +1,140 @@
+{
+  "audit_date": "2026-12-01",
+  "base_commit": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "scope": "Bibliographic records and bounded public web retrieval; no new scientific claims, no new public resources or indexing requests.",
+  "authors": [
+    "Amirreza Asadi",
+    "Kaveh Laksari"
+  ],
+  "author_orcid": "https://orcid.org/0009-0004-6941-8808",
+  "author_openalex": "https://openalex.org/A5045274564",
+  "records": [
+    {
+      "key": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "version": "published journal article, 2025, volume 170, article 107104",
+      "crossref": "https://api.crossref.org/works/10.1016/j.jmbbm.2025.107104",
+      "openalex": "https://openalex.org/W4411507806",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+      "open_access": "OpenAlex reports green OA, NIHMS2148083; full text not freshly opened this run",
+      "next": "Confirm existing UC deposit or link to eligible PMC accepted manuscript; do not duplicate existing deposits."
+    },
+    {
+      "key": "PI-UNet",
+      "doi": "10.1007/s10439-026-04321-4",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "version": "published journal article, online 2026-08-02; PubMed ahead of print",
+      "crossref": "https://api.crossref.org/works/10.1007/s10439-026-04321-4",
+      "openalex": "https://openalex.org/W7172208141",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "europe_pmc": "https://europepmc.org/article/MED/42542989",
+      "semantic_scholar": "https://www.semanticscholar.org/paper/77518bc0743bb2ae96ef01b5f2ea16ea2bf97025",
+      "semantic_scholar_corpus_id": 290782612,
+      "open_access": "OpenAlex and Semantic Scholar report closed; no PMC ID in retrieved records; direct full-text public access not verified",
+      "next": "Highest repository priority: check UC Publication Management System and NIHMS status; locate final accepted manuscript (not publisher PDF), verify rights, waiver/embargo, award applicability, coauthor consent and authorized deposit route."
+    },
+    {
+      "key": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "version": "bioRxiv preprint, posted 2026-10-14; Crossref posted-content, no journal publication established",
+      "crossref": "https://api.crossref.org/works/10.64898/2026.10.12.758616",
+      "openalex": "https://openalex.org/W7221806976",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "sciety": "https://sciety.org/articles/activity/10.64898/2026.10.12.758616",
+      "open_access": "OpenAlex reports submittedVersion OA; Crossref CC BY 4.0 for public preprint only; PMC record retrieved, full-text accessibility not freshly verified",
+      "next": "Retain original preprint DOI; link existing open version, do not deposit confidential revisions or create duplicate DOI."
+    }
+  ],
+  "verification": "Exact DOI Crossref and OpenAlex API responses and PubMed records matched all three titles, author order and status. ORCID identifier confirmed in publisher metadata, profile contents not audited. Europe PMC PI-UNet matched in batch API output; remaining Europe PMC records not parsed. Semantic Scholar PI-UNet exact DOI endpoint matched; other two pending. No citation counts recorded.",
+  "institutional_repository": {
+    "status": "No exact-title eScholarship result observed in site-restricted public web searches; absence not definitive. Account access, UC deposit status, manuscript version, waivers, embargo, permissions and consent unresolved.",
+    "sources": [
+      "https://escholarship.org/ucoapolicies",
+      "https://help.oapolicy.universityofcalifornia.edu/support/solutions/articles/9000149454-deposit-your-publications-and-supplemental-materials",
+      "https://help.escholarship.org/support/solutions/articles/9000206463-escholarship-deposit-agreement",
+      "https://osc.universityofcalifornia.edu/scholarly-publishing/policies-legislation/nih-public-access-2025/"
+    ],
+    "next": "Check authorized UC system for existing links or deposit and applicable accepted-manuscript version. UC employee policy includes eligible graduate student employees; no blanket publisher-PDF redistribution permission. No account or deposit created."
+  },
+  "account_registry": {
+    "eScholarship": "Authorization/account state unverified; existing UC sign-in first",
+    "Zenodo": "Unmeasured; no account created; distinct output and rights needed",
+    "Figshare": "Unmeasured; no account created; distinct output and rights needed",
+    "ORCID": "Public identifier from publisher metadata; account access not tested",
+    "GoogleScholar": "Manual profile records reported, indexing unverified; no restricted access bypass"
+  },
+  "retrieval": {
+    "platform": "ChatGPT public web search, individual author-name-free queries in current context; not independent fresh-session AI retrieval, not Google Search Console, ranking not generalized",
+    "benchmark_reference": "_data/discovery_benchmark.json; exploratory query variants, not fixed benchmark rerun",
+    "tests": [
+      {
+        "query": "finite strain hyperelastic parameter identification optimal loading experiments improve repeatability under measurement noise",
+        "first_returned": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+        "matched_doi": "10.1016/j.jmbbm.2025.107104"
+      },
+      {
+        "query": "voxel-wise multiparameter hyperelastic inversion volumetric displacement equilibrium boundary reaction physics informed UNet",
+        "first_returned": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+        "matched_doi": "10.1007/s10439-026-04321-4",
+        "own_landing_returned": "https://amirreza-asadi.com/publications/pi-unet/"
+      },
+      {
+        "query": "hyperelastic constitutive family ambiguity noise tolerance compatible models additional loading response atlas",
+        "first_returned": "https://www.lifescience.net/preprints/31791/noise-aware-constitutive-compatibility-atlas-for-h/",
+        "matched_doi": "10.64898/2026.10.12.758616",
+        "verified_match_source": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+      },
+      {
+        "query": "quantum error correction surface code logical qubit decoding threshold experimental demonstration",
+        "negative_control": true,
+        "first_returned": "https://doi.org/10.48550/arXiv.2408.13687",
+        "portfolio_match": false
+      }
+    ],
+    "limitations": "Specific queries are favorable and in-context, not a representative retrieval rate. Independent AI answer/citation rate unmeasured; no claim of causal improvement or index confirmation."
+  },
+  "conference_records": [
+    {
+      "title": "Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "event": "2025 ASME SB3C Summer Bioengineering Conference",
+      "date": "2025-06-24",
+      "type": "oral conference abstract SBC2025-162330 (prior program verification)",
+      "source": "https://event.asme.org/Events/media/library/resources/sb3c/SBC-2025-Final-Program.pdf",
+      "source_note": "Printed p.57, Head & Injury II per prior verified metadata; not re-fetched today",
+      "doi": null,
+      "full_abstract": "not recovered",
+      "proceedings": "unverified"
+    },
+    {
+      "title": "Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "event": "First Annual MSME GSA Research Symposium, UC Riverside",
+      "date": "2026-05-12",
+      "type": "research poster; prior original poster and abstract verified",
+      "source": "https://msmegsa.engr.ucr.edu/event-list/2026/05/12/first-annual-research-symposium",
+      "source_note": "Event date and poster format reverified; event page does not verify individual author or award",
+      "award": "Outstanding Poster Presentation Award (author reported)",
+      "doi": null,
+      "proceedings": "unverified",
+      "rights": "Public sharing permission for poster and abstract unresolved; originals not republished."
+    }
+  ],
+  "scholar_unassigned_urls": [
+    "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qzFWsWIAAAAJ&citation_for_view=qzFWsWIAAAAJ:9yKSN-GCB0IC",
+    "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=qzFWsWIAAAAJ&citation_for_view=qzFWsWIAAAAJ:2osOgNQ5qMEC"
+  ],
+  "scholar_assignment_status": "Unresolved; previously supplied URLs, not mapped or linked as title-specific citations. No Scholar indexing confirmation.",
+  "remaining": "CORE, OpenAIRE, DataCite Commons, ORCID profile, other Semantic Scholar and Europe PMC records, WCB official abstract author order, independent AI retrieval and Search Console unmeasured or not fully audited; next bounded run.",
+  "deployment": "Ledger only; pending coordinator merge; no deployment or indexing claimed."
+}

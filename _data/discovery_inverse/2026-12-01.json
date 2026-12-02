@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "role": "inverse identification",
+  "resource": "https://amirreza-asadi.com/research/library/noise-aware-inversion/",
+  "base_commit": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "status": "source_verified_pending_merge",
+  "paper_focus": "PI-UNet",
+  "original_doi": "10.1007/s10439-026-04321-4",
+  "publication_status": "published journal article",
+  "source_evidence": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "section": "Results: Spherical Inclusion Embedded in Homogeneous Matrix: Noise Robustness and Smoothing; Fig. 4 caption; Discussion: Noise Robustness and Implications for Experimental Design",
+      "checked": "published library PDF, relevant full-text excerpts",
+      "limitation": "controlled synthetic benchmark; stress smoothing, not universal modality filter"
+    },
+    {
+      "doi": "10.1002/eng2.70767",
+      "section": "2.5 Impact of Uncertainties",
+      "checked": "publisher full-text section",
+      "limitation": "distinct force-based method; numerical examples, no validation of PI-UNet"
+    }
+  ],
+  "scout": {
+    "url": "https://arxiv.org/abs/2611.34310",
+    "date": "2026-11-25",
+    "status": "preprint",
+    "topic": "relative vs absolute heterogeneous inverse elastography; not added here to avoid overlap with scale-ambiguity guide"
+  },
+  "benchmark_query_ids": [
+    "Q009",
+    "Q019",
+    "Q035",
+    "Q042",
+    "Q043",
+    "Q046",
+    "Q047",
+    "Q080"
+  ],
+  "checks": {
+    "analytical_values": [
+      {
+        "spacing_mm": 2,
+        "gradient_noise_sd": 0.017677669529663688
+      },
+      {
+        "spacing_mm": 1,
+        "gradient_noise_sd": 0.035355339059327376
+      },
+      {
+        "spacing_mm": 0.5,
+        "gradient_noise_sd": 0.07071067811865475
+      }
+    ],
+    "front_matter_unchanged": true,
+    "existing_dois_preserved": true,
+    "overlap": "extend existing noise canonical, no new URL; separate from correlated calibration offset and stress scale guides",
+    "build": "not executed; coordinator review required"
+  },
+  "indexing": {
+    "priority": "existing primary-linked canonical",
+    "state": "no new request; previously live sitemap URL; auditor owns inspection",
+    "updated_live_verified": false
+  },
+  "next": "Coordinator batch merge and verify rendered section; no separate deploy or repeat indexing request."
+}

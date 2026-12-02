@@ -17,9 +17,33 @@ Synthetic finite-element benchmarks permit controlled comparison against known c
 
 Report parameter-wise errors, spatial resolution, boundary-reaction agreement and independent-load predictions. PI-UNet evaluates three synthetic heterogeneous configurations. Transfer to experimental specimens and patients requires independent validation.
 
+## From a reconstructed material map to a calibrated mechanical digital twin
+
+A model individualized by anatomy is not necessarily individualized by mechanics. Distinguish three tasks: segmentation and geometry construction; estimation of constitutive parameters from observations; and forward prediction of a different measurable outcome. An evolving digital twin additionally needs a defined mechanism for updating its state or model when new measurements arrive. These stages should be tested separately.
+
+A useful calibration workflow is:
+
+| Stage | Required evidence |
+| --- | --- |
+| Geometry and coordinate alignment | Image resolution, registration error, mesh convergence and reference configuration |
+| Mechanical calibration | Measured displacements, applied loading or boundary reactions, constitutive assumptions and measurement uncertainty |
+| Independent prediction | A loading or time point withheld from calibration; freeze parameters and compare predicted displacements, reactions or other observable quantities |
+| Model updating | A recorded new observation, update rule, versioned parameters and an independent check of whether predictive performance improves |
+
+In a simple displacement-controlled, quasistatic elastic problem with zero body force and prescribed displacements on loaded boundaries and zero traction elsewhere, multiplying every stiffness coefficient by the same positive constant can leave the equilibrium displacement field unchanged while scaling reaction forces by that constant. For a uniform small-strain bar with cross-sectional area 100 mm², length 50 mm and imposed extension 0.5 mm, elastic moduli of 100 and 200 kPa both imply axial strain 0.01; predicted force is 0.1 and 0.2 N, respectively. This analytical illustration assumes a homogeneous linear elastic bar, uniform axial strain and free lateral faces; it is not an experimental result. It explains why matching images alone need not establish the absolute stiffness scale.
+
+The published PI-UNet study by Asadi and Laksari uses strain volumes derived from several loading cases and constrains equilibrium and boundary reactions to estimate spatial Mooney–Rivlin coefficients. Its mechanical data are synthetic even in the MRI-derived geometry example. Its optimization is benchmark-specific, with no demonstrated transfer to unseen patients or load protocols. It can therefore motivate the calibration stage of a future mechanical digital twin, but it is not a validated clinical twin, longitudinal update system or universal predictor. For a physical phantom, reserve an independently measured load for forward validation rather than using it again in the inverse loss. If the held-out result fails, examine boundary conditions, registration error, parameter uncertainty and model-form mismatch before updating the model; retain a separate test after any update.
+
+A distinct 2026 study by Bordere and colleagues compared static and dynamic personalization of finite-element foot models. Its published abstract reports that parameter sets with plausible static predictions separated when compared against gait-related measurements. A separate hip digital-twin study by Johnson and colleagues (2026 issue; online 2025) used MRI-derived anatomy and assessed sensitivity to material parameters and joint angles, with checks against upright MRI. These are examples of application-specific assessment, not evidence that PI-UNet has been validated in the foot or hip. Validation must address the intended output and relevant loading conditions; stresses inferred by a model should not be presented as directly measured merely because motion agrees.
+
+This educational discussion is associated with the site author's coauthored research and proposes a validation workflow, not a new published study or medical recommendation.
+
 ## Selected references
 
 - Asadi & Laksari. [Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging](/publications/pi-unet/). 2026, Annals of Biomedical Engineering. [DOI](https://doi.org/10.1007/s10439-026-04321-4) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42542989/).
 - Raissi, Perdikaris & Karniadakis (2019). [Physics-informed neural networks for forward and inverse problems](https://doi.org/10.1016/j.jcp.2018.10.045).
+
+- Bordere, L., Wei, W., Schramm, M., Thedon, T., and Behr, M. (2026). [Combining Static Stance and Dynamic Gait Personalization to Improve the Accuracy of Patient-Specific Finite-Element Models for Hallux Valgus Foot](https://doi.org/10.1007/s10439-026-04304-5). Annals of Biomedical Engineering. [PubMed abstract](https://pubmed.ncbi.nlm.nih.gov/42521963/).
+- Johnson, L. G., Wilson, D. R., and Mulpuri, K. (2026; published online 2025). [A biomechanical digital twin of Legg–Calvé–Perthes disease deformity](https://doi.org/10.1007/s11548-025-03553-4). International Journal of Computer Assisted Radiology and Surgery, 21, 735–745. [PubMed](https://pubmed.ncbi.nlm.nih.gov/41326894/).
 
 [All research guides](/research/library/)

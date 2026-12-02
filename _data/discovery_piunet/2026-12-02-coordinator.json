@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "role": "central coordinator",
+  "base": "7c8c7416b97c4d74b6c135df24f1869bac02243c",
+  "prs": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "primary_pdf_checks": [
+    "PI-UNet published PDF pp.5–6,8–9: four loadings, 12 channels, face-average reactions, synthetic deformation and noise/smoothing; OED published PDF pp.2–3 Table 2 and Section 2.2: nominal stress and Jacobian. Public atlas PMC abstract: set-valued compatibility, bounded deformation and tolerance."
+  ],
+  "validation": "Reviewed producer patches and source ledgers; no path collision, no deleted files, no altered guide front matter, direct primary DOI in each technical patch, new JSON patches parse; no configured PR check runs returned, no failed commit status. Worked examples independently recomputed. Preserved existing guides and added missing ultrasound navigation plus scholarly record links. No new canonical pages.",
+  "arithmetic": {
+    "force_information": 400,
+    "amortization_break_even": 610.1694915254237,
+    "bar_force_N": [
+      0.1,
+      0.2
+    ],
+    "gradient_sd": [
+      0.017677669529663688,
+      0.035355339059327376,
+      0.07071067811865475
+    ],
+    "apparent_C": [
+      0.9921568627450981,
+      0.8666666666666667,
+      0.8
+    ]
+  },
+  "deployment": "pending coordinator PR merge; actual live check required",
+  "indexing": "No new canonical URLs or requests by coordinator. Auditor owns follow-up.",
+  "project_launch": "No independent site created; not applicable."
+}

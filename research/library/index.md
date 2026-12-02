@@ -27,6 +27,7 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Physics-informed AI for inverse problems in solid mechanics](/research/library/physics-informed-ai-solid-mechanics/)
 - [Why a low physics-informed loss does not guarantee identifiable material parameters](/research/library/physics-informed-loss-identifiability/)
 - [Linear versus nonlinear physics-informed elastography](/research/library/linear-vs-nonlinear-ai-elastography/)
+- [Can 2D ultrasound displacement measurements support 3D hyperelastic inversion?](/research/library/ultrasound-plane-motion-elastography/)
 - [Fisher information and optimal loading for hyperelastic parameter estimation](/research/library/fisher-information-hyperelasticity/)
 
 ## Research question collections
@@ -37,6 +38,6 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 
 ## Primary studies
 
-- Asadi & Laksari. [Optimal Experimental Design for Repeatable Hyperelastic Material Characterization](/publications/optimal-experimental-design/). 2025, JMBBM. [DOI](https://doi.org/10.1016/j.jmbbm.2025.107104) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40614648/).
-- Asadi & Laksari. [Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging](/publications/pi-unet/). 2026, Annals of Biomedical Engineering. [DOI](https://doi.org/10.1007/s10439-026-04321-4) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42542989/).
-- Asadi & Laksari. [Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization](/publications/constitutive-compatibility-atlas/). 2026, bioRxiv preprint (not peer reviewed). [DOI](https://doi.org/10.64898/2026.10.12.758616) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42999324/).
+- Asadi & Laksari. [Optimal Experimental Design for Repeatable Hyperelastic Material Characterization](/publications/optimal-experimental-design/). 2025, JMBBM. [DOI](https://doi.org/10.1016/j.jmbbm.2025.107104) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40614648/) · [PMC record](https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/) · [OpenAlex](https://openalex.org/W4411507806).
+- Asadi & Laksari. [Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging](/publications/pi-unet/). 2026, Annals of Biomedical Engineering. [DOI](https://doi.org/10.1007/s10439-026-04321-4) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42542989/) · [OpenAlex](https://openalex.org/W7172208141).
+- Asadi & Laksari. [Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization](/publications/constitutive-compatibility-atlas/). 2026, bioRxiv preprint (not peer reviewed). [DOI](https://doi.org/10.64898/2026.10.12.758616) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42999324/) · [Public preprint full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/) · [OpenAlex](https://openalex.org/W7221806976).

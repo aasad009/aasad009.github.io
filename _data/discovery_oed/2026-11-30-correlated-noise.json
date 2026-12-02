@@ -3,7 +3,7 @@
   "resource_id": "oed-correlated-observation-noise",
   "intent": "Explain why repeated measurements sharing calibration uncertainty do not yield independent information",
   "url": "https://amirreza-asadi.com/research/library/optimal-experimental-design/",
-  "status": "source_verified_pending_merge",
+  "status": "merged_live_update_not_yet_verified",
   "indexing": {
     "state": "previous_request_reported_2026-11-30_pending_verification",
     "new_request": false,
@@ -52,7 +52,9 @@
     "overlap_review": "Existing OED and Fisher information guides inspected; extended existing canonical instead of new URL",
     "build": "Not executed; coordinator to validate",
     "live_updated": false,
-    "coordinator_review": "2026-12-01: checked published OED p.3 section 2.2 Eq.6, Gaussian offset formulas and all four variance pairs; checked arXiv record and updated version wording; preserved front matter, permalink and existing navigation; no new URL. No PR CI configured/observed; deployment check pending."
+    "coordinator_review": "2026-12-01: checked published OED p.3 section 2.2 Eq.6, Gaussian offset formulas and all four variance pairs; checked arXiv record and updated version wording; preserved front matter, permalink and existing navigation; no new URL. No PR CI configured/observed; deployment check pending.",
+    "live_check_2026_12_01": "Live page retrieved; DOI present and URL included in live sitemap, but new calibration-error section absent from retrieved content. Deployment/caching not resolved. No new indexing request."
   },
-  "next": "Coordinator review, batch merge, verify live page and sitemap; no repeat indexing request."
+  "next": "Coordinator verify deployment and fresh live content; auditor reconcile indexing evidence. No duplicate request.",
+  "merge_commit": "7c8c7416b97c4d74b6c135df24f1869bac02243c"
 }
