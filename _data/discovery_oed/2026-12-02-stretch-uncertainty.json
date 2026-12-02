@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-02",
+  "role": "OED",
+  "resource_id": "oed-stretch-measurement-uncertainty",
+  "title": "How stretch measurement uncertainty affects hyperelastic calibration",
+  "url": "https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/",
+  "path": "research/library/stretch-measurement-uncertainty/index.md",
+  "base_commit": "e5b70122fe69efc82bff50a4cb89880133e5d07f",
+  "status": "source_verified_pending_merge",
+  "intent": "How to propagate errors in measured stretch and stress into local design weights for homogeneous hyperelastic calibration",
+  "overlap_review": "Reviewed live 30-URL sitemap, question bank and OED/Fisher/Mooney–Rivlin guides. Existing guides mention stretch uncertainty and correlated stress errors but do not derive the stretch-error variance or compare local weights. New resource is a standalone measurement-design tutorial.",
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published, verified PubMed PMID 40614648",
+      "locator": "Published article pp. 2–4, Table 2, section 2.2 Eq. 6, section 2.6",
+      "claim": "Stress expressions in homogeneous tests, stress–material Jacobian and information analysis, synthetic example with stress noise",
+      "limitation": "New stretch-error propagation is general first-order illustrative analysis; not reported or validated in original paper."
+    },
+    {
+      "doi": "10.1016/j.compstruc.2026.108356",
+      "status": "published September 2026",
+      "locator": "Publisher abstract and section 1",
+      "claim": "Digital image correlation, heterogeneous T-shaped specimen and virtual-work inverse method for polyurethane adhesive",
+      "limitation": "Different observation model, no claim of validation of the tutorial's noise formula."
+    }
+  ],
+  "checks": {
+    "numerical_examples": [
+      {
+        "stretch": 1.05,
+        "derivative": 5.247696175976059,
+        "finiteDiff": 5.24769617698817,
+        "sd": 0.032991785021181316,
+        "weightRatio": 0.36749240164458996
+      },
+      {
+        "stretch": 1.25,
+        "derivative": 3.4118399999999998,
+        "finiteDiff": 3.4118400003890765,
+        "sd": 0.026287188983229074,
+        "weightRatio": 0.5788575425993584
+      },
+      {
+        "stretch": 1.5,
+        "derivative": 2.385185185185185,
+        "finiteDiff": 2.385185185360683,
+        "sd": 0.02328578341371989,
+        "weightRatio": 0.7376974529705224
+      },
+      {
+        "stretch": 2,
+        "derivative": 1.65,
+        "finiteDiff": 1.6500000000307933,
+        "sd": 0.021634752136319935,
+        "weightRatio": 0.8545867271998933
+      }
+    ],
+    "central_finite_difference_step": 0.00001,
+    "maximum_absolute_derivative_difference": 1.012111283671402e-9,
+    "front_matter": true,
+    "direct_primary_doi": true,
+    "new_url_absent_from_live_sitemap": true,
+    "internal_links_checked_against_existing_sitemap": true,
+    "build": "Pending coordinator review and build",
+    "previous_pr_5": "Merged, actual live section verified Dec 2; direct OED DOI and canonical checked"
+  },
+  "indexing": {
+    "state": "not_deployed",
+    "priority": "normal",
+    "request_made": false
+  },
+  "handoff": {
+    "coordinator": "PI-UNet",
+    "navigation": "Add new page to /research/library/ under technical guides; add contextual link from Fisher or OED guide and update llms directory if appropriate.",
+    "sitemap": "Existing sitemap template discovers /research/ pages automatically; verify actual inclusion after deployment.",
+    "next": "Review scientific content, merge, verify build and rendered URL, canonical, robots, DOI and sitemap/navigation; then queue for indexing auditor."
+  }
+}
