@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-03",
+  "role": "mechanics_digital_twins",
+  "base_commit": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "previous_work": {
+    "pr": 9,
+    "merged": true,
+    "live_content_verified": true
+  },
+  "resource": "research/library/digital-twin-predictive-uncertainty/index.md",
+  "url": "https://amirreza-asadi.com/research/library/digital-twin-predictive-uncertainty/",
+  "status": "new_standalone_staged_pending_coordinator",
+  "gap": "Existing imaging benchmarks cover calibration and independent validation; noise-aware inversion covers displacement gradient noise. No separate predictive covariance propagation guide in verified 36-URL sitemap or current library tree. Distinct from open PRs 22–25 by titles.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published",
+    "evidence": "Published Library PDF abstract, Materials and Methods, Discussion and Limitations: benchmark-specific synthetic data, equilibrium/reaction constraints, no systematic multi-seed analysis, future experimental validation and uncertainty quantification."
+  },
+  "independent": [
+    {
+      "doi": "10.1080/10255842.2026.2658122",
+      "pmid": 41983328,
+      "scope": "2026 abstract-level material mapping sensitivity evidence"
+    },
+    {
+      "doi": "10.1088/1873-4030/ae8542",
+      "pmid": 42392143,
+      "scope": "2026 abstract-level Monte Carlo wrist forward model example"
+    }
+  ],
+  "checks": {
+    "formula": "P=2(lambda-lambda^-2)(C10+C01/lambda)",
+    "lambda": 1.5,
+    "means_kpa": [
+      10,
+      10
+    ],
+    "sd_kpa": [
+      2,
+      2
+    ],
+    "correlation": [
+      -0.9,
+      0,
+      0.9
+    ],
+    "mean_stress_kpa": 35.18518518518518,
+    "sd_stress_kpa": [
+      2.0875225371084087,
+      5.074479572875244,
+      6.866071331418041
+    ],
+    "calculation": "executed arithmetic check in JavaScript; illustrative moments, not study data",
+    "front_matter": "existing research-topic layout pattern",
+    "build": "not run; coordinator owns merge and build"
+  },
+  "handoff": {
+    "title": "Propagating hyperelastic parameter uncertainty into mechanical digital twin predictions",
+    "canonical": "https://amirreza-asadi.com/research/library/digital-twin-predictive-uncertainty/",
+    "library_navigation": "Coordinator add to research/library/index.md",
+    "sitemap": "Coordinator verify inclusion after deployment",
+    "indexing": "pending eligible live canonical; no individual request; auditor owns inspection",
+    "priority": "primary PI-UNet"
+  }
+}
