@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02",
+  "role": "Atlas",
+  "base_sha": "e5b70122fe69efc82bff50a4cb89880133e5d07f",
+  "prior_resource": {
+    "path": "research/library/model-discrimination/index.md",
+    "status": "merged in coordinated batch and verified live 2026-12-02",
+    "verified": "heterogeneous-specimen section present"
+  },
+  "resource": {
+    "title": "Nested hyperelastic models: when parameter bounds change compatibility",
+    "path": "research/library/nested-hyperelastic-models/index.md",
+    "url": "https://amirreza-asadi.com/research/library/nested-hyperelastic-models/",
+    "type": "new canonical technical guide",
+    "status": "staged pending coordinator merge and deployment",
+    "priority": "primary Atlas",
+    "question_bank_ids": [
+      "ATLAS-042",
+      "ATLAS-044",
+      "ATLAS-046"
+    ],
+    "gap": "Existing overview and Q&A explain nesting qualitatively but do not derive a bounded-support counterexample with two observations and a tolerance threshold. New standalone guide provides this worked calculation.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Nested hyperelastic models: when parameter bounds change compatibility",
+      "sitemap": "include canonical after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment and sitemap verification",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint, PubMed 42999324",
+      "checked": "Public full text via Europe PMC fullTextXML PMC13742692: family definition, admissible supports, comparison metrics and exact hierarchy closure; PubMed metadata checked.",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13742692/fullTextXML"
+    },
+    {
+      "doi": "10.1016/j.cma.2026.118978",
+      "checked": "Publisher excerpt on stability filtering and deformation paths; independent context only",
+      "claim": "Calibration can impose material stability constraints."
+    }
+  ],
+  "validation": {
+    "analytical": "q= C1+C2/lambda; two-load spread C2/6; minimax residual 1/12 kPa at C1=4.25 C2=1.",
+    "calculated": [
+      {
+        "lambda": 1.2,
+        "q": 5.083333333333333,
+        "abs_error": 0.08333333333333304
+      },
+      {
+        "lambda": 1.5,
+        "q": 4.916666666666667,
+        "abs_error": 0.08333333333333304
+      }
+    ],
+    "target": 5,
+    "thresholds": {
+      "reject": 0.05,
+      "accept": 0.1
+    },
+    "checks": "Unique URL absent live 30-URL sitemap; distinct from PR14 stretch uncertainty. Front matter matches current layout, internal paths verified in main, direct primary DOI and preprint label present. No shared navigation files changed. Build and live verification pending coordinator."
+  },
+  "new_scholarly_deposits": 0
+}

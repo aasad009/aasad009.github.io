@@ -15,3 +15,13 @@
 - [Why a low physics-informed loss does not guarantee identifiable material parameters](https://amirreza-asadi.com/research/library/physics-informed-loss-identifiability/): Stress-scale ambiguity, boundary reactions and experimental information in physics-informed inverse elasticity.
 - [Linear versus nonlinear physics-informed elastography](https://amirreza-asadi.com/research/library/linear-vs-nonlinear-ai-elastography/): How constitutive assumptions, deformation amplitude and observation type affect neural-network reconstruction of soft-tissue mechanical properties.
 - [Fisher information and optimal loading for hyperelastic parameter estimation](https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/): A worked example connecting stress sensitivity, parameter covariance, information determinant and experimental design.
+
+## Worked mechanics resources
+- [How stretch measurement uncertainty affects hyperelastic calibration](https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/)
+- [Nested hyperelastic models: when parameter bounds change compatibility](https://amirreza-asadi.com/research/library/nested-hyperelastic-models/)
+- [Gent hyperelasticity: locking limits under uniaxial, biaxial and shear loading](https://amirreza-asadi.com/research/library/gent-locking-domain/)
+- [Mooney–Rivlin two-test design calculator](https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/)
+
+## Conference contributions (author bibliographic records)
+- [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
+- [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/)

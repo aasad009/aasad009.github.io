@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-02",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "new_resource": {
+    "title": "Mooney–Rivlin two-test design calculator",
+    "canonical": "https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/",
+    "source": "10.1016/j.jmbbm.2025.107104",
+    "priority": "OED",
+    "indexing": "pending deployment; no request",
+    "navigation_handoff": "Add canonical page to library navigation and sitemap using coordinator process; verify script and CFF/License served, script execution on page."
+  },
+  "source_evidence": [
+    "Published OED_ASADI.pdf Table 2, Section 2.2, and Section 2.4 retrieved from Library; PubMed 40614648 verified",
+    "Independent 2026 Strain primary article 10.1111/str.70031 verified"
+  ],
+  "gap": "Existing Fisher guide has illustrative matrices but no executable two-observation constitutive design search. Pending OED stretch uncertainty and Atlas nesting PRs address distinct intents.",
+  "execution": {
+    "environment": "JavaScript isolate",
+    "selfTest": "passed 12 energy finite differences, singularity, orthogonal covariance, noise scaling, feasible set inclusion",
+    "base": {
+      "best": {
+        "tests": [
+          {
+            "mode": "UT",
+            "stretch": 1.5
+          },
+          {
+            "mode": "EB",
+            "stretch": 1.3
+          }
+        ],
+        "det": 19.831541182896633,
+        "condition": 4.921750600119721,
+        "sd10": 0.8437016926396305,
+        "sd01": 0.6625659476574163,
+        "correlation": -0.9157705475727503
+      },
+      "ut": {
+        "tests": [
+          {
+            "mode": "UT",
+            "stretch": 1.2
+          },
+          {
+            "mode": "UT",
+            "stretch": 1.5
+          }
+        ],
+        "det": 0.12656611458280417,
+        "condition": 22.920908051879596,
+        "sd10": 4.610824445226729,
+        "sd01": 6.57956691862858,
+        "correlation": -0.9956983421429979
+      }
+    },
+    "noisy": {
+      "best": {
+        "tests": [
+          {
+            "mode": "UT",
+            "stretch": 1.5
+          },
+          {
+            "mode": "EB",
+            "stretch": 1.3
+          }
+        ],
+        "det": 1.2394713239310395,
+        "condition": 6.549507575449321,
+        "sd10": 1.4866232338842797,
+        "sd01": 1.9519169667428777,
+        "correlation": -0.9508857902168262
+      },
+      "ut": {
+        "tests": [
+          {
+            "mode": "UT",
+            "stretch": 1.2
+          },
+          {
+            "mode": "UT",
+            "stretch": 1.5
+          }
+        ],
+        "det": 0.12656611458280417,
+        "condition": 22.920908051879596,
+        "sd10": 4.610824445226729,
+        "sd01": 6.57956691862858,
+        "correlation": -0.9956983421429979
+      }
+    },
+    "web_ui": "not yet tested after deployment"
+  },
+  "license": "MIT for new educational software only",
+  "archive": "Not deposited; educational small implementation, separate archival not yet warranted."
+}

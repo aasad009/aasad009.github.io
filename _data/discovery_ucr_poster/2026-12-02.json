@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "role": "UCR poster",
+  "title": "Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging",
+  "authors": [
+    "Amirreza Asadi",
+    "Kaveh Laksari"
+  ],
+  "type": "research poster",
+  "event_date": "2026-05-12",
+  "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+  "status": "source_checked_pending_coordinator_merge",
+  "base_commit": "e5b70122fe69efc82bff50a4cb89880133e5d07f",
+  "source_evidence": [
+    {
+      "source": "Original poster and accompanying abstract, reread December 2",
+      "status": "title/authors/affiliation and research scope confirmed; original PDFs not redistributed"
+    },
+    {
+      "url": "https://msmegsa.engr.ucr.edu/event-list/2026/05/12/first-annual-research-symposium",
+      "status": "event, date, poster session and award ceremony verified; recipient not listed"
+    },
+    {
+      "url": "https://amirreza-asadi.com/",
+      "status": "existing author-reported award verified live"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "status": "related OED bibliographic record verified"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "status": "related PI-UNet bibliographic record verified"
+    }
+  ],
+  "rights": "Poster and abstract public redistribution/coauthor authorization not confirmed; no PDFs uploaded.",
+  "scholar": "User-supplied record association unresolved; no guessed link or new Scholar access attempt.",
+  "checks": {
+    "duplicate": "No standalone poster page in main tree, open PRs or live 30-URL sitemap",
+    "front_matter": "Existing research-topic layout, /research/ permalink eligible for sitemap; no journal citation tags",
+    "deployment": "not yet deployed",
+    "indexing": "not requested; auditor owns queue"
+  },
+  "handoff": "Coordinator: batch merge after validation; add link from existing homepage award/presentation section, verify rendered page, canonical, navigation and sitemap. Auditor: inspect new URL only after confirmed live and within shared request limits. Do not alter publication count."
+}

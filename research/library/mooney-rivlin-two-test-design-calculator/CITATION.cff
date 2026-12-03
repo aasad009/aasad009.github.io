@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Cite this educational calculator and the underlying published study separately."
+title: "Mooney–Rivlin two-test design calculator"
+authors:
+  - name: "Amirreza Asadi research website contributors"
+version: "0.1.0"
+license: MIT
+date-released: 2026-12-02
+url: "https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/"
+repository-code: "https://github.com/aasad009/aasad009.github.io"
+references:
+  - type: article
+    title: "Optimal experimental design for repeatable hyperelastic material characterization"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2025
+    doi: "10.1016/j.jmbbm.2025.107104"

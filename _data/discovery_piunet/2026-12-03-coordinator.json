@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-03",
+  "role": "PI-UNet publishing coordinator",
+  "base": "e5b70122fe69efc82bff50a4cb89880133e5d07f",
+  "producer_prs": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "resources": [
+    {
+      "title": "How stretch measurement uncertainty affects hyperelastic calibration",
+      "url": "https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/",
+      "state": "reviewed for integration; deployment verification pending",
+      "indexing": "pending actual live verification; auditor owns submission"
+    },
+    {
+      "title": "Nested hyperelastic models: when parameter bounds change compatibility",
+      "url": "https://amirreza-asadi.com/research/library/nested-hyperelastic-models/",
+      "state": "reviewed for integration; deployment verification pending",
+      "indexing": "pending actual live verification; auditor owns submission"
+    },
+    {
+      "title": "Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging",
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "state": "reviewed for integration; deployment verification pending",
+      "indexing": "pending actual live verification; auditor owns submission"
+    },
+    {
+      "title": "Gent hyperelasticity: locking limits under uniaxial, biaxial and shear loading",
+      "url": "https://amirreza-asadi.com/research/library/gent-locking-domain/",
+      "state": "reviewed for integration; deployment verification pending",
+      "indexing": "pending actual live verification; auditor owns submission"
+    },
+    {
+      "title": "Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment",
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "state": "reviewed for integration; deployment verification pending",
+      "indexing": "pending actual live verification; auditor owns submission"
+    },
+    {
+      "title": "Mooney–Rivlin two-test design calculator",
+      "url": "https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/",
+      "state": "reviewed for integration; deployment verification pending",
+      "indexing": "pending actual live verification; auditor owns submission"
+    }
+  ],
+  "checks": {
+    "nonconflicting_added_paths": 16,
+    "front_matter": "six unique canonical research pages",
+    "json": "parsed all JSON ledgers",
+    "internal_links": "checked paths against repository tree plus batch",
+    "scientific": "reviewed producer source evidence, analytical examples, stated assumptions and limitations; no new paper-specific claims by coordinator",
+    "build": "requires provider deployment"
+  },
+  "indexing_followup": {
+    "historical_audit": "Dec 2 URL-prefix property access denial superseded by successful authorized Domain property inspection",
+    "property": "sc-domain:amirreza-asadi.com",
+    "report_date": "2026-11-26",
+    "indexed_report": 14,
+    "excluded_report": 18,
+    "discovered_not_indexed": 9,
+    "alternate_canonical": 7,
+    "redirect": 2,
+    "confirmed_indexed": [
+      "/",
+      "/publications/pi-unet/"
+    ],
+    "new_accepted_dec2": [
+      "/research/library/fisher-information-hyperelasticity/",
+      "/research/library/physics-informed-ai-solid-mechanics/",
+      "/research/library/physics-informed-loss-identifiability/"
+    ],
+    "unconfirmed_attempt": "/research/library/linear-vs-nonlinear-ai-elastography/",
+    "known_unrequested": "/research/library/questions/piunet/",
+    "coverage": "Individual exclusion URLs not captured. Historical 11 requests remain in prior ledger. Reconcile eligible URLs, check sitemap registration, avoid duplicates and respect shared request budget.",
+    "new_requests_this_coordinator_run": 0
+  },
+  "scouting": {
+    "source": "https://doi.org/10.1016/j.cma.2026.118874",
+    "topic": "Experimental full-field displacement PINN identification; compare observation operators and validation with controlled synthetic volumetric PI-UNet benchmarks.",
+    "state": "candidate only; review full primary methods before writing"
+  }
+}
