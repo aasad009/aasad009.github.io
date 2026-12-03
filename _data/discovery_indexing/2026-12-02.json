@@ -1,0 +1,67 @@
+{
+  "audit_date": "2026-12-02",
+  "observation_local_time": "approximately 11 AM Pacific",
+  "repository": "aasad009/aasad009.github.io",
+  "main_at_audit": "e5b70122fe69efc82bff50a4cb89880133e5d07f",
+  "previous_ledger": "_data/discovery_indexing/2026-12-01.json",
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 30,
+    "net_new_live_urls_since_dec_1": 0,
+    "robots_allows_crawling": true,
+    "library_canonical_verified": true,
+    "ultrasound_navigation_fix_verified": true,
+    "primary_paper_landings_in_sitemap": 3
+  },
+  "deployment": {
+    "coordinated_pr": 13,
+    "commit": "e5b70122fe69efc82bff50a4cb89880133e5d07f",
+    "workflow": "https://github.com/aasad009/aasad009.github.io/actions/runs/46921914988",
+    "previous_pending_prs_integrated": true,
+    "resource_revisions": 6
+  },
+  "indexing_access": {
+    "property": "https://amirreza-asadi.com/",
+    "status": "access denied; stop automated Search Console interactions until authorized property access is confirmed restored",
+    "observed_date": "2026-12-02",
+    "message": "Oops, you don't have access to this property. You are not signed in to an account with permissions for https://amirreza-asadi.com/. Sign in with an account that has permission or have one of your contacts share access to your property. Get access.",
+    "reason": "existing signed-in account lacks property permission; not a quota or CAPTCHA finding",
+    "attempts": 0,
+    "accepted": 0,
+    "last_reported_success": "2026-11-30 (11 accepted, time unknown, historical report)",
+    "confirmed_index_count": null,
+    "impressions": null,
+    "clicks": null,
+    "sitemap_console_status": null,
+    "next_action": "user restores permissions for correct Google account via normal Search Console property access; no automated retries until confirmation"
+  },
+  "queue_carry_forward": {
+    "historical_accepted": 11,
+    "review_window": "2026-12-07 through 2026-12-14 if authorized; no repeat unchanged requests",
+    "priority_pending": [
+      "https://amirreza-asadi.com/publications/pi-unet/",
+      "https://amirreza-asadi.com/"
+    ],
+    "secondary_pending": "SB3C and UCR poster dedicated canonicals still absent from sitemap; wait for producer records"
+  },
+  "new_drafts": [
+    {
+      "pr": 14,
+      "paper": "OED",
+      "url": "https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/",
+      "status": "PR pending; not in live sitemap; not eligible for indexing yet"
+    },
+    {
+      "pr": 15,
+      "paper": "Atlas",
+      "url": "https://amirreza-asadi.com/research/library/nested-hyperelastic-models/",
+      "status": "PR pending; not in live sitemap; not eligible for indexing yet"
+    }
+  ],
+  "coordinator_actions": [
+    "Integrate new canonical pages with descriptive library navigation, sitemap and accurate metadata; verify deployed URLs and DOI links before queueing.",
+    "Continue technically valid sitemap discovery while Search Console property access is unavailable.",
+    "Preserve historical requests and separate draft, deployed, requested and indexed states."
+  ],
+  "notes": "No private account identifier stored. No new sitemap submissions, new browser sessions, Google Scholar interactions or separate deployments."
+}

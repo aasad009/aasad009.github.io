@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-02",
+  "role": "SB3C abstract discovery",
+  "title": "Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment",
+  "authors": [
+    "Amirreza Asadi",
+    "Kaveh Laksari"
+  ],
+  "event_date": "2025-06-24",
+  "abstract_id": "SBC2025-162330",
+  "type": "extended abstract accepted for oral presentation",
+  "canonical_url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+  "status": "source_checked_pending_coordinator_merge",
+  "source_evidence": [
+    {
+      "source": "Official ASME final program, printed p.57",
+      "url": "https://event.asme.org/Events/media/library/resources/sb3c/SBC-2025-Final-Program.pdf#page=58",
+      "verified": "title, author order, affiliation, date and session in program text; screenshot retrieval failed"
+    },
+    {
+      "source": "Author submission receipt and oral acceptance correspondence",
+      "verified": "ID, extended abstract type, acceptance and oral format; private emails not republished"
+    },
+    {
+      "source": "Related published OED journal record",
+      "url": "https://doi.org/10.1016/j.jmbbm.2025.107104",
+      "verified": "bibliographic link only; no conference-specific findings asserted"
+    }
+  ],
+  "retrieval": {
+    "gmail": "Acceptance and submission receipt recovered; original abstract body/file not attached",
+    "drive": "Exact ID and SB3C/SBC2025 name search returned no matching file",
+    "library": "Exact title and ID search surfaced related journal records, no original abstract",
+    "submission_archive": "Author portal returned HTTP 401; no login or workaround attempted"
+  },
+  "rights": "No full text redistributed; original document and rights not confirmed",
+  "scholar": "Two user-supplied citation IDs remain unresolved; no guessed public link or access retry",
+  "checks": {
+    "duplicate": "No matching standalone record in main, open PRs or live 30-URL sitemap",
+    "front_matter": "Existing research-topic layout, unique permalink, no journal citation tags",
+    "deployment": "pending",
+    "indexing": "not requested"
+  },
+  "handoff": "Coordinator: batch merge, link from homepage/presentation navigation or OED guide; verify live canonical URL and sitemap. Auditor: add eligible URL to queue after deployment; no duplicate requests. Do not count as peer-reviewed journal paper."
+}
