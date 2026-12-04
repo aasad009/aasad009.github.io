@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "role": "inverse identification",
+  "resource_id": "inverse-hyperelastic-profile-likelihood",
+  "title": "Profile likelihood for hyperelastic parameter identification",
+  "path": "research/library/hyperelastic-profile-likelihood/index.md",
+  "url": "https://amirreza-asadi.com/research/library/hyperelastic-profile-likelihood/",
+  "base_commit": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "status": "source_verified_pending_merge",
+  "intent": "Post-fit nuisance-parameter refitting and practical identifiability; distinct from the pending OED PR #22 on pre-test robust design and existing Fisher/noise guides.",
+  "paper_focus": "OED",
+  "original_doi": "10.1016/j.jmbbm.2025.107104",
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "section": "2.2 Eq.6 and 2.6",
+      "checked": "published library PDF relevant excerpts and PubMed publication metadata",
+      "limitation": "profile likelihood not evaluated by OED study"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btp358",
+      "checked": "publisher abstract and PubMed",
+      "limitation": "general methodology, not hyperelastic validation"
+    },
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "checked": "publisher full-text section Material Model Identification and Discovery using Global Data from UT and PS Tests",
+      "limitation": "distinct experimental study, not validation of profile example"
+    }
+  ],
+  "checks": {
+    "sitemap_urls_before": 36,
+    "previous_pr_10_merged": true,
+    "question_bank_topics": [
+      "Ogden calibration",
+      "Fisher information",
+      "repeatability and precision"
+    ],
+    "example": {
+      "mu_kpa": 1,
+      "alpha": 4,
+      "stress_sd_kpa": 0.02,
+      "alpha_grid": [
+        0.5,
+        10,
+        0.001
+      ],
+      "cutoff": 3.841459,
+      "near_sublevel": [
+        0.5,
+        10
+      ],
+      "wide_sublevel": [
+        3.547,
+        4.442
+      ],
+      "calculation": "direct JS numerical evaluation of analytical scale fit and squared residuals",
+      "data": "noiseless mean values; no coverage claim"
+    },
+    "build": "not run; coordinator must verify render",
+    "navigation": "coordinator add new guide under inverse mechanics and verify live sitemap canonical and backlinks"
+  },
+  "indexing": {
+    "priority": "primary-linked new canonical",
+    "state": "pending deployment; no request made",
+    "coordinator": "Search Visibility Auditor"
+  },
+  "next": "Coordinator batch merge, add navigation/sitemap, verify live URL and queue eligible canonical for auditor."
+}

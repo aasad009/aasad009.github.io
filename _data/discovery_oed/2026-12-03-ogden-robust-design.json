@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-03",
+  "role": "OED",
+  "resource_id": "oed-ogden-robust-design",
+  "title": "Robust experimental design when the Ogden exponent is uncertain",
+  "path": "research/library/ogden-robust-experimental-design/index.md",
+  "url": "https://amirreza-asadi.com/research/library/ogden-robust-experimental-design/",
+  "base_commit": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "status": "source_verified_pending_merge",
+  "intent": "Compare local and robust information objectives when exponent is unknown, distinguish fixed-exponent fitting from free-exponent nonlinear calibration.",
+  "overlap_review": "Live sitemap 36 URLs; existing Fisher and OED general guides discuss local criteria, stretch uncertainty guide handles noisy kinematics, calculator handles linear Mooney–Rivlin parameters. No standalone free-exponent robust-design guide.",
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025, verified PDF and OpenAlex W4411507806",
+      "locator": "pp. 3–4, Sections 2.2–2.5, Eqs. 3–6",
+      "claim": "Local stress-material Jacobian, Fisher information, fixed-exponent linear fitting and exponent-pair maps",
+      "limitation": "Free-exponent example and robust criterion are tutorial extensions, not paper findings."
+    },
+    {
+      "doi": "10.1137/24M1649344",
+      "status": "published Jan 2 2026",
+      "locator": "Publisher abstract and bibliographic record",
+      "claim": "Goal-oriented Bayesian design for nonlinear observation/prediction models",
+      "limitation": "Not validation of example."
+    }
+  ],
+  "checks": {
+    "finite_difference_step": 0.00001,
+    "max_absolute_error": 4.864730840381526e-11,
+    "grid": "51 exponents 1 through 6",
+    "results": [
+      {
+        "stretches": [
+          1.2,
+          1.5
+        ],
+        "det": [
+          0.0012233107923051705,
+          0.0030543550525484967,
+          0.01621913673829902,
+          0.08194760624822668
+        ],
+        "min": 0.0012233107923051705,
+        "meanLog": -4.552543456764763
+      },
+      {
+        "stretches": [
+          0.75,
+          1.25
+        ],
+        "det": [
+          0.005569948273448511,
+          0.00525114042857023,
+          0.00541145281401892,
+          0.006809901371162216
+        ],
+        "min": 0.005187479144618796,
+        "meanLog": -5.19138449864609
+      }
+    ],
+    "direct_doi": true,
+    "front_matter": true,
+    "build": "pending coordinator",
+    "prior_pr_14": {
+      "merged": true,
+      "live_verified": true,
+      "canonical": true,
+      "indexable": true,
+      "direct_doi": true,
+      "sitemap": true,
+      "navigation": true,
+      "indexed": "unverified"
+    }
+  },
+  "indexing": {
+    "state": "not_deployed",
+    "priority": "normal",
+    "request_made": false
+  },
+  "handoff": {
+    "coordinator": "PI-UNet",
+    "navigation": "Link new guide in technical guides and optionally OED guide, llms directory as appropriate.",
+    "sitemap": "Verify automatic inclusion after deployment.",
+    "next": "Review, merge, verify deployed canonical and DOI then queue auditor."
+  }
+}

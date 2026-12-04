@@ -35,6 +35,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Can 2D ultrasound displacement measurements support 3D hyperelastic inversion?](/research/library/ultrasound-plane-motion-elastography/)
 - [Fisher information and optimal loading for hyperelastic parameter estimation](/research/library/fisher-information-hyperelasticity/)
 
+- [Robust experimental design when the Ogden exponent is uncertain](/research/library/ogden-robust-experimental-design/)
+- [Stress discrepancy near zero: choosing a tolerance scale for hyperelastic calibration](/research/library/stress-discrepancy-normalization/)
+- [Weak-form versus strong-form equilibrium losses in physics-informed inverse elasticity](/research/library/weak-form-versus-strong-form-inverse-elasticity/)
+- [Propagating hyperelastic parameter uncertainty into mechanical digital twin predictions](/research/library/digital-twin-predictive-uncertainty/)
+- [Profile likelihood for hyperelastic parameter identification](/research/library/hyperelastic-profile-likelihood/)
+- [Energy consistency in piecewise hyperelastic calibration](/research/library/piecewise-hyperelastic-energy-consistency/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

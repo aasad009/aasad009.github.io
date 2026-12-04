@@ -12,8 +12,17 @@ authors:
   - Kaveh Laksari
 journal: "bioRxiv (preprint; not peer reviewed)"
 year: 2026
-publication_date: "2026-10-12"
+publication_date: "2026-10-14"
 doi: 10.64898/2026.10.12.758616
+bibliographic_records:
+  - label: "PubMed"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+  - label: "OpenAlex"
+    url: "https://openalex.org/W7221806976"
+  - label: "PubMed Central preprint record"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+  - label: "Author ORCID (all works)"
+    url: "https://orcid.org/0009-0004-6941-8808"
 abstract_html: >-
   <p>This preprint studies which candidate incompressible isotropic hyperelastic families can reproduce responses within a declared deformation domain and discrepancy tolerance. Multiple compatible families or no compatible family are valid outcomes. The results are conditional on the model library, parameter bounds and error model.</p><p>See the <a href="https://pubmed.ncbi.nlm.nih.gov/42999324/">PubMed record</a> for the original abstract and publication status.</p>
 contributions:
