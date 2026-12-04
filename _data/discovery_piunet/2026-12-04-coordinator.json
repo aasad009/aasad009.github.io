@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-04",
+  "base": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "producer_prs": [
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    22
+  ],
+  "resources": [
+    {
+      "path": "research/library/ogden-robust-experimental-design/index.md",
+      "url": "/research/library/ogden-robust-experimental-design/",
+      "title": "Robust experimental design when the Ogden exponent is uncertain",
+      "pr": 22,
+      "canonical": "https://amirreza-asadi.com/research/library/ogden-robust-experimental-design/",
+      "status": "reviewed staged; verify deployment and sitemap before counting live",
+      "indexing": "pending auditor"
+    },
+    {
+      "path": "research/library/stress-discrepancy-normalization/index.md",
+      "url": "/research/library/stress-discrepancy-normalization/",
+      "title": "Stress discrepancy near zero: choosing a tolerance scale for hyperelastic calibration",
+      "pr": 23,
+      "canonical": "https://amirreza-asadi.com/research/library/stress-discrepancy-normalization/",
+      "status": "reviewed staged; verify deployment and sitemap before counting live",
+      "indexing": "pending auditor"
+    },
+    {
+      "path": "research/library/weak-form-versus-strong-form-inverse-elasticity/index.md",
+      "url": "/research/library/weak-form-versus-strong-form-inverse-elasticity/",
+      "title": "Weak-form versus strong-form equilibrium losses in physics-informed inverse elasticity",
+      "pr": 25,
+      "canonical": "https://amirreza-asadi.com/research/library/weak-form-versus-strong-form-inverse-elasticity/",
+      "status": "reviewed staged; verify deployment and sitemap before counting live",
+      "indexing": "pending auditor"
+    },
+    {
+      "path": "research/library/digital-twin-predictive-uncertainty/index.md",
+      "url": "/research/library/digital-twin-predictive-uncertainty/",
+      "title": "Propagating hyperelastic parameter uncertainty into mechanical digital twin predictions",
+      "pr": 26,
+      "canonical": "https://amirreza-asadi.com/research/library/digital-twin-predictive-uncertainty/",
+      "status": "reviewed staged; verify deployment and sitemap before counting live",
+      "indexing": "pending auditor"
+    },
+    {
+      "path": "research/library/hyperelastic-profile-likelihood/index.md",
+      "url": "/research/library/hyperelastic-profile-likelihood/",
+      "title": "Profile likelihood for hyperelastic parameter identification",
+      "pr": 27,
+      "canonical": "https://amirreza-asadi.com/research/library/hyperelastic-profile-likelihood/",
+      "status": "reviewed staged; verify deployment and sitemap before counting live",
+      "indexing": "pending auditor"
+    },
+    {
+      "path": "research/library/piecewise-hyperelastic-energy-consistency/index.md",
+      "url": "/research/library/piecewise-hyperelastic-energy-consistency/",
+      "title": "Energy consistency in piecewise hyperelastic calibration",
+      "pr": 28,
+      "canonical": "https://amirreza-asadi.com/research/library/piecewise-hyperelastic-energy-consistency/",
+      "status": "reviewed staged; verify deployment and sitemap before counting live",
+      "indexing": "pending auditor"
+    }
+  ],
+  "validation": "Reviewed producer evidence and article patches; checked primary DOI, front matter, path collisions and internal link targets. No standalone PR CI checks reported; Pages build and live verification required.",
+  "weekly_scout": [
+    {
+      "doi": "10.1088/2632-2153/ae8071",
+      "topic": "operator-aware variational PINNs"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.34310",
+      "topic": "relative heterogeneous parameter fields via FE-level optimization",
+      "status": "preprint November 25"
+    },
+    {
+      "doi": "10.3389/fmech.2026.2015563",
+      "topic": "comparison of PINN equilibrium formulations"
+    }
+  ]
+}

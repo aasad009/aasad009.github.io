@@ -14,7 +14,17 @@ authors:
   - Kaveh Laksari
 journal: Annals of Biomedical Engineering
 year: 2026
+publication_date: "2026-08-02"
 doi: 10.1007/s10439-026-04321-4
+bibliographic_records:
+  - label: "PubMed"
+    url: "https://pubmed.ncbi.nlm.nih.gov/42542989/"
+  - label: "OpenAlex"
+    url: "https://openalex.org/W7172208141"
+  - label: "Semantic Scholar"
+    url: "https://www.semanticscholar.org/paper/77518bc0743bb2ae96ef01b5f2ea16ea2bf97025"
+  - label: "Author ORCID (all works)"
+    url: "https://orcid.org/0009-0004-6941-8808"
 graphical_abstract: /assets/images/physics-informed-inverse-elastography-piunet-graphical-abstract.png
 graphical_abstract_alt: >-
   Selected study figures showing volumetric data generation, the PI-UNet architecture, and voxel-wise brain-tissue mechanical reconstruction.

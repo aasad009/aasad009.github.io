@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-03",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "previous_pr_11": "merged verified",
+  "live_sitemap_count": 36,
+  "publication_status": "pending coordinator merge",
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published journal article; PubMed 40614648 verified",
+    "source": "OED_ASADI.pdf pp.2–3 Table 2 and Section 2.2 Eqs.1–6, retrieved relevant full-text excerpts; synthetic examples. New piecewise law is independent educational derivation."
+  },
+  "journal": {
+    "title": "Materials",
+    "issn": "1996-1944",
+    "scope": "Soft Matter, Polymeric Materials, Mechanics of Materials",
+    "quartile": {
+      "system": "publisher-reported 2025 Clarivate JCR, June 2026 release",
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/news/17122"
+    },
+    "output": {
+      "period": "November 2026 issue 21",
+      "count": 331,
+      "definition": "publisher-listed articles snapshot; not research-only or annual output",
+      "source": "https://www.mdpi.com/journal/materials",
+      "observed": "2026-12-03",
+      "caution": "Issue 22 counts inconsistent across snapshots; previous 502 total not independently reconfirmed; do not reuse as settled."
+    },
+    "stats": {
+      "date": "2026-12-03",
+      "all_time_papers_published": 59112,
+      "source": "https://www.mdpi.com/journal/materials/stats",
+      "note": "cumulative not annual output"
+    }
+  },
+  "scouted": [
+    {
+      "doi": "10.3390/ma19132789",
+      "date": "2026-07-01",
+      "title": "Piecewise Parameter Optimization of the Neo-Hookean Model for Hyperelastic Silicone Rubber with Large Deformation",
+      "evidence": "public indexed abstract/conclusions; PMC direct open presented CAPTCHA, no bypass or retries. No claim about paper's energy implementation."
+    },
+    {
+      "doi": "10.3390/app162010160",
+      "date": "2026-10-14",
+      "title": "Impact Simulation of Laser Powder Bed-Fused Polymeric Lattice Structures Using Mooney-Rivlin and Yeoh Hyperelastic Material Models: Calibration and Comparison",
+      "evidence": "publisher abstract; independent topic candidate; no quartile assertion for this journal",
+      "source": "https://www.mdpi.com/2076-3417/16/20/10160"
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "When is segmented hyperelastic calibration energy-consistent and suitable for nonlinear FE?",
+      "state": "new standalone draft",
+      "origin": "2026-12-01 journal ledger",
+      "related_primary": "OED sensitivity and loading selection"
+    },
+    {
+      "intent": "When can bulk calibrated hyperelastic laws transfer to lattice impact simulations?",
+      "state": "candidate needs review; verify rate effects and overlap before production",
+      "related_primary": "OED for test selection only"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/piecewise-hyperelastic-energy-consistency/",
+    "existing_canonical": false,
+    "priority": "normal",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator inclusion",
+    "navigation": "coordinator add to Technical guides and sitemap/llms registry",
+    "indexing_request": "not requested; auditor after deployment",
+    "indexed": "not measured",
+    "reason": "new scientific intent: energy differentiability and consistent tangent, not apparent coefficient or parameter identifiability; distinct from existing 36 URLs and PR 22–27 paths"
+  },
+  "validation": {
+    "front_matter": true,
+    "doi": true,
+    "examples": [
+      {
+        "q": 0.8,
+        "W": 0.4,
+        "slope": 0.5,
+        "curvature": 0
+      },
+      {
+        "q": 1,
+        "W": 0.51125,
+        "slope": 0.65,
+        "curvature": 1.1250000000000004
+      },
+      {
+        "q": 1.2,
+        "W": 0.6599999999999999,
+        "slope": 0.8,
+        "curvature": 0
+      },
+      {
+        "q": 1.4,
+        "W": 0.8199999999999998,
+        "slope": 0.8,
+        "curvature": 0
+      }
+    ],
+    "open_pr_paths_checked": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "site_build": "not run; coordinator validation required",
+    "limitations": "generalized Neo-Hookean illustration, no validation claim, no novelty claim"
+  }
+}

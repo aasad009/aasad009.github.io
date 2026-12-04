@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-03",
+  "role": "scientific ML",
+  "resource": "weak-form-versus-strong-form-inverse-elasticity",
+  "canonical": "https://amirreza-asadi.com/research/library/weak-form-versus-strong-form-inverse-elasticity/",
+  "title": "Weak-form versus strong-form equilibrium losses in physics-informed inverse elasticity",
+  "base_commit": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "status": "draft_validated_pending_coordinator",
+  "new_standalone_resource": true,
+  "editorial_gap": "36 live sitemap URLs and main library checked; existing guides discuss scale ambiguity, neural architectures and noise, but no dedicated virtual-work versus differential balance derivation and test-space counterexample. Question bank PIUNET-021 and PIUNET-151 related, not duplicate.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published 2026 journal article",
+    "source": "Library published PDF pp. 5–6; equations 2–8, interior stress divergence, face average traction, finite differences, no held-out loading."
+  },
+  "independent": {
+    "doi": "10.1088/2632-2153/ae8071",
+    "record": "https://research.tudelft.nl/en/publications/operator-aware-physics-informed-neural-networks-for-forward-and-i/",
+    "status": "Published 2026 MLST 7(4) 045013; verified institutional abstract and bibliographic record; no head-to-head benchmark claim."
+  },
+  "validation": {
+    "worked_example": [
+      {
+        "n": 1,
+        "strong": 0.06978864199638879,
+        "weak": 0.015707963267948967
+      },
+      {
+        "n": 8,
+        "strong": 4.4664730877688825,
+        "weak": 0.12566370614359174
+      }
+    ],
+    "strong_growth": 64,
+    "weak_growth": 8,
+    "orthogonality": "n=8 versus n=1, integral cos(8πx/L)cos(πx/L) is zero",
+    "front_matter": "matches existing research-topic template",
+    "internal_links": "all destinations in live sitemap",
+    "build": "not executed; coordinator owns deployment"
+  },
+  "handoff": {
+    "navigation": "Add link under Scientific machine learning and inverse mechanics in research/library/index.md",
+    "sitemap": "Ensure canonical in generated live sitemap after merge",
+    "indexing": "Auditor queue after live validation; no request made",
+    "deployment": "Not live or indexed yet"
+  }
+}

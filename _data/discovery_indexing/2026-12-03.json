@@ -1,0 +1,137 @@
+{
+  "audit_date": "2026-12-03",
+  "main_at_audit": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "previous_ledger": "_data/discovery_indexing/2026-12-02.json",
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 36,
+    "net_new_urls_since_dec_2": 6,
+    "robots_allows_crawling": true,
+    "all_six_new_urls_live_self_canonical_index_follow_and_linked_from_library": true,
+    "primary_paper_landings_in_sitemap": 3
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "status": "authorized access confirmed; earlier URL-prefix access denial superseded by successful domain selection",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/e80a811e-add0-4800-b9a5-083f3b4e679f",
+    "sitemap": {
+      "status": "Success",
+      "submitted": "2026-08-03",
+      "last_read": "2026-11-25",
+      "discovered_pages": 23,
+      "resubmitted": false
+    },
+    "report": {
+      "indexed_reported": 23,
+      "not_indexed_reported": 18,
+      "reason_counts_reported": {
+        "discovered_currently_not_indexed": 18,
+        "alternate_canonical": 7,
+        "redirect": 2
+      },
+      "reconciled": false,
+      "note": "Reported reasons sum to 27, not 18; exact data refresh date and individual exclusion URLs not captured. Do not treat aggregate breakdown as verified or compare directly against Nov 26 report. No URL-level confirmation of new indexing."
+    },
+    "access_restrictions_reported": 0
+  },
+  "carry_forward": {
+    "nov_30_accepted": 11,
+    "dec_2_accepted": [
+      "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/",
+      "https://amirreza-asadi.com/research/library/physics-informed-ai-solid-mechanics/",
+      "https://amirreza-asadi.com/research/library/physics-informed-loss-identifiability/"
+    ],
+    "dec_2_unconfirmed_attempt": "https://amirreza-asadi.com/research/library/linear-vs-nonlinear-ai-elastography/",
+    "dec_2_confirmed_indexed": [
+      "https://amirreza-asadi.com/",
+      "https://amirreza-asadi.com/publications/pi-unet/"
+    ],
+    "dec_2_request_time": "exact timestamps unavailable",
+    "historical_browser_evidence": "https://agent.tinyfish.ai/runs/f784a93e-89a5-4186-bbca-dac21caf8497"
+  },
+  "new_requests": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/questions/piunet/",
+      "property": "sc-domain:amirreza-asadi.com",
+      "request_date": "2026-12-03",
+      "request_time_utc": null,
+      "inspection_reported": "Available to Google; can be indexed; indexed status not independently established",
+      "outcome": "accepted per TinyFish completion report",
+      "indexed_confirmed": false,
+      "next_review": "2026-12-10 through 2026-12-17"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/",
+      "property": "sc-domain:amirreza-asadi.com",
+      "request_date": "2026-12-03",
+      "request_time_utc": null,
+      "inspection_reported": "URL not on Google; unknown to Google",
+      "outcome": "accepted per TinyFish completion report",
+      "indexed_confirmed": false,
+      "next_review": "2026-12-10 through 2026-12-17"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/nested-hyperelastic-models/",
+      "property": "sc-domain:amirreza-asadi.com",
+      "request_date": "2026-12-03",
+      "request_time_utc": null,
+      "inspection_reported": "Available to Google; can be indexed; indexed status not independently established",
+      "outcome": "accepted per TinyFish completion report",
+      "indexed_confirmed": false,
+      "next_review": "2026-12-10 through 2026-12-17"
+    }
+  ],
+  "budget": {
+    "today_attempts": 3,
+    "prior_day_conservatively_counted_attempts": 4,
+    "max_rolling_24h_conservative": 7,
+    "accepted_total_historical": 17,
+    "unconfirmed_total": 1
+  },
+  "next_priority": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/",
+      "public_deployment": "verified",
+      "sitemap": "included",
+      "request_history": "no known accepted request; verify prior history and current inspection before submitting",
+      "priority": "primary support"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/gent-locking-domain/",
+      "public_deployment": "verified",
+      "sitemap": "included",
+      "request_history": "no known accepted request; verify prior history and current inspection before submitting",
+      "priority": "primary support"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "public_deployment": "verified",
+      "sitemap": "included",
+      "request_history": "no known accepted request; verify prior history and current inspection before submitting",
+      "priority": "secondary"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "public_deployment": "verified",
+      "sitemap": "included",
+      "request_history": "no known accepted request; verify prior history and current inspection before submitting",
+      "priority": "secondary"
+    }
+  ],
+  "other_pending": [
+    {
+      "pr": 22,
+      "status": "open at audit start; no deployment claimed"
+    },
+    {
+      "pr": 23,
+      "status": "open at audit start; no deployment claimed"
+    }
+  ],
+  "next_actions": [
+    "Do not resubmit successful sitemap; monitor last read and discovered count.",
+    "Reconcile discovered-not-indexed examples via exact reason drill-down in next authorized bounded session. Do not request alternate canonical or redirect URLs without investigating.",
+    "Recheck accepted requests after 7–14 days; do not repeat unchanged URLs.",
+    "Coordinator may merge this data-only PR after review. No new site build or content claims initiated by auditor."
+  ]
+}

@@ -22,6 +22,13 @@
 - [Gent hyperelasticity: locking limits under uniaxial, biaxial and shear loading](https://amirreza-asadi.com/research/library/gent-locking-domain/)
 - [Mooney–Rivlin two-test design calculator](https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/)
 
+- [Robust experimental design when the Ogden exponent is uncertain](https://amirreza-asadi.com/research/library/ogden-robust-experimental-design/)
+- [Stress discrepancy near zero: choosing a tolerance scale for hyperelastic calibration](https://amirreza-asadi.com/research/library/stress-discrepancy-normalization/)
+- [Weak-form versus strong-form equilibrium losses in physics-informed inverse elasticity](https://amirreza-asadi.com/research/library/weak-form-versus-strong-form-inverse-elasticity/)
+- [Propagating hyperelastic parameter uncertainty into mechanical digital twin predictions](https://amirreza-asadi.com/research/library/digital-twin-predictive-uncertainty/)
+- [Profile likelihood for hyperelastic parameter identification](https://amirreza-asadi.com/research/library/hyperelastic-profile-likelihood/)
+- [Energy consistency in piecewise hyperelastic calibration](https://amirreza-asadi.com/research/library/piecewise-hyperelastic-energy-consistency/)
+
 ## Conference contributions (author bibliographic records)
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/)

@@ -17,6 +17,15 @@ authors:
 journal: Journal of the Mechanical Behavior of Biomedical Materials
 year: 2025
 doi: 10.1016/j.jmbbm.2025.107104
+bibliographic_records:
+  - label: "PubMed"
+    url: "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+  - label: "OpenAlex"
+    url: "https://openalex.org/W4411507806"
+  - label: "PubMed Central record"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/"
+  - label: "Author ORCID (all works)"
+    url: "https://orcid.org/0009-0004-6941-8808"
 code_url: https://github.com/klaksari/optimal_hyperelastic_parameter_ID
 graphical_abstract: /assets/images/hyperelastic-optimal-experimental-design-graphical-abstract.png
 graphical_abstract_alt: >-

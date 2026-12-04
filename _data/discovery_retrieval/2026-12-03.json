@@ -1,0 +1,119 @@
+{
+  "audit_date": "2026-12-03",
+  "base_commit": "57431bc365b325271b5325bcd0909f5d35ec6ab7",
+  "prior_ledger": "_data/discovery_retrieval/2026-12-01.json",
+  "scope": "Verified author-level metadata and improve citation interoperability on existing canonical publication landing pages; no new scientific claims or new URLs.",
+  "fresh_observations": {
+    "orcid": {
+      "url": "https://orcid.org/0009-0004-6941-8808",
+      "method": "TinyFish public rendered-page fetch",
+      "status": "All three DOI records present, Crossref sourced, contributors Amirreza Asadi and Kaveh Laksari; personal website listed; account write access not tested",
+      "records": [
+        {
+          "doi": "10.1016/j.jmbbm.2025.107104",
+          "type": "journal article",
+          "date": "2025-10 (issue date, do not replace existing online date without verification)"
+        },
+        {
+          "doi": "10.1007/s10439-026-04321-4",
+          "type": "journal article",
+          "date": "2026-08-02"
+        },
+        {
+          "doi": "10.64898/2026.10.12.758616",
+          "type": "preprint",
+          "date": "2026-10-14"
+        }
+      ]
+    },
+    "live_pages": [
+      {
+        "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+        "doi": "10.1016/j.jmbbm.2025.107104",
+        "status": "Rendered page and DOI link observed; external bibliographic links limited before patch"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/pi-unet/",
+        "doi": "10.1007/s10439-026-04321-4",
+        "status": "Rendered page and DOI link observed; external bibliographic links limited before patch"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+        "doi": "10.64898/2026.10.12.758616",
+        "status": "Rendered page and DOI link observed; external bibliographic links limited before patch"
+      }
+    ],
+    "europe_pmc": "Public pages for MED/40614648 and MED/42999324 rendered navigation only; record details not independently confirmed. No retries.",
+    "pubmed": "Fresh direct requests encountered browser challenge or minimal response; stopped. Prior matched PubMed IDs and database URLs carried forward, not newly verified.",
+    "escholarship": "No exact-title PI-UNet site-restricted search result; absence not definitive. No account access or deposit attempted."
+  },
+  "changes": [
+    {
+      "canonical": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "records": [
+        [
+          "PubMed",
+          "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+        ],
+        [
+          "OpenAlex",
+          "https://openalex.org/W4411507806"
+        ],
+        [
+          "PubMed Central record",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/"
+        ]
+      ],
+      "orcid": "https://orcid.org/0009-0004-6941-8808",
+      "status": "staged in PR; not deployed or indexed"
+    },
+    {
+      "canonical": "https://amirreza-asadi.com/publications/pi-unet/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "records": [
+        [
+          "PubMed",
+          "https://pubmed.ncbi.nlm.nih.gov/42542989/"
+        ],
+        [
+          "OpenAlex",
+          "https://openalex.org/W7172208141"
+        ],
+        [
+          "Semantic Scholar",
+          "https://www.semanticscholar.org/paper/77518bc0743bb2ae96ef01b5f2ea16ea2bf97025"
+        ]
+      ],
+      "orcid": "https://orcid.org/0009-0004-6941-8808",
+      "status": "staged in PR; not deployed or indexed"
+    },
+    {
+      "canonical": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "doi": "10.64898/2026.10.12.758616",
+      "records": [
+        [
+          "PubMed",
+          "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+        ],
+        [
+          "OpenAlex",
+          "https://openalex.org/W7221806976"
+        ],
+        [
+          "PubMed Central preprint record",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+        ]
+      ],
+      "orcid": "https://orcid.org/0009-0004-6941-8808",
+      "status": "staged in PR; not deployed or indexed"
+    }
+  ],
+  "date_corrections": [
+    "PI-UNet exact online publication date 2026-08-02 from public ORCID Crossref-sourced work and previous ledger.",
+    "Atlas public preprint posted date 2026-10-14 from public ORCID Crossref-sourced work and previous ledger; DOI string contains 2026.10.12 but is not publication date."
+  ],
+  "validation": "Existing author/DOI/front matter and permalink preserved; no pending PR touched these files when checked. Template conditional only on English pages with records; HTML links use existing verified record identifiers. Source checks only, no local Jekyll build; coordinator must check rendered page and repeated author tags after merge. Static legacy files share output paths; do not delete without coordinator verification.",
+  "remaining": "PI-UNet accepted manuscript version and authorized UC/NIH deposit status, CORE/OpenAIRE/DataCite and independent AI retrieval remain unresolved. Unassigned Scholar links not published or retried. No new account, deposit, indexing request or new canonical URL.",
+  "coordinator_handoff": "Verify actual rendered bibliographic links and dates on all three canonical pages after batch merge, retain original DOI and existing translations/demos. Check static versus collection output collision if changes not visible."
+}
