@@ -42,6 +42,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Profile likelihood for hyperelastic parameter identification](/research/library/hyperelastic-profile-likelihood/)
 - [Energy consistency in piecewise hyperelastic calibration](/research/library/piecewise-hyperelastic-energy-consistency/)
 
+- [Designing hyperelastic tests when the force zero is uncertain](/research/library/force-zero-offset-hyperelastic-calibration/)
+- [Pressure-free stress fingerprints for incompressible hyperelasticity](/research/library/pressure-free-stress-fingerprints/)
+- [From registered image displacements to a physical deformation gradient](/research/library/registration-displacement-to-deformation-gradient/)
+- [Why equal initial shear moduli do not imply equal finite-strain responses](/research/library/shear-modulus-versus-finite-strain-stiffening/)
+- [Can additional tensile loading identify stiffness when specimen area is uncertain?](/research/library/reference-area-stiffness-identifiability/)
+- [Finite-strain boundary traction verification benchmark](/research/library/finite-strain-traction-benchmark/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

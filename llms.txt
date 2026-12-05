@@ -29,6 +29,13 @@
 - [Profile likelihood for hyperelastic parameter identification](https://amirreza-asadi.com/research/library/hyperelastic-profile-likelihood/)
 - [Energy consistency in piecewise hyperelastic calibration](https://amirreza-asadi.com/research/library/piecewise-hyperelastic-energy-consistency/)
 
+- [Designing hyperelastic tests when the force zero is uncertain](https://amirreza-asadi.com/research/library/force-zero-offset-hyperelastic-calibration/)
+- [Pressure-free stress fingerprints for incompressible hyperelasticity](https://amirreza-asadi.com/research/library/pressure-free-stress-fingerprints/)
+- [From registered image displacements to a physical deformation gradient](https://amirreza-asadi.com/research/library/registration-displacement-to-deformation-gradient/)
+- [Why equal initial shear moduli do not imply equal finite-strain responses](https://amirreza-asadi.com/research/library/shear-modulus-versus-finite-strain-stiffening/)
+- [Can additional tensile loading identify stiffness when specimen area is uncertain?](https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/)
+- [Finite-strain boundary traction verification benchmark](https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/)
+
 ## Conference contributions (author bibliographic records)
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/)
