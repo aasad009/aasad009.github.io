@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-04",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "new_canonical_urls": [
+    "https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/"
+  ],
+  "prior_tool_verified_live": "https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/",
+  "live_sitemap_count_before": 42,
+  "question_bank": "PIUNET-031–040 boundary reactions",
+  "paper": "10.1007/s10439-026-04321-4",
+  "evidence": "Published article Methods equations 2, 5–8 (library PDF); independent 2026 stress measure derivation DOI 10.1007/s00332-026-10246-y",
+  "tests": {
+    "passed": 13,
+    "tests": [
+      "determinant",
+      "sheared-face force",
+      "independent tangent construction 1,0,0",
+      "independent tangent construction 0,1,0",
+      "independent tangent construction 0,0,1",
+      "independent tangent construction 1,2,-1",
+      "normal reversal",
+      "uniaxial reference traction",
+      "uniaxial resultant",
+      "uniaxial current area",
+      "rigid rotation area",
+      "rigid rotation force",
+      "inverted element rejection"
+    ],
+    "shear": {
+      "J": 1.2000000000000002,
+      "areaRatio": 0.8544003745317531,
+      "currentNormal": [
+        0.9363291775690445,
+        -0.3511234415883917,
+        0
+      ],
+      "refTraction": [
+        9.000000000000002,
+        0.40000000000000013,
+        0
+      ],
+      "currentTraction": [
+        10.53370324765175,
+        0.4681645887845223,
+        0
+      ],
+      "forceN": [
+        0.9000000000000002,
+        0.040000000000000015,
+        0
+      ]
+    },
+    "uniaxial": {
+      "J": 1.0000000000000002,
+      "areaRatio": 0.6666666666666669,
+      "currentNormal": [
+        1,
+        0,
+        0
+      ],
+      "refTraction": [
+        8.000000000000002,
+        0,
+        0
+      ],
+      "currentTraction": [
+        12,
+        0,
+        0
+      ],
+      "forceN": [
+        0.8000000000000003,
+        0,
+        0
+      ]
+    }
+  },
+  "execution": "JavaScript mathematical core executed in V8; no Node CLI or rendered deployment test claimed",
+  "navigation_sitemap": "Coordinator add canonical page to library and verify live sitemap, links and asset serving; do not count as deployed until verified",
+  "indexing": "not requested; pending deployment",
+  "archive": "No external deposit; metadata and MIT license for newly created software only; assess rights and distinct value before archival",
+  "notes": "No duplicate topic in live sitemap or open PR titles; new runnable traction mapping verification rather than another design calculator. No new site or paid service."
+}

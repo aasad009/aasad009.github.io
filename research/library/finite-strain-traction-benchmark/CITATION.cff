@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If this educational tool is useful, cite the software and the original article where relevant."
+title: "Finite-strain boundary traction verification benchmark"
+type: software
+authors:
+  - name: "Amirreza Asadi research site"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+url: https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/
+references:
+  - type: article
+    title: "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    journal: Annals of Biomedical Engineering
+    doi: 10.1007/s10439-026-04321-4
