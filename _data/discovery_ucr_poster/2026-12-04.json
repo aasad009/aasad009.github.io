@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-04",
+  "role": "UCR poster / related PI-UNet imaging",
+  "base_commit": "3e460476e665588f9b6c94b691195ae5571d2593",
+  "previous_poster": {
+    "pr": 17,
+    "merge_commit": "9645e5f27eb4eb87aea5a3a8b395436f08de02d8",
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "deployment": "verified public rendered page via TinyFish",
+    "canonical": "matches",
+    "robots": "index, follow",
+    "homepage_link": "verified",
+    "sitemap": "present in live 42-URL sitemap",
+    "indexing": "unknown; listed as secondary pending candidate in auditor PR #33; no known accepted request",
+    "rights": "unchanged: no public poster/abstract redistribution without rights and coauthor authorization",
+    "scholar": "association still unverified; no further Scholar queries given prior block"
+  },
+  "new_resource": {
+    "title": "From registered image displacements to a physical deformation gradient",
+    "url": "https://amirreza-asadi.com/research/library/registration-displacement-to-deformation-gradient/",
+    "primary_doi": "10.1007/s10439-026-04321-4",
+    "scope": "Physical coordinate mapping, inverse transform direction and affine tests, distinct from existing noise and through-plane guides.",
+    "source_evidence": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "Published PDF Methods, Fig. 2, synthetic data, equilibrium and limitations passages reread via Library retrieval; no experimental registration claim."
+      },
+      {
+        "doi": "10.1007/s11263-024-02047-1",
+        "checked": "Publisher abstract and discussion; central-difference Jacobian checks may miss discrete folding."
+      },
+      {
+        "doi": "10.1080/27690911.2026.2650854",
+        "checked": "Publisher abstract and phantom methods; evaluated quasi-static ultrasound registration regularization."
+      }
+    ],
+    "verification": {
+      "analytic_values": {
+        "forward_stretch": 0.8,
+        "backward_stretch": 1.25,
+        "forward_green_strain": -0.18,
+        "backward_green_strain": 0.28125,
+        "spacing_correct_Fzz": 1.1,
+        "spacing_wrong_Fzz": 1.2
+      },
+      "numerical_check": "Arithmetic verified in JS on December 4; educational affine example, not experiment or PI-UNet benchmark.",
+      "duplicate_check": "Live 42-URL sitemap, pending PRs, question bank and adjacent imaging resources checked. Coordinate/direction validation distinct from noise variance and missing through-plane kinematics.",
+      "front_matter": "Existing research-topic layout; standalone research-library permalink; all internal links correspond to live sitemap."
+    },
+    "status": "staged for central coordinator; not yet deployed or indexed",
+    "handoff": "Coordinator: add to library navigation/sitemap and validate build, merge centrally. Auditor: inspect after verified live; no independent submission."
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "audit_date": "2026-12-04",
+  "main_at_audit": "3e460476e665588f9b6c94b691195ae5571d2593",
+  "previous_ledger": "_data/discovery_indexing/2026-12-03.json",
+  "previous_pr": {
+    "number": 24,
+    "merged": true,
+    "merge_commit": "71c296825aa2e4103ee9e23dc343c0dc7165ffbc"
+  },
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 42,
+    "net_increase_since_previous_audit": 6,
+    "robots_allows_crawling": true,
+    "primary_paper_landings_in_sitemap": 3,
+    "verification": "TinyFish public fetch December 4; live sitemap list includes both presentation pages. No claim all 42 individually inspected."
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/2eb93f64-6153-4159-a182-29db46350935",
+    "access": "authorized domain selection succeeded; no access denials, CAPTCHA or rate limits",
+    "sitemap": {
+      "status": "Success",
+      "last_read": "2026-11-25",
+      "discovered_pages": 23,
+      "resubmitted": false
+    },
+    "report": {
+      "date": "2026-11-29",
+      "indexed_reported": 23,
+      "not_indexed_reported": 18,
+      "reason_counts": {
+        "discovered_currently_not_indexed": 9,
+        "alternate_canonical": 7,
+        "redirect": 2,
+        "not_found_404": 0
+      },
+      "reasons_sum_matches_total": true,
+      "example_urls": null,
+      "note": "Historical report, not current sitemap cohort. Individual exclusion URLs unavailable within interaction constraints; no URL-level reconciliation possible."
+    }
+  },
+  "newly_confirmed_indexed": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/mooney-rivlin-two-test-design-calculator/",
+      "inspection_date": "2026-12-04",
+      "status": "URL is on Google",
+      "confirmation": "Page is indexed, Page is served over HTTPS",
+      "request_outcome": "skipped; already indexed",
+      "prior_request": "none known",
+      "indexed_confirmed": true
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/gent-locking-domain/",
+      "inspection_date": "2026-12-04",
+      "status": "URL is on Google",
+      "confirmation": "Page is indexed, Page is served over HTTPS",
+      "request_outcome": "skipped; already indexed",
+      "prior_request": "none known",
+      "indexed_confirmed": true
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/questions/oed/",
+      "inspection_date": "2026-12-04",
+      "status": "URL is on Google",
+      "confirmation": "Page is indexed, Page is served over HTTPS",
+      "request_outcome": "skipped; already indexed",
+      "prior_request": "none known",
+      "indexed_confirmed": true
+    }
+  ],
+  "carry_forward": {
+    "historical_accepted": 17,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-03",
+    "new_attempts": 0,
+    "new_accepted": 0,
+    "review_previous_requests": "7–14 days after respective request dates; do not resubmit unchanged URLs"
+  },
+  "pending_candidates": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/questions/atlas/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "request_history": "no known accepted request in historical ledger; verify before submitting",
+      "indexed_status": "unknown",
+      "next_action": "verify live canonical and URL Inspection; request only if eligible, within shared budget"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/ogden-robust-experimental-design/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "request_history": "no known accepted request in historical ledger; verify before submitting",
+      "indexed_status": "unknown",
+      "next_action": "verify live canonical and URL Inspection; request only if eligible, within shared budget"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/hyperelastic-profile-likelihood/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "request_history": "no known accepted request in historical ledger; verify before submitting",
+      "indexed_status": "unknown",
+      "next_action": "verify live canonical and URL Inspection; request only if eligible, within shared budget"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "sitemap": "verified present",
+      "request_history": "no known accepted request in historical ledger; verify before submitting",
+      "indexed_status": "unknown",
+      "next_action": "verify live canonical and URL Inspection; request only if eligible, within shared budget"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "priority": "secondary",
+      "sitemap": "verified present",
+      "request_history": "no known accepted request in historical ledger; verify before submitting",
+      "indexed_status": "unknown",
+      "next_action": "verify live canonical and URL Inspection; request only if eligible, within shared budget"
+    }
+  ],
+  "next_actions": [
+    "No new submissions needed for today's inspected URLs.",
+    "Use sitemap discovery; no resubmission of unchanged successful sitemap.",
+    "Review 9 discovered-not-indexed example URLs only if exact drilldown is accessible; do not repeat failed navigation loops.",
+    "Prioritize eligible unrequested primary resources; secondary presentation pages remain queued.",
+    "Coordinator may merge data-only audit PR; no site content changes or independent deployment initiated."
+  ]
+}

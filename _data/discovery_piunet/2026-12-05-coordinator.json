@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-05",
+  "role": "PI-UNet coordinator",
+  "base_commit": "3e460476e665588f9b6c94b691195ae5571d2593",
+  "producer_prs": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "source_review": "OED and PI-UNet published PDF methods reopened; Atlas preprint status confirmed through PubMed, prior producer full-text evidence retained; current PMC full-text challenge prevented independent full-text reread. No confidential revision used.",
+  "checks": "Review of distinct topics and producer derivations; new file-only changes; JSON parse, complete diff hunk counts, internal link target checks, front matter, primary DOI and duplicate URL checks. No configured PR CI observed. Existing auto-generated sitemap preserved.",
+  "resources": [
+    {
+      "pr": 31,
+      "path": "research/library/force-zero-offset-hyperelastic-calibration/index.md",
+      "title": "Designing hyperelastic tests when the force zero is uncertain",
+      "permalink": "/research/library/force-zero-offset-hyperelastic-calibration/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "url": "https://amirreza-asadi.com/research/library/force-zero-offset-hyperelastic-calibration/",
+      "status": "reviewed_for_coordinated_merge; live/indexing pending",
+      "indexing_requested": false
+    },
+    {
+      "pr": 32,
+      "path": "research/library/pressure-free-stress-fingerprints/index.md",
+      "title": "Pressure-free stress fingerprints for incompressible hyperelasticity",
+      "permalink": "/research/library/pressure-free-stress-fingerprints/",
+      "doi": "10.64898/2026.10.12.758616",
+      "url": "https://amirreza-asadi.com/research/library/pressure-free-stress-fingerprints/",
+      "status": "reviewed_for_coordinated_merge; live/indexing pending",
+      "indexing_requested": false
+    },
+    {
+      "pr": 34,
+      "path": "research/library/registration-displacement-to-deformation-gradient/index.md",
+      "title": "From registered image displacements to a physical deformation gradient",
+      "permalink": "/research/library/registration-displacement-to-deformation-gradient/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "url": "https://amirreza-asadi.com/research/library/registration-displacement-to-deformation-gradient/",
+      "status": "reviewed_for_coordinated_merge; live/indexing pending",
+      "indexing_requested": false
+    },
+    {
+      "pr": 35,
+      "path": "research/library/shear-modulus-versus-finite-strain-stiffening/index.md",
+      "title": "Why equal initial shear moduli do not imply equal finite-strain responses",
+      "permalink": "/research/library/shear-modulus-versus-finite-strain-stiffening/",
+      "doi": "10.64898/2026.10.12.758616",
+      "url": "https://amirreza-asadi.com/research/library/shear-modulus-versus-finite-strain-stiffening/",
+      "status": "reviewed_for_coordinated_merge; live/indexing pending",
+      "indexing_requested": false
+    },
+    {
+      "pr": 36,
+      "path": "research/library/reference-area-stiffness-identifiability/index.md",
+      "title": "Can additional tensile loading identify stiffness when specimen area is uncertain?",
+      "permalink": "/research/library/reference-area-stiffness-identifiability/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "url": "https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/",
+      "status": "reviewed_for_coordinated_merge; live/indexing pending",
+      "indexing_requested": false
+    },
+    {
+      "pr": 37,
+      "path": "research/library/finite-strain-traction-benchmark/index.md",
+      "title": "Finite-strain boundary traction verification benchmark",
+      "permalink": "/research/library/finite-strain-traction-benchmark/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "url": "https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/",
+      "status": "reviewed_for_coordinated_merge; live/indexing pending",
+      "indexing_requested": false
+    }
+  ],
+  "indexing": "Auditor only; December 4 ledger reports three newly individually confirmed indexed and no new submissions; 17 historical accepted."
+}

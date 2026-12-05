@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-04",
+  "role": "Atlas",
+  "base_sha": "3e460476e665588f9b6c94b691195ae5571d2593",
+  "prior_resource": {
+    "pr": 23,
+    "url": "https://amirreza-asadi.com/research/library/stress-discrepancy-normalization/",
+    "status": "merged; verified live canonical, index/follow and included in 42-URL sitemap and library navigation via TinyFish; actual Google indexing unmeasured"
+  },
+  "resource": {
+    "title": "Pressure-free stress fingerprints for incompressible hyperelasticity",
+    "path": "research/library/pressure-free-stress-fingerprints/index.md",
+    "url": "https://amirreza-asadi.com/research/library/pressure-free-stress-fingerprints/",
+    "type": "new canonical educational guide",
+    "status": "staged for coordinator; not deployed",
+    "priority": "primary Atlas",
+    "question_bank_ids": [
+      "ATLAS-061",
+      "ATLAS-064",
+      "ATLAS-066"
+    ],
+    "gap": "Atlas Q&A briefly mentions pressure elimination; no standalone derivation, stress-measure comparison, numerical example or shared-reference covariance explanation in 42-URL sitemap. Distinct from previous tolerance and nesting guides.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Pressure-free stress fingerprints for incompressible hyperelasticity",
+      "sitemap": "include after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment and sitemap verification",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint, confirmed Europe PMC DOI search 2026-12-04",
+      "checked": "TinyFish public fullTextXML: 2601 states, two pressure-free differences per state, 5202 components, set-valued inference",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13742692/fullTextXML"
+    },
+    {
+      "doi": "10.1007/s10659-025-10142-8",
+      "checked": "Publisher metadata and abstract, published June 4 2025"
+    },
+    {
+      "doi": "10.1016/j.mechmat.2026.105656",
+      "checked": "University of Modena and Reggio Emilia institutional record, abstract and bibliographic metadata 2026; simulated data, not physical validation; no quartile or output claim"
+    }
+  ],
+  "validation": {
+    "stretch_product": 1,
+    "mu_kPa": 10,
+    "stretches": [
+      1.25,
+      1,
+      0.8
+    ],
+    "pressures": [
+      4,
+      12
+    ],
+    "stress_rows": [
+      [
+        11.625,
+        6,
+        2.4
+      ],
+      [
+        3.625,
+        -2,
+        -5.6
+      ]
+    ],
+    "stress_differences": [
+      [
+        9.225,
+        3.6
+      ],
+      [
+        9.225,
+        3.6
+      ]
+    ],
+    "deviatoric": [
+      4.95,
+      -0.675,
+      -4.275
+    ],
+    "nominal_first_third_difference": [
+      6.3,
+      9.9
+    ],
+    "covariance_for_independent_equal_errors": "s² [[2,1],[1,2]], correlation 0.5",
+    "checks": "Verified numerical example with JS; new slug absent recursive main tree and live sitemap; only open PR #31 covers force-zero OED; existing layout and verified internal targets; direct DOI, scope and hypothetical example clearly stated. Build/render pending coordinator."
+  },
+  "new_scholarly_deposits": 0
+}

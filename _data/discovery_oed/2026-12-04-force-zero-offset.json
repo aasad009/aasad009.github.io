@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-04",
+  "role": "OED",
+  "resource_id": "oed-force-zero-offset",
+  "title": "Designing hyperelastic tests when the force zero is uncertain",
+  "path": "research/library/force-zero-offset-hyperelastic-calibration/index.md",
+  "url": "https://amirreza-asadi.com/research/library/force-zero-offset-hyperelastic-calibration/",
+  "base_commit": "3e460476e665588f9b6c94b691195ae5571d2593",
+  "status": "source_verified_pending_merge",
+  "intent": "Design for unknown fixed additive stress offset via Schur complement, contrasting unloaded baseline versus repeated loading.",
+  "overlap_review": "Live sitemap 42 URLs and question bank checked; existing OED guide covers random shared offset and notes fixed-offset confounding, but does not derive multiparameter nuisance-adjusted information or compare zero-reference designs. Dedicated resource develops that distinct practical method.",
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025, verified OED_ASADI.pdf pp. 2–3 and OpenAlex W4411507806",
+      "locator": "Table 2, Section 2.2, equations 3 and 6",
+      "claim": "Stress–material sensitivity and information; nominal uniaxial MR stress relationship.",
+      "limitation": "Unknown fixed additive offset and numerical illustration are tutorial extensions."
+    },
+    {
+      "doi": "10.1021/acsomega.6c03650",
+      "status": "published 2026-10-13 issue; PubMed 42889984 and PMC13670803 verified",
+      "locator": "Section 3.1, quasi-static tensile response and equivalent modulus extraction",
+      "claim": "Nonzero fitted stress intercepts with several possible experimental reference causes.",
+      "limitation": "Small-strain calibration; no validation of tutorial's finite-strain model. Publisher direct TinyFish fetch bot-blocked; public PubMed/PMC records used without retrying publisher."
+    }
+  ],
+  "checks": {
+    "protocols": [
+      {
+        "ls": [
+          1.1,
+          1.3,
+          1.5
+        ],
+        "known": {
+          "a": 6.76278170492675,
+          "b": 4.786896946661328,
+          "c": 3.4155486824436747,
+          "det": 0.18422776396121066
+        },
+        "unknown": {
+          "a": 1.2281531026833648,
+          "b": 0.7196547709570935,
+          "c": 0.42664732976355935,
+          "det": 0.0060852524393812946
+        },
+        "material_sd_s1_kpa": [
+          8.373272331270044,
+          14.206495408359984
+        ]
+      },
+      {
+        "ls": [
+          1,
+          1.3,
+          1.5
+        ],
+        "known": {
+          "a": 6.46345515619374,
+          "b": 4.514781902358591,
+          "c": 3.1681713694411866,
+          "det": 0.09407794765536437
+        },
+        "unknown": {
+          "a": 2.3152817412100277,
+          "b": 1.5784885974253244,
+          "c": 1.089709957617646,
+          "det": 0.03135931588512131
+        },
+        "material_sd_s1_kpa": [
+          5.894842008895632,
+          8.592482049175564
+        ]
+      },
+      {
+        "ls": [
+          1.3,
+          1.3,
+          1.5
+        ],
+        "known": {
+          "a": 8.47012018893069,
+          "b": 6.058370389079321,
+          "c": 4.3555471284571325,
+          "det": 0.18815589531072874
+        },
+        "unknown": {
+          "a": 0.3215933782908949,
+          "b": 0.14712259327825483,
+          "c": 0.06730566894116805,
+          "det": -3.469446951953614e-18
+        },
+        "material_sd_s1_kpa": null
+      }
+    ],
+    "max_abs_determinant_identity_error": 2.983724378680108e-16,
+    "front_matter": true,
+    "direct_doi": true,
+    "internal_links": "linked existing live resource paths confirmed in sitemap",
+    "build": "pending coordinator",
+    "prior_pr_22": {
+      "merged": true,
+      "merge_sha": "71c296825aa2e4103ee9e23dc343c0dc7165ffbc",
+      "live_verified": true,
+      "canonical": true,
+      "indexable": true,
+      "direct_doi": true,
+      "sitemap": true,
+      "navigation": true,
+      "indexed": "unverified"
+    }
+  },
+  "indexing": {
+    "state": "not_deployed",
+    "priority": "normal",
+    "request_made": false
+  },
+  "handoff": {
+    "coordinator": "PI-UNet",
+    "navigation": "Add new guide to technical guides, consider cross-link from random shared calibration error section.",
+    "sitemap": "Verify automatic inclusion after deployment.",
+    "next": "Review, merge, validate live page, canonical, DOI, navigation and sitemap, then queue auditor."
+  }
+}

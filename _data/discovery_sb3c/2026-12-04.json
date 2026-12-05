@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-04",
+  "role": "SB3C discovery / practical OED",
+  "previous": {
+    "pr": 19,
+    "merged": true,
+    "live": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "sitemap_present": true,
+    "canonical_verified": true,
+    "internal_navigation_verified": true,
+    "robots": "index, follow",
+    "index_status": "not independently measured",
+    "original_abstract": "still unrecovered; Dec 2 Gmail/Drive/Library checks and author archive HTTP 401 preserved; no redundant retry",
+    "scholar_association": "unverified, not published"
+  },
+  "new_resource": {
+    "title": "Can additional tensile loading identify stiffness when specimen area is uncertain?",
+    "url": "https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/",
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "staged for coordinator",
+    "gap": "42 URL sitemap, question bank and pending PRs inspected; shared multiplicative scale ambiguity differs from stretch noise and PR 31 additive force zero",
+    "source_evidence": [
+      {
+        "source": "OED_ASADI.pdf",
+        "sections": "2.1 Table 2, 2.2; original stress conventions and design framework checked"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11005100/",
+        "type": "2024 systematic review and FE study",
+        "claim": "geometry and reporting conditions matter"
+      },
+      {
+        "url": "https://doi.org/10.1111/os.12757",
+        "type": "2020 review",
+        "claim": "cross-sectional area measurement challenges"
+      }
+    ],
+    "checks": {
+      "calculation": "JS independently evaluated example at five area errors; three stretches; exact force invariance numerical residual zero; first-last sensitivity determinant -1.0188892085",
+      "front_matter": "existing layout; unique permalink",
+      "rights": "original explanatory text; no private documents or paper text reproduced",
+      "disclaimer": "analytical illustration not validated extension",
+      "deployment": "pending",
+      "indexing": "not requested"
+    }
+  },
+  "handoff": "Coordinator add resource to existing navigation and sitemap, validate rendered page and DOI links; auditor queue only after deployment. No shared file edits."
+}

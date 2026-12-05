@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-04",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "3e460476e665588f9b6c94b691195ae5571d2593",
+  "resource": {
+    "title": "Why equal initial shear moduli do not imply equal finite-strain responses",
+    "path": "research/library/shear-modulus-versus-finite-strain-stiffening/index.md",
+    "url": "https://amirreza-asadi.com/research/library/shear-modulus-versus-finite-strain-stiffening/",
+    "type": "new standalone canonical technical guide",
+    "status": "staged pending central merge and deployment",
+    "priority": "primary Atlas",
+    "gap": "42-URL live sitemap, library navigation, question bank scale-shape cluster and pending PR titles checked; no distinct guide on initial shear modulus versus nonlinear shear curvature with exact two-amplitude refit separation. Prior Gent page present in live sitemap/library; existing nesting and Ogden design pages address different problems.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Why equal initial shear moduli do not imply equal finite-strain responses",
+      "sitemap": "include canonical on deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "status": "bioRxiv preprint",
+      "checked": "Public full text §§2.1–2.3; scale-shape separation, NH/Y2 candidate membership, shear projections and metric distinction. Equation notation in text extraction incomplete; independent standard simple-shear derivation used."
+    },
+    {
+      "doi": "10.1007/s40799-025-00857-7",
+      "status": "Experimental Techniques 50 (2026), online 2025-12-09",
+      "checked": "Hyperelastic Calibration and Hyper-Viscoplastic Calibration sections; stability and small-amplitude approximation; no journal quartile/volume-output claim."
+    }
+  ],
+  "validation": {
+    "mu0_kpa": 10,
+    "C20_kpa": 5,
+    "example_absolute_tolerance_kpa": 0.1,
+    "pairs": [
+      {
+        "a": 0.1,
+        "b": 0.2,
+        "target": [
+          1.02,
+          2.16
+        ],
+        "best_modulus": 10.6,
+        "minimax_error": 0.040000000000000036,
+        "brute_grid_min": 0.040000000000000036
+      },
+      {
+        "a": 0.25,
+        "b": 0.5,
+        "target": [
+          2.8125,
+          7.5
+        ],
+        "best_modulus": 13.75,
+        "minimax_error": 0.625,
+        "brute_grid_min": 0.625
+      }
+    ],
+    "checks": "Analytical lower bound attained by balanced residual; JS brute-force grid matches both values. Lipschitz perturbation bound from triangle inequality. Front matter matches existing layout; direct primary DOI, links to verified live existing pages. Shared files untouched; rendering/build not yet checked."
+  },
+  "new_scholarly_deposits": 0
+}
