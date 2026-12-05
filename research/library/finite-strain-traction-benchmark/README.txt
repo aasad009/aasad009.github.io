@@ -1,0 +1,2 @@
+Finite-strain boundary traction benchmark v1.0.0
+Run: node traction.js (no packages). The checks are synthetic, not FE, network, or laboratory validation. Input force() uses finite 3x3 F and Cauchy stress in kPa, a nonzero face normal and positive original area in mm². Returns reference/current tractions in kPa and force in N. See index.md for assumptions. Software license: MIT; third-party articles are cited, not redistributed.
