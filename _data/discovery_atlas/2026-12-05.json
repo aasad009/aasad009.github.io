@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-05",
+  "role": "Atlas",
+  "base_sha": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "prior_resource": {
+    "pr": 32,
+    "url": "https://amirreza-asadi.com/research/library/pressure-free-stress-fingerprints/",
+    "status": "merged, live in 48-URL sitemap, canonical and index/follow verified with TinyFish; Google indexing unmeasured"
+  },
+  "resource": {
+    "title": "When no hyperelastic model fits: a bounded-error shear-test example",
+    "path": "research/library/empty-compatibility-set-shear-tests/index.md",
+    "url": "https://amirreza-asadi.com/research/library/empty-compatibility-set-shear-tests/",
+    "type": "new canonical educational guide",
+    "priority": "primary Atlas",
+    "status": "staged; deployment pending",
+    "question_bank_ids": [
+      "ATLAS-031",
+      "ATLAS-038",
+      "ATLAS-171"
+    ],
+    "gap": "Existing model-selection guide and Q&A define empty sets but lack an exact rejection certificate and diagnostic workflow. New page supplies a distinct analytical interval-intersection and minimax example.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "When no hyperelastic model fits: a bounded-error shear-test example",
+      "sitemap": "include after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "public bioRxiv preprint",
+      "checked": "TinyFish PMC full text, abstract and methods sections 2.1–2.5, withheld-law rejection in abstract",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    },
+    {
+      "doi": "10.1007/s00466-026-02850-2",
+      "status": "published September 6, 2026",
+      "checked": "Springer HTML abstract and introduction: numerical benchmarks, equilibrium-constrained neural constitutive learning from partial observations; no experimental validation claim, no journal quartile/output claim"
+    }
+  ],
+  "validation": {
+    "g": [
+      0.2,
+      0.5
+    ],
+    "y": [
+      2,
+      6.5
+    ],
+    "absolute_bound": 0.2,
+    "intervals": [
+      [
+        9,
+        11
+      ],
+      [
+        12.6,
+        13.4
+      ]
+    ],
+    "mu_minimax": 12.142857142857144,
+    "minimax_residual": 0.4285714285714288,
+    "yeoh_C10": 4.714285714285714,
+    "yeoh_C20": 3.5714285714285716,
+    "yeoh_predictions": [
+      2,
+      6.5
+    ],
+    "checks": "JS verified disjoint intervals, exact minimax threshold 3/7 kPa, Yeoh stress fit; previous sitemap and pending PR #39 checked for overlap; illustrative calculation distinguished from Atlas metric. Rendering pending."
+  },
+  "new_scholarly_deposits": 0
+}
