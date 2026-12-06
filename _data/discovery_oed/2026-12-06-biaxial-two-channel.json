@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-06",
+  "role": "OED",
+  "resource_id": "oed-unequal-biaxial-two-channel",
+  "path": "research/library/unequal-biaxial-stretch-identifiability/index.md",
+  "url": "https://amirreza-asadi.com/research/library/unequal-biaxial-stretch-identifiability/",
+  "base_commit": "3f59e6e8ad7c7b2356df17e6c9755f0faf8376b7",
+  "status": "source_verified_pending_merge",
+  "intent": "Two simultaneous nominal-stress channels at one unequal biaxial state: determinant, rank and marginal uncertainty.",
+  "overlap_review": "54-URL live sitemap; no open PRs; checked two-test design calculator and MR identifiability page; existing calculator uses scalar UT and EB observations at separate states, not unequal biaxial two-channel determinant.",
+  "prior_resource": {
+    "pr": 39,
+    "merged": true,
+    "merge_commit": "406820b41ac8b35b8b70346de06c815edd3460a7",
+    "url": "https://amirreza-asadi.com/research/library/cost-constrained-hyperelastic-test-allocation/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "indexed": "unmeasured"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published; Library PDF pages 2–4 reread; PubMed and OpenAlex metadata corroborated",
+      "locator": "Sections 2.2, 2.5; Table 2; equations 3 and 6",
+      "claim": "General biaxial loading and multiple stress components at one state may be included in sensitivity design; information matrix uses stress sensitivities.",
+      "limitation": "Reduced-energy derivation and numerical table are teaching calculations, not original published results. TinyFish PubMed browser challenge; stopped direct access."
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.13001",
+      "status": "preprint v1 2026-09-11",
+      "locator": "abstract",
+      "claim": "Deformation coverage influences full-field neural constitutive calibration and biaxial extrapolation.",
+      "limitation": "Distinct observation operator/model; abstract only, no validation of this illustration."
+    }
+  ],
+  "checks": {
+    "method": "JS independent finite differences of reduced energy for unit coefficient vectors, step 1e-5; direct Gram determinant identity",
+    "cases": [
+      [
+        1.3,
+        1.3
+      ],
+      [
+        1.4,
+        1.2
+      ],
+      [
+        1.5,
+        1.2
+      ],
+      [
+        1.5,
+        1
+      ]
+    ],
+    "det_info": [
+      0,
+      4.6584919149550235,
+      15.629907361464399,
+      11.17980406103406
+    ],
+    "max_absolute_error": 4.277111997907923e-10,
+    "source_link": true,
+    "front_matter": true,
+    "build": "pending coordinator"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include after deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "new_scholarly_deposits": 0
+}
