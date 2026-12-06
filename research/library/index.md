@@ -49,6 +49,14 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Can additional tensile loading identify stiffness when specimen area is uncertain?](/research/library/reference-area-stiffness-identifiability/)
 - [Finite-strain boundary traction verification benchmark](/research/library/finite-strain-traction-benchmark/)
 
+
+- [Allocating hyperelastic measurements under unequal test costs](/research/library/cost-constrained-hyperelastic-test-allocation/)
+- [When no hyperelastic model fits: a bounded-error shear-test example](/research/library/empty-compatibility-set-shear-tests/)
+- [Residual-adaptive sampling for physics-informed inverse elasticity](/research/library/adaptive-residual-sampling-inverse-elasticity/)
+- [Transferring voxel-wise material maps to a finite-element digital twin](/research/library/voxel-material-map-to-finite-element-mesh/)
+- [Regularization bias and spatial resolution in inverse elasticity](/research/library/regularization-resolution-inverse-elasticity/)
+- [When can bulk hyperelastic calibration predict lattice impact?](/research/library/bulk-hyperelastic-calibration-lattice-impact/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

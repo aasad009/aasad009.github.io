@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "role": "mechanics_digital_twins",
+  "base_commit": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "previous_work": {
+    "pr": 26,
+    "merged": true,
+    "merge_commit": "71c296825aa2e4103ee9e23dc343c0dc7165ffbc",
+    "live_content_verified": true,
+    "sitemap_inclusion": true,
+    "canonical_and_doi_verified": true
+  },
+  "resource": "research/library/voxel-material-map-to-finite-element-mesh/index.md",
+  "url": "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/",
+  "status": "new_standalone_staged_pending_coordinator",
+  "gap": "48-URL live sitemap and coverage/question bank checked; prior predictive covariance and imaging benchmark guides cover calibration/validation but not reference-coordinate transfer of material fields to a forward mesh, mapping error versus quadrature and approximation error. Distinct from registration-to-F guide, constitutive piecewise-energy guide and open PRs 39–42.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published",
+    "evidence": "Published PDF abstract, Synthetic Data Generation, Stress-Based Physics-Informed UNet, Limitations and Future Directions; FE-to-grid displacement interpolation, two coefficient maps, equilibrium/face reaction loss, no held-out loading protocol."
+  },
+  "independent": [
+    {
+      "doi": "10.1088/1873-4030/ae5c09",
+      "pmid": 41946369,
+      "scope": "2026 publisher/PubMed abstract; bone mapping, mesh resolution and local field sensitivity"
+    },
+    {
+      "doi": "10.1007/s00366-026-02436-9",
+      "scope": "Oct 12 2026 publisher abstract, introduction and methodology; linear-elastic voxel quadrature, not general finite-strain exactness"
+    }
+  ],
+  "checks": {
+    "example": "equal layer volume fractions, infinitesimal shear, positive moduli 2 and 8 kPa, constant shear stress",
+    "arithmetic_mean_kpa": 5,
+    "harmonic_mean_kpa": 3.2,
+    "mean_shear_strain": 0.01,
+    "resolved_stress_kpa": 0.032,
+    "averaged_stress_kpa": 0.05,
+    "overprediction_percent": 56.25,
+    "calculation": "executed arithmetic check in JavaScript, illustrative analytical limit only",
+    "front_matter": "matches research-topic layout; unique slug checked in live sitemap; related paths verified in live sitemap",
+    "build": "not run, coordinator owns merge/build"
+  },
+  "handoff": {
+    "title": "Transferring voxel-wise material maps to a finite-element digital twin",
+    "canonical": "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/",
+    "library_navigation": "Coordinator link from research/library/index.md",
+    "sitemap": "Verify generated live sitemap inclusion after deployment",
+    "indexing": "Pending eligible live canonical; no individual request",
+    "priority": "primary PI-UNet"
+  }
+}

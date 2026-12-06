@@ -36,6 +36,14 @@
 - [Can additional tensile loading identify stiffness when specimen area is uncertain?](https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/)
 - [Finite-strain boundary traction verification benchmark](https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/)
 
+
+- [Allocating hyperelastic measurements under unequal test costs](https://amirreza-asadi.com/research/library/cost-constrained-hyperelastic-test-allocation/)
+- [When no hyperelastic model fits: a bounded-error shear-test example](https://amirreza-asadi.com/research/library/empty-compatibility-set-shear-tests/)
+- [Residual-adaptive sampling for physics-informed inverse elasticity](https://amirreza-asadi.com/research/library/adaptive-residual-sampling-inverse-elasticity/)
+- [Transferring voxel-wise material maps to a finite-element digital twin](https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/)
+- [Regularization bias and spatial resolution in inverse elasticity](https://amirreza-asadi.com/research/library/regularization-resolution-inverse-elasticity/)
+- [When can bulk hyperelastic calibration predict lattice impact?](https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/)
+
 ## Conference contributions (author bibliographic records)
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/)

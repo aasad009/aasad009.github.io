@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-05",
+  "role": "OED",
+  "resource_id": "oed-cost-allocation",
+  "title": "Allocating hyperelastic measurements under unequal test costs",
+  "path": "research/library/cost-constrained-hyperelastic-test-allocation/index.md",
+  "url": "https://amirreza-asadi.com/research/library/cost-constrained-hyperelastic-test-allocation/",
+  "base_commit": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "status": "source_verified_pending_merge",
+  "intent": "Allocation of independent observations among two fixed independent sensitivity directions under unequal incremental costs; continuous and integer D-optimal counts.",
+  "question_bank_ids": [
+    "OED-071",
+    "OED-074",
+    "OED-075",
+    "OED-079"
+  ],
+  "overlap_review": "48-URL live sitemap, main recursive tree, no open PRs at inspection; two-test calculator explicitly assumes equal costs; general OED guide has shared errors and equal-cost discussion, not unequal-cost allocation derivation. New standalone guide complements existing calculator.",
+  "prior_resource": {
+    "pr": 31,
+    "merged": true,
+    "merge_commit": "ae838c8c423efd323bdaf772118239c027a9640e",
+    "url": "https://amirreza-asadi.com/research/library/force-zero-offset-hyperelastic-calibration/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "google_indexed": "unmeasured"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025, PDF reopened pp. 1–2, PubMed verified PMID 40614648",
+      "locator": "Table 2, Section 2.2, abstract",
+      "claim": "Loading mode, level and measurement count assessed through stress–material Jacobian; published framework motivates tutorial.",
+      "limitation": "Cost constraint and illustrative numerical values are not original paper findings. Direct DOI publisher fetch returned CAPTCHA; no retry; public bibliographic record verified separately."
+    },
+    {
+      "doi": "10.1007/s11340-025-01257-z",
+      "status": "published 2026-01-29, Experimental Mechanics 66:529–549",
+      "locator": "Publisher abstract and bibliographic metadata",
+      "claim": "Independent coated woven fabric full-field identification with equilibrium gap method; tests alternative to conventional homogeneous calibration.",
+      "limitation": "Anisotropic full-field method, not validation of the two-mode allocation rule; no journal quartile or article volume asserted."
+    }
+  ],
+  "checks": {
+    "computed_via": "JavaScript direct Gram determinant vs cross-product identity for five full-budget integer allocations",
+    "budget": 16,
+    "costs": [
+      1,
+      4
+    ],
+    "stress_sd_kPa": 1,
+    "stretches": [
+      1.5,
+      1.3
+    ],
+    "a": [
+      2.111111111111111,
+      1.4074074074074074
+    ],
+    "b": [
+      2.0613418513141912,
+      3.4836677287209836
+    ],
+    "det_values": [
+      0,
+      237.97849419475983,
+      317.30465892634606,
+      237.9784941947596,
+      0
+    ],
+    "max_absolute_identity_error": 2.2737367544323206e-13,
+    "best_counts": [
+      8,
+      2
+    ],
+    "sd_kPa": [
+      0.35557625146290583,
+      0.37302662053261687
+    ],
+    "notes": "Matched existing layout; unique slug absent main tree; DOI present; internal targets checked against live sitemap. Build/render pending coordinator."
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include after deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment and sitemap verification",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "new_scholarly_deposits": 0
+}

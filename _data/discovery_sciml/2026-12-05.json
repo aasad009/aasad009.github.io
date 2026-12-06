@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "role": "scientific ML",
+  "resource": "adaptive-residual-sampling-inverse-elasticity",
+  "canonical": "https://amirreza-asadi.com/research/library/adaptive-residual-sampling-inverse-elasticity/",
+  "title": "Residual-adaptive sampling for physics-informed inverse elasticity",
+  "base_commit": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "status": "draft_validated_pending_coordinator",
+  "new_standalone_resource": true,
+  "editorial_gap": "48-URL live sitemap, latest main library, pending PR titles, PIUNET-021 reviewed; existing weak/strong guide covers test functions, not adaptive sampling or importance weights.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published 2026 journal article",
+    "source": "Published PDF Materials and Methods, equations 2–8 and full-volume training; relevant passages rechecked from Library"
+  },
+  "independent": {
+    "doi": "10.1002/nme.70427",
+    "source": "Wiley published abstract and City University of Hong Kong record; online Sep 4 2026; claims limited to abstract, no quartile or head-to-head claim"
+  },
+  "validation": {
+    "worked_example": {
+      "uniform": 2.5,
+      "adaptive": 8.5,
+      "weighted": 2.5,
+      "uniformVariance": 20.25,
+      "weightedVariance": 0.4900000000000011
+    },
+    "front_matter": "matches research-topic template",
+    "internal_links": "all destinations confirmed in live sitemap",
+    "build": "not run, coordinator owns deployment"
+  },
+  "handoff": {
+    "navigation": "Add to Scientific machine learning and inverse mechanics in research/library/index.md",
+    "sitemap": "verify generated canonical after deployment",
+    "indexing": "queue only after live verification; no request made",
+    "deployment": "pending"
+  }
+}
