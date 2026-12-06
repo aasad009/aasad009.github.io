@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-05",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "previous_pr_28": {
+    "merged": true,
+    "live_verified": "https://amirreza-asadi.com/research/library/piecewise-hyperelastic-energy-consistency/",
+    "sitemap_included": true
+  },
+  "live_sitemap_count": 48,
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published; PubMed 40614648",
+    "evidence": "OED_ASADI.pdf relevant full-text excerpts Section 2.2, Table 2, Eqs. 1–6 and synthetic calibration discussion; no claim of dynamic lattice validation"
+  },
+  "journal": {
+    "title": "Applied Sciences",
+    "issn": "2076-3417",
+    "scope": "applied natural sciences and engineering; independent polymeric lattice paper",
+    "quartile": {
+      "system": "publisher-reported JCR 2025 metric year, 2026 release",
+      "categories": {
+        "Engineering, Multidisciplinary": "Q2",
+        "Materials Science, Multidisciplinary": "Q3"
+      },
+      "source": "https://www.mdpi.com/journal/applsci/stats",
+      "metric_year_source": "https://www.mdpi.com/journal/applsci/imprint"
+    },
+    "output": {
+      "period": "cumulative through 2026-12-03 snapshot",
+      "count": 95392,
+      "definition": "publisher-reported papers published, all-time; not annual or research-only",
+      "source": "https://www.mdpi.com/journal/applsci/stats"
+    }
+  },
+  "secondary_journal_check": {
+    "title": "Materials",
+    "category": "Materials Science, Multidisciplinary",
+    "quartile": "2025 JCR Q2, 236/472",
+    "count": 59151,
+    "period": "cumulative through 2026-12-05",
+    "source": "https://www.mdpi.com/journal/materials/stats",
+    "rank_source": "https://www.mdpi.com/journal/materials/news-and-conferences/news/17122"
+  },
+  "scouted": [
+    {
+      "doi": "10.3390/app162010160",
+      "published": "2026-10-14",
+      "evidence": "publisher abstract and discussion/conclusions, bulk coupon calibration and independent lattice impact comparison; no claim that OED was cited by this study"
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "When can bulk calibrated hyperelastic laws transfer to lattice impact simulations?",
+      "state": "standalone draft from Dec 3 backlog",
+      "reason": "No matching live sitemap or open PR title; distinct from regularization, inverse imaging, uncertainty and loading-cost guides. No matching rate/lattice question in existing question bank."
+    },
+    {
+      "intent": "How can hold and ramp tests separately constrain equilibrium stiffness and relaxation time?",
+      "state": "candidate for future screening; avoid duplicating current guide"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator inclusion",
+    "navigation": "coordinator add to library and shared sitemap/llms registry",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": true,
+    "doi": true,
+    "worked_ramp_example": [
+      {
+        "T": 1,
+        "rate": 0.1,
+        "stress": 0.11999909200140477
+      },
+      {
+        "T": 0.1,
+        "rate": 1,
+        "stress": 0.22642411176571153
+      },
+      {
+        "T": 0.01,
+        "rate": 10,
+        "stress": 0.29032516392808083
+      }
+    ],
+    "open_prs_checked": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "site_build": "not run; coordinator validation pending",
+    "limitations": "small-strain linear viscoelastic example, not fitted TPU or impact results; PMC access challenge encountered and not bypassed; used user's library instead"
+  }
+}

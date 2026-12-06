@@ -1,0 +1,146 @@
+{
+  "audit_date": "2026-12-05",
+  "base_commit": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "prior_ledger": "_data/discovery_retrieval/2026-12-03.json",
+  "scope": "Confirm deployment of prior bibliographic corrections, extend verified OpenAIRE coverage, prepare PI-UNet repository deposit metadata and policy handoff. No scientific claims added.",
+  "deployment": {
+    "pr": 29,
+    "merged": true,
+    "merge_commit": "71c296825aa2e4103ee9e23dc343c0dc7165ffbc",
+    "method": "TinyFish rendered public page fetch; all three canonical URLs returned original DOI, ORCID, PubMed, OpenAlex and previously staged external records; corrected PI-UNet and atlas dates rendered; robots index, follow. Does not establish Google or Scholar indexing."
+  },
+  "openaire": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "id": "doi_dedup___::d9e2bd5d82c4a205cc12dd5b03cce60c",
+      "access": "OPEN",
+      "source": [
+        "Crossref",
+        "Europe PubMed Central",
+        "PubMed Central"
+      ],
+      "pmid": "40614648",
+      "pmcid": "PMC13128257",
+      "version": "journal article",
+      "canonical": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "published_date": "2025-06-21",
+      "openalex": "https://openalex.org/W4411507806",
+      "api": "https://api.openaire.eu/search/publications?doi=10.1016%2Fj.jmbbm.2025.107104&format=json",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "record_count": 1,
+      "observed": "2026-12-05",
+      "status": "DOI, title and both authors matched in public API response",
+      "limitation": "Aggregator access label is not independently verified manuscript license or deposit authorization"
+    },
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "id": "doi_dedup___::38d56d57ef9a56ef2623119480fd4a9b",
+      "access": "CLOSED",
+      "source": [
+        "Crossref",
+        "Europe PubMed Central"
+      ],
+      "pmid": "42542989",
+      "version": "journal article",
+      "canonical": "https://amirreza-asadi.com/publications/pi-unet/",
+      "published_date": "2026-08-02",
+      "openalex": "https://openalex.org/W7172208141",
+      "api": "https://api.openaire.eu/search/publications?doi=10.1007%2Fs10439-026-04321-4&format=json",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "record_count": 1,
+      "observed": "2026-12-05",
+      "status": "DOI, title and both authors matched in public API response",
+      "limitation": "Aggregator access label is not independently verified manuscript license or deposit authorization"
+    },
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "id": "doi_________::9bc874decee90393744aff312efe5d8c",
+      "access": "OPEN",
+      "source": [
+        "Crossref"
+      ],
+      "version": "public preprint",
+      "canonical": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "published_date": "2026-10-14",
+      "openalex": "https://openalex.org/W7221806976",
+      "api": "https://api.openaire.eu/search/publications?doi=10.64898%2F2026.10.12.758616&format=json",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "record_count": 1,
+      "observed": "2026-12-05",
+      "status": "DOI, title and both authors matched in public API response",
+      "limitation": "Aggregator access label is not independently verified manuscript license or deposit authorization"
+    }
+  ],
+  "piunet_openalex": {
+    "url": "https://api.openalex.org/works/https://doi.org/10.1007/s10439-026-04321-4",
+    "is_oa": false,
+    "oa_status": "closed",
+    "any_repository_has_fulltext": false,
+    "version": "publishedVersion",
+    "publication_date": "2026-08-02",
+    "observed": "2026-12-05",
+    "interpretation": "No repository full text reported by this database; does not exclude a pending deposit or other unreported copy."
+  },
+  "deposit_preparation": {
+    "metadata": {
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "journal": "Annals of Biomedical Engineering",
+      "doi": "10.1007/s10439-026-04321-4",
+      "publication_date": "2026-08-02",
+      "pmid": "42542989",
+      "affiliation": "University of California, Riverside",
+      "orcid": "https://orcid.org/0009-0004-6941-8808",
+      "funding_as_reported_on_public_landing_page": [
+        "R21EB032187",
+        "1R01NS131554-01"
+      ],
+      "required_file": "Final peer-reviewed author accepted manuscript including figures, tables and supplements, not automatically the publisher PDF"
+    },
+    "policy_sources": [
+      {
+        "url": "https://osc.universityofcalifornia.edu/for-authors/open-access-policy/",
+        "finding": "UC OA policy extends to employees including graduate students; check article-specific waiver/embargo and eligibility."
+      },
+      {
+        "url": "https://osc.universityofcalifornia.edu/for-authors/open-access-policy/deposit/",
+        "finding": "UC Publication Management System supports depositing to eScholarship; existing record/account should be checked first."
+      },
+      {
+        "url": "https://osc.universityofcalifornia.edu/for-authors/open-access-policy/policy-faq/",
+        "finding": "Waivers and embargoes can affect repository release; check actual agreement."
+      },
+      {
+        "url": "https://grants.nih.gov/grants/policy/nihgps/HTML5/section_8/8.2.2_nih_public_access_policy.htm",
+        "finding": "Current NIH policy applies to covered NIH-funded accepted manuscripts accepted on or after 2025-07-01, with public availability at official publication without embargo."
+      },
+      {
+        "url": "https://grants.nih.gov/policy-and-compliance/policy-topics/public-access/submitting-pubmed-central?redirected=true",
+        "finding": "Check publisher deposit or NIHMS author accepted manuscript route; free compliance path exists."
+      }
+    ],
+    "next_actions": [
+      "Confirm applicable acceptance date and award support with authors, and check for existing NIHMS/PMCID, publisher submission and UC record before initiating new deposit.",
+      "Obtain exact accepted manuscript and supplements; confirm sharing terms, institutional or funder rights, coauthor coordination and submission authorization.",
+      "If a deposit already exists, record its identifier/status rather than duplicate. If confirmed eligible and authorized, use the normal NIHMS or UC deposit workflow and verify release; no APC purchase."
+    ],
+    "status": "Deposit metadata prepared; manuscript version, existing NIHMS/UC record, rights and authorization not resolved. No deposit attempted."
+  },
+  "other_status": "No new scholarly accounts, Scholar or PubMed access retries, independent AI retrieval measurements, search indexing requests, public content pages or separate deployments. No private correspondence or manuscript text included.",
+  "coordinator_handoff": "Include confirmed PR #29 rendered links and new three-paper OpenAIRE coverage in consolidated report; preserve deposit checklist and treat unresolved NIH/UC deposit status as priority. Ledger-only PR, no new URL or sitemap change."
+}

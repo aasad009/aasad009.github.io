@@ -1,0 +1,173 @@
+{
+  "audit_date": "2026-12-05",
+  "main_at_audit": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "previous_ledger": "_data/discovery_indexing/2026-12-04.json",
+  "previous_pr": {
+    "number": 33,
+    "merged": true,
+    "merge_commit": "ae838c8c423efd323bdaf772118239c027a9640e"
+  },
+  "coordinator_pr": 38,
+  "open_producer_prs": [
+    39,
+    40
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 48,
+    "net_increase": 6,
+    "robots_allows_crawling": true,
+    "primary_paper_landings_in_sitemap": 3,
+    "new_live_sitemap_and_navigation": [
+      "https://amirreza-asadi.com/research/library/force-zero-offset-hyperelastic-calibration/",
+      "https://amirreza-asadi.com/research/library/pressure-free-stress-fingerprints/",
+      "https://amirreza-asadi.com/research/library/registration-displacement-to-deformation-gradient/",
+      "https://amirreza-asadi.com/research/library/shear-modulus-versus-finite-strain-stiffening/",
+      "https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/",
+      "https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/"
+    ],
+    "verification": "Dec5 TinyFish public fetch: all six URLs present in live sitemap and linked from live research library. Individual rendered page status/canonicals not independently verified for the six; queue for verification before any requests."
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/8acdbeee-08c8-4510-98c8-b1f544ef93ca",
+    "access": "Authorized correct domain, no denial, captcha, quota or rate limit observed",
+    "report": {
+      "date": "2026-11-29",
+      "indexed_reported": 23,
+      "not_indexed_reported": 18,
+      "reason_counts": {
+        "discovered_currently_not_indexed": 9,
+        "alternate_canonical": 7,
+        "redirect": 2
+      },
+      "note": "Carried from Dec4, not refreshed in Dec5 session; do not calculate indexed percentage against new sitemap."
+    },
+    "sitemap": {
+      "last_verified_status": "Success",
+      "last_verified_date": "2026-12-04",
+      "last_read_reported": "2026-11-25",
+      "discovered_pages_reported": 23,
+      "dec5_observation": "Sitemap listed as discovery source in inspection; current sitemap last-read not captured",
+      "resubmitted": false
+    }
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/questions/atlas/",
+      "date": "2026-12-05",
+      "status": "URL is on Google",
+      "google_selected_canonical": "self",
+      "indexed_confirmed": true,
+      "request_outcome": "skipped already indexed"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/ogden-robust-experimental-design/",
+      "date": "2026-12-05",
+      "status": "Discovered - currently not indexed",
+      "google_selected_canonical": null,
+      "request_outcome": "Indexing requested",
+      "indexed_confirmed": false,
+      "request_time_utc": null,
+      "provider_time_note": "Browser returned 14:03 PM without timezone; not reliable UTC",
+      "next_review": "2026-12-12 to 2026-12-19"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/hyperelastic-profile-likelihood/",
+      "date": "2026-12-05",
+      "status": "Live test: URL is available to Google / Page can be indexed; stored index verdict not separately captured",
+      "google_selected_canonical": null,
+      "request_outcome": "Indexing requested",
+      "indexed_confirmed": null,
+      "request_time_utc": null,
+      "next_review": "2026-12-12 to 2026-12-19"
+    }
+  ],
+  "carry_forward": {
+    "previous_accepted": 17,
+    "new_attempts": 2,
+    "new_accepted": 2,
+    "historical_accepted": 19,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-05",
+    "budget_note": "Exact UTC timestamps unavailable; conservatively carry both attempts into next daily rolling window. No duplicates."
+  },
+  "pending_candidates": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/force-zero-offset-hyperelastic-calibration/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "navigation": "verified linked",
+      "indexed_status": "unknown",
+      "request_history": "no known request; coordinator ledger false",
+      "next_action": "verify canonical, rendered content and request history, inspect before any submission"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/pressure-free-stress-fingerprints/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "navigation": "verified linked",
+      "indexed_status": "unknown",
+      "request_history": "no known request; coordinator ledger false",
+      "next_action": "verify canonical, rendered content and request history, inspect before any submission"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/registration-displacement-to-deformation-gradient/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "navigation": "verified linked",
+      "indexed_status": "unknown",
+      "request_history": "no known request; coordinator ledger false",
+      "next_action": "verify canonical, rendered content and request history, inspect before any submission"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/shear-modulus-versus-finite-strain-stiffening/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "navigation": "verified linked",
+      "indexed_status": "unknown",
+      "request_history": "no known request; coordinator ledger false",
+      "next_action": "verify canonical, rendered content and request history, inspect before any submission"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "navigation": "verified linked",
+      "indexed_status": "unknown",
+      "request_history": "no known request; coordinator ledger false",
+      "next_action": "verify canonical, rendered content and request history, inspect before any submission"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/",
+      "priority": "primary support",
+      "sitemap": "verified present",
+      "navigation": "verified linked",
+      "indexed_status": "unknown",
+      "request_history": "no known request; coordinator ledger false",
+      "next_action": "verify canonical, rendered content and request history, inspect before any submission"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "sitemap": "verified present",
+      "indexed_status": "unknown",
+      "request_history": "no known request",
+      "next_action": "verify canonical and inspect after primary priorities"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "priority": "secondary",
+      "sitemap": "verified present",
+      "indexed_status": "unknown",
+      "request_history": "no known request",
+      "next_action": "verify canonical and inspect after primary priorities"
+    }
+  ],
+  "next_actions": [
+    "No repeat requests for unchanged URLs; review historical accepted after 7–14 days.",
+    "Continue sitemap discovery; no unchanged successful sitemap resubmission.",
+    "Aggregate exclusion URL identities still unresolved; do not repeat failed drilldown loops.",
+    "Coordinator review/merge data-only PR; no independent deployment."
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-06",
+  "role": "PI-UNet central coordinator",
+  "base_commit": "968e945c2a3fd221108f25cd5e0384383f4da9fb",
+  "producer_prs": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "source_review": "Published OED and PI-UNet PDFs reopened, including methods excerpts. Atlas producer ledger documents public preprint full text and independent reference; coordinator Europe PMC XML fetch timed out; no confidential material used. Atlas remains preprint.",
+  "checks": "Reviewed six distinct technical guides and equations; full new-file patch checks, JSON parsing, unique paths against recursive base tree, primary DOI and preprint label checks, existing internal target checks, front matter and private data screen. All eight producer combined status lists empty; no configured producer check results. Full Jekyll build and live verification pending.",
+  "resources": [
+    {
+      "pr": 39,
+      "path": "research/library/cost-constrained-hyperelastic-test-allocation/index.md",
+      "permalink": "/research/library/cost-constrained-hyperelastic-test-allocation/",
+      "title": "Allocating hyperelastic measurements under unequal test costs",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "url": "https://amirreza-asadi.com/research/library/cost-constrained-hyperelastic-test-allocation/",
+      "status": "reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 40,
+      "path": "research/library/empty-compatibility-set-shear-tests/index.md",
+      "permalink": "/research/library/empty-compatibility-set-shear-tests/",
+      "title": "When no hyperelastic model fits: a bounded-error shear-test example",
+      "doi": "10.64898/2026.10.12.758616",
+      "url": "https://amirreza-asadi.com/research/library/empty-compatibility-set-shear-tests/",
+      "status": "reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 42,
+      "path": "research/library/adaptive-residual-sampling-inverse-elasticity/index.md",
+      "permalink": "/research/library/adaptive-residual-sampling-inverse-elasticity/",
+      "title": "Residual-adaptive sampling for physics-informed inverse elasticity",
+      "doi": "10.1007/s10439-026-04321-4",
+      "url": "https://amirreza-asadi.com/research/library/adaptive-residual-sampling-inverse-elasticity/",
+      "status": "reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 43,
+      "path": "research/library/voxel-material-map-to-finite-element-mesh/index.md",
+      "permalink": "/research/library/voxel-material-map-to-finite-element-mesh/",
+      "title": "Transferring voxel-wise material maps to a finite-element digital twin",
+      "doi": "10.1007/s10439-026-04321-4",
+      "url": "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/",
+      "status": "reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 44,
+      "path": "research/library/regularization-resolution-inverse-elasticity/index.md",
+      "permalink": "/research/library/regularization-resolution-inverse-elasticity/",
+      "title": "Regularization bias and spatial resolution in inverse elasticity",
+      "doi": "10.1007/s10439-026-04321-4",
+      "url": "https://amirreza-asadi.com/research/library/regularization-resolution-inverse-elasticity/",
+      "status": "reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 45,
+      "path": "research/library/bulk-hyperelastic-calibration-lattice-impact/index.md",
+      "permalink": "/research/library/bulk-hyperelastic-calibration-lattice-impact/",
+      "title": "When can bulk hyperelastic calibration predict lattice impact?",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "url": "https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/",
+      "status": "reviewed; deployment and indexing pending"
+    }
+  ],
+  "indexing": {
+    "previous_audit": "2026-12-05",
+    "confirmed_accepted_requests_historical": 19,
+    "newly_indexed": "/research/library/questions/atlas/",
+    "new_accepted": [
+      "/research/library/ogden-robust-experimental-design/",
+      "/research/library/hyperelastic-profile-likelihood/"
+    ],
+    "aggregate_status": "not refreshed; 23 indexed historical Nov29 report",
+    "new_requests_coordinator": 0,
+    "queue": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/cost-constrained-hyperelastic-test-allocation/",
+        "priority": "primary manuscript support",
+        "state": "awaiting verified deployment; no request"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/empty-compatibility-set-shear-tests/",
+        "priority": "primary manuscript support",
+        "state": "awaiting verified deployment; no request"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/adaptive-residual-sampling-inverse-elasticity/",
+        "priority": "primary manuscript support",
+        "state": "awaiting verified deployment; no request"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/",
+        "priority": "primary manuscript support",
+        "state": "awaiting verified deployment; no request"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/regularization-resolution-inverse-elasticity/",
+        "priority": "primary manuscript support",
+        "state": "awaiting verified deployment; no request"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/",
+        "priority": "primary manuscript support",
+        "state": "awaiting verified deployment; no request"
+      }
+    ]
+  },
+  "scouting": {
+    "title": "Contact-based inverse analysis for nonlinear material identification in spatially heterogeneous solids",
+    "authors": "Łazorczyk and Sauer",
+    "date": "2026-07-20",
+    "url": "https://arxiv.org/abs/2607.18156",
+    "status": "preprint; abstract checked",
+    "candidate": "Distinguish surface contact observations and volumetric displacement inputs; proposed comparison of force/surface-only versus full-volume observations, not validated PI-UNet application."
+  },
+  "report_cutoff": "2026-12-06 morning",
+  "new_scholarly_deposits": 0
+}
