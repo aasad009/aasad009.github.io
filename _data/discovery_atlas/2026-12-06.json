@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-06",
+  "role": "Atlas",
+  "base_sha": "3f59e6e8ad7c7b2356df17e6c9755f0faf8376b7",
+  "prior_resource": {
+    "pr": 40,
+    "url": "https://amirreza-asadi.com/research/library/empty-compatibility-set-shear-tests/",
+    "status": "merged; TinyFish verified live, canonical, index/follow, included in 54-URL sitemap; Google index unmeasured"
+  },
+  "resource": {
+    "title": "When is an additional loading test guaranteed to distinguish hyperelastic models?",
+    "path": "research/library/robust-separating-deformation/index.md",
+    "url": "https://amirreza-asadi.com/research/library/robust-separating-deformation/",
+    "type": "new standalone educational guide",
+    "priority": "primary Atlas",
+    "status": "staged; deployment pending",
+    "question_bank_ids": [
+      "ATLAS-084",
+      "ATLAS-085",
+      "ATLAS-086",
+      "ATLAS-089"
+    ],
+    "gap": "Model discrimination guide recommends comparing sets but lacks exact noise-expanded interval calculation; Gent locking page uses matched modulus rather than calibration-consistent predictions. New guide compares nominal and family-wide guarantees, with explicit restricted support.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "When is an additional loading test guaranteed to distinguish hyperelastic models?",
+      "sitemap": "include after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "public bioRxiv preprint",
+      "checked": "TinyFish PMC full text Sections 2.3–2.5 and external examples; distinction between construction and inference metrics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    },
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "status": "published April 21 2026",
+      "checked": "PMC abstract and introduction via TinyFish; Springer abstract and methods via web; no quartile/output claim",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13658330/"
+    },
+    {
+      "doi": "10.5254/1.3538357",
+      "status": "published 1996",
+      "checked": "existing Gent guide reference; formula independently derived from energy"
+    }
+  ],
+  "validation": {
+    "gamma0": 0.2,
+    "calibration_stress_interval": [
+      1.9,
+      2.1
+    ],
+    "new_absolute_error_bound": 0.1,
+    "Gent_J_support": [
+      0.5,
+      1
+    ],
+    "rows": [
+      {
+        "gamma": 0.3,
+        "NH": [
+          2.8499999999999996,
+          3.15
+        ],
+        "Gent": [
+          3.006593406593406,
+          3.5341463414634138
+        ],
+        "nominal_Gent": 3.2272727272727266,
+        "nominal_NH": 2.9999999999999996,
+        "expanded_gap": -0.3434065934065938,
+        "grid_extrema": [
+          3.0065934065934057,
+          3.5341463414634147
+        ],
+        "min_locking_margin": 0.8200000000000001
+      },
+      {
+        "gamma": 0.5,
+        "NH": [
+          4.749999999999999,
+          5.25
+        ],
+        "Gent": [
+          6.079999999999998,
+          9.66
+        ],
+        "nominal_Gent": 7.1,
+        "nominal_NH": 5,
+        "expanded_gap": 0.6299999999999983,
+        "grid_extrema": [
+          6.079999999999998,
+          9.66
+        ],
+        "min_locking_margin": 0.5
+      }
+    ],
+    "checks": "Exact monotonic endpoint analysis and 101x101 grid per candidate; gap sign and nominal comparison asserted; front matter matches existing layout and related links are in live sitemap. Rendering pending. Hypothetical example, not actual Atlas result."
+  },
+  "new_scholarly_deposits": 0
+}
