@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06",
+  "role": "UCR poster / related PI-UNet imaging",
+  "base_commit": "3f59e6e8ad7c7b2356df17e6c9755f0faf8376b7",
+  "previous": {
+    "pr": 34,
+    "merged": true,
+    "merge_commit": "ae838c8c423efd323bdaf772118239c027a9640e",
+    "url": "https://amirreza-asadi.com/research/library/registration-displacement-to-deformation-gradient/",
+    "live_verified": "TinyFish rendered content, matching canonical, index/follow, direct DOI, sitemap present",
+    "poster_url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "poster_live_verified": true,
+    "live_sitemap_count": 54,
+    "indexing": "not independently verified",
+    "poster_rights": "no change; original poster/abstract not redistributed",
+    "scholar": "unverified association; no retry of restricted service"
+  },
+  "new_resource": {
+    "title": "When the baseline image is already loaded: reference configurations in hyperelastic inversion",
+    "url": "https://amirreza-asadi.com/research/library/preloaded-reference-hyperelastic-imaging/",
+    "source_evidence": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "Published Library PDF Methods, Fig. 2, synthetic loading cases, stress equilibrium and reaction constraints; PubMed record confirms publication."
+      },
+      {
+        "url": "https://arxiv.org/abs/2609.18109",
+        "checked": "2026-09-16 preprint full-text introduction and section 2 configuration mapping; no peer-reviewed status claimed."
+      }
+    ],
+    "scope": "Preloaded image baseline versus unloaded reference, distinct from coordinate convention and unknown reference-area scaling guides.",
+    "checks": {
+      "example": [
+        {
+          "baseline": 0.9,
+          "relative": 1.1,
+          "deltaT_over_mu": 0.2738374655647386,
+          "mu_fit_over_mu": 1.001037260825781
+        },
+        {
+          "baseline": 1,
+          "relative": 1.1,
+          "deltaT_over_mu": 0.27355371900826464,
+          "mu_fit_over_mu": 1
+        },
+        {
+          "baseline": 1.2,
+          "relative": 1.1,
+          "deltaT_over_mu": 0.28862809917355386,
+          "mu_fit_over_mu": 1.0551057401812687
+        }
+      ],
+      "method": "JS arithmetic checked from homogeneous incompressible neo-Hookean nominal stress and force-tared baseline-area conversion; hypothetical example only.",
+      "duplicate": "Checked current repository paths, prior guide, reference-area guide, live 54-URL sitemap and three pending PR titles. No duplicate new topic.",
+      "front_matter": "Matches existing research-topic layout. Internal links checked against sitemap."
+    },
+    "status": "staged; not live or indexed",
+    "handoff": "Coordinator add library navigation/sitemap and validate before batched deployment; Auditor inspect eligible live URL and avoid duplicate requests."
+  }
+}
