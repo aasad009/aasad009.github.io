@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-06",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "3f59e6e8ad7c7b2356df17e6c9755f0faf8376b7",
+  "resource": {
+    "title": "Can nearly incompressible hyperelastic experiments identify bulk modulus?",
+    "path": "research/library/bulk-modulus-identifiability/index.md",
+    "url": "https://amirreza-asadi.com/research/library/bulk-modulus-identifiability/",
+    "type": "new standalone canonical technical guide",
+    "status": "staged pending central merge and deployment",
+    "priority": "primary PI-UNet",
+    "gap": "54-URL live sitemap, current library directory, question bank and open PR titles checked. Existing bulk lattice calibration concerns bulk coupons and rate effects, not volumetric modulus; pressure-free fingerprints concern incompressible response. No standalone guide on fixed-deformation K sensitivity and bounded pressure-volume measurement errors.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Can nearly incompressible hyperelastic experiments identify bulk modulus?",
+      "sitemap": "include canonical on deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published Annals of Biomedical Engineering",
+      "checked": "Published library PDF, Methods, equations 3–5, benchmark examples and limitations; homogeneous prescribed bulk modulus and two C10/C01 outputs. No reproduction of copyrighted text."
+    },
+    {
+      "doi": "10.1007/s10659-025-10122-y",
+      "status": "published Journal of Elasticity 157 article 31 (2025-02-26)",
+      "checked": "Publisher abstract and introduction, two compressible extensions and multiaxial calibration; no quartile or volume-output claim."
+    },
+    {
+      "url": "https://docs.software.vt.edu/abaqusv2026/English/SIMACAEMATRefMap/simamat-c-hyperelastic.htm",
+      "checked": "Compressibility and volumetric tests."
+    }
+  ],
+  "validation": {
+    "K_kpa": 1000,
+    "pressure_error_kpa": 0.2,
+    "volume_ratio_error": 0.001,
+    "intervals": [
+      {
+        "d": 0.01,
+        "p": 10,
+        "lower": 890.909090909091,
+        "upper": 1133.333333333333
+      },
+      {
+        "d": 0.002,
+        "p": 2,
+        "lower": 600,
+        "upper": 2200
+      },
+      {
+        "d": 0.0005,
+        "p": 0.5,
+        "lower": 200,
+        "upper": null
+      }
+    ],
+    "checks": "JS evaluation of pressure/volume error interval endpoints; exact monotonicity argument, no finite upper bound if allowed compression approaches zero. Stress derivation from determinant derivative. Front matter matches existing template; links to current live site. Render/build pending."
+  },
+  "previous_resource": {
+    "pr": 35,
+    "merged": true,
+    "live": true,
+    "sitemap_verified": true
+  },
+  "new_scholarly_deposits": 0
+}
