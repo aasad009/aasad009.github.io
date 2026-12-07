@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-07",
+  "role": "Atlas",
+  "base_sha": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "prior_resource": {
+    "pr": 49,
+    "merge_sha": "fce15694fc9f76299151afb1f061717dab375727",
+    "url": "https://amirreza-asadi.com/research/library/robust-separating-deformation/",
+    "status": "merged; TinyFish verified live canonical, index/follow, sitemap included (60 URLs); Google index unmeasured"
+  },
+  "resource": {
+    "title": "Can PCA establish constitutive model compatibility?",
+    "path": "research/library/pca-constitutive-compatibility/index.md",
+    "url": "https://amirreza-asadi.com/research/library/pca-constitutive-compatibility/",
+    "type": "new standalone educational guide",
+    "priority": "primary Atlas",
+    "status": "staged; deployment pending",
+    "question_bank_ids": [
+      "ATLAS-181",
+      "ATLAS-182",
+      "ATLAS-183",
+      "ATLAS-074",
+      "ATLAS-078"
+    ],
+    "gap": "Atlas Q&A notes projection diagnostics; no dedicated PCA adequacy or screening guide in 60-URL live sitemap or pending PR list. Distinct from previous physical loading separation example.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Can PCA establish constitutive model compatibility?",
+      "sitemap": "include after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "public bioRxiv preprint",
+      "checked": "TinyFish PMC Methods 2.2–2.5 and Results 3.1; PCA diagnostic only",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    },
+    {
+      "doi": "10.1016/j.jmps.2025.106463",
+      "status": "published 2026, volume 208 article 106463",
+      "checked": "FAU institutional publication record and abstract, TinyFish; web search corroborated. No quartile/output claim.",
+      "url": "https://cris.fau.de/publications/356221600/"
+    }
+  ],
+  "validation": {
+    "training": [
+      [
+        10,
+        0,
+        0
+      ],
+      [
+        -10,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0.1
+      ],
+      [
+        0,
+        0,
+        -0.1
+      ]
+    ],
+    "mean": [
+      0,
+      0,
+      0
+    ],
+    "covariance": [
+      [
+        33.333333333333336,
+        0,
+        0
+      ],
+      [
+        0,
+        0.3333333333333333,
+        0
+      ],
+      [
+        0,
+        0,
+        0.003333333333333334
+      ]
+    ],
+    "explained_variance_first_two": 0.999900999901,
+    "residual": [
+      0.06,
+      0.08,
+      0.3
+    ],
+    "reduced_norm": 0.1,
+    "full_norm": 0.31622776601683794,
+    "threshold": 0.2,
+    "checks": "Computed training covariance and orthogonal residual norms in JS; confirmed discarded contribution and decision difference. Fixed Euclidean example; not Atlas metric. Existing layout front matter and related paths checked against live sitemap. Build/render pending."
+  },
+  "new_scholarly_deposits": 0
+}
