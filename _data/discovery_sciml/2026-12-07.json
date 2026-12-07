@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "role": "scientific ML",
+  "resource": "differentiable-fem-versus-stress-residual-inversion",
+  "canonical": "https://amirreza-asadi.com/research/library/differentiable-fem-versus-stress-residual-inversion/",
+  "title": "Differentiable finite elements versus stress-residual inverse elasticity",
+  "base_commit": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "status": "draft_validated_pending_coordinator",
+  "new_standalone_resource": true,
+  "editorial_gap": "60-URL live sitemap, current library tree, open PR titles and PIUNET-151/161/181 question bank checked. Existing overview and weak-form/adaptive sampling guides do not provide reduced-space adjoint derivation or fixed-kinematics versus implicit-state gradient check.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published original article 2026",
+    "source": "Library published PDF Methods equations 2–8, training and Discussion limitations; publisher landing verified"
+  },
+  "independent": {
+    "doi": "10.1007/s00466-026-02850-2",
+    "status": "published September 6, 2026",
+    "source": "Springer HTML article, sensitivity computation section; no journal quartile or output claim"
+  },
+  "validation": {
+    "analytic_gradient": -0.04,
+    "centered_difference": -0.04000000000149717,
+    "step": 0.00001,
+    "absolute_error": 1.4971704431765431e-12,
+    "fixed_displacement_force_residual": -0.8879999999999999,
+    "fixed_displacement_gradient": -0.7103999999999999,
+    "front_matter": "matches research-topic template",
+    "internal_links": "verified in live sitemap",
+    "build": "pending coordinator"
+  },
+  "previous": {
+    "pr": 42,
+    "merged": true,
+    "canonical": "https://amirreza-asadi.com/research/library/adaptive-residual-sampling-inverse-elasticity/",
+    "live_verified": true,
+    "doi_link_verified": true
+  },
+  "handoff": {
+    "navigation": "Add under Scientific machine learning and inverse mechanics in research/library/index.md",
+    "sitemap": "verify generated canonical after deployment",
+    "indexing": "queue after verified live deployment; no request submitted",
+    "deployment": "pending"
+  }
+}
