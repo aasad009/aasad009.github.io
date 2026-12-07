@@ -44,6 +44,13 @@
 - [Regularization bias and spatial resolution in inverse elasticity](https://amirreza-asadi.com/research/library/regularization-resolution-inverse-elasticity/)
 - [When can bulk hyperelastic calibration predict lattice impact?](https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/)
 
+- [Can a single unequal biaxial test identify two Mooney–Rivlin parameters?](https://amirreza-asadi.com/research/library/unequal-biaxial-stretch-identifiability/)
+- [When is an additional loading test guaranteed to distinguish hyperelastic models?](https://amirreza-asadi.com/research/library/robust-separating-deformation/)
+- [When the baseline image is already loaded: reference configurations in hyperelastic inversion](https://amirreza-asadi.com/research/library/preloaded-reference-hyperelastic-imaging/)
+- [Can nearly incompressible hyperelastic experiments identify bulk modulus?](https://amirreza-asadi.com/research/library/bulk-modulus-identifiability/)
+- [Does hold time bias stiffness estimated in a hyperelastic tensile test?](https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/)
+- [Bounded-error parameter feasibility for Mooney–Rivlin and Neo-Hookean models](https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/)
+
 ## Conference contributions (author bibliographic records)
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/)

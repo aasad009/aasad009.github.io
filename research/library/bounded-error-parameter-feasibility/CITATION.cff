@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If using this software example, cite the associated research separately as appropriate."
+title: "Bounded-error parameter feasibility benchmark"
+type: software
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+version: "0.1.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/aasad009/aasad009.github.io"
+url: "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/"
+references:
+  - type: article
+    title: "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    journal: bioRxiv
+    doi: "10.64898/2026.10.12.758616"
+    notes: "Preprint; not a software DOI."

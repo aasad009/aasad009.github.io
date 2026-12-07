@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-07",
+  "base": "3f59e6e8ad7c7b2356df17e6c9755f0faf8376b7",
+  "integrated_producer_prs": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "new_resources": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/unequal-biaxial-stretch-identifiability/",
+      "title": "Can a single unequal biaxial test identify two Mooney–Rivlin parameters?",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "pr": 48,
+      "state": "validated batch; deployment pending",
+      "indexing": "pending live verification and auditor inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/robust-separating-deformation/",
+      "title": "When is an additional loading test guaranteed to distinguish hyperelastic models?",
+      "doi": "10.64898/2026.10.12.758616",
+      "pr": 49,
+      "state": "validated batch; deployment pending",
+      "indexing": "pending live verification and auditor inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/preloaded-reference-hyperelastic-imaging/",
+      "title": "When the baseline image is already loaded: reference configurations in hyperelastic inversion",
+      "doi": "10.1007/s10439-026-04321-4",
+      "pr": 51,
+      "state": "validated batch; deployment pending",
+      "indexing": "pending live verification and auditor inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/bulk-modulus-identifiability/",
+      "title": "Can nearly incompressible hyperelastic experiments identify bulk modulus?",
+      "doi": "10.1007/s10439-026-04321-4",
+      "pr": 52,
+      "state": "validated batch; deployment pending",
+      "indexing": "pending live verification and auditor inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/",
+      "title": "Does hold time bias stiffness estimated in a hyperelastic tensile test?",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "pr": 53,
+      "state": "validated batch; deployment pending",
+      "indexing": "pending live verification and auditor inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/",
+      "title": "Bounded-error parameter feasibility for Mooney–Rivlin and Neo-Hookean models",
+      "doi": "10.64898/2026.10.12.758616",
+      "pr": 54,
+      "state": "validated batch; deployment pending",
+      "indexing": "pending live verification and auditor inspection"
+    }
+  ],
+  "checks": "All producer files added only; no path overlaps; full patches reviewed, JSON parse, unique permalinks, source DOI, preprint label, navigation and internal target checks. No producer CI status or workflow configured. Primary PDF methods re-opened; Atlas PubMed and producer public evidence retained. No indexing requests from coordinator.",
+  "historical_indexing": {
+    "accepted": 22,
+    "unconfirmed": 1,
+    "report_indexed": 23,
+    "report_date": "2026-11-29",
+    "source": "PR 50"
+  },
+  "scouting": {
+    "candidate": "Integrated DNN-FEA approach for heterogeneous passive left ventricular myocardial parameters",
+    "url": "https://par.nsf.gov/biblio/10724017",
+    "status": "candidate only; full text and novelty check pending"
+  },
+  "portfolio": "Main site only in this batch; no new project launch or scholarly deposit."
+}
