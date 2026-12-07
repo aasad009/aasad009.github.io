@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-06",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "new_canonical_urls": [
+    "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/"
+  ],
+  "prior_tool_verified_live": "https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/",
+  "live_sitemap_count_before": 54,
+  "paper": "10.64898/2026.10.12.758616",
+  "evidence": "Public bioRxiv preprint Oct 14, 2026; PubMed 42999324, Methods 2.3 and 2.4 from public indexed excerpts; independent experimental EUCLID article DOI 10.1007/s11340-026-01290-6. Fixed absolute bounds and synthetic numbers are not atlas methodology/results.",
+  "gap": "Existing shear interval, nesting and normalization guides explain scalar feasibility; this runnable continuous 2D parameter-region benchmark adds a different implementable deliverable. Open PR 49 concerns separating deformations, not a polygon solver.",
+  "tests": {
+    "passed": 17,
+    "tests": [
+      "shear row",
+      "uniaxial row",
+      "reference stress zero",
+      "shear MR feasible",
+      "shear NH feasible",
+      "combined MR feasible",
+      "combined NH excluded",
+      "analytic C10 minimum",
+      "analytic C10 maximum",
+      "analytic C01 minimum",
+      "analytic C01 maximum",
+      "all vertices satisfy observed bounds",
+      "zero tolerance singleton",
+      "impossible shear measurement",
+      "zero-row contradiction",
+      "parameter bounds affect feasibility",
+      "negative uncertainty rejected"
+    ],
+    "shearOnly": {
+      "MR": [
+        [
+          0,
+          6.200000000000001
+        ],
+        [
+          0,
+          6.200000000000001
+        ]
+      ],
+      "NH": [
+        [
+          5.800000000000001,
+          6.200000000000001
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "combined": {
+      "MR": [
+        [
+          1.685714285714284,
+          2.3142857142857123
+        ],
+        [
+          3.4857142857142884,
+          4.514285714285717
+        ]
+      ],
+      "NH": null,
+      "vertices": [
+        [
+          1.914285714285712,
+          4.285714285714289
+        ],
+        [
+          1.685714285714284,
+          4.514285714285717
+        ],
+        [
+          2.3142857142857123,
+          3.4857142857142884
+        ],
+        [
+          2.0857142857142845,
+          3.714285714285716
+        ]
+      ]
+    }
+  },
+  "execution": "Actual identical JavaScript core functions executed in V8; no Node CLI or rendered deployment test claimed.",
+  "navigation_sitemap": "Coordinator: add canonical page to library and sitemap, verify page, downloadable script and direct DOI after merge.",
+  "indexing": "Not requested; pending deployment.",
+  "archive": "No external deposit; MIT license for newly authored software; archival rights/value review deferred."
+}
