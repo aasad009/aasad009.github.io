@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-06",
+  "role": "SB3C discovery / practical OED",
+  "previous": {
+    "url": "https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/",
+    "pr": 36,
+    "live": true,
+    "sitemap_present": true,
+    "canonical_verified": true,
+    "internal_navigation_verified": true,
+    "index_status": "not independently measured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "canonical_verified": true,
+    "sitemap_present": true,
+    "abstract": "unrecovered; prior 401 and unsuccessful exact searches preserved, no repeat",
+    "scholar_association": "unverified, not published"
+  },
+  "new_resource": {
+    "title": "Does hold time bias stiffness estimated in a hyperelastic tensile test?",
+    "url": "https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/",
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "staged for coordinator",
+    "gap": "54-URL live sitemap, question bank and PRs 48–52 checked. Time-dependent observation-model screening distinct from stretch, area, force-zero, and preload uncertainty.",
+    "source_evidence": [
+      {
+        "source": "OED_ASADI.pdf",
+        "sections": "2.1–2.2, Table 2, verified published paper; incompressible isotropic stress relations and sensitivity design"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.jmps.2026.106547",
+        "claim": "2026 porcine aorta multistep relaxation tests, evidence for rate-dependent relaxed response"
+      }
+    ],
+    "checks": {
+      "calculation": "JS evaluated lambda=1.3, mu=20 kPa, g=0.7082840236686392, equilibrium stress=14.165680473372785, four times 0/1/3/5 tau; tolerance threshold ln(30).",
+      "front_matter": "existing layout; unique permalink",
+      "rights": "original educational explanation; no unpublished abstract or copyrighted text",
+      "limitations": "toy prescribed hold history, not full viscoelastic law or manuscript result",
+      "indexing": "not requested"
+    }
+  },
+  "handoff": "Coordinator add navigation and sitemap, verify rendered page and DOI links; auditor queue after deployment. No shared file changes."
+}

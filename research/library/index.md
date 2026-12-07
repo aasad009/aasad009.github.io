@@ -57,6 +57,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Regularization bias and spatial resolution in inverse elasticity](/research/library/regularization-resolution-inverse-elasticity/)
 - [When can bulk hyperelastic calibration predict lattice impact?](/research/library/bulk-hyperelastic-calibration-lattice-impact/)
 
+- [Can a single unequal biaxial test identify two Mooney–Rivlin parameters?](/research/library/unequal-biaxial-stretch-identifiability/)
+- [When is an additional loading test guaranteed to distinguish hyperelastic models?](/research/library/robust-separating-deformation/)
+- [When the baseline image is already loaded: reference configurations in hyperelastic inversion](/research/library/preloaded-reference-hyperelastic-imaging/)
+- [Can nearly incompressible hyperelastic experiments identify bulk modulus?](/research/library/bulk-modulus-identifiability/)
+- [Does hold time bias stiffness estimated in a hyperelastic tensile test?](/research/library/hold-time-hyperelastic-calibration/)
+- [Bounded-error parameter feasibility for Mooney–Rivlin and Neo-Hookean models](/research/library/bounded-error-parameter-feasibility/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)
