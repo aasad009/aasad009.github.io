@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-07",
+  "role": "inverse identification",
+  "resource_id": "inverse-correlated-observations",
+  "title": "Correlated measurement noise in full-field inverse elasticity",
+  "path": "research/library/correlated-measurement-noise-inverse-elasticity/index.md",
+  "url": "https://amirreza-asadi.com/research/library/correlated-measurement-noise-inverse-elasticity/",
+  "base_commit": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "status": "source_verified_pending_merge",
+  "intent": "Covariance-weighted full-field likelihood and parameter uncertainty under shared measurement errors. Distinct from existing displacement-gradient noise propagation, regularization attenuation, Fisher design and pending PRs 56–60 (inflation, PCA screening, indexing, differentiable FEM, fixture compliance).",
+  "paper_focus": "PI-UNet",
+  "original_doi": "10.1007/s10439-026-04321-4",
+  "source_evidence": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "checked": "Published library PDF: abstract, Methods Stress-Based PI-UNet and Network Outputs/Derived Fields/Post-training Assessment Metrics, Results Spherical Inclusion Noise Robustness and Smoothing",
+      "limitation": "Synthetic Gaussian displacement perturbations and stress filtering, not experimentally estimated covariance or GLS likelihood."
+    },
+    {
+      "doi": "10.1111/str.70007",
+      "checked": "Publisher full text Section 5.6, equations 17–18 and conclusion",
+      "limitation": "Synthetic elastoplastic cruciform DIC; scalar correction not a general covariance model."
+    },
+    {
+      "doi": "10.1007/s40799-024-00758-1",
+      "checked": "Institutional repository publication metadata and abstract",
+      "limitation": "Experimental DIC model validation; not PI-UNet validation."
+    }
+  ],
+  "checks": {
+    "live_sitemap_urls": 60,
+    "prior_resource_live_verified": "https://amirreza-asadi.com/research/library/regularization-resolution-inverse-elasticity/",
+    "prior_resource_primary_doi_verified": true,
+    "question_bank_review": "Noise and observation uncertainty themes; selected correlation/whitening as distinct from existing noise and regularization guides.",
+    "worked_example": {
+      "n": 10,
+      "formula": "variance/sigma^2=(1+9*rho)/10; effective_n=1/(variance/sigma^2)",
+      "rows": [
+        {
+          "rho": 0,
+          "n": 10,
+          "variance_over_sigma2": 0.1,
+          "sd_over_sigma": 0.31622776601683794,
+          "effective_n": 10,
+          "sd_ratio_vs_independent": 1
+        },
+        {
+          "rho": 0.2,
+          "n": 10,
+          "variance_over_sigma2": 0.27999999999999997,
+          "sd_over_sigma": 0.529150262212918,
+          "effective_n": 3.5714285714285716,
+          "sd_ratio_vs_independent": 1.6733200530681511
+        },
+        {
+          "rho": 0.5,
+          "n": 10,
+          "variance_over_sigma2": 0.55,
+          "sd_over_sigma": 0.7416198487095663,
+          "effective_n": 1.8181818181818181,
+          "sd_ratio_vs_independent": 2.345207879911715
+        },
+        {
+          "rho": 0.8,
+          "n": 10,
+          "variance_over_sigma2": 0.82,
+          "sd_over_sigma": 0.9055385138137416,
+          "effective_n": 1.2195121951219512,
+          "sd_ratio_vs_independent": 2.8635642126552705
+        }
+      ],
+      "method": "Direct JavaScript calculation from analytical equicorrelation model"
+    },
+    "build": "Not run; coordinator to verify render, canonical and sitemap.",
+    "navigation": "Add to inverse mechanics library navigation; verify actual crawlable internal links and sitemap."
+  },
+  "indexing": {
+    "state": "pending deployment; no request made",
+    "priority": "primary-linked new canonical",
+    "coordinator": "Search Visibility Auditor"
+  },
+  "next": "Coordinator batch merge and deployment verification; auditor queue only after live canonical and eligibility confirmed."
+}
