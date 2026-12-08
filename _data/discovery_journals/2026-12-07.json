@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-07",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "previous_pr_45": {
+    "merged": true,
+    "merge_commit": "406820b41ac8b35b8b70346de06c815edd3460a7",
+    "live_verified": "https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/",
+    "sitemap_included": true
+  },
+  "live_sitemap_count": 60,
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published; PMID 40614648",
+    "evidence": "OED_ASADI.pdf pp. 2–3, Methods 2.1–2.2 and Table 2; PubMed https://pubmed.ncbi.nlm.nih.gov/40614648/; no cyclic validation claimed"
+  },
+  "journal": {
+    "title": "Materials",
+    "issn": "1996-1944",
+    "scope": "materials science and engineering; polymer and mechanics research",
+    "quartile": {
+      "system": "2025 JCR, 2026 release",
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/news/17122"
+    },
+    "output": {
+      "count": 59163,
+      "period": "publisher statistics snapshot retrieved December 7, 2026; page reports December 6 data for access trends",
+      "definition": "cumulative papers published, not annual or research-only",
+      "source": "https://www.mdpi.com/journal/materials/stats"
+    }
+  },
+  "scouted": [
+    {
+      "doi": "10.3390/ma19143073",
+      "published": "2026-07-16",
+      "evidence": "Publisher HTML Methods 2.3, Results 3.3 and Conclusions; computational cyclic curved beam example, numerical FEM comparison, not material experiment."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "How does preconditioning affect hyperelastic parameter identifiability?",
+      "state": "new draft",
+      "reason": "No distinct loading history/softening page in live sitemap or open PRs 56–61; question bank search Mullins/preconditioning/cyclic/stress-softening yielded no matches. Hold-time guide is related but addresses time dependence rather than history-state confounding."
+    },
+    {
+      "intent": "How to separate permanent set from recoverable stress softening using reference measurements?",
+      "state": "candidate; screen for standalone value and verify independent evidence before drafting"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/mullins-preconditioning-identifiability/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator",
+    "navigation": "coordinator add to library and shared sitemap/llms registry",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": true,
+    "primary_doi": true,
+    "worked_example": [
+      {
+        "lambda": 1.2,
+        "virgin": 10.11111111111111,
+        "conditioned": 8.088888888888889
+      },
+      {
+        "lambda": 1.4,
+        "virgin": 17.795918367346935,
+        "conditioned": 14.236734693877548
+      },
+      {
+        "lambda": 1.6,
+        "virgin": 24.1875,
+        "conditioned": 19.35
+      }
+    ],
+    "matched_stretch_jacobian_determinant": 15.834735526863799,
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "site_build": "not run; coordinator validation pending",
+    "limitations": "Toy branch model, not full Mullins law, no experimental data or claim of original research; no current Google indexing measurement."
+  }
+}

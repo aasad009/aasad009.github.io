@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-08",
+  "base": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "integrated_producer_prs": [
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "new_resources": [
+    {
+      "pr": 56,
+      "title": "Can pressure–volume measurements identify two hyperelastic membrane parameters?",
+      "path": "/research/library/spherical-inflation-pressure-volume-identifiability/",
+      "url": "https://amirreza-asadi.com/research/library/spherical-inflation-pressure-volume-identifiability/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "state": "validated source; deployment pending",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "pr": 57,
+      "title": "Can PCA establish constitutive model compatibility?",
+      "path": "/research/library/pca-constitutive-compatibility/",
+      "url": "https://amirreza-asadi.com/research/library/pca-constitutive-compatibility/",
+      "doi": "10.64898/2026.10.12.758616",
+      "state": "validated source; deployment pending",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "pr": 59,
+      "title": "Differentiable finite elements versus stress-residual inverse elasticity",
+      "path": "/research/library/differentiable-fem-versus-stress-residual-inversion/",
+      "url": "https://amirreza-asadi.com/research/library/differentiable-fem-versus-stress-residual-inversion/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "state": "validated source; deployment pending",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "pr": 60,
+      "title": "Separating fixture compliance from soft-material stiffness in a mechanical digital twin",
+      "path": "/research/library/fixture-compliance-soft-material-digital-twin/",
+      "url": "https://amirreza-asadi.com/research/library/fixture-compliance-soft-material-digital-twin/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "state": "validated source; deployment pending",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "pr": 61,
+      "title": "Correlated measurement noise in full-field inverse elasticity",
+      "path": "/research/library/correlated-measurement-noise-inverse-elasticity/",
+      "url": "https://amirreza-asadi.com/research/library/correlated-measurement-noise-inverse-elasticity/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "state": "validated source; deployment pending",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "pr": 62,
+      "title": "How does preconditioning affect hyperelastic parameter identifiability?",
+      "path": "/research/library/mullins-preconditioning-identifiability/",
+      "url": "https://amirreza-asadi.com/research/library/mullins-preconditioning-identifiability/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "state": "validated source; deployment pending",
+      "indexing": "pending deployment and auditor inspection"
+    }
+  ],
+  "prior_sitemap_verified": 60,
+  "expected_sitemap_after_build": 66,
+  "checks": "Full producer patches reviewed; exact head SHAs observed; JSON, unique permalinks, DOI, preprint label, local links, exact metadata change, navigation checked; original OED and PI-UNet PDF excerpts checked; Atlas producer evidence retained, public metadata verified, direct PMC challenge stopped further access. Producer combined status lists empty. No individual Google requests. Deployment pending.",
+  "historical_indexing": {
+    "accepted": 25,
+    "unconfirmed": 1,
+    "reported_indexed": 38,
+    "reported_not_indexed": 20,
+    "report_date": null,
+    "observed": "2026-12-07",
+    "sitemap_last_read": "2026-12-05",
+    "sitemap_discovered": 42,
+    "source": "PR 58",
+    "pending_candidates_before_batch": 14
+  },
+  "scouting": {
+    "candidate": "Contact-based inverse analysis for nonlinear material identification in spatially heterogeneous solids",
+    "url": "https://arxiv.org/abs/2607.18156",
+    "status": "July 20 2026 preprint abstract checked; candidate comparison of contact-boundary FEMU and volumetric stress-residual inversion; not a new guide or demonstrated PI-UNet extension"
+  },
+  "portfolio": "Main site only. No new project or scholarly deposit. Atlas Semantic Scholar record added."
+}

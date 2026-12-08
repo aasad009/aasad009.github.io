@@ -21,6 +21,8 @@ bibliographic_records:
     url: "https://openalex.org/W7221806976"
   - label: "PubMed Central preprint record"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+  - label: "Semantic Scholar (preprint record)"
+    url: "https://www.semanticscholar.org/paper/bb6458f796c5bff9c44c67bb404565389a308856"
   - label: "Author ORCID (all works)"
     url: "https://orcid.org/0009-0004-6941-8808"
 abstract_html: >-
