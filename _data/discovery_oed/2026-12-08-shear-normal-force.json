@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "role": "OED",
+  "resource_id": "oed-simple-shear-normal-force",
+  "path": "research/library/simple-shear-normal-force-identifiability/index.md",
+  "url": "https://amirreza-asadi.com/research/library/simple-shear-normal-force-identifiability/",
+  "title": "Can shear and normal force measurements identify both Mooney–Rivlin coefficients?",
+  "base_commit": "dfa58581ca09bc5221168bd5d287e146b0abbee0",
+  "status": "source_verified_pending_merge",
+  "intent": "Instrument-aware shear/normal channel selection and practical precision under Poynting response",
+  "overlap_review": "Live sitemap 66 URLs, open PR search empty, question bank stress-material Jacobian/rank cluster inspected. Existing atlas pressure-free fingerprints explains hydrostatic elimination; Mooney-Rivlin guide treats uniaxial sensitivity. New guide derives shear-only rank failure, adds normal reaction with boundary caveat, quantifies normal sensor resolution.",
+  "prior_resource": {
+    "pr": 56,
+    "merged": true,
+    "merge_commit": "7f88bedec74f99ed39daa310d0086c0e7bdcdd01",
+    "url": "https://amirreza-asadi.com/research/library/spherical-inflation-pressure-volume-identifiability/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "indexed": "unmeasured"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published PDF relevant sections reread; PubMed 40614648 verified",
+      "locator": "Section 2.2, equations 5–6; Table 2",
+      "claim": "Multiple stress observations and Jacobian-based Fisher information guide loading design",
+      "limitation": "Educational shear example and noise values are not reported experimental results."
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2025.107268",
+      "status": "published Feb 2026; PubMed abstract and metadata read",
+      "claim": "Simultaneous normal/shear force measurements in tendon; both normal stress signs observed",
+      "limitation": "Fibrous tendon is not isotropic Mooney–Rivlin validation."
+    },
+    {
+      "doi": "10.1007/s10659-025-10126-8",
+      "status": "published review; section 3 read",
+      "claim": "Ideal simple shear normal stress depends on pressure convention and boundary geometry",
+      "limitation": "Finite specimen boundary conditions may differ."
+    }
+  ],
+  "checks": {
+    "method": "Independent tensor-stress central differences for two coefficients, two channels, three shear levels; step 1e-5",
+    "max_absolute_error": 1.3102408047416247e-11,
+    "front_matter": true,
+    "direct_doi": true,
+    "internal_links": "verified against live sitemap",
+    "build": "pending coordinator"
+  },
+  "scouting": {
+    "sources": "web search 2026 shear and Poynting effect; PubMed and Springer",
+    "quartile_and_annual_output": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include after deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "new_scholarly_deposits": 0
+}
