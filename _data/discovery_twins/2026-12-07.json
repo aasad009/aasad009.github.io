@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "role": "mechanics_digital_twins",
+  "base_commit": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "previous_work": {
+    "pr": 43,
+    "merged": true,
+    "merge_commit": "406820b41ac8b35b8b70346de06c815edd3460a7",
+    "live_sitemap_inclusion": true,
+    "live_page_content_verification": "not confirmed in this run"
+  },
+  "live_sitemap_url_count": 60,
+  "resource": "research/library/fixture-compliance-soft-material-digital-twin/index.md",
+  "url": "https://amirreza-asadi.com/research/library/fixture-compliance-soft-material-digital-twin/",
+  "status": "new_standalone_staged_pending_coordinator",
+  "gap": "Compared 60-URL live sitemap, question bank, prior imaging benchmark and material-map transfer guide, and open PRs 56–59. Fixture compliance separation is distinct from force-zero-offset, reference-area and preloaded-reference topics. PIUNET-031 and PIUNET-181 are relevant candidate questions.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published",
+    "evidence": "Read published PDF excerpts from abstract, Synthetic Data Generation, Stress-Based Physics-Informed UNet, Limitations and Future Directions; synthetic prescribed boundary conditions, same loads for training/assessment, accessible boundary reactions; experimental imperfect boundaries and force measurement identified as future work."
+  },
+  "independent": [
+    {
+      "doi": "10.1002/adem.71197",
+      "scope": "2026 publisher abstract, grip-to-grip displacement includes shoulder/gauge motion; distinct from fixture compliance"
+    },
+    {
+      "doi": "10.1115/1.4039170",
+      "scope": "Publisher search excerpt, inverse hyperelasticity with unknown boundary conditions, numerical and experimental examples"
+    }
+  ],
+  "checks": {
+    "k_s_N_per_mm": 2,
+    "k_f_N_per_mm": 8,
+    "k_app_N_per_mm": 1.6,
+    "actuator_increment_mm": 0.1,
+    "reaction_increment_N": 0.16000000000000003,
+    "specimen_increment_mm": 0.08000000000000002,
+    "fixture_increment_mm": 0.020000000000000004,
+    "underestimate_percent": 19.999999999999996,
+    "calculation": "JavaScript arithmetic check; illustration only",
+    "front_matter": "Matches existing research-topic layout; distinct permalink; related page paths in live sitemap",
+    "build": "Not run; coordinator owns merge/build",
+    "external_source_limit": "Publisher search abstracts/excerpts available, direct page opens unsuccessful; no full-text claims for independent references."
+  },
+  "handoff": {
+    "title": "Separating fixture compliance from soft-material stiffness in a mechanical digital twin",
+    "canonical": "https://amirreza-asadi.com/research/library/fixture-compliance-soft-material-digital-twin/",
+    "library_navigation": "Coordinator link from research/library/index.md",
+    "sitemap": "Verify generated live sitemap inclusion after deployment",
+    "indexing": "Pending eligible live canonical; no individual request",
+    "priority": "primary PI-UNet"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "audit_date": "2026-12-07",
+  "main_at_audit": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "previous_ledger": "_data/discovery_indexing/2026-12-06.json",
+  "previous_pr": {
+    "number": 50,
+    "merged": true,
+    "merge_commit": "fce15694fc9f76299151afb1f061717dab375727"
+  },
+  "baseline_pr2_commit_status": "main ahead by 59 commits relative to df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 60,
+    "net_increase": 6,
+    "robots_allows_crawling": true,
+    "primary_paper_landings_in_sitemap": 3,
+    "new_live_sitemap_and_navigation": [
+      "https://amirreza-asadi.com/research/library/unequal-biaxial-stretch-identifiability/",
+      "https://amirreza-asadi.com/research/library/robust-separating-deformation/",
+      "https://amirreza-asadi.com/research/library/preloaded-reference-hyperelastic-imaging/",
+      "https://amirreza-asadi.com/research/library/bulk-modulus-identifiability/",
+      "https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/",
+      "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/"
+    ],
+    "verification": "TinyFish public fetch confirmed all nine selected resources rendered at expected canonical, index/follow, linked from library and sitemap, author and original DOI. Technical check, not scientific validation."
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/6eceb77d-0ac1-4ca5-8cae-9d970beac595",
+    "access": "Domain verified and selected; no restriction reported; three requests confirmed.",
+    "report": {
+      "observed_date": "2026-12-07",
+      "report_date": null,
+      "indexed_reported": 38,
+      "not_indexed_reported": 20,
+      "exclusion_reasons_count": 4,
+      "previous_indexed_reported": 23,
+      "note": "Aggregate date unavailable, counts not reconciled at URL level; not necessarily current sitemap-only coverage."
+    },
+    "sitemap": {
+      "status": "Success",
+      "submitted": "2026-08-03",
+      "last_read": "2026-12-05",
+      "discovered_pages": 42,
+      "resubmitted": false,
+      "note": "Live sitemap now 60; Google last read predates latest additions. No referring sitemap shown for three inspected pages; successful registered sitemap does not guarantee individual discovery."
+    }
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/shear-modulus-versus-finite-strain-stiffening/",
+      "primary_doi": "10.64898/2026.10.12.758616",
+      "date": "2026-12-07",
+      "status": "Page is not indexed: URL is unknown to Google",
+      "last_crawl": null,
+      "referring_sitemap": "No referring sitemaps detected",
+      "google_selected_canonical": null,
+      "indexed_confirmed": false,
+      "request_outcome": "URL was added to a priority crawl queue.",
+      "request_time_utc": null,
+      "next_review": "2026-12-14 to 2026-12-21"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/reference-area-stiffness-identifiability/",
+      "primary_doi": "10.1016/j.jmbbm.2025.107104",
+      "date": "2026-12-07",
+      "status": "Page is not indexed: URL is unknown to Google",
+      "last_crawl": null,
+      "referring_sitemap": "No referring sitemaps detected",
+      "google_selected_canonical": null,
+      "indexed_confirmed": false,
+      "request_outcome": "URL was added to a priority crawl queue.",
+      "request_time_utc": null,
+      "next_review": "2026-12-14 to 2026-12-21"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/finite-strain-traction-benchmark/",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "date": "2026-12-07",
+      "status": "Page is not indexed: URL is unknown to Google",
+      "last_crawl": null,
+      "referring_sitemap": "No referring sitemaps detected",
+      "google_selected_canonical": null,
+      "indexed_confirmed": false,
+      "request_outcome": "URL was added to a priority crawl queue.",
+      "request_time_utc": null,
+      "next_review": "2026-12-14 to 2026-12-21"
+    }
+  ],
+  "carry_forward": {
+    "previous_accepted": 22,
+    "new_attempts": 3,
+    "new_accepted": 3,
+    "historical_accepted": 25,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-07",
+    "budget_note": "Exact provider timestamps unavailable. Count Dec6 three + Dec7 three conservatively (six) against rolling 10; carry today's three to next audit. No repeat requests."
+  },
+  "pending_candidates": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/cost-constrained-hyperelastic-test-allocation/",
+      "primary_doi": "10.1016/j.jmbbm.2025.107104",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 6 validated; Dec 7 sitemap/navigation reconfirmed",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/empty-compatibility-set-shear-tests/",
+      "primary_doi": "10.64898/2026.10.12.758616",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 6 validated; Dec 7 sitemap/navigation reconfirmed",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/adaptive-residual-sampling-inverse-elasticity/",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 6 validated; Dec 7 sitemap/navigation reconfirmed",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 6 validated; Dec 7 sitemap/navigation reconfirmed",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/regularization-resolution-inverse-elasticity/",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 6 validated; Dec 7 sitemap/navigation reconfirmed",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/",
+      "primary_doi": "10.1016/j.jmbbm.2025.107104",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 6 validated; Dec 7 sitemap/navigation reconfirmed",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/unequal-biaxial-stretch-identifiability/",
+      "primary_doi": "10.1016/j.jmbbm.2025.107104",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 7 self canonical, index/follow, direct DOI, author",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/robust-separating-deformation/",
+      "primary_doi": "10.64898/2026.10.12.758616",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 7 self canonical, index/follow, direct DOI, author",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/preloaded-reference-hyperelastic-imaging/",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 7 self canonical, index/follow, direct DOI, author",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/bulk-modulus-identifiability/",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 7 self canonical, index/follow, direct DOI, author",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/",
+      "primary_doi": "10.1016/j.jmbbm.2025.107104",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 7 self canonical, index/follow, direct DOI, author",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/",
+      "primary_doi": "10.64898/2026.10.12.758616",
+      "priority": "primary support",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "technical_check": "Dec 7 self canonical, index/follow, direct DOI, author",
+      "indexed_status": "unknown",
+      "request_history": "no known request in prior ledger",
+      "next_action": "confirm history and eligibility before inspection"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "indexed_status": "unknown",
+      "request_history": "no known request",
+      "next_action": "verify canonical and inspect after primary priorities"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "priority": "secondary",
+      "sitemap": "present Dec 7",
+      "navigation": "linked Dec 7",
+      "indexed_status": "unknown",
+      "request_history": "no known request",
+      "next_action": "verify canonical and inspect after primary priorities"
+    }
+  ],
+  "next_actions": [
+    "14 candidates in bounded queue, not exhaustive. Prioritize earlier eligible primary support; verify accepted URLs at 7–14 days, not repeated requests.",
+    "Sitemap healthy; avoid unnecessary resubmission; monitor next read and crawl progress.",
+    "Coordinator review/merge; no independent deployment. No new scientific content or claims made in this audit."
+  ]
+}

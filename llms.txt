@@ -51,6 +51,13 @@
 - [Does hold time bias stiffness estimated in a hyperelastic tensile test?](https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/)
 - [Bounded-error parameter feasibility for Mooney–Rivlin and Neo-Hookean models](https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/)
 
+- [Can pressure–volume measurements identify two hyperelastic membrane parameters?](https://amirreza-asadi.com/research/library/spherical-inflation-pressure-volume-identifiability/)
+- [Can PCA establish constitutive model compatibility?](https://amirreza-asadi.com/research/library/pca-constitutive-compatibility/)
+- [Differentiable finite elements versus stress-residual inverse elasticity](https://amirreza-asadi.com/research/library/differentiable-fem-versus-stress-residual-inversion/)
+- [Separating fixture compliance from soft-material stiffness in a mechanical digital twin](https://amirreza-asadi.com/research/library/fixture-compliance-soft-material-digital-twin/)
+- [Correlated measurement noise in full-field inverse elasticity](https://amirreza-asadi.com/research/library/correlated-measurement-noise-inverse-elasticity/)
+- [How does preconditioning affect hyperelastic parameter identifiability?](https://amirreza-asadi.com/research/library/mullins-preconditioning-identifiability/)
+
 ## Conference contributions (author bibliographic records)
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/)

@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "role": "OED",
+  "resource_id": "oed-spherical-inflation-pressure-volume",
+  "path": "research/library/spherical-inflation-pressure-volume-identifiability/index.md",
+  "url": "https://amirreza-asadi.com/research/library/spherical-inflation-pressure-volume-identifiability/",
+  "base_commit": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "status": "source_verified_pending_merge",
+  "intent": "Pressure-volume observation Jacobian and geometry-aware two-level design for spherical membranes",
+  "overlap_review": "60-URL live sitemap and library navigation; no open PRs. Fisher guide covers force and displacement, unequal biaxial guide covers two stress channels, neither derives spherical pressure from volume.",
+  "prior_resource": {
+    "pr": 48,
+    "merged": true,
+    "merge_commit": "fce15694fc9f76299151afb1f061717dab375727",
+    "url": "https://amirreza-asadi.com/research/library/unequal-biaxial-stretch-identifiability/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "indexed": "unmeasured"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published; relevant Library PDF excerpts reread; PubMed and OpenAlex verified",
+      "locator": "Introduction, Section 2.2, Table 2",
+      "claim": "Stress–material Jacobian used for loading mode, level and count selection; stress observation depends on measure and geometry.",
+      "limitation": "Spherical pressure–volume derivation is new educational application, not demonstrated by original paper."
+    },
+    {
+      "doi": "10.3390/modelling7040175",
+      "status": "published 2026-08-20; publisher abstract, introduction and Section 3 read",
+      "claim": "Pressure–volume identification using FE-generated membrane inflation data, ANN surrogate and genetic optimization; different parameter sensitivities.",
+      "limitation": "Clamped circular geometry differs from sphere. No claim of identical results or experimental validation of teaching example."
+    }
+  ],
+  "checks": {
+    "method": "independent energy derivative finite difference, four stretches and two unit coefficient vectors, step 1e-5",
+    "max_absolute_error": 1.6544210446056695e-11,
+    "det_info": [
+      0.12376214767326364,
+      3.438998793832121,
+      16.052966601823726
+    ],
+    "front_matter": true,
+    "direct_doi": true,
+    "internal_links": "verified against live sitemap",
+    "build": "pending coordinator"
+  },
+  "scouting": {
+    "source": "TinyFish 2025–26 research-paper search; MDPI source retrieved",
+    "quartile_and_annual_output": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include after deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "new_scholarly_deposits": 0
+}

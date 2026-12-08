@@ -1,0 +1,67 @@
+{
+  "audit_date": "2026-12-07",
+  "base_commit": "0def33e64ddccdb3af840661f44c23e9728a8216",
+  "prior_ledger": "_data/discovery_retrieval/2026-12-05.json",
+  "prior_pr": {
+    "number": 46,
+    "merged": true,
+    "merge_commit": "406820b41ac8b35b8b70346de06c815edd3460a7"
+  },
+  "scope": "Verify additional scholarly coverage and add a verified record to existing Atlas landing page. No scientific claims added.",
+  "semantic_scholar": {
+    "atlas": {
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "paper_id": "bb6458f796c5bff9c44c67bb404565389a308856",
+      "corpus_id": 293384703,
+      "url": "https://www.semanticscholar.org/paper/bb6458f796c5bff9c44c67bb404565389a308856",
+      "authors_as_returned": [
+        "Amir Asadi",
+        "Kaveh Laksari"
+      ],
+      "author_ids": [
+        "2300698242",
+        "6368881"
+      ],
+      "pmid": "42999324",
+      "pmcid": "13742692",
+      "year": 2026,
+      "is_open_access": true,
+      "access_label": "GREEN",
+      "license_as_reported": "CCBY",
+      "version": "public bioRxiv preprint; no later journal version established",
+      "source": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.64898%2F2026.10.12.758616?fields=paperId,externalIds,title,authors,year,isOpenAccess,openAccessPdf,url",
+      "method": "TinyFish public API fetch; exact DOI, title, year, authors and PubMed/PMC identifiers matched. API license label is not a separate rights audit."
+    },
+    "oed": {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "HTTP 429 from public API in same batch; unknown, not evidence of absence"
+    },
+    "piunet": {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "HTTP 429 from public API in same batch; previous verified record retained",
+      "prior_record": "https://www.semanticscholar.org/paper/77518bc0743bb2ae96ef01b5f2ea16ea2bf97025"
+    },
+    "restriction": "Stopped Semantic Scholar requests after rate limit; no retries, alternate routes or citation count measurements."
+  },
+  "version_check": {
+    "source": "https://www.biorxiv.org/collection/bioengineering",
+    "finding": "Public search result confirms exact Atlas preprint title, original DOI and full author names. Retain preprint status."
+  },
+  "escholarship": {
+    "query": "site:escholarship.org \"Stress-Constrained Physics-Informed UNet\"",
+    "result": "No matching record returned in this search batch. Not definitive evidence of missing deposit. Existing NIHMS and UC account status not verified; do not duplicate deposits."
+  },
+  "changes": [
+    {
+      "path": "_publications/constitutive-compatibility-atlas.md",
+      "canonical": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "new_record": "https://www.semanticscholar.org/paper/bb6458f796c5bff9c44c67bb404565389a308856",
+      "change": "Append verified Semantic Scholar preprint link to bibliographic_records; preserve DOI, authors, publication status, existing metadata and URLs.",
+      "state": "staged; coordinator merge and live rendering pending"
+    }
+  ],
+  "validation": "Existing publication template renders bibliographic_records as escaped links. Exact marker found once and no prior link present. Checked all seven open PR file lists for conflicts on two changed paths; none found. No local Jekyll build. JSON parsed before write.",
+  "handoff": "Coordinator verify actual rendered Atlas Semantic Scholar link after normal merge; no new canonical URL, indexing request or sitemap change. Preserve rate-limit status and existing PI-UNet deposit checklist. Independent AI retrieval unmeasured; conference Scholar mapping still unresolved.",
+  "other": "No deposits, private manuscripts or correspondence exposed, no account changes, expenses or separate deployment."
+}

@@ -64,6 +64,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Does hold time bias stiffness estimated in a hyperelastic tensile test?](/research/library/hold-time-hyperelastic-calibration/)
 - [Bounded-error parameter feasibility for Mooney–Rivlin and Neo-Hookean models](/research/library/bounded-error-parameter-feasibility/)
 
+- [Can pressure–volume measurements identify two hyperelastic membrane parameters?](/research/library/spherical-inflation-pressure-volume-identifiability/)
+- [Can PCA establish constitutive model compatibility?](/research/library/pca-constitutive-compatibility/)
+- [Differentiable finite elements versus stress-residual inverse elasticity](/research/library/differentiable-fem-versus-stress-residual-inversion/)
+- [Separating fixture compliance from soft-material stiffness in a mechanical digital twin](/research/library/fixture-compliance-soft-material-digital-twin/)
+- [Correlated measurement noise in full-field inverse elasticity](/research/library/correlated-measurement-noise-inverse-elasticity/)
+- [How does preconditioning affect hyperelastic parameter identifiability?](/research/library/mullins-preconditioning-identifiability/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)
