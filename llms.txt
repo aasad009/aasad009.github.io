@@ -61,3 +61,10 @@
 ## Conference contributions (author bibliographic records)
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/)
+
+- [Can shear and normal force measurements identify both Mooney–Rivlin coefficients?](https://amirreza-asadi.com/research/library/simple-shear-normal-force-identifiability/)
+- [Bayesian model evidence versus bounded-error hyperelastic compatibility](https://amirreza-asadi.com/research/library/bayesian-evidence-versus-constitutive-compatibility/)
+- [Are the force and image measurements from the same loading state?](https://amirreza-asadi.com/research/library/force-image-synchronization-hyperelastic-inversion/)
+- [Can planar tension distinguish positive and negative Ogden exponents?](https://amirreza-asadi.com/research/library/ogden-exponent-sign-identifiability/)
+- [Does choosing nominal or Cauchy stress change a hyperelastic fit?](https://amirreza-asadi.com/research/library/stress-measure-weighting-hyperelastic-design/)
+- [Prediction-target experimental design for hyperelastic calibration](https://amirreza-asadi.com/research/library/prediction-target-hyperelastic-design/)

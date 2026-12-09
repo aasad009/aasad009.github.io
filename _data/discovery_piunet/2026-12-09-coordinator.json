@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "base": "dfa58581ca09bc5221168bd5d287e146b0abbee0",
+  "producer_prs": [
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71
+  ],
+  "pages": [
+    {
+      "n": 65,
+      "title": "Can shear and normal force measurements identify both Mooney–Rivlin coefficients?",
+      "url": "/research/library/simple-shear-normal-force-identifiability/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "reviewed_for_coordinated_merge",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 66,
+      "title": "Bayesian model evidence versus bounded-error hyperelastic compatibility",
+      "url": "/research/library/bayesian-evidence-versus-constitutive-compatibility/",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "reviewed_for_coordinated_merge",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 68,
+      "title": "Are the force and image measurements from the same loading state?",
+      "url": "/research/library/force-image-synchronization-hyperelastic-inversion/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "reviewed_for_coordinated_merge",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 69,
+      "title": "Can planar tension distinguish positive and negative Ogden exponents?",
+      "url": "/research/library/ogden-exponent-sign-identifiability/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "reviewed_for_coordinated_merge",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 70,
+      "title": "Does choosing nominal or Cauchy stress change a hyperelastic fit?",
+      "url": "/research/library/stress-measure-weighting-hyperelastic-design/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "reviewed_for_coordinated_merge",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 71,
+      "title": "Prediction-target experimental design for hyperelastic calibration",
+      "url": "/research/library/prediction-target-hyperelastic-design/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "reviewed_for_coordinated_merge",
+      "indexing": "pending deployment and auditor inspection"
+    }
+  ],
+  "validation": "Reviewed producer diffs and source locators; reread relevant OED and PI-UNet published PDF pages; current PubMed metadata checked; Atlas direct PMC challenged, producer public full-text evidence retained. Verified Ogden and stress weighting numeric examples; front matter, internal URLs, unique paths, JSON parse. No standalone premerge status contexts. Sitemap generated from pages. Added explicit author disclosure to PR 70. Deployment not yet verified.",
+  "scouting": "2026 force-based FEMU regularized by admissible elemental forces DOI 10.1002/eng2.70767: candidate for comparison with resultant-based PI-UNet, not a demonstrated extension.",
+  "indexing_requests_confirmed_historical": 28,
+  "google_report": {
+    "date": "2026-12-03",
+    "indexed": 38,
+    "excluded": 20
+  },
+  "new_independent_index_requests": 0
+}
