@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-09",
+  "role": "Atlas",
+  "base_sha": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "prior_resource": {
+    "pr": 66,
+    "merge_sha": "cdbb941883b7ea4d68fc1ed8bd84f6c92559fd95",
+    "url": "https://amirreza-asadi.com/research/library/bayesian-evidence-versus-constitutive-compatibility/",
+    "status": "merged; rendered and sitemap inclusion confirmed with TinyFish, canonical and index/follow metadata verified; index unmeasured"
+  },
+  "resource": {
+    "title": "Why pairwise hyperelastic compatibility is not transitive",
+    "path": "research/library/pairwise-constitutive-compatibility/index.md",
+    "url": "https://amirreza-asadi.com/research/library/pairwise-constitutive-compatibility/",
+    "type": "new standalone educational guide",
+    "priority": "primary Atlas",
+    "status": "staged; deployment pending",
+    "gap": "72 live sitemap URLs, open PRs and Atlas question-bank topics screened; no separate treatment of nontransitive pairwise closeness versus exact containment. Distinct from existing nesting and separating deformation guides.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Why pairwise hyperelastic compatibility is not transitive",
+      "sitemap": "include after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "public bioRxiv preprint",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "checked": "TinyFish public full text Introduction and Methods 2.1–2.3; admissible supports, distinct discrepancy purposes, hierarchy"
+    },
+    {
+      "doi": "10.1002/pamm.70250",
+      "status": "published October 2026 PAMM 26 e70250",
+      "checked": "publisher abstract and algorithm excerpts from search; TinyFish bibliographic search; no journal quartile or output claims"
+    }
+  ],
+  "validation": {
+    "stress_kpa": [
+      2,
+      3,
+      4
+    ],
+    "error_bound_kpa": 0.6,
+    "distances_kpa": [
+      1,
+      1,
+      2
+    ],
+    "intervals_kpa": [
+      [
+        1.4,
+        2.6
+      ],
+      [
+        2.4,
+        3.6
+      ],
+      [
+        3.4,
+        4.6
+      ]
+    ],
+    "membership_at_2_5_and_3_5": [
+      [
+        true,
+        true,
+        false
+      ],
+      [
+        false,
+        true,
+        true
+      ]
+    ],
+    "checks": "Analytical scalar example independently evaluated in JS, all three pairwise distances and memberships verified; no common triple observation. Front matter matches existing layout; related paths in verified live sitemap. Build pending."
+  },
+  "new_scholarly_deposits": 0
+}
