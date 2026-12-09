@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "role": "scientific ML",
+  "resource": "held-out-loading-validation-inverse-elasticity",
+  "canonical": "https://amirreza-asadi.com/research/library/held-out-loading-validation-inverse-elasticity/",
+  "title": "Held-out loading and specimen-level validation in physics-informed inverse elasticity",
+  "base_commit": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "status": "draft_validated_pending_coordinator",
+  "new_standalone_resource": true,
+  "editorial_gap": "72-URL live sitemap, library navigation, question bank PIUNET-181/185/188/189 and open PR titles checked. Existing imaging benchmark page mentions independent forward prediction, but not separate validation claims, specimen grouping, channel omission, split leakage and an explicit acquisition-level protocol.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published original article, 2026",
+    "source": "Published Library PDF Methods and Discussion (benchmark-specific optimization, limitations and future directions); publisher landing page checked"
+  },
+  "independent": [
+    {
+      "doi": "10.1038/s41524-026-02027-8",
+      "status": "published March 10 2026",
+      "source": "Nature article abstract and noisy-data/multiple-loading discussion"
+    },
+    {
+      "doi": "10.1016/j.patter.2023.100804",
+      "status": "published 2023",
+      "source": "Patterns article leakage taxonomy"
+    }
+  ],
+  "validation": {
+    "illustrative_sibling_count": 3,
+    "training_probability": 0.75,
+    "conditional_overlap_probability": 0.984375,
+    "enumerated_assignments": 8,
+    "grouped_split_probability": 0,
+    "notes": "Conditional calculation checked by enumerating all eight independent sibling assignments; not a measured PI-UNet error. Front matter patterned on previous merged guide; internal links present in live sitemap. Build not run.",
+    "journal_quartile_or_output_claims": "none"
+  },
+  "previous": {
+    "pr": 59,
+    "merged": true,
+    "canonical": "https://amirreza-asadi.com/research/library/differentiable-fem-versus-stress-residual-inversion/",
+    "live_verified": true,
+    "doi_link_verified": true
+  },
+  "handoff": {
+    "navigation": "Add to research/library/index.md under Scientific machine learning and inverse mechanics",
+    "sitemap": "Verify generated canonical after deployment",
+    "indexing": "Queue only after verified live deployment; no individual request",
+    "deployment": "pending"
+  }
+}
