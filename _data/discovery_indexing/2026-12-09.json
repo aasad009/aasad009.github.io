@@ -1,0 +1,273 @@
+{
+  "audit_date": "2026-12-09",
+  "main_at_audit": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "previous_ledger": "_data/discovery_indexing/2026-12-08.json",
+  "previous_pr": {
+    "number": 67,
+    "merged": true,
+    "merge_commit": "cdbb941883b7ea4d68fc1ed8bd84f6c92559fd95"
+  },
+  "baseline_pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 72,
+    "net_increase": 6,
+    "robots_allows_crawling": true,
+    "primary_paper_landings_in_sitemap": 3,
+    "new_resources": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/simple-shear-normal-force-identifiability/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/bayesian-evidence-versus-constitutive-compatibility/",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/force-image-synchronization-hyperelastic-inversion/",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/ogden-exponent-sign-identifiability/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/stress-measure-weighting-hyperelastic-design/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/prediction-target-hyperelastic-design/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true
+      }
+    ],
+    "verification": "TinyFish public fetch; metadata, links and rendered excerpts only; no scientific claims or publication changes."
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/a18f070e-7f36-495d-9e8a-7c60cc9fbade",
+    "access": "Browser run reports verified account and property, no access restrictions; no requests.",
+    "report": {
+      "observed_date": "2026-12-09",
+      "report_date": "2026-12-08",
+      "indexed_reported": 38,
+      "not_indexed_reported": 20,
+      "exclusion_reasons_reported": 4,
+      "exclusion_counts": null,
+      "confidence": "Aggregate browser report, unchanged counts; cannot reconcile individual observations."
+    },
+    "sitemap": {
+      "status": "Success",
+      "submitted": "2026-08-03",
+      "last_read": "2026-12-05",
+      "discovered_pages": 42,
+      "resubmitted": false
+    },
+    "evidence_quality": "Four inspected URLs returned implausible 2023 crawl dates (including pages about 2025/2026 papers); two returned misspelled canonical domains. These are raw browser extraction results, not established Google-selected canonicals or site defects. Public fetch confirms correct self-canonicals for Atlas, model discrimination and library. Do not mark five historical requests confirmed indexed from this session. Sixth observation plausible but provisional due to session reliability. No new browser session or retry today."
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "observed_date": "2026-12-09",
+      "browser_reported_status": "Indexed",
+      "raw_last_crawl": "2023-09-25 08:31:10 UTC",
+      "raw_selected_canonical": null,
+      "raw_referring_sitemap": null,
+      "indexed_confirmed": false,
+      "confidence": "unreconciled",
+      "request_outcome": "No request sent",
+      "note": "Crawl date predates 2025 paper; unreliable extraction, not confirmed.",
+      "next_review": "2026-12-10 to 2026-12-14; read-only; no duplicate requests"
+    },
+    {
+      "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "observed_date": "2026-12-09",
+      "browser_reported_status": "Indexed",
+      "raw_last_crawl": "October 26, 2023, 11:16 AM",
+      "raw_selected_canonical": "https://amirrezz-asadi.com/publications/constitutive-compatibility-atlas/",
+      "raw_referring_sitemap": null,
+      "indexed_confirmed": false,
+      "confidence": "unreconciled",
+      "request_outcome": "No request sent",
+      "note": "Crawl predates preprint and canonical domain misspelled; live self-canonical independently verified. Not confirmed.",
+      "next_review": "2026-12-10 to 2026-12-14; read-only; no duplicate requests"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/",
+      "observed_date": "2026-12-09",
+      "browser_reported_status": "Indexed",
+      "raw_last_crawl": "2023-03-11 22:25:02 UTC",
+      "raw_selected_canonical": "https://amirreza-asadi.com/research/library/",
+      "raw_referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "indexed_confirmed": false,
+      "confidence": "unreconciled",
+      "request_outcome": "No request sent",
+      "note": "Anomalous 2023 crawl date; not confirmed.",
+      "next_review": "2026-12-10 to 2026-12-14; read-only; no duplicate requests"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/model-discrimination/",
+      "observed_date": "2026-12-09",
+      "browser_reported_status": "Indexed",
+      "raw_last_crawl": "2023-10-26 11:32:46",
+      "raw_selected_canonical": "https://amirrez-asadi.com/research/library/model-discrimination/",
+      "raw_referring_sitemap": "https://amirrez-asadi.com/sitemap.xml",
+      "indexed_confirmed": false,
+      "confidence": "unreconciled",
+      "request_outcome": "No request sent",
+      "note": "Anomalous 2023 crawl and misspelled canonical/sitemap domain; live self-canonical independently verified. Not confirmed.",
+      "next_review": "2026-12-10 to 2026-12-14; read-only; no duplicate requests"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/nonlinear-inverse-elastography/",
+      "observed_date": "2026-12-09",
+      "browser_reported_status": "Indexed",
+      "raw_last_crawl": null,
+      "raw_selected_canonical": null,
+      "raw_referring_sitemap": null,
+      "indexed_confirmed": false,
+      "confidence": "unreconciled",
+      "request_outcome": "No request sent",
+      "note": "Browser reports indexed but supporting fields absent and same session produced multiple unreliable values; recheck before confirming.",
+      "next_review": "2026-12-10 to 2026-12-14; read-only; no duplicate requests"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/",
+      "observed_date": "2026-12-09",
+      "browser_reported_status": "Indexed",
+      "raw_last_crawl": "2026-12-05",
+      "raw_selected_canonical": "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/",
+      "raw_referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "indexed_confirmed": false,
+      "confidence": "plausible browser report, provisional",
+      "request_outcome": "No request sent",
+      "note": "Consistent URL-specific report; provisional indexed observation, verify independently in subsequent normal review. No request sent.",
+      "next_review": "2026-12-10 to 2026-12-14; read-only; no duplicate requests"
+    }
+  ],
+  "carry_forward": {
+    "previous_accepted": 28,
+    "new_attempts": 0,
+    "new_accepted": 0,
+    "historical_accepted": 28,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-08",
+    "budget_note": "No new requests today; prior Dec 8 three attempts conservatively retained until outside rolling 24h."
+  },
+  "pending_queue_delta": {
+    "prior_candidates": 17,
+    "provisional_indexed_hold": [
+      "https://amirreza-asadi.com/research/library/voxel-material-map-to-finite-element-mesh/"
+    ],
+    "new_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/simple-shear-normal-force-identifiability/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "priority": "primary support",
+        "sitemap": "present Dec 9",
+        "navigation": "linked Dec 9",
+        "technical_check": "self canonical, index/follow, author, direct DOI",
+        "indexed_status": "unknown",
+        "request_history": "newly live; confirm history before submission"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/bayesian-evidence-versus-constitutive-compatibility/",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "priority": "primary support",
+        "sitemap": "present Dec 9",
+        "navigation": "linked Dec 9",
+        "technical_check": "self canonical, index/follow, author, direct DOI",
+        "indexed_status": "unknown",
+        "request_history": "newly live; confirm history before submission"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/force-image-synchronization-hyperelastic-inversion/",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "priority": "primary support",
+        "sitemap": "present Dec 9",
+        "navigation": "linked Dec 9",
+        "technical_check": "self canonical, index/follow, author, direct DOI",
+        "indexed_status": "unknown",
+        "request_history": "newly live; confirm history before submission"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/ogden-exponent-sign-identifiability/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "priority": "primary support",
+        "sitemap": "present Dec 9",
+        "navigation": "linked Dec 9",
+        "technical_check": "self canonical, index/follow, author, direct DOI",
+        "indexed_status": "unknown",
+        "request_history": "newly live; confirm history before submission"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/stress-measure-weighting-hyperelastic-design/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "priority": "primary support",
+        "sitemap": "present Dec 9",
+        "navigation": "linked Dec 9",
+        "technical_check": "self canonical, index/follow, author, direct DOI",
+        "indexed_status": "unknown",
+        "request_history": "newly live; confirm history before submission"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/prediction-target-hyperelastic-design/",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "priority": "primary support",
+        "sitemap": "present Dec 9",
+        "navigation": "linked Dec 9",
+        "technical_check": "self canonical, index/follow, author, direct DOI",
+        "indexed_status": "unknown",
+        "request_history": "newly live; confirm history before submission"
+      }
+    ],
+    "active_candidates": 22,
+    "hold_candidates": 1,
+    "previous_queue_reference": "_data/discovery_indexing/2026-12-08.json",
+    "secondary_candidates_retained": true
+  },
+  "next_actions": [
+    "Read-only reinspection of Nov 30 accepted URLs during normal review; require reliable exact URL and plausible crawl details, capture direct provider evidence where possible. Do not resubmit unchanged pages.",
+    "Continue normal queue with verified high-priority primary support; hold voxel-material-map pending reliable verification.",
+    "Monitor stale sitemap read; do not resubmit successful unchanged registration solely because discovered count is behind live sitemap.",
+    "No independent deployment; data-only coordinator PR."
+  ]
+}
