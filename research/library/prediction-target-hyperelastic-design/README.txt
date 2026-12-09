@@ -1,0 +1,1 @@
+Run node prediction-design.js [UT|EB] [target stretch] [stress SD in kPa]. Default: UT 1.25, SD 1 kPa. Fixed calibration candidate stretches 1.1–1.5. No packages. Synthetic example, not clinical evidence. Core executed in V8; Node command not independently tested. See index.md. MIT license applies to the software. AI-assisted educational code maintained by site author.

@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-08",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "new_canonical_urls": [
+    "https://amirreza-asadi.com/research/library/prediction-target-hyperelastic-design/"
+  ],
+  "paper": "10.1016/j.jmbbm.2025.107104",
+  "prior_tool_verified_live": "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/",
+  "live_sitemap_count_before": 66,
+  "evidence": "OED full-text Library pages 2–4, Table 2 and Methods 2.2; independent 2026 Experimental Mechanics DOI 10.1007/s11340-025-01257-z. Synthetic extension.",
+  "gap": "Existing calculator chooses joint information and cost guide mentions prediction variance; this executable compares actual objective optima. Pending PRs 65–70 checked.",
+  "tests": {
+    "passed": 15,
+    "names": [
+      "UT reference zero",
+      "EB reference zero",
+      "UT independent expanded C01",
+      "EB independent expanded C01",
+      "rank deficiency",
+      "noise variance scaling",
+      "noise information scaling",
+      "independent Gram determinant",
+      "independent inverse quadratic",
+      "target equal to measured row",
+      "45 feasible pairs",
+      "D optimum grid",
+      "prediction optimum grid",
+      "distinct objectives",
+      "permutation invariant"
+    ],
+    "result": {
+      "target": {
+        "mode": "UT",
+        "stretch": 1.25
+      },
+      "stressSD": 1,
+      "eligiblePairs": 45,
+      "D": {
+        "pair": [
+          {
+            "mode": "UT",
+            "stretch": 1.5
+          },
+          {
+            "mode": "EB",
+            "stretch": 1.5
+          }
+        ],
+        "det": 83.67536900342539,
+        "variance": 0.2814936640956482
+      },
+      "C": {
+        "pair": [
+          {
+            "mode": "UT",
+            "stretch": 1.5
+          },
+          {
+            "mode": "EB",
+            "stretch": 1.2
+          }
+        ],
+        "det": 6.7913273552836,
+        "variance": 0.2460950350499563
+      }
+    },
+    "development_correction": "Initial EB expanded C01 derivative failed check; corrected to 2(lambda^3-lambda^-3) and re-executed all checks before staging."
+  },
+  "execution": "Identical core functions executed in V8; Node CLI and deployed page not tested.",
+  "navigation_sitemap": "Coordinator: add library navigation, verify page and downloads, live sitemap/canonical and DOI, queue for auditor.",
+  "indexing": "Not requested; pending deployment",
+  "archive": "No external deposit; rights/archival value review deferred."
+}

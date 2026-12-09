@@ -71,6 +71,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Correlated measurement noise in full-field inverse elasticity](/research/library/correlated-measurement-noise-inverse-elasticity/)
 - [How does preconditioning affect hyperelastic parameter identifiability?](/research/library/mullins-preconditioning-identifiability/)
 
+- [Can shear and normal force measurements identify both Mooney–Rivlin coefficients?](/research/library/simple-shear-normal-force-identifiability/)
+- [Bayesian model evidence versus bounded-error hyperelastic compatibility](/research/library/bayesian-evidence-versus-constitutive-compatibility/)
+- [Are the force and image measurements from the same loading state?](/research/library/force-image-synchronization-hyperelastic-inversion/)
+- [Can planar tension distinguish positive and negative Ogden exponents?](/research/library/ogden-exponent-sign-identifiability/)
+- [Does choosing nominal or Cauchy stress change a hyperelastic fit?](/research/library/stress-measure-weighting-hyperelastic-design/)
+- [Prediction-target experimental design for hyperelastic calibration](/research/library/prediction-target-hyperelastic-design/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

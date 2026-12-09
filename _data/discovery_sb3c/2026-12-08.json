@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "role": "SB3C discovery / practical OED",
+  "previous": {
+    "pr": 53,
+    "url": "https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/",
+    "merged": true,
+    "live": true,
+    "sitemap_present": true,
+    "canonical_verified": true,
+    "index_status": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "canonical_verified": true,
+    "sitemap_present": true,
+    "abstract": "unrecovered; prior authentication restriction, no repeat",
+    "scholar_association": "unverified"
+  },
+  "new_resource": {
+    "title": "Does choosing nominal or Cauchy stress change a hyperelastic fit?",
+    "url": "https://amirreza-asadi.com/research/library/stress-measure-weighting-hyperelastic-design/",
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "staged for coordinator",
+    "gap": "66 live sitemap URLs, question bank and open PRs 65–69 reviewed; distinct stress-measure transformation and covariance invariance, not the existing correlated displacement-noise or near-zero bounded discrepancy topics",
+    "source_evidence": [
+      {
+        "source": "OED_ASADI.pdf",
+        "sections": "2.1–2.2, Table 2 and equation 6, retrieved relevant full-text excerpts"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32140961/",
+        "claim": "Independent calibration study demonstrates importance of variability and experimental conditions"
+      },
+      {
+        "url": "https://docs.software.vt.edu/abaqusv2025/English/SIMACAEMATRefMap/simamat-c-hyperelastic.htm",
+        "claim": "Relative nominal stress fitting objective"
+      }
+    ],
+    "checks": {
+      "lambda": [
+        1.1,
+        1.5
+      ],
+      "g": [
+        0.27355371900826464,
+        1.0555555555555556
+      ],
+      "nominal_observed": [
+        6.471074380165293,
+        20.11111111111111
+      ],
+      "nominal_fit": 19.342319046864553,
+      "unweighted_cauchy_fit": 19.213086699411885,
+      "weighted_cauchy_fit": 19.342319046864553,
+      "calculation": "JS checked; known stretch and nominal homoscedastic noise; hypothetical, not experimental result",
+      "front_matter": "existing research-topic layout, unique permalink",
+      "indexing": "not requested"
+    }
+  },
+  "handoff": "Coordinator add navigation and sitemap and verify live render; auditor queue eligible canonical URL after deployment. No shared files changed."
+}

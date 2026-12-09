@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "role": "Atlas",
+  "base_sha": "dfa58581ca09bc5221168bd5d287e146b0abbee0",
+  "prior_resource": {
+    "pr": 57,
+    "merge_sha": "7f88bedec74f99ed39daa310d0086c0e7bdcdd01",
+    "url": "https://amirreza-asadi.com/research/library/pca-constitutive-compatibility/",
+    "status": "merged, rendered page and sitemap confirmed with TinyFish; Google index unmeasured"
+  },
+  "resource": {
+    "title": "Bayesian model evidence versus bounded-error hyperelastic compatibility",
+    "path": "research/library/bayesian-evidence-versus-constitutive-compatibility/index.md",
+    "url": "https://amirreza-asadi.com/research/library/bayesian-evidence-versus-constitutive-compatibility/",
+    "type": "new standalone educational guide",
+    "priority": "primary Atlas",
+    "status": "staged; deployment pending",
+    "gap": "66 live sitemap URLs and open PRs screened; general model selection and bounded feasibility articles do not compute or compare Bayesian evidence and compatibility. Public Atlas question bank Q&A reviewed; no duplicate standalone page.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Bayesian model evidence versus bounded-error hyperelastic compatibility",
+      "sitemap": "include after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "public bioRxiv preprint",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "checked": "TinyFish full text Methods 2.1, 2.3–2.4; supports not priors, hierarchy, compatibility versus training screen"
+    },
+    {
+      "doi": "10.1039/D5SM01193K",
+      "status": "published 2026 Soft Matter 22 3207–3223",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2026/sm/d5sm01193k",
+      "checked": "publisher abstract, methods overview and conclusions plus PubMed via web search; no quartile/volume-output claims"
+    }
+  ],
+  "validation": {
+    "analytical": {
+      "nh": 0.1,
+      "mr": 0.04,
+      "triangular_nh": 0.12,
+      "bayes_factor": 2.5,
+      "posterior_nh": 0.7142857142857143,
+      "posterior_mr": 0.2857142857142857,
+      "alternative_bayes_factor": 3
+    },
+    "midpoint_grid": {
+      "per_axis": 1000,
+      "nh": 0.1,
+      "mr": 0.0404
+    },
+    "checks": "Analytical strip area, prior integral, normalized evidence and grid check. Layout matches existing guide; internal related links present in live sitemap. Synthetic fixed uniform likelihood, not Atlas metric. Build and rendering pending."
+  },
+  "new_scholarly_deposits": 0
+}

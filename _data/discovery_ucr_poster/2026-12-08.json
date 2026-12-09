@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-08",
+  "role": "UCR poster / related PI-UNet imaging",
+  "base_commit": "dfa58581ca09bc5221168bd5d287e146b0abbee0",
+  "previous": {
+    "pr": 51,
+    "merge_commit": "fce15694fc9f76299151afb1f061717dab375727",
+    "url": "https://amirreza-asadi.com/research/library/preloaded-reference-hyperelastic-imaging/",
+    "deployment": "TinyFish rendered page, matching canonical, index/follow and sitemap inclusion verified",
+    "live_sitemap_count": 66,
+    "google_index": "unmeasured by this role"
+  },
+  "new_resource": {
+    "title": "Are the force and image measurements from the same loading state?",
+    "path": "research/library/force-image-synchronization-hyperelastic-inversion/index.md",
+    "url": "https://amirreza-asadi.com/research/library/force-image-synchronization-hyperelastic-inversion/",
+    "priority": "primary PI-UNet",
+    "status": "staged; not deployed or indexed",
+    "scope": "Temporal mispairing of reaction and imaged strain, distinct from existing hold-time, force-zero and registration guides",
+    "gap_check": "66-URL live sitemap, open PR topics, paper question bank boundary-reaction entry and repository synchronization search; no dedicated timing guide found",
+    "sources": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "published Library PDF Methods, Fig. 2, boundary reaction loss and synthetic loading description"
+      },
+      {
+        "doi": "10.1007/s10439-026-04362-9",
+        "checked": "Springer version of record Sept 29 2026, Experimental Study Equipment and Acquisition, Signal Processing, Quality Control and Limitations; PubMed metadata confirms publication"
+      }
+    ],
+    "checks": {
+      "stretch_rate_per_second": 0.02,
+      "offset_seconds": 0.5,
+      "ratios": [
+        {
+          "lambda": 1.05,
+          "early": 0.8074656631113659,
+          "late": 1.1890812046585282,
+          "derivative": 2.727675196878554,
+          "exact": 2.7276751970629523
+        },
+        {
+          "lambda": 1.15,
+          "early": 0.9407807892450784,
+          "late": 1.058348093151359,
+          "derivative": 2.315032464672573,
+          "exact": 2.3150324648639766
+        },
+        {
+          "lambda": 1.3,
+          "early": 0.9728788901324079,
+          "late": 1.0268244811278433,
+          "derivative": 1.9103322710933845,
+          "exact": 1.910332271279017
+        }
+      ],
+      "max_central_difference_error": 1.9140378171300654e-10,
+      "note": "Exact neo-Hookean ratios and finite-difference derivative checked in JS; illustrative homogeneous ramp only. Existing internal links checked against live sitemap; no build yet."
+    },
+    "handoff": "Coordinator add library navigation and sitemap, validate deployment, then auditor assess eligible URL within existing queue."
+  },
+  "poster": {
+    "rights": "no change; no redistribution",
+    "scholar": "association unresolved; no restricted-service retry"
+  },
+  "new_scholarly_deposits": 0,
+  "indexing_requests": 0
+}
