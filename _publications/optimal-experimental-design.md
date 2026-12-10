@@ -24,6 +24,8 @@ bibliographic_records:
     url: "https://openalex.org/W4411507806"
   - label: "PubMed Central record"
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/"
+  - label: "University of Arizona research record"
+    url: "https://experts.arizona.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/"
   - label: "Author ORCID (all works)"
     url: "https://orcid.org/0009-0004-6941-8808"
 code_url: https://github.com/klaksari/optimal_hyperelastic_parameter_ID

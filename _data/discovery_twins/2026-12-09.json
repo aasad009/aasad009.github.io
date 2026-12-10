@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "role": "mechanics_digital_twins",
+  "base_commit": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "previous_work": {
+    "pr": 60,
+    "merged": true,
+    "merge_commit": "7f88bedec74f99ed39daa310d0086c0e7bdcdd01",
+    "live_page": "https://amirreza-asadi.com/research/library/fixture-compliance-soft-material-digital-twin/",
+    "live_sitemap_inclusion": true,
+    "live_content_verified": true
+  },
+  "live_sitemap_reported_url_count": 72,
+  "resource": "research/library/reaction-moments-mechanical-digital-twin/index.md",
+  "url": "https://amirreza-asadi.com/research/library/reaction-moments-mechanical-digital-twin/",
+  "status": "new_standalone_staged_pending_coordinator",
+  "gap": "Checked current repository tree, live sitemap and open PRs 73–76, question bank PIUNET-031, PIUNET-151, PIUNET-181 and prior traction benchmark, fixture compliance and imaging benchmark guides. New distinct intent: first spatial moment of surface traction as an additional measurement; not a duplicate of area/stress transformation or held-out loading protocol.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published",
+    "evidence": "Published PDF Methods, Stress-Based Physics-Informed UNet, Eqs 5–8 and Limitations: mean normal face stress, prescribed multi-load synthetic data, no independent load protocol. Moment comparison explicitly proposed, not reported."
+  },
+  "independent": [
+    {
+      "doi": "10.3390/biomimetics11100691",
+      "date": "2026-09-24",
+      "source": "https://www.mdpi.com/2313-7673/11/10/691",
+      "scope": "Publisher abstract/introduction: six-axis sensor and synchronized 3D force and marker displacement; phantom holdouts. No claim of torque-based identification."
+    },
+    {
+      "doi": "10.3390/bioengineering13091015",
+      "date": "2026-08-31",
+      "source": "https://www.mdpi.com/2306-5354/13/9/1015",
+      "scope": "Publisher abstract and methods: material combinations selected at P1/P2, tested unchanged at P3; single participant."
+    }
+  ],
+  "checks": {
+    "a_mm": 10,
+    "displacement_mm": 0.1,
+    "heterogeneous": {
+      "forces_N": [
+        0.8,
+        0.2
+      ],
+      "resultant_N": 1,
+      "moment_N_mm": 6.000000000000001
+    },
+    "uniform": {
+      "forces_N": [
+        0.5,
+        0.5
+      ],
+      "resultant_N": 1,
+      "moment_N_mm": 0
+    },
+    "origin_error_N_mm": 1,
+    "calculation": "Executed JS arithmetic; analytical illustration only. No FE solver run.",
+    "front_matter": "Existing research-topic layout, unique slug, all three internal links verified in current repository and sitemap.",
+    "build": "Not run; coordinator owns deployment.",
+    "journal_metrics": "No quartile or volume claims made; not separately audited."
+  },
+  "handoff": {
+    "title": "Using reaction moments to validate heterogeneous mechanical digital twins",
+    "canonical": "https://amirreza-asadi.com/research/library/reaction-moments-mechanical-digital-twin/",
+    "library_navigation": "Coordinator add library index link and check sitemap",
+    "sitemap": "Pending deployment",
+    "indexing": "Pending eligible live URL; no request",
+    "priority": "primary PI-UNet"
+  }
+}

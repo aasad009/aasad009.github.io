@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-09",
+  "role": "OED",
+  "resource_id": "oed-parameter-scaling-jacobian-conditioning",
+  "title": "Why parameter scaling changes stress–material Jacobian conditioning",
+  "path": "research/library/parameter-scaling-jacobian-conditioning/index.md",
+  "url": "https://amirreza-asadi.com/research/library/parameter-scaling-jacobian-conditioning/",
+  "base_commit": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "status": "source_verified_pending_merge",
+  "intent": "Dimensionless parameter coordinates, condition-number ranking sensitivity and fixed-scale D-optimal invariance",
+  "overlap_review": "72 live sitemap URLs, no open PRs at initial check; OED question bank reviewed; Fisher information and OED guides mention scaling but lack comparative derivation or worked design ranking. Prediction-target guide addresses a different objective.",
+  "prior_resource": {
+    "pr": 65,
+    "merged": true,
+    "merge_commit": "cdbb941883b7ea4d68fc1ed8bd84f6c92559fd95",
+    "url": "https://amirreza-asadi.com/research/library/simple-shear-normal-force-identifiability/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "indexed": "unmeasured; auditor owns request history"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025; Library PDF snippets from relevant full-text sections and PubMed 40614648 verified",
+      "locator": "Section 2.2, Eqs. 5–6, Table 2",
+      "claim": "Stress-material Jacobian, conditioning and Fisher information for observation selection",
+      "limitation": "Scaling example is new educational derivation, not manuscript finding"
+    },
+    {
+      "doi": "10.1002/pamm.70250",
+      "status": "2026 published article metadata and publisher abstract indexed in search inspected; full HTML inaccessible",
+      "claim": "Information-based stability in conjunction with fitting and validation",
+      "limitation": "No claims about specific scaling or results beyond abstract"
+    }
+  ],
+  "checks": {
+    "method": "Enumerated 25 UT/EB pairs and computed 2x2 singular-value ratio from eigenvalue and determinant; table rounded to 3 decimals",
+    "best_equal": {
+      "UT": 1.5,
+      "EB": 1.3,
+      "kappa": 4.921750600119721
+    },
+    "best_unequal": {
+      "UT": 1.5,
+      "EB": 1.2,
+      "kappa": 14.405764240650184
+    },
+    "determinant_factor": 25,
+    "front_matter": true,
+    "direct_doi": true,
+    "internal_links": "verified against live sitemap",
+    "build": "pending coordinator"
+  },
+  "scouting": {
+    "date": "2026-12-09",
+    "sources": "TinyFish 2026 research search; web search primary OED metadata and Houari et al. abstract; independent Makhool et al. already covered in previous guide",
+    "quartile_and_annual_output": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include after coordinator deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "new_scholarly_deposits": 0
+}

@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-09",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "previous_pr_62": {
+    "merged": true,
+    "merge_commit": "7f88bedec74f99ed39daa310d0086c0e7bdcdd01",
+    "live_verified": "https://amirreza-asadi.com/research/library/mullins-preconditioning-identifiability/",
+    "sitemap_included": true
+  },
+  "live_sitemap_count": 72,
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published; PMID 40614648",
+    "evidence": "OED_ASADI.pdf pp. 2–3, Methods 2.1–2.2, Table 2, equations 3 and 6; full relevant pages read; public PubMed metadata verified."
+  },
+  "journal": {
+    "title": "Materials",
+    "issn": "1996-1944",
+    "scope": "Materials science and engineering, mechanics of materials",
+    "quartile": {
+      "system": "2025 JCR, June 2026 release",
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/journal/materials/news-and-conferences/news/17122"
+    },
+    "output": {
+      "count": 59183,
+      "definition": "cumulative papers published, not annual output",
+      "period": "publisher statistics snapshot retrieved Dec 9, 2026; access trends dated Dec 8",
+      "source": "https://www.mdpi.com/journal/materials/stats"
+    }
+  },
+  "scouted": [
+    {
+      "doi": "10.3390/ma19101927",
+      "published": "2026-05-08",
+      "evidence": "HTML Sections 2 and 5; numerical model explicitly unable to represent permanent deformations."
+    },
+    {
+      "doi": "10.3390/buildings16214472",
+      "published": "2026",
+      "evidence": "HTML experimental characterization and conclusions report residual set and cyclic softening."
+    },
+    {
+      "doi": "10.3390/ma19224903",
+      "published": "2026-11-19",
+      "evidence": "HTML abstract; cyclic compression of commercial rubber-metal mounts; candidate for future stiffness/damping test-design questions."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "How does residual set change the reference length in hyperelastic calibration?",
+      "state": "new draft",
+      "reason": "Distinct unloaded length and intercept problem; sitemap and open PRs 73–78 screened; no matching question bank hits for permanent set or residual strain. Previous Mullins page addresses softening and virgin stiffness rather than reference shift; preloaded reference imaging addresses a different loaded-state problem."
+    },
+    {
+      "intent": "How to design cyclic compression measurements to distinguish evolving dynamic stiffness and damping?",
+      "state": "candidate; check duplication with hold-time and lattice impact resources"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/residual-set-reference-length/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator",
+    "navigation": "coordinator add library navigation and shared sitemap/llms registry",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": true,
+    "primary_doi": true,
+    "worked_example": [
+      {
+        "e": 0.06,
+        "stress": 2.9999999999999987,
+        "apparent": 49.99999999999998
+      },
+      {
+        "e": 0.08,
+        "stress": 9,
+        "apparent": 112.5
+      },
+      {
+        "e": 0.1,
+        "stress": 15,
+        "apparent": 150
+      }
+    ],
+    "determinant": 6.000000000000001,
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "site_build": "pending coordinator",
+    "limitations": "Affine local illustrative model, no material data; no permanent-set evolution law; no new Google indexing evidence."
+  }
+}

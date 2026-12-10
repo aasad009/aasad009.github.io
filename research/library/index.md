@@ -78,6 +78,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Does choosing nominal or Cauchy stress change a hyperelastic fit?](/research/library/stress-measure-weighting-hyperelastic-design/)
 - [Prediction-target experimental design for hyperelastic calibration](/research/library/prediction-target-hyperelastic-design/)
 
+- [Why parameter scaling changes stress–material Jacobian conditioning](/research/library/parameter-scaling-jacobian-conditioning/)
+- [Why pairwise hyperelastic compatibility is not transitive](/research/library/pairwise-constitutive-compatibility/)
+- [Held-out loading and specimen-level validation in physics-informed inverse elasticity](/research/library/held-out-loading-validation-inverse-elasticity/)
+- [Using reaction moments to validate heterogeneous mechanical digital twins](/research/library/reaction-moments-mechanical-digital-twin/)
+- [Observation-operator mismatch in full-field inverse elasticity](/research/library/observation-operator-mismatch-inverse-elasticity/)
+- [How does residual set change the reference length in hyperelastic calibration?](/research/library/residual-set-reference-length/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

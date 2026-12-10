@@ -1,0 +1,91 @@
+{
+  "audit_date": "2026-12-09",
+  "base_commit": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "prior_ledger": "_data/discovery_retrieval/2026-12-07.json",
+  "prior_pr": {
+    "number": 63,
+    "merged": true,
+    "merge_commit": "7f88bedec74f99ed39daa310d0086c0e7bdcdd01"
+  },
+  "scope": "Verify prior deployment, reconcile original research metadata with an independent institutional record, and record a small neutral web retrieval check.",
+  "rendered_verification": {
+    "method": "TinyFish fetch_content, ttl=0, links and page metadata",
+    "pages": [
+      {
+        "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+        "doi": "10.64898/2026.10.12.758616",
+        "verified_link": "https://www.semanticscholar.org/paper/bb6458f796c5bff9c44c67bb404565389a308856",
+        "version": "preprint"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/pi-unet/",
+        "doi": "10.1007/s10439-026-04321-4"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+        "doi": "10.1016/j.jmbbm.2025.107104"
+      }
+    ],
+    "status": "All three canonical URLs, original DOI and index, follow directives verified; prior Atlas Semantic Scholar link is live. No inference of Google indexing."
+  },
+  "new_institutional_record": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "journal": "Journal of the Mechanical Behavior of Biomedical Materials",
+    "volume": "170",
+    "article_number": "107104",
+    "issue_date": "2025-10",
+    "online_publication_date": "2025-06-21",
+    "record_url": "https://experts.arizona.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+    "scopus_id": "105009457848",
+    "verification_sources": [
+      "https://experts.arizona.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+      "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+    ],
+    "status": "Matching institutional bibliographic record and Scopus identifier reported by the institutional record; direct Scopus access not tested. No new publication, citation or full-text deposit implied."
+  },
+  "retrieval": {
+    "platform": "ChatGPT web search (single combined search batch, not Google rank or independent AI test)",
+    "date": "2026-12-09",
+    "queries": [
+      "hyperelastic material parameter identification optimal experimental design loading combinations Fisher information",
+      "physics informed neural network voxel wise hyperelastic parameter reconstruction 3D displacement stress constraints",
+      "hyperelastic constitutive model discrimination experimental noise compatibility sets",
+      "finite volume numerical simulation lithium ion battery thermal runaway cooling"
+    ],
+    "observed_matching_records": [
+      {
+        "doi": "10.1016/j.jmbbm.2025.107104",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+      },
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+        "additional_match": "https://amirreza-asadi.com/publications/pi-unet/"
+      },
+      {
+        "doi": "10.64898/2026.10.12.758616",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+      }
+    ],
+    "control_result": {
+      "url": "https://www.mdpi.com/2313-0105/12/10/430",
+      "doi": "10.3390/batteries12100430",
+      "status": "Relevant unrelated result observed. Combined result stream does not expose per-query attribution; negative-control specificity and exact rank not measurable."
+    },
+    "limitations": "Targeted domain queries are not representative of all users. All three DOIs appear in returned batch; do not claim 3/3 per-query rank, independent AI retrieval, improvement over baseline or absence of false matches."
+  },
+  "public_change": {
+    "path": "_publications/optimal-experimental-design.md",
+    "canonical": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+    "change": "Add one verified institutional bibliographic link using existing bibliographic_records schema. Preserve original DOI, title, date and all scientific content.",
+    "status": "Staged; coordinator merge and rendered verification pending."
+  },
+  "validation": "Exact unique insertion marker and no duplicate URL checked; front matter structure unchanged except two indented lines; all seven previously open PR file lists checked, no overlap. Ledger JSON parsed. No local Jekyll build.",
+  "handoff": "Coordinator verify new OED institutional link after deployment. Keep PI-UNet accepted manuscript deposit and conference Scholar mapping unresolved; no reattempt at previously rate-limited Semantic Scholar endpoints. No new sitemap or indexing requests.",
+  "other": "No manuscript uploads, private data publication, new accounts, independent AI tests, paid purchases or schedule changes."
+}
