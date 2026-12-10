@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-10",
+  "role": "OED",
+  "resource_id": "oed-missing-measurement-hyperelastic-experimental-design",
+  "title": "Designing hyperelastic tests that survive a missing measurement",
+  "path": "research/library/missing-measurement-hyperelastic-experimental-design/index.md",
+  "url": "https://amirreza-asadi.com/research/library/missing-measurement-hyperelastic-experimental-design/",
+  "base_commit": "d769e5850ba6b5ebecdebbde97d62c398389168a",
+  "status": "source_verified_pending_merge",
+  "intent": "Design against loss of a measurement or channel; compare complete versus worst-case subset information",
+  "overlap_review": "78 live sitemap URLs, no open PRs at initial check; OED question bank and benchmark inspected. Existing Fisher information guide describes complementary rows; robust Ogden guide addresses uncertain nominal parameters; cost guide addresses test budgets. None covers single-observation-loss scenarios.",
+  "prior_resource": {
+    "pr": 73,
+    "merged": true,
+    "merge_commit": "4abcffde41d32d95f16e3e19e144dd1553be805f",
+    "url": "https://amirreza-asadi.com/research/library/parameter-scaling-jacobian-conditioning/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "indexed": "unconfirmed; auditor 2026-12-09 ledger warns of inconsistent extraction; no individual inspection by OED"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025; Library PDF pp. 2–4, Crossref, PubMed search record",
+      "locator": "Table 2, section 2.2 equations 6–7",
+      "claim": "Stress–material sensitivity, observation information aggregation and selection of loading configurations",
+      "limitation": "Single-loss scenario and numerical example are an educational extension, not manuscript results."
+    },
+    {
+      "doi": "10.48550/arXiv.2604.14497",
+      "status": "arXiv v1 preprint dated 2026-04-16",
+      "locator": "Public arXiv abstract",
+      "claim": "Robust optimal experimental design accounts for accelerometer failures in structural dynamics.",
+      "limitation": "Abstract-level evidence only; not hyperelastic validation."
+    }
+  ],
+  "checks": {
+    "method": "Cauchy–Binet sum of squared 2x2 minors independently compared to direct determinant of J transpose J",
+    "complete_determinants": [
+      167.35073800685078,
+      154.36412603006394
+    ],
+    "single_loss_determinants": [
+      [
+        83.67536900342539,
+        83.67536900342539,
+        0
+      ],
+      [
+        67.818777104126,
+        83.67536900342539,
+        2.8699799225125644
+      ]
+    ],
+    "max_absolute_error": 1.9895196601282805e-13,
+    "front_matter": true,
+    "direct_doi": true,
+    "internal_links": "verified in live sitemap",
+    "build": "pending coordinator"
+  },
+  "scouting": {
+    "date": "2026-12-10",
+    "sources": "TinyFish research search and arXiv abstract; PubMed direct TinyFish fetch challenged, stopped; independent public search metadata and Crossref corroborated original.",
+    "quartile_and_annual_output": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include with accurate lastmod on coordinated deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "priority": "normal",
+    "requested": false,
+    "indexed": "unmeasured",
+    "direct_source_link_source_checked": true,
+    "next": "coordinator deployment; producer verify rendered canonical, navigation and sitemap, auditor inspect within quota"
+  },
+  "new_scholarly_deposits": 0
+}
