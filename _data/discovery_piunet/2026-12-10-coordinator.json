@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-10",
+  "base": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "producer_prs": [
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "pages": [
+    {
+      "n": 73,
+      "title": "Why parameter scaling changes stress–material Jacobian conditioning",
+      "url": "/research/library/parameter-scaling-jacobian-conditioning/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source-reviewed; staged",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 74,
+      "title": "Why pairwise hyperelastic compatibility is not transitive",
+      "url": "/research/library/pairwise-constitutive-compatibility/",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "source-reviewed; staged",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 76,
+      "title": "Held-out loading and specimen-level validation in physics-informed inverse elasticity",
+      "url": "/research/library/held-out-loading-validation-inverse-elasticity/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source-reviewed; staged",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 77,
+      "title": "Using reaction moments to validate heterogeneous mechanical digital twins",
+      "url": "/research/library/reaction-moments-mechanical-digital-twin/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source-reviewed; staged",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 78,
+      "title": "Observation-operator mismatch in full-field inverse elasticity",
+      "url": "/research/library/observation-operator-mismatch-inverse-elasticity/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source-reviewed; staged",
+      "indexing": "pending deployment and auditor inspection"
+    },
+    {
+      "n": 79,
+      "title": "How does residual set change the reference length in hyperelastic calibration?",
+      "url": "/research/library/residual-set-reference-length/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source-reviewed; staged",
+      "indexing": "pending deployment and auditor inspection"
+    }
+  ],
+  "validation": "Reviewed six producer guides and source evidence, independently reread relevant published OED and PI-UNet PDF methods/discussion and public Atlas introduction/methods; publisher PI-UNet record and institutional OED record corroborated. PubMed browser challenge, PAMM publisher and exact institutional URL bot-blocked; retained producer verified evidence for these. Independent calculations, unique paths and links, front matter, JSON and commit checks inspected; no local Jekyll build. Sitemap is generated. Deployment and indexing unverified at staging.",
+  "numerical_checks": {
+    "scaling_equal": {
+      "u": 1.5,
+      "e": 1.3,
+      "k": 4.921750600119721,
+      "det": 19.831541182896633
+    },
+    "scaling_unequal": {
+      "u": 1.5,
+      "e": 1.2,
+      "k": 14.405764240650184,
+      "det": 169.78318388209
+    },
+    "intervals": [
+      [
+        1.4,
+        2.6
+      ],
+      [
+        2.4,
+        3.6
+      ],
+      [
+        3.4,
+        4.6
+      ]
+    ],
+    "leakage": 0.984375,
+    "moment": 6.000000000000001,
+    "gaussian": [
+      0.028447149087636497,
+      0.41068580037836255,
+      0.8005296497422069,
+      0.9458981050920435
+    ],
+    "residual": [
+      2.9999999999999987,
+      9,
+      15
+    ]
+  },
+  "scouting": {
+    "title": "An Integrated DNN-FEA Approach for Inverse Identification of Passive, Heterogeneous Material Parameters of Left Ventricular Myocardium",
+    "url": "https://par.nsf.gov/biblio/10724017",
+    "status": "2026 TinyFish academic result; candidate only, primary full text not yet reviewed",
+    "intent": "Compare forward DNN surrogate with benchmark-specific stress-residual inversion; do not assume clinical equivalence."
+  },
+  "indexing_requests_confirmed_historical": 28,
+  "google_report": {
+    "observed": "2026-12-09",
+    "report_date": "2026-12-08",
+    "indexed_reported": 38,
+    "not_indexed_reported": 20,
+    "active_candidates": 22,
+    "provisional_hold": 1,
+    "new_confirmed": 0,
+    "evidence": "Five anomalous or incomplete inspection results; sixth provisional; no new requests."
+  },
+  "portfolio": {
+    "central_site": "https://amirreza-asadi.com/",
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "pre_batch_live_urls": 72,
+    "project_launches_this_batch": 0,
+    "homepage_indexing": "unreconciled; auditor owns inspections"
+  },
+  "scholarly": {
+    "new_deposits": 0,
+    "metadata_update": "OED institutional bibliographic link; Scopus ID institution-reported, not directly checked"
+  },
+  "new_independent_index_requests": 0
+}

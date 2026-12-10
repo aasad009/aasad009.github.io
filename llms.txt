@@ -68,3 +68,11 @@
 - [Can planar tension distinguish positive and negative Ogden exponents?](https://amirreza-asadi.com/research/library/ogden-exponent-sign-identifiability/)
 - [Does choosing nominal or Cauchy stress change a hyperelastic fit?](https://amirreza-asadi.com/research/library/stress-measure-weighting-hyperelastic-design/)
 - [Prediction-target experimental design for hyperelastic calibration](https://amirreza-asadi.com/research/library/prediction-target-hyperelastic-design/)
+
+## Additional inverse mechanics and calibration guides
+- [Why parameter scaling changes stress–material Jacobian conditioning](https://amirreza-asadi.com/research/library/parameter-scaling-jacobian-conditioning/)
+- [Why pairwise hyperelastic compatibility is not transitive](https://amirreza-asadi.com/research/library/pairwise-constitutive-compatibility/)
+- [Held-out loading and specimen-level validation in physics-informed inverse elasticity](https://amirreza-asadi.com/research/library/held-out-loading-validation-inverse-elasticity/)
+- [Using reaction moments to validate heterogeneous mechanical digital twins](https://amirreza-asadi.com/research/library/reaction-moments-mechanical-digital-twin/)
+- [Observation-operator mismatch in full-field inverse elasticity](https://amirreza-asadi.com/research/library/observation-operator-mismatch-inverse-elasticity/)
+- [How does residual set change the reference length in hyperelastic calibration?](https://amirreza-asadi.com/research/library/residual-set-reference-length/)

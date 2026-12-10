@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "role": "inverse identification",
+  "resource_id": "inverse-observation-operator",
+  "title": "Observation-operator mismatch in full-field inverse elasticity",
+  "path": "research/library/observation-operator-mismatch-inverse-elasticity/index.md",
+  "url": "https://amirreza-asadi.com/research/library/observation-operator-mismatch-inverse-elasticity/",
+  "base_commit": "d8fb8b75d1c27255f1e4e82bf880f3ea143babda",
+  "status": "source_verified_pending_merge",
+  "intent": "Systematic mismatch between simulated point samples and effective measurement spatial averaging; distinct from prior regularization, covariance, registration-coordinate, and pending held-out loading, reaction moment, parameter scaling and pairwise compatibility resources.",
+  "paper_focus": "PI-UNet",
+  "original_doi": "10.1007/s10439-026-04321-4",
+  "source_evidence": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "checked": "Published library PDF: abstract, Methods synthetic FE simulation, Fig. 2 workflow, Stress-Based PI-UNet, Results spherical inclusion noise/smoothing",
+      "limitation": "Synthetic regular-grid displacement and stress filtering, not measured imaging transfer function."
+    },
+    {
+      "doi": "10.1007/s11340-026-01297-z",
+      "checked": "PMC full text, Appendix A Optimization of the Displacement Field, 2026-04-15, Star 5 DIC benchmark and spatial-resolution analysis",
+      "limitation": "2D oil-paint micromechanics; not validation of volumetric inversion."
+    }
+  ],
+  "checks": {
+    "live_sitemap_urls": 72,
+    "prior_resource_live_verified": "https://amirreza-asadi.com/research/library/correlated-measurement-noise-inverse-elasticity/",
+    "prior_resource_primary_doi_verified": true,
+    "question_bank_review": "Reviewed existing questions and topic inventory; observation-operator mismatch is distinct from parameter-space regularization and covariance.",
+    "worked_example": {
+      "formula": "exp(-pi^2/(4 ln(2) (L/w)^2))",
+      "rows": [
+        {
+          "period_over_fwhm": 1,
+          "gain": 0.028447149087636497
+        },
+        {
+          "period_over_fwhm": 2,
+          "gain": 0.41068580037836255
+        },
+        {
+          "period_over_fwhm": 4,
+          "gain": 0.8005296497422069
+        },
+        {
+          "period_over_fwhm": 8,
+          "gain": 0.9458981050920435
+        }
+      ],
+      "method": "JavaScript evaluation of exact Gaussian Fourier multiplier"
+    },
+    "build": "Not run; coordinator to verify rendering",
+    "navigation": "Add new resource to inverse mechanics library navigation and sitemap."
+  },
+  "indexing": {
+    "state": "pending deployment; no request made",
+    "priority": "primary-linked new canonical",
+    "coordinator": "Search Visibility Auditor"
+  },
+  "next": "Coordinator batch merge, validate actual rendering and canonical, navigation and sitemap; auditor queue after deployment."
+}
