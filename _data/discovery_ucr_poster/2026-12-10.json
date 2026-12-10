@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-10",
+  "role": "UCR poster / related PI-UNet imaging",
+  "base_commit": "d769e5850ba6b5ebecdebbde97d62c398389168a",
+  "previous": {
+    "pr": 68,
+    "merge_commit": "cdbb941883b7ea4d68fc1ed8bd84f6c92559fd95",
+    "url": "https://amirreza-asadi.com/research/library/force-image-synchronization-hyperelastic-inversion/",
+    "deployment": "TinyFish rendered content, matching canonical, index/follow, 78-URL live sitemap membership verified",
+    "google_index": "not inspected by this role"
+  },
+  "poster": {
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "deployment": "TinyFish rendered, canonical and index/follow verified; present in sitemap",
+    "rights": "unchanged; no redistribution",
+    "scholar": "association not verified; no restricted-service retry"
+  },
+  "new_resource": {
+    "title": "How should incremental displacement maps be accumulated for finite-strain elastography?",
+    "path": "research/library/incremental-displacement-composition-elastography/index.md",
+    "url": "https://amirreza-asadi.com/research/library/incremental-displacement-composition-elastography/",
+    "priority": "primary PI-UNet",
+    "status": "staged, not deployed",
+    "scope": "composition of incremental maps and chain rule, distinct from transform direction and voxel geometry, temporal reaction pairing, and spatial observation operator",
+    "gap_check": "78-URL live sitemap, current open PR topics, PIUNET-071 and related registration/observation operator pages; no dedicated trajectory composition guide found",
+    "sources": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "published Library PDF abstract, Methods/Fig. 2, network inputs, equilibrium and reaction loss; synthetic data only"
+      },
+      {
+        "doi": "10.1080/27690911.2026.2650854",
+        "checked": "publisher full-text Introduction and section 2, sequential frame registration and common reference; independent 2026 primary study"
+      }
+    ],
+    "checks": {
+      "F1": [
+        [
+          1,
+          0.3
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "F2": [
+        [
+          1,
+          0
+        ],
+        [
+          0.2,
+          1
+        ]
+      ],
+      "F": [
+        [
+          1,
+          0.3
+        ],
+        [
+          0.2,
+          1.06
+        ]
+      ],
+      "F_naive": [
+        [
+          1,
+          0.3
+        ],
+        [
+          0.2,
+          1
+        ]
+      ],
+      "J": 1,
+      "J_naive": 0.94,
+      "I1": 3.2536000000000005,
+      "I1_naive": 3.13
+    },
+    "validation": "JS matrix multiplication, determinants and 3D Frobenius norm squared; all internal links present in live sitemap; existing research-topic front matter pattern; full site build not run"
+  },
+  "handoff": "PI-UNet coordinator review, add library navigation and sitemap, merge in next coordinated batch, verify live; Search Visibility Auditor alone assesses indexing eligibility",
+  "indexing_requests": 0,
+  "new_scholarly_deposits": 0
+}
