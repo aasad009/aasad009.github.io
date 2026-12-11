@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-10",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "paper": "10.1007/s10439-026-04321-4",
+  "new_canonical_urls": [
+    "https://amirreza-asadi.com/research/library/centered-stress-divergence-checkerboard-benchmark/"
+  ],
+  "prior_tool_verified_live": "https://amirreza-asadi.com/research/library/prediction-target-hyperelastic-design/",
+  "live_sitemap_count_before": 78,
+  "source_evidence": "Published PI-UNet Library PDF, Stress-Based Physics-Informed UNet Methods eqs 2–8, central interior/one-sided boundary differences; PubMed 42542989 confirms publication. Related independent preprint arXiv:2607.14563; no journal quartile/output assertion.",
+  "gap": "Live sitemap and PRs 82–86 checked; weak-form and adaptive sampling guides cover different issues; standalone executable alternating-grid stencil diagnostic not present.",
+  "tests": {
+    "passed": 17,
+    "names": [
+      "constant central",
+      "constant forward",
+      "constant bounded",
+      "affine bounded",
+      "alternating central",
+      "alternating forward",
+      "bounded interior",
+      "left endpoint magnitude",
+      "right endpoint magnitude",
+      "amplitude scaling",
+      "length scaling",
+      "smooth central Fourier symbol",
+      "central convergence",
+      "forward convergence",
+      "reject odd grid",
+      "reject zero length",
+      "reject negative amplitude"
+    ],
+    "default": {
+      "n": 32,
+      "L": 0.2,
+      "A": 1,
+      "h": 0.00625,
+      "alternatingCentral": 0,
+      "alternatingForward": 320,
+      "boundedInterior": 0,
+      "boundedEndpoints": [
+        -320,
+        -320
+      ],
+      "smoothCentralError": 0.14246434815639078,
+      "smoothForwardError": 2.1785604972163077
+    },
+    "refined": {
+      "n": 64,
+      "L": 0.2,
+      "A": 1,
+      "h": 0.003125,
+      "alternatingCentral": 0,
+      "alternatingForward": 640,
+      "boundedInterior": 0,
+      "boundedEndpoints": [
+        -640,
+        -640
+      ],
+      "smoothCentralError": 0.035667618937196666,
+      "smoothForwardError": 1.0901556167717505
+    }
+  },
+  "execution": "Mathematical core executed in V8 before staging, Node CLI/deployed browser not tested.",
+  "navigation_sitemap": "Coordinator: add library navigation, check rendered resource and downloadable assets, canonical/sitemap inclusion, queue auditor.",
+  "indexing": "Pending deployment; no request",
+  "archive": "No deposit; educational diagnostic, not a research dataset."
+}

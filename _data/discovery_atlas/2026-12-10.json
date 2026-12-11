@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-10",
+  "role": "Atlas",
+  "base_sha": "d769e5850ba6b5ebecdebbde97d62c398389168a",
+  "prior_resource": {
+    "pr": 74,
+    "merge_sha": "4abcffde41d32d95f16e3e19e144dd1553be805f",
+    "url": "https://amirreza-asadi.com/research/library/pairwise-constitutive-compatibility/",
+    "status": "merged; TinyFish rendered, canonical index/follow and sitemap confirmed; indexing unmeasured"
+  },
+  "resource": {
+    "title": "Can a finite deformation grid certify hyperelastic agreement?",
+    "path": "research/library/finite-grid-constitutive-discrepancy/index.md",
+    "url": "https://amirreza-asadi.com/research/library/finite-grid-constitutive-discrepancy/",
+    "type": "new standalone educational guide",
+    "priority": "primary Atlas",
+    "status": "staged; deployment pending",
+    "gap": "78 live sitemap URLs, open PRs (none returned), question bank ATLAS-171/174/176 screened. No standalone finite deformation grid versus continuous discrepancy certificate; distinct from Gent locking and parameter feasibility tools.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Can a finite deformation grid certify hyperelastic agreement?",
+      "sitemap": "include after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "state": "pending deployment",
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "public bioRxiv preprint, Oct 14 2026; PubMed PMID 42999324 and PMC confirmed",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "checked": "TinyFish public Methods §§2.1–2.4; finite parent grid, response metrics, supports and sampling; web PubMed status check"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.06056",
+      "status": "arXiv preprint submitted Dec 3 2026",
+      "checked": "TinyFish and web abstract, fixed-witness numerical vs conditional analytical envelopes; no journal quartile or volume claimed"
+    }
+  ],
+  "validation": {
+    "formula": "d=2γ³−2γ; derivative bound L=4; continuous maximum 4/(3√3)",
+    "maximum_kpa": 0.769800358919501,
+    "grid": [
+      {
+        "n": 1,
+        "m": 0,
+        "upper": 2
+      },
+      {
+        "n": 2,
+        "m": 0.75,
+        "upper": 1.75
+      },
+      {
+        "n": 10,
+        "m": 0.768,
+        "upper": 0.968
+      },
+      {
+        "n": 40,
+        "m": 0.76978125,
+        "upper": 0.81978125
+      },
+      {
+        "n": 100,
+        "m": 0.769776,
+        "upper": 0.789776
+      }
+    ],
+    "checks": "JS independently evaluated each grid and exact maximum; formula and thresholds verified; front matter follows existing research-topic layout; related paths present in live sitemap; build pending"
+  },
+  "new_scholarly_deposits": 0
+}

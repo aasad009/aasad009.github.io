@@ -76,3 +76,11 @@
 - [Using reaction moments to validate heterogeneous mechanical digital twins](https://amirreza-asadi.com/research/library/reaction-moments-mechanical-digital-twin/)
 - [Observation-operator mismatch in full-field inverse elasticity](https://amirreza-asadi.com/research/library/observation-operator-mismatch-inverse-elasticity/)
 - [How does residual set change the reference length in hyperelastic calibration?](https://amirreza-asadi.com/research/library/residual-set-reference-length/)
+
+
+## December 11 technical resources
+- [Can a finite deformation grid certify hyperelastic agreement?](https://amirreza-asadi.com/research/library/finite-grid-constitutive-discrepancy/)
+- [How should incremental displacement maps be accumulated for finite-strain elastography?](https://amirreza-asadi.com/research/library/incremental-displacement-composition-elastography/)
+- [Is equibiaxial tension equivalent to uniaxial compression?](https://amirreza-asadi.com/research/library/equibiaxial-tension-uniaxial-compression-equivalence/)
+- [Should different loading modes be tested on the same soft-tissue specimen?](https://amirreza-asadi.com/research/library/paired-specimen-loading-mode-comparison/)
+- [Centered stress-divergence stencil: a checkerboard verification benchmark](https://amirreza-asadi.com/research/library/centered-stress-divergence-checkerboard-benchmark/)

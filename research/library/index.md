@@ -85,6 +85,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Observation-operator mismatch in full-field inverse elasticity](/research/library/observation-operator-mismatch-inverse-elasticity/)
 - [How does residual set change the reference length in hyperelastic calibration?](/research/library/residual-set-reference-length/)
 
+- [Can a finite deformation grid certify hyperelastic agreement?](/research/library/finite-grid-constitutive-discrepancy/)
+- [How should incremental displacement maps be accumulated for finite-strain elastography?](/research/library/incremental-displacement-composition-elastography/)
+- [Is equibiaxial tension equivalent to uniaxial compression?](/research/library/equibiaxial-tension-uniaxial-compression-equivalence/)
+- [Should different loading modes be tested on the same soft-tissue specimen?](/research/library/paired-specimen-loading-mode-comparison/)
+- [Centered stress-divergence stencil: a checkerboard verification benchmark](/research/library/centered-stress-divergence-checkerboard-benchmark/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

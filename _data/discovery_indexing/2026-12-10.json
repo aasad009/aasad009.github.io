@@ -1,0 +1,293 @@
+{
+  "audit_date": "2026-12-10",
+  "main_at_audit": "d769e5850ba6b5ebecdebbde97d62c398389168a",
+  "previous_ledger": "_data/discovery_indexing/2026-12-09.json",
+  "previous_pr": {
+    "number": 75,
+    "merged": true,
+    "merge_commit": "4abcffde41d32d95f16e3e19e144dd1553be805f"
+  },
+  "open_pr_at_audit": [
+    {
+      "number": 82,
+      "status": "open; finite-grid constitutive discrepancy not yet deployed or queued"
+    }
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 78,
+    "net_increase": 6,
+    "robots_allows_crawling": true,
+    "primary_paper_landings_in_sitemap": 3,
+    "new_resources": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/held-out-loading-validation-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/observation-operator-mismatch-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/pairwise-constitutive-compatibility/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/parameter-scaling-jacobian-conditioning/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/reaction-moments-mechanical-digital-twin/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/residual-set-reference-length/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      }
+    ],
+    "verification": "TinyFish fresh public fetch, extracted metadata and links; all six linked from library. Three original landings and two presentation landings independently fetched with correct canonical and index/follow; direct original DOI links; no new scientific claims.",
+    "presentation_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+        "type": "oral conference record; no proceedings DOI verified",
+        "sitemap": true,
+        "self_canonical": true,
+        "robots": "index, follow",
+        "indexed_status": "unknown",
+        "priority": "secondary; carry forward, no new request"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+        "type": "research poster; no proceedings DOI verified",
+        "sitemap": true,
+        "self_canonical": true,
+        "robots": "index, follow",
+        "indexed_status": "unknown",
+        "priority": "secondary; carry forward, no new request"
+      }
+    ]
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/f207e56a-f544-4ab1-b5ca-c249a8db2841",
+    "access": "Authorized account and property verified in browser output; no restrictions reported; read-only",
+    "report": {
+      "observed_date": "2026-12-10",
+      "report_date": "2026-12-09",
+      "indexed_reported": 46,
+      "not_indexed_reported": 20,
+      "previous_indexed_reported": 38
+    },
+    "sitemap": {
+      "status": "Sitemap processed successfully",
+      "submitted": "2026-08-03",
+      "last_read": "2026-12-05",
+      "discovered_pages": 42,
+      "resubmitted": false
+    },
+    "evidence_quality": "Both primary URL inspections returned plausible November 30 2026 crawl times, matching canonical domains and explicit indexed banner. Supersedes anomalous Dec 9 results for these two URLs only; other prior observations remain provisional. Browser-reported transcription, not a direct API response or independently archived screenshot. Atlas discovery section reports temporary processing error; live sitemap contains Atlas and successful sitemap registration remains unchanged."
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "observed_date": "2026-12-10",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "last_crawl_utc": "2026-11-30T13:51:14Z",
+      "google_selected_canonical": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "user_declared_canonical": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": null,
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI; independent public canonical check; no direct API or screenshot evidence",
+      "historical_request": "2026-11-30 accepted; exact request time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-17 to 2026-12-24; no duplicate request"
+    },
+    {
+      "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "observed_date": "2026-12-10",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "last_crawl_utc": "2026-11-30T13:37:24Z",
+      "google_selected_canonical": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "user_declared_canonical": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "referring_sitemap": null,
+      "discovery_warning": "Temporary processing error in discovery section",
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI; independent public canonical check; no direct API or screenshot evidence",
+      "historical_request": "2026-11-30 accepted; exact request time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-17 to 2026-12-24; no duplicate request"
+    }
+  ],
+  "carry_forward": {
+    "previous_accepted": 28,
+    "new_attempts": 0,
+    "new_accepted": 0,
+    "historical_accepted": 28,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-08",
+    "budget_note": "Zero requests on Dec 9 and Dec 10. No repeat requests; preserve history."
+  },
+  "pending_queue_delta": {
+    "prior_active_candidates": 22,
+    "new_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/held-out-loading-validation-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/observation-operator-mismatch-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/pairwise-constitutive-compatibility/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/parameter-scaling-jacobian-conditioning/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/reaction-moments-mechanical-digital-twin/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/residual-set-reference-length/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "newly deployed; check history before any request",
+        "priority": "primary support"
+      }
+    ],
+    "active_candidates": 28,
+    "hold_candidates": 1,
+    "previous_queue_reference": "_data/discovery_indexing/2026-12-09.json",
+    "secondary_candidates_retained": true,
+    "queue_count_note": "Carry-forward count based on prior ledger plus six new candidates, not full URL-level reconciliation."
+  },
+  "next_actions": [
+    "Continue read-only follow-up on remaining Nov 30 submissions in normal window, without duplicate requests.",
+    "Prioritize eligible never-requested primary support after checking actual request history; preserve secondary candidates.",
+    "Monitor successful sitemap registration for refresh; no unchanged resubmission solely for lag or temporary Atlas discovery error.",
+    "No new sites, no deployment; coordinator merge only."
+  ]
+}
