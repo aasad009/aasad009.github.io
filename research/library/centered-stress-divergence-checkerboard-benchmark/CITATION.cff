@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "For the associated scientific study, cite the published article below; this is a separate educational example."
+title: "Centered stress-divergence stencil: a checkerboard verification benchmark"
+authors:
+  - name: "Amirreza Asadi research website (AI-assisted educational resource)"
+date-released: 2026-12-10
+version: 1.0.0
+license: MIT
+url: "https://amirreza-asadi.com/research/library/centered-stress-divergence-checkerboard-benchmark/"
+references:
+  - type: article
+    title: "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    journal: Annals of Biomedical Engineering
+    doi: 10.1007/s10439-026-04321-4

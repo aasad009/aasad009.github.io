@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "d769e5850ba6b5ebecdebbde97d62c398389168a",
+  "resource": {
+    "title": "Is equibiaxial tension equivalent to uniaxial compression?",
+    "path": "research/library/equibiaxial-tension-uniaxial-compression-equivalence/index.md",
+    "url": "https://amirreza-asadi.com/research/library/equibiaxial-tension-uniaxial-compression-equivalence/",
+    "type": "new standalone technical guide",
+    "status": "staged pending central merge and deployment",
+    "priority": "primary OED",
+    "gap": "78-URL live sitemap, main library directory, question bank and open PR titles inspected; no standalone guide on matched equibiaxial tension and uniaxial compression stress conversion and proportional Jacobian rows. Existing unequal biaxial guide addresses two independent force channels, not cross-test equivalence.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Is equibiaxial tension equivalent to uniaxial compression?",
+      "sitemap": "include canonical on deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025",
+      "checked": "PubMed 40614648 and Library published OED_ASADI.pdf excerpts, Sections 2.2, 2.5 and Table 2; limited claims to observation and loading framework"
+    },
+    {
+      "url": "https://docs.software.vt.edu/abaqusv2026/English/SIMACAEMATRefMap/simamat-c-hyperelastic.htm",
+      "checked": "2026 documentation Equivalent Experimental Tests and nominal stress derivation"
+    },
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "checked": "2026 publisher and PMC experimental methods search excerpts, multiple specimen geometries; no quartile or article-volume claims"
+    }
+  ],
+  "validation": {
+    "coefficients_kpa": [
+      [
+        3,
+        2
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "stretch_step": 0.01,
+    "range": [
+      1.01,
+      1.5
+    ],
+    "finite_difference_step": 0.00001,
+    "max_abs_mismatch_kpa": 5.648851697515056e-8,
+    "checks": "Analytical chain rule, pressure elimination, nominal stress transformation, proportional Jacobian rows and independent central differences of each reduced energy; illustrative calculations only; render/build pending"
+  },
+  "previous_resource": {
+    "pr": 69,
+    "merged": true,
+    "sitemap_verified": true,
+    "live_sitemap_count": 78
+  },
+  "new_scholarly_deposits": 0
+}

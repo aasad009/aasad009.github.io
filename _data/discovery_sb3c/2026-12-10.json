@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-10",
+  "role": "SB3C discovery / practical OED",
+  "previous": {
+    "pr": 70,
+    "merged": true,
+    "url": "https://amirreza-asadi.com/research/library/stress-measure-weighting-hyperelastic-design/",
+    "live": true,
+    "canonical_verified": true,
+    "sitemap_present": true,
+    "index_status": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "canonical_verified": true,
+    "sitemap_present": true,
+    "abstract": "unrecovered; prior authentication restriction, no repeat",
+    "scholar_association": "unverified"
+  },
+  "new_resource": {
+    "title": "Should different loading modes be tested on the same soft-tissue specimen?",
+    "url": "https://amirreza-asadi.com/research/library/paired-specimen-loading-mode-comparison/",
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "staged for coordinator",
+    "gap": "78 live sitemap URLs, OED question bank and open PRs 82–85 reviewed; specimen pairing for a mode contrast is distinct from unequal-cost allocation, correlated imaging measurement errors and preconditioning guides",
+    "source_evidence": [
+      {
+        "source": "OED_ASADI.pdf",
+        "sections": "2.2–2.6, Table 2; relevant retrieved excerpts"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+        "claim": "publication metadata verified"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10511383/",
+        "claim": "multi-mode tests on same brain tissue specimens; inter-specimen heterogeneity"
+      },
+      {
+        "url": "https://doi.org/10.1007/s10237-025-02040-8",
+        "claim": "2026 comparative primary study, verified via PMC12963166"
+      }
+    ],
+    "checks": {
+      "n": 6,
+      "tau": 4,
+      "sigma": 1,
+      "paired_variance": 0.3333333333333333,
+      "unpaired_variance": 5.666666666666667,
+      "paired_se": 0.5773502691896257,
+      "unpaired_se": 2.3804761428476167,
+      "se_ratio": 4.123105625617661,
+      "calculation": "JS evaluated exact variance expressions; hypothetical shared additive specimen effect, not observed experimental findings",
+      "front_matter": "existing research-topic layout, unique permalink",
+      "indexing": "not requested"
+    }
+  },
+  "handoff": "Coordinator add navigation and sitemap and verify live render; auditor queue eligible canonical URL after deployment. No shared files changed. TinyFish verified previous page, conference and sitemap; independent source verification via public web, no browser interaction."
+}
