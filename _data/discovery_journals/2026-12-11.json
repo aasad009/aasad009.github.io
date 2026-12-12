@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "78c0271bdfd8d66987e62771dd014124ac87ef95",
+  "previous_pr_79": {
+    "merged": true,
+    "live_verified": "https://amirreza-asadi.com/research/library/residual-set-reference-length/",
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "sitemap_included": true
+  },
+  "live_sitemap_count": 83,
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published; J Mech Behav Biomed Mater 170, 107104 (2025)",
+    "evidence": "Library OED_ASADI.pdf pp. 2–3, Methods 2.1–2.2, stress-material Jacobian and Fisher information; checked directly. PubMed browser challenge; no bypass."
+  },
+  "journal": {
+    "title": "Materials",
+    "issn": "1996-1944",
+    "scope": "Mechanics of Materials section",
+    "quartile": {
+      "system": "2025 JCR released June 2026",
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/journal/materials/news-and-conferences/news/17122"
+    },
+    "output": {
+      "count": 171,
+      "definition": "publisher-listed articles in vol 19 issue 22, second November issue, snapshot crawled Dec 7 and retrieved Dec 11 2026",
+      "source": "https://www.mdpi.com/1996-1944/19/22",
+      "note": "Issue count differs across snapshots; no annual/cumulative count reconfirmed because statistics chart not exposed in retrieved text."
+    }
+  },
+  "scouted": [
+    {
+      "doi": "10.3390/ma19224903",
+      "date": "2026-11-19",
+      "evidence": "Publisher full text abstract, introduction, methods 2.1–2.2; equivalent linear operating-point model; finite-strain extension future work; fixed/limited relaxation spectrum and thermal confounding. No claim of independent validation of OED."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "Can one oscillation frequency identify a relaxation time?",
+      "state": "new draft",
+      "reason": "Distinct frequency-domain structural nonidentifiability compared with time-domain holds, lattice ramps, preconditioning and reference shifts; screened live 83 URLs, question bank, main tree and open PRs 89–96. No matching intent found."
+    },
+    {
+      "intent": "Separate temperature from cycle count using matched thermal histories",
+      "state": "candidate; assess overlap with existing conditioning guide before drafting"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/single-frequency-viscoelastic-identifiability/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator",
+    "navigation": "coordinator add to OED library and shared sitemap/llms",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": true,
+    "primary_doi": true,
+    "worked_example": [
+      {
+        "x": 0.5,
+        "Einf": 2.5,
+        "E1": 2.5,
+        "at_f0": [
+          3,
+          1
+        ],
+        "at_2f0": [
+          3.75,
+          1.25
+        ]
+      },
+      {
+        "x": 1,
+        "Einf": 2,
+        "E1": 2,
+        "at_f0": [
+          3,
+          1
+        ],
+        "at_2f0": [
+          3.6,
+          0.8
+        ]
+      },
+      {
+        "x": 2,
+        "Einf": 1,
+        "E1": 2.5,
+        "at_f0": [
+          3,
+          1
+        ],
+        "at_2f0": [
+          3.3529411764705883,
+          0.5882352941176471
+        ]
+      }
+    ],
+    "site_build": "pending coordinator",
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "limitations": "Illustrative stationary small-strain linear one-branch model; no new experiment or validated hyperviscoelastic law."
+  }
+}

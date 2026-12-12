@@ -13,7 +13,7 @@ lede: "Find every admissible coefficient pair consistent with declared stress in
 
 A best-fit coefficient pair does not tell us whether all observations can be reproduced within their stated error bounds. For two-parameter incompressible Mooney–Rivlin elasticity, prescribed homogeneous deformation makes the measured stress linear in the two energy coefficients. This yields a small, directly inspectable feasibility problem.
 
-The [Noise-Aware Constitutive Compatibility Atlas by Asadi and Laksari (bioRxiv preprint, October 14, 2026)](https://doi.org/10.64898/2026.10.12.758616) asks which constitutive families remain consistent with measured responses under specified tolerances and parameter supports. Its Methods §2.3–2.4 uses pressure-free response components, local normalization and a precomputed response atlas. This independent synthetic example instead uses fixed absolute stress bounds and explicit two-dimensional linear inequalities; it neither implements the paper's atlas nor reproduces its reported results.
+The [Noise-Aware Constitutive Compatibility Atlas by Asadi and Laksari (bioRxiv preprint, October 14, 2026)](https://doi.org/10.64898/2026.10.12.758616) (DOI: 10.64898/2026.10.12.758616) asks which constitutive families remain consistent with measured responses under specified tolerances and parameter supports. Its Methods §2.3–2.4 uses pressure-free response components, local normalization and a precomputed response atlas. This independent synthetic example instead uses fixed absolute stress bounds and explicit two-dimensional linear inequalities; it neither implements the paper's atlas nor reproduces its reported results.
 
 ## Observation model
 
@@ -41,11 +41,25 @@ The runnable benchmark returns the four vertices of the combined Mooney–Rivlin
 
 The intervals are projections of a coupled polygon, not independently selectable ranges or confidence intervals. The generating synthetic pair (2, 4) is feasible. Excluding Neo-Hookean here says nothing about untested families.
 
+## When separate tests fit but no single parameter pair fits both
+
+A family can fit each loading test separately without a common material parameter pair fitting the combined data. For the same material state, the intersection of the test-specific feasible regions must be nonempty.
+
+Keep the coefficient box and deformations above, but replace the nominal tension observation with 24 kPa. The shear observation is still 6 kPa; both have an absolute tolerance of 0.2 kPa. Shear alone is satisfied exactly by (C₁₀, C₀₁) = (6, 0) kPa; tension alone by (48/7, 0) kPa. Yet neither the Mooney–Rivlin family on this box nor its Neo-Hookean subset can satisfy both.
+
+From shear, C₁₀ + C₀₁ ≤ 6.2 kPa. Since C₀₁ is nonnegative, the tension prediction P = 3.5 C₁₀ + 1.75 C₀₁ cannot exceed 3.5 × 6.2 = 21.7 kPa. The tension interval starts at 23.8 kPa, leaving a gap of 2.1 kPa. This is an analytical infeasibility certificate, not a failed optimization run.
+
+How large would a common absolute tolerance ε need to be for these particular observations to become jointly feasible? Necessarily 24 − ε ≤ 3.5(6 + ε), hence ε ≥ 2/3 kPa. The coefficient pair (20/3, 0) kPa attains that bound: its shear and tension predictions are 20/3 and 70/3 kPa, respectively. Both absolute residuals equal 2/3 kPa. Thus the exact minimum common tolerance is 2/3 kPa for this synthetic example, attained even in the nested Neo-Hookean subset. The script checks feasibility separately, jointly and at the threshold.
+
+This threshold diagnoses the discrepancy relative to the assumed box and observation model. It does not justify increasing a tolerance until a preferred family passes. The noise bound should come from independent measurement knowledge. If different specimens, history-dependent behavior, uncertain stretches or signed coefficients are allowed, the conclusion may change. This example uses a deterministic absolute-error rule, not the response-dependent scores of the original Atlas preprint.
+
+For a complementary linear-in-parameters calibration approach, see [Wiesheier, Moreno Mateos and Steinmann (2026), Data-adaptive spline surfaces for non-separable hyperelastic energy functions](https://doi.org/10.1016/j.cma.2026.119245), which formulates homogeneous-test stress calibration as constrained least squares. Least-squares optimization and the bounded-error feasibility question here are distinct.
+
 ## Run and check
 
 Download [feasibility.js](feasibility.js) and run `node feasibility.js`. No third-party packages are needed. The script enumerates intersections of pairs of constraint lines, keeps those satisfying every inequality and reports coordinate bounds. A bounded nonempty polygon (including a segment or point) has an extreme point, so this is a direct feasibility method in exact arithmetic. Floating-point tolerances and nearly parallel lines limit this particular implementation: do not use it as a rigorous certificate near degeneracy.
 
-The mathematical core passed 17 checks, including independently derived coefficient bounds, vertex residuals, zero-width feasible sets, nested-family exclusion and inconsistent observations. [README](README.txt) · [License](LICENSE.txt) · [Citation metadata](CITATION.cff).
+The mathematical core passed 25 checks, including independently derived coefficient bounds, vertex residuals, zero-width feasible sets, nested-family exclusion inconsistent observations and the exact joint-feasibility threshold. [README](README.txt) · [License](LICENSE.txt) · [Citation metadata](CITATION.cff).
 
 ## When not to use this shortcut
 

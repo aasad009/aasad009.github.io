@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-11",
+  "role": "mechanics_digital_twins",
+  "base_commit": "657d530682bfd38f83aa6d0f3dda1294840f8f44",
+  "previous_work": {
+    "pr": 77,
+    "merged": true,
+    "merge_commit": "4abcffde41d32d95f16e3e19e144dd1553be805f",
+    "live_page": "https://amirreza-asadi.com/research/library/reaction-moments-mechanical-digital-twin/",
+    "live_sitemap_inclusion": true,
+    "live_content_verified": true,
+    "canonical_verified": true,
+    "robots": "index, follow"
+  },
+  "live_sitemap_reported_url_count": 83,
+  "resource": "research/library/lateral-constraint-soft-material-compression/index.md",
+  "url": "https://amirreza-asadi.com/research/library/lateral-constraint-soft-material-compression/",
+  "status": "new_standalone_staged_pending_coordinator",
+  "gap": "Live sitemap, repository library directory, question bank and open PR titles checked. No dedicated lateral-restraint/contact diagnostic found. Prior fixture-compliance page uses series compliance; this resource separates lateral constraint and material stiffness. Hold-time topic rejected because a dedicated guide already exists. No shared navigation files edited.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published",
+    "evidence": "Published PDF abstract, Methods p. 5, stress/boundary loss text, Limitations: prescribed multi-load synthetic displacement and boundary reaction benchmarks, experimental boundary uncertainty. Contact diagnostic is a proposed extension."
+  },
+  "independent": [
+    {
+      "doi": "10.18500/1816-9791-2026-26-1-35-45",
+      "source": "https://mmi.sgu.ru/en/articles/determination-of-material-constant-in-indentation-of-circular-hyperelastic-membrane",
+      "scope": "Publisher abstract and citation metadata; friction neglected overestimates the material constant in their particular membrane indentation experiment."
+    },
+    {
+      "doi": "10.1039/D5SM00804B",
+      "source": "https://pubs.rsc.org/en/content/articlehtml/2026/sm/d5sm00804b",
+      "scope": "Publisher article abstract and introduction; issue year 2026, online 2025-12-18. Independent surface displacements and FE inverse determination of linear elastic E and nu."
+    }
+  ],
+  "checks": {
+    "E_kPa": 30,
+    "nu": 0.45,
+    "compression_strain_magnitude": 0.01,
+    "lateral_strain_unconfined": 0.0045000000000000005,
+    "constrained_modulus_kPa": 113.79310344827589,
+    "unconfined_stress_kPa": 0.3,
+    "confined_stress_kPa": 1.137931034482759,
+    "ratio": 3.793103448275863,
+    "calculation": "Executed JS arithmetic; ideal uniform small-strain boundary states only; no FE solver or friction calibration.",
+    "front_matter": "Existing research-topic layout; new slug absent from live sitemap and repository directory; internal related resources present in live sitemap; direct original DOI present.",
+    "build": "Not run; coordinator owns deployment.",
+    "journal_metrics": "No quartile/volume assertions; not separately audited."
+  },
+  "handoff": {
+    "title": "How lateral constraints bias stiffness identification in soft-material compression",
+    "canonical": "https://amirreza-asadi.com/research/library/lateral-constraint-soft-material-compression/",
+    "library_navigation": "Coordinator add index link and verify rendered navigation",
+    "sitemap": "Pending deployment",
+    "indexing": "Pending eligible live URL; no request",
+    "priority": "primary PI-UNet"
+  }
+}
