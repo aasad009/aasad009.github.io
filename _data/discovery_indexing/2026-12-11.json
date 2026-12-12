@@ -1,0 +1,269 @@
+{
+  "audit_date": "2026-12-11",
+  "main_at_audit": "edfe8eeab79cb0a7ecf669734ac921e60cce85a4",
+  "previous_ledger": "_data/discovery_indexing/2026-12-10.json",
+  "previous_pr": {
+    "number": 83,
+    "merged": true,
+    "merge_commit": "5879c4acca7309113053e99e14557763c828e868"
+  },
+  "pr2_verified_merged": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "open_pr_titles": [
+    "Atlas: draft joint-feasibility threshold example and verification handoff",
+    "OED: experimental design robust to a missing measurement"
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 83,
+    "net_increase": 5,
+    "robots_allows_crawling": true,
+    "primary_paper_landings_in_sitemap": 3,
+    "verification": "Fresh TinyFish public sitemap and robots fetch; live library internal links and canonical metadata/DOI links verified for five support resources; not a scientific content validation or full sitemap diff.",
+    "validated_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/finite-grid-constitutive-discrepancy/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/force-image-synchronization-hyperelastic-inversion/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/centered-stress-divergence-checkerboard-benchmark/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      }
+    ],
+    "rechecked_existing": {
+      "url": "https://amirreza-asadi.com/research/library/parameter-scaling-jacobian-conditioning/",
+      "primary_doi": "10.1016/j.jmbbm.2025.107104",
+      "self_canonical": true,
+      "robots": "index, follow",
+      "linked_from_library": true,
+      "direct_doi_link": true
+    },
+    "presentation_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+        "sitemap": true,
+        "priority": "secondary, carry forward",
+        "indexed_status": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+        "sitemap": true,
+        "priority": "secondary, carry forward",
+        "indexed_status": "unknown"
+      }
+    ]
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/17657ba8-1956-4203-88a3-2822470303cb",
+    "access": "Authorized account and property confirmed; no challenge, denial or quota warning reported; read only.",
+    "report": {
+      "observed_date": "2026-12-11",
+      "report_date_display": "12/6/26",
+      "indexed_reported": 46,
+      "not_indexed_reported": 20,
+      "excluded": {
+        "alternate_canonical": 7,
+        "redirect": 2,
+        "discovered_not_indexed": 9,
+        "crawled_not_indexed": 2,
+        "not_found": 0
+      },
+      "date_caveat": "Today UI transcription reports Dec 6, earlier than Dec 9 reported yesterday; no new aggregate trend claim."
+    },
+    "sitemap": {
+      "status": "Success",
+      "submitted": "2026-08-03",
+      "last_read": "2026-12-05",
+      "discovered_pages": 42,
+      "resubmitted": false
+    },
+    "evidence_quality": "No direct API/screenshot; plausible crawl times with timezone not shown; one URL-specific temporary sitemap processing error despite successful registered sitemap. Exact UTC observation timestamp unavailable."
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/model-discrimination/",
+      "observed_date": "2026-12-11",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "last_crawl_display": "Dec 3, 2026, 10:58:56 PM",
+      "last_crawl_timezone": "not shown",
+      "google_selected_canonical": "Inspected URL",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/model-discrimination/",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": null,
+      "fetch": "Successful",
+      "crawler": "Googlebot smartphone",
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI transcription, not direct API/screenshot evidence",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-18 to 2026-12-25; do not re-request unchanged indexed URL"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/optimal-experimental-design/",
+      "observed_date": "2026-12-11",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "last_crawl_display": "Dec 3, 2026, 8:53:07 PM",
+      "last_crawl_timezone": "not shown",
+      "google_selected_canonical": "Inspected URL",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/optimal-experimental-design/",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": "Temporary processing error",
+      "fetch": "Successful",
+      "crawler": "Googlebot smartphone",
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI transcription, not direct API/screenshot evidence",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-18 to 2026-12-25; do not re-request unchanged indexed URL"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/stress-constrained-unet/",
+      "observed_date": "2026-12-11",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "last_crawl_display": "Dec 3, 2026, 10:26:02 PM",
+      "last_crawl_timezone": "not shown",
+      "google_selected_canonical": "Inspected URL",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/stress-constrained-unet/",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": null,
+      "fetch": "Successful",
+      "crawler": "Googlebot smartphone",
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI transcription, not direct API/screenshot evidence",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-18 to 2026-12-25; do not re-request unchanged indexed URL"
+    }
+  ],
+  "carry_forward": {
+    "previous_accepted": 28,
+    "new_attempts": 0,
+    "new_accepted": 0,
+    "historical_accepted": 28,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-08",
+    "last_restriction": "No new restriction observed; historic access error superseded by Dec 2 authorized access; Scholar warning separate.",
+    "budget_note": "No requests Dec 9–11; manual history must be checked before future requests."
+  },
+  "pending_queue_delta": {
+    "prior_active_candidates": 28,
+    "validated_candidates_for_reconciliation": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/finite-grid-constitutive-discrepancy/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/force-image-synchronization-hyperelastic-inversion/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/centered-stress-divergence-checkerboard-benchmark/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/hold-time-hyperelastic-calibration/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "check all prior ledgers and manual history before request; not submitted today",
+        "priority": "primary support"
+      }
+    ],
+    "secondary_candidates_retained": true,
+    "active_candidates": null,
+    "queue_count_note": "Four candidate URLs verified for queue reconciliation, not established as entirely new or disjoint from prior queue. Full URL-level deduplication and fifth net sitemap addition not reconciled; avoid false count."
+  },
+  "next_actions": [
+    "Recheck remaining Nov 30 submissions in 7–14 day window, no duplicates.",
+    "Reconcile five net sitemap additions and full pending history; prioritize unrequested primary support if eligible.",
+    "Monitor sitemap refresh without resubmission while registered sitemap successful; investigate persistent URL-specific errors only if confirmed.",
+    "Coordinator merge only, no deployment initiated."
+  ]
+}

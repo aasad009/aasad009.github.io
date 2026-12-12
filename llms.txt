@@ -84,3 +84,9 @@
 - [Is equibiaxial tension equivalent to uniaxial compression?](https://amirreza-asadi.com/research/library/equibiaxial-tension-uniaxial-compression-equivalence/)
 - [Should different loading modes be tested on the same soft-tissue specimen?](https://amirreza-asadi.com/research/library/paired-specimen-loading-mode-comparison/)
 - [Centered stress-divergence stencil: a checkerboard verification benchmark](https://amirreza-asadi.com/research/library/centered-stress-divergence-checkerboard-benchmark/)
+
+- [Designing hyperelastic tests that survive a missing measurement](https://amirreza-asadi.com/research/library/missing-measurement-hyperelastic-experimental-design/)
+- [Balancing equilibrium and traction losses in physics-informed inverse elasticity](https://amirreza-asadi.com/research/library/equilibrium-traction-loss-gradient-balancing/)
+- [How lateral constraints bias stiffness identification in soft-material compression](https://amirreza-asadi.com/research/library/lateral-constraint-soft-material-compression/)
+- [Mesh convergence of identified material parameters in inverse elasticity](https://amirreza-asadi.com/research/library/mesh-convergence-inverse-elasticity/)
+- [Can a single oscillation frequency identify a viscoelastic relaxation time?](https://amirreza-asadi.com/research/library/single-frequency-viscoelastic-identifiability/)

@@ -27,7 +27,14 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Gent hyperelasticity: locking limits under uniaxial, biaxial and shear loading](/research/library/gent-locking-domain/)
 - [Mooney–Rivlin two-test design calculator](/research/library/mooney-rivlin-two-test-design-calculator/)
 
+- [Designing hyperelastic tests that survive a missing measurement](/research/library/missing-measurement-hyperelastic-experimental-design/)
+- [Can a single oscillation frequency identify a viscoelastic relaxation time?](/research/library/single-frequency-viscoelastic-identifiability/)
+
 ## Scientific machine learning and inverse mechanics
+
+- [Balancing equilibrium and traction losses in physics-informed inverse elasticity](/research/library/equilibrium-traction-loss-gradient-balancing/)
+- [How lateral constraints bias stiffness identification in soft-material compression](/research/library/lateral-constraint-soft-material-compression/)
+- [Mesh convergence of identified material parameters in inverse elasticity](/research/library/mesh-convergence-inverse-elasticity/)
 
 - [Physics-informed AI for inverse problems in solid mechanics](/research/library/physics-informed-ai-solid-mechanics/)
 - [Why a low physics-informed loss does not guarantee identifiable material parameters](/research/library/physics-informed-loss-identifiability/)

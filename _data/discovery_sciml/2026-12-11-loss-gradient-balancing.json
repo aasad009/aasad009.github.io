@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-11",
+  "role": "scientific ML",
+  "base_commit": "edfe8eeab79cb0a7ecf669734ac921e60cce85a4",
+  "resource": {
+    "title": "Balancing equilibrium and traction losses in physics-informed inverse elasticity",
+    "canonical": "https://amirreza-asadi.com/research/library/equilibrium-traction-loss-gradient-balancing/",
+    "path": "research/library/equilibrium-traction-loss-gradient-balancing/index.md",
+    "new_standalone_resource": true,
+    "status": "staged_pending_coordinator",
+    "priority": "PI-UNet"
+  },
+  "gap": "83-URL live sitemap and main library navigation checked, PI-UNet public question collection inspected, three open PR titles unrelated. Existing loss-identifiability guide mentions scaling briefly but does not provide a unit-conversion test or gradient-magnitude/conflict diagnostics. Separate JSON question bank lookup failed; public question collection used instead.",
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published original article 2026; Library PDF title and Methods excerpts checked; DOI web resolver inaccessible in this run"
+    },
+    {
+      "doi": "10.1137/20M1318043",
+      "status": "published 2021, SIAM publisher abstract checked"
+    },
+    {
+      "doi": "10.1137/25M1817601",
+      "status": "published 2026, SIAM publisher abstract checked; nearly incompressible linear elasticity"
+    }
+  ],
+  "checks": {
+    "unitConversions": [
+      {
+        "rawRatio": 16,
+        "re": 0.2,
+        "rb": 0.5,
+        "loss": 0.14500000000000002
+      },
+      {
+        "rawRatio": 0.000016,
+        "re": 0.2,
+        "rb": 0.5,
+        "loss": 0.14500000000000002
+      }
+    ],
+    "gradientE": 10.000000000010001,
+    "gradientB": -1.000000000001,
+    "unweightedMin": -0.0891089108910891,
+    "unweightedGradientAtMin": 8.881784197001252e-16,
+    "weightedGradientAtZero": 0
+  },
+  "previous": {
+    "pr": 76,
+    "merged": true,
+    "canonical": "https://amirreza-asadi.com/research/library/held-out-loading-validation-inverse-elasticity/",
+    "rendered": true,
+    "sitemap_inclusion": true,
+    "indexing": "unmeasured"
+  },
+  "handoff": {
+    "navigation": "Coordinator add resource to research/library/index.md, scientific machine learning section",
+    "sitemap": "Verify generated sitemap and canonical after deployment",
+    "indexing": "Queue after live verification; no request by producer",
+    "build": "not run",
+    "journal_quartile_claims": "none"
+  }
+}

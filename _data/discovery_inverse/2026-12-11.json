@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-11",
+  "role": "inverse identification",
+  "resource_id": "inverse-mesh-convergence",
+  "title": "Mesh convergence of identified material parameters in inverse elasticity",
+  "path": "research/library/mesh-convergence-inverse-elasticity/index.md",
+  "url": "https://amirreza-asadi.com/research/library/mesh-convergence-inverse-elasticity/",
+  "base_commit": "78c0271bdfd8d66987e62771dd014124ac87ef95",
+  "status": "source_verified_pending_merge",
+  "intent": "Discretization-induced parameter bias even with a zero residual; distinct from existing observation-operator mismatch, regularization resolution, material-map transfer, stencil verification and held-out loading guides.",
+  "paper_focus": "PI-UNet",
+  "original_doi": "10.1007/s10439-026-04321-4",
+  "source_evidence": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "checked": "Published library PDF abstract and Methods: synthetic FE generation, mesh and interpolation, finite difference equilibrium and boundary force constraints; discussion limitations.",
+      "limitation": "No new mesh-convergence results claimed for the published benchmarks."
+    },
+    {
+      "doi": "10.1007/s00466-025-02598-1",
+      "checked": "Publisher full-text abstract and introduction, published 2025-01-25, Computational Mechanics 76:251–277.",
+      "limitation": "Independent model/mesh adaptation method demonstrated in linear anisotropy and elastoplastic examples; not PI-UNet validation."
+    }
+  ],
+  "checks": {
+    "previous_pr": 78,
+    "previous_pr_merged": true,
+    "live_sitemap_urls": 83,
+    "previous_resource_live_verified": "https://amirreza-asadi.com/research/library/observation-operator-mismatch-inverse-elasticity/",
+    "previous_page_in_sitemap": true,
+    "previous_page_rendered": true,
+    "question_bank": "Main paper_question_bank.json searched for mesh, discretization, convergence, inverse crime; no literal matches. Live sitemap, library and open PR intents reviewed.",
+    "worked_example": {
+      "method": "Analytical series compliance for exact-integrated piecewise-linear elements; evaluated numerically in JavaScript.",
+      "exact_dimensionless_compliance": 0.6931471805599453,
+      "rows": [
+        {
+          "n": 1,
+          "q": 0.6666666666666666,
+          "modulus_kPa": 96.17966939259756,
+          "bias_percent": -3.8203306074024446
+        },
+        {
+          "n": 2,
+          "q": 0.6857142857142857,
+          "modulus_kPa": 98.92765994667178,
+          "bias_percent": -1.0723400533282246
+        },
+        {
+          "n": 4,
+          "q": 0.6912198912198912,
+          "modulus_kPa": 99.72195092267458,
+          "bias_percent": -0.2780490773254152
+        },
+        {
+          "n": 8,
+          "q": 0.6926605540432034,
+          "modulus_kPa": 99.92979463375313,
+          "bias_percent": -0.07020536624686713
+        },
+        {
+          "n": 16,
+          "q": 0.6930252143309711,
+          "modulus_kPa": 99.9824039926303,
+          "bias_percent": -0.01759600736970235
+        }
+      ]
+    },
+    "build": "Not run; coordinator to verify actual rendering and canonical.",
+    "navigation": "Coordinator add new guide to inverse mechanics library and verify live sitemap inclusion."
+  },
+  "indexing": {
+    "state": "pending deployment; no request made",
+    "priority": "primary-linked new canonical",
+    "coordinator": "Search Visibility Auditor"
+  },
+  "next": "Coordinator batch merge, verify actual deployment, original DOI, canonical, internal link and sitemap; queue eligible URL for auditor."
+}
