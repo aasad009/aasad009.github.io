@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-12",
+  "base": "78c0271bdfd8d66987e62771dd014124ac87ef95",
+  "producer_prs": [
+    89,
+    91,
+    92,
+    94,
+    96,
+    97,
+    98
+  ],
+  "held_prs": [
+    {
+      "pr": 90,
+      "reason": "Draft; Atlas feasibility update explicitly held pending source/overlap review"
+    }
+  ],
+  "previous_live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "count": 83,
+    "net_since_prior_report": 5,
+    "verification": "Fresh TinyFish public sitemap includes all five Dec 11 merged URLs; producer and auditor evidence retained."
+  },
+  "new_pages": [
+    {
+      "pr": 89,
+      "paper": "OED",
+      "path": "research/library/missing-measurement-hyperelastic-experimental-design/index.md",
+      "url": "/research/library/missing-measurement-hyperelastic-experimental-design/",
+      "title": "Designing hyperelastic tests that survive a missing measurement",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; pending merge and live verification",
+      "indexing": "not requested; auditor only"
+    },
+    {
+      "pr": 92,
+      "paper": "PI-UNet",
+      "path": "research/library/equilibrium-traction-loss-gradient-balancing/index.md",
+      "url": "/research/library/equilibrium-traction-loss-gradient-balancing/",
+      "title": "Balancing equilibrium and traction losses in physics-informed inverse elasticity",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; pending merge and live verification",
+      "indexing": "not requested; auditor only"
+    },
+    {
+      "pr": 94,
+      "paper": "PI-UNet",
+      "path": "research/library/lateral-constraint-soft-material-compression/index.md",
+      "url": "/research/library/lateral-constraint-soft-material-compression/",
+      "title": "How lateral constraints bias stiffness identification in soft-material compression",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; pending merge and live verification",
+      "indexing": "not requested; auditor only"
+    },
+    {
+      "pr": 96,
+      "paper": "PI-UNet",
+      "path": "research/library/mesh-convergence-inverse-elasticity/index.md",
+      "url": "/research/library/mesh-convergence-inverse-elasticity/",
+      "title": "Mesh convergence of identified material parameters in inverse elasticity",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; pending merge and live verification",
+      "indexing": "not requested; auditor only"
+    },
+    {
+      "pr": 97,
+      "paper": "OED",
+      "path": "research/library/single-frequency-viscoelastic-identifiability/index.md",
+      "url": "/research/library/single-frequency-viscoelastic-identifiability/",
+      "title": "Can a single oscillation frequency identify a viscoelastic relaxation time?",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; pending merge and live verification",
+      "indexing": "not requested; auditor only"
+    }
+  ],
+  "numeric": {
+    "mesh_moduli": [
+      96.17966939259755,
+      98.92765994667178,
+      99.7219509226746,
+      99.92979463375315,
+      99.98240399263031
+    ],
+    "constrained_ratio": 3.7931034482758634,
+    "loss_scaled": 0.14500000000000002,
+    "loss_min": -0.0891089108910891,
+    "frequency": [
+      [
+        3.75,
+        1.25
+      ],
+      [
+        3.6,
+        0.8
+      ],
+      [
+        3.3529411764705883,
+        0.5882352941176471
+      ]
+    ],
+    "dropout": [
+      167.35073800685078,
+      154.36412603006397,
+      2.8699799225125644
+    ]
+  },
+  "google": {
+    "source_pr": 91,
+    "report_count_indexed": 46,
+    "report_count_unindexed": 20,
+    "report_date": "conflicting transcription (Dec 6 vs Dec 9)",
+    "new_indexing_requests": 0,
+    "three_indexed_support_pages_reported": true
+  },
+  "retrieval": {
+    "source_pr": 98,
+    "direct_hits": "1/3",
+    "direct_or_support": "2/3",
+    "negative_control": "0 hits",
+    "method": "TinyFish web results; not Google or generative AI"
+  },
+  "portfolio": {
+    "central_site": "https://amirreza-asadi.com/",
+    "new_project_launches": 0,
+    "homepage_indexing": "unreconciled",
+    "new_deposits": 0
+  },
+  "validation": "Five producer guides reviewed against relevant published manuscript excerpts and producer ledgers. Parsed JSON, checked unique permalink, primary DOI and internal links against main library, reproduced principal mathematical examples. No local Jekyll build. Preserve Daybreak and other unrelated main files."
+}
