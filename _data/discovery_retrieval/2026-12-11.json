@@ -1,0 +1,130 @@
+{
+  "audit_date": "2026-12-11",
+  "base_commit": "78c0271bdfd8d66987e62771dd014124ac87ef95",
+  "prior_pr": {
+    "number": 80,
+    "merged": true
+  },
+  "prior_ledger": "_data/discovery_retrieval/2026-12-09.json",
+  "scope": "Separate neutral search queries to remove mixed-batch attribution ambiguity; confirm OED link deployment and check PI-UNet repository availability.",
+  "deployment": {
+    "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+    "method": "TinyFish fetch_content ttl=0, links and page metadata",
+    "canonical_confirmed": true,
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "observed_link": "https://experts.arizona.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "Previous institutional link is live; not evidence of Google indexing."
+  },
+  "coverage": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1007/s10439-026-04321-4",
+    "record_id": "https://openalex.org/W7172208141",
+    "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "publication_date": "2026-08-02",
+    "version": "publishedVersion",
+    "oa_status": "closed",
+    "any_repository_has_fulltext": false,
+    "oa_url": null,
+    "status": "Current fetched OpenAlex response reports closed access and no repository full text; absence in aggregator does not establish no deposit or noncompliance. Accepted manuscript deposit remains unresolved."
+  },
+  "retrieval": {
+    "platform": "TinyFish public web search, default web domain, separate unfiltered queries, first returned page (10 results per query). No author names, DOI, exact manuscript titles or site filters in queries.",
+    "date": "2026-12-11",
+    "queries": [
+      {
+        "paper": "OED",
+        "doi": "10.1016/j.jmbbm.2025.107104",
+        "query": "how to choose loading modes for stable nonlinear elastic parameter estimation under noisy stress measurements",
+        "direct_paper_hit": false,
+        "first_party_support_hit": true,
+        "returned_position": 5,
+        "returned_url": "https://amirreza-asadi.com/research/hyperelastic-material-characterization",
+        "verified_canonical": "https://amirreza-asadi.com/research/hyperelastic-material-characterization/",
+        "verified_link": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+        "notes": "Supporting page links to publication landing page, whose authoritative DOI was separately verified. Not a direct paper result.",
+        "returned_urls": [
+          "https://arxiv.org/pdf/2402.19357",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC9035135/",
+          "https://sciencedirect.com/science/article/pii/S0888327020308918",
+          "https://scholar.lib.vt.edu/ejournals/MODAL/ijaema_v7n3/benhafsi/benhafsi.pdf",
+          "https://amirreza-asadi.com/research/hyperelastic-material-characterization",
+          "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2019.00149/full",
+          "https://arxiv.org/html/1604.08069v1",
+          "https://arxiv.org/html/2612.02550",
+          "https://arxiv.org/pdf/2610.32124",
+          "https://web.ics.purdue.edu/~gonza226/SM2/Lecture-12.pdf"
+        ]
+      },
+      {
+        "paper": "PI-UNet",
+        "doi": "10.1007/s10439-026-04321-4",
+        "query": "three dimensional displacement inverse elasticity neural network equilibrium boundary force heterogeneous soft tissue parameters",
+        "direct_paper_hit": false,
+        "first_party_support_hit": false,
+        "returned_urls": [
+          "https://arxiv.org/pdf/2611.34310v1.pdf",
+          "https://www.sciencedirect.com/science/article/abs/pii/S1751616124001747",
+          "https://link.springer.com/10.1007/s00466-024-02516-x",
+          "https://hal.science/hal-05117217v1/file/LEM3_EJMSOL_MERAGHNI.pdf",
+          "https://arxiv.org/html/2611.26528",
+          "https://advanced.onlinelibrary.wiley.com/doi/10.1002/advs.202300439",
+          "https://link.springer.com/article/10.1038/s41524-026-02027-8",
+          "https://ui.adsabs.harvard.edu/abs/2025arXiv250614036S/abstract",
+          "https://nature.com/articles/s41524-026-02027-8",
+          "https://link.springer.com/article/10.1007/s10439-026-04015-x"
+        ]
+      },
+      {
+        "paper": "Atlas",
+        "doi": "10.64898/2026.10.12.758616",
+        "query": "how to distinguish hyperelastic constitutive families when experimental measurement error makes multiple models plausible",
+        "direct_paper_hit": true,
+        "first_party_support_hit": false,
+        "returned_positions": [
+          7,
+          8
+        ],
+        "returned_urls": [
+          "https://arxiv.org/html/2510.24747v2",
+          "https://arxiv.org/html/2601.14965v2",
+          "https://www.wolfram.com/xid/0j7gk7wkx743f3xicgwoqyo2603wltq3iaqplcs9iwiwgbbslf7uew63uqm-b768i/",
+          "https://www2.american-usa.com/report/u8N6YKUP8FWB/IDENTIFICATION+OF+THE+HYPERELASTIC+CONSTITUTIVE+MODEL",
+          "https://biomechanics.stanford.edu/paper/JMPS26a.pdf",
+          "https://hal.science/hal-05709206/document",
+          "https://pubmed.ncbi.nlm.nih.gov/42999324",
+          "https://biorxiv.org/content/10.64898/2026.10.12.758616v1.full-text",
+          "https://www.comsol.com/blogs/fitting-measured-data-to-different-hyperelastic-material-models",
+          "https://arxiv.org/abs/2611.26528"
+        ]
+      },
+      {
+        "paper": "negative control",
+        "query": "lithium ion battery thermal runaway cooling finite volume simulation",
+        "target_paper_hits": 0,
+        "first_party_hits": 0,
+        "returned_urls": [
+          "https://doi.org/10.4271/2013-01-1534",
+          "https://www.youtube.com/watch?v=pVGmzuyYbTo",
+          "https://cea.hal.science/cea-05527865/document",
+          "https://sciencedirect.com/science/article/pii/S2214157X23010559",
+          "https://sciencedirect.com/science/article/pii/S2949821X25002285",
+          "https://link.springer.com/chapter/10.1007/978-981-97-3648-5_2",
+          "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/esi2.70013",
+          "https://www.sciencedirect.com/science/article/pii/S2352152X26020736",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC12227631",
+          "https://frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2024.1329392/full"
+        ]
+      }
+    ],
+    "summary": "Direct original paper hit for 1/3 target queries; direct or verified first-party support hit for 2/3; one negative control yielded no target records in returned results.",
+    "limitations": "Positions are tool-returned list order only, not Google organic ranking. One query per paper, one negative control; not a representative benchmark or evidence of temporal improvement versus Dec 9 combined queries. Independent generative AI retrieval unmeasured."
+  },
+  "metadata_source_review": "Both author names are present in source publication front matter and SEO Liquid emits one citation_author tag per author. TinyFish summary only exposed first occurrence; do not treat that parser output as missing coauthor. No template changes necessary.",
+  "handoff": "PI-UNet broad-query miss merits priority: test existing scientific navigation and relevant useful independent content gaps before adding pages. Preserve preprint label for Atlas; do not infer citation counts or new publications. Coordinator may incorporate ledger in consolidated report; no public page edits or deployment claim.",
+  "limitations": "No new manuscript-dependent scientific claims made. No independent AI test, new accounts, manuscript deposits, browser automation, sitemap or indexing requests, paid purchases, or schedule changes."
+}
