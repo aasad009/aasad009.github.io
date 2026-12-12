@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "3ba49506567545fd186fdc599121d84e23513622",
+  "resource": {
+    "title": "Can a negative Mooney–Rivlin coefficient produce an unreliable compression response?",
+    "path": "research/library/negative-mooney-rivlin-coefficient-stability/index.md",
+    "url": "https://amirreza-asadi.com/research/library/negative-mooney-rivlin-coefficient-stability/",
+    "type": "new standalone educational technical guide",
+    "status": "staged pending coordinated deployment",
+    "priority": "primary OED",
+    "gap": "Live 88-URL sitemap, main library navigation, paper question bank relevant entries and open PR titles reviewed. Existing Gent domain, Mooney–Rivlin identifiability and stress measure guides do not supply this negative-coefficient compression tangent worked example. No Poynting guide added because simple-shear normal-force identifiability is already covered.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Can a negative Mooney–Rivlin coefficient produce an unreliable compression response?",
+      "sitemap": "verify canonical entry after deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025",
+      "checked": "Published Library PDF excerpts, Sections 2.2 and 2.4, Table 2 and article metadata; limited claims to stress–material Jacobian framework."
+    },
+    {
+      "doi": "10.1007/s10659-025-10183-z",
+      "status": "2026 journal volume, online 2025-12-17",
+      "checked": "Publisher full text abstract, introduction, Mooney–Rivlin example and Hill criterion; no quartile or volume-of-output claims."
+    },
+    {
+      "url": "https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-fithyperconst.htm",
+      "checked": "Drucker stability subsection, positive definite tangent in Kirchhoff stress/log strain."
+    }
+  ],
+  "validation": {
+    "coefficients_kpa": [
+      5,
+      -2
+    ],
+    "mu0_kpa": 6,
+    "initial_nominal_tangent_kpa": 18,
+    "nominal_turning_stretch": 0.5531796395909201,
+    "range": [
+      0.5,
+      1.8
+    ],
+    "increment": 0.01,
+    "finite_difference_step": 0.00001,
+    "max_stress_error_kpa": 9.590878313758822e-9,
+    "max_tangent_error_kpa": 1.277753618467159e-7,
+    "method": "Analytical differentiation, independent numerical central difference of reduced energy and stress, bisection of nominal tangent; illustrative only, no new experimental data; build pending."
+  },
+  "previous_resource": {
+    "pr": 85,
+    "merged": true,
+    "live_url": "https://amirreza-asadi.com/research/library/equibiaxial-tension-uniaxial-compression-equivalence/",
+    "sitemap_verified": true,
+    "live_sitemap_count": 88
+  },
+  "new_scholarly_deposits": 0
+}
