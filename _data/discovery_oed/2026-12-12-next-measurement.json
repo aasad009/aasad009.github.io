@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-12",
+  "role": "OED",
+  "resource_id": "oed-sequential-hyperelastic-measurement-selection",
+  "title": "Choosing the next measurement in hyperelastic material calibration",
+  "path": "research/library/sequential-hyperelastic-measurement-selection/index.md",
+  "url": "https://amirreza-asadi.com/research/library/sequential-hyperelastic-measurement-selection/",
+  "base_commit": "3ba49506567545fd186fdc599121d84e23513622",
+  "status": "source_verified_pending_merge",
+  "intent": "Select one additional measurement conditional on existing full-rank information and assess predeclared coefficient precision threshold.",
+  "overlap_review": "Live sitemap reports 88 URLs, library and OED Q&A checked; existing Fisher information, prediction-target, cost, robust and missing-observation guides concern different decisions. Question bank first 100 lines and OED benchmark first 170 lines checked. Open PR #90 Atlas draft ledger only; PR #2 and #89 confirmed merged. New intent is incremental choice and stopping rather than whole protocol selection.",
+  "prior_resource": {
+    "pr": 89,
+    "merged": true,
+    "merge_commit": "99cf2abbfd3a6befb3bf6f22eb8df514fe0e17d5",
+    "url": "https://amirreza-asadi.com/research/library/missing-measurement-hyperelastic-experimental-design/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_listing": "title present in live library",
+    "direct_doi": true,
+    "indexed": "unconfirmed"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025, Library PDF pp. 1–3 and PubMed/OpenAlex",
+      "locator": "Table 2, section 2.2 equations 6–7",
+      "claim": "stress-material Jacobian and additive information from independent observations",
+      "limitation": "Incremental determinant lemma, covariance update and stopping exercise are educational extension."
+    },
+    {
+      "doi": "10.1137/25M1735329",
+      "status": "2026 journal article; publisher abstract",
+      "locator": "public abstract",
+      "claim": "sequential Bayesian design with incremental information gain bounds for PDE inverse problems",
+      "limitation": "No full text access; no validation claim for hyperelasticity."
+    }
+  ],
+  "checks": {
+    "method": "NumPy direct 2x2 updated information inverse/determinant against rank-one update and determinant lemma",
+    "initial_determinant": 0.12656611458280065,
+    "determinant_ratios": [
+      2,
+      62.2332851225284,
+      783.5275870325938
+    ],
+    "coefficient_sd_kpa": [
+      [
+        4.29592748,
+        6.26513525
+      ],
+      [
+        1.0061803,
+        1.0095089
+      ],
+      [
+        0.63988334,
+        0.36162205
+      ]
+    ],
+    "max_covariance_absolute_error": 5.9e-13,
+    "max_determinant_ratio_absolute_error": 3.5e-13,
+    "front_matter": "checked required keys and permalink",
+    "internal_links": "all three in live sitemap",
+    "direct_doi": true,
+    "build": "pending coordinator"
+  },
+  "scouting": {
+    "date": "2026-12-12",
+    "sources": "TinyFish research search and publisher abstract fetch; public search metadata",
+    "quartile_and_annual_output": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include on coordinated deployment with accurate lastmod",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "priority": "normal",
+    "requested": false,
+    "indexed": "unmeasured",
+    "next": "coordinator merge/build, producer verify public URL and auditor inspect within quota"
+  },
+  "new_scholarly_deposits": 0
+}
