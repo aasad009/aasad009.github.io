@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "role": "OED",
+  "resource_id": "oed-finite-difference-stress-material-jacobian",
+  "title": "Checking finite-difference stress–material Jacobians before experimental design",
+  "path": "research/library/finite-difference-stress-material-jacobian/index.md",
+  "url": "https://amirreza-asadi.com/research/library/finite-difference-stress-material-jacobian/",
+  "base_commit": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "status": "source_verified_pending_merge",
+  "intent": "Numerical verification of stress-material sensitivity columns before using singular values or information criteria; answers OED-004/006/008.",
+  "overlap_review": "Live sitemap title reports 93 URLs; question bank and benchmark excerpts and rendered Q&A checked. Existing scaling, correlated noise and sequential design guides concern different decisions. No dedicated finite-difference Jacobian verification page found.",
+  "prior_resource": {
+    "pr": 100,
+    "merged": true,
+    "merge_commit": "519a347ee5ebddd4eac81cf2c5831530d1a99783",
+    "url": "https://amirreza-asadi.com/research/library/sequential-hyperelastic-measurement-selection/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_listing": true,
+    "direct_doi": true,
+    "indexed": "unconfirmed"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025; Library PDF pp. 1–3 and PubMed PMID 40614648",
+      "locator": "§2.2 and Table 2",
+      "claim": "stress-material derivatives and conditioning/determinant design criteria",
+      "limitation": "finite-difference tutorial is an educational extension"
+    },
+    {
+      "doi": "10.1007/s00466-026-02850-2",
+      "status": "published September 6 2026",
+      "locator": "publisher HTML abstract, Results and Discussion",
+      "claim": "differentiable equilibrium-based inverse method tested with synthetic partial observations",
+      "limitation": "not evidence for particular perturbation steps"
+    }
+  ],
+  "checks": {
+    "analytic_derivative": 0.5016637178468497,
+    "central_difference_h_0_0001": 0.5016637178822947,
+    "rounded_difference_h_0_000001": 4.999999999810711,
+    "method": "JavaScript analytic and central difference with rounded/unrounded outputs; Python reproduction supplied",
+    "front_matter": "required keys, permalink checked",
+    "internal_links": "verified in live sitemap",
+    "build": "pending coordinator"
+  },
+  "scouting": {
+    "method": "TinyFish search and publisher fetch; PubMed and publisher metadata corroborated",
+    "quartile_and_annual_output": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include after coordinated merge with accurate lastmod",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "priority": "normal",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "new_scholarly_deposits": 0
+}
