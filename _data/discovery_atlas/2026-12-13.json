@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "role": "Atlas",
+  "base_sha": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "ancestry": "main ahead 119 of df324dec3ff0b48a64ce5a2bb75fe57254c0ce07; merge base verified",
+  "prior_resource": {
+    "pr": 90,
+    "merge_sha": "519a347ee5ebddd4eac81cf2c5831530d1a99783",
+    "url": "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/",
+    "status": "merged; updated joint-feasibility section rendered by TinyFish; canonical correct; robots index/follow; in live sitemap; Google indexing unmeasured"
+  },
+  "screening": {
+    "sitemap_urls": 93,
+    "open_prs": "one OED finite-difference stress-material Jacobian PR; no Atlas PR returned",
+    "question_bank": "_data/paper_question_bank.json relevant Atlas stiffness/noise questions ATLAS-111–120; live Atlas Q&A, finite-grid and shear-stiffening pages inspected",
+    "reason": "Distinct deformation-path derivative measurement noise/bias tradeoff, not OED parameter Jacobian or existing stress discrepancy grid certification; no duplicate page found."
+  },
+  "resource": {
+    "type": "new standalone educational guide",
+    "path": "research/library/tangent-stiffness-bounded-stress-noise/index.md",
+    "url": "https://amirreza-asadi.com/research/library/tangent-stiffness-bounded-stress-noise/",
+    "priority": "primary Atlas",
+    "status": "staged; not merged or deployed",
+    "navigation": "Coordinator add to library navigation and ensure canonical in live sitemap; auditor alone considers indexing after deployment."
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint, posted 2026-10-14; no later publication verified",
+      "evidence": "Prior ledgers checked public Methods 2.1–2.4, re-used only broad conditional compatibility description. TinyFish PubMed direct presented browser cookie challenge; stopped. Public search metadata and bioRxiv collection independently reconfirmed bibliographic identity; no new paper-specific results."
+    },
+    {
+      "doi": "10.1007/s00707-026-04864-6",
+      "title": "An input-convex physics-informed constitutive artificial neural network for finite hyperelasticity: architecture, approximation scope, and variational identifiability",
+      "authors": "Koffi Enakoutsa and Anqi Li",
+      "year": 2026,
+      "journal": "Acta Mechanica",
+      "evidence": "TinyFish Springer public abstract and appendix preview; abstract only used for comparison. Subscription full text not accessed. No quartile or volume claim."
+    }
+  ],
+  "validation": {
+    "checks": "8 JS arithmetic checks passed: matching center stresses, analytic tangent, centered secant, bound, exclusion both nominal and worst-case, all table bias bounds and optimal increment comparison.",
+    "h_opt": 0.13572088082974532,
+    "b_opt": 0.2210418899184232,
+    "interval_h_point_one": [
+      12.8,
+      13.28
+    ],
+    "worst_lower": 12.6,
+    "front_matter": "Matches existing research-topic layout; canonical slug identical to path; all internal link destinations present in verified 93-URL live sitemap; direct DOI links included.",
+    "build": "Pending coordinator; no build triggered."
+  },
+  "indexing": {
+    "requested": false,
+    "indexed": "unmeasured",
+    "state": "not deployed"
+  },
+  "new_scholarly_deposits": 0,
+  "coordinator_handoff": "Review bounded-noise guide, link in library index, validate build and deploy centrally. Record actual live URL then queue auditor if eligible. Preserve translations and existing demos."
+}
