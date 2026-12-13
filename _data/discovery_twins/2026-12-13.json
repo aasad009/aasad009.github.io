@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "role": "mechanics_digital_twins",
+  "base_commit": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "previous_work": {
+    "pr": 94,
+    "merged": true,
+    "merge_commit": "99cf2abbfd3a6befb3bf6f22eb8df514fe0e17d5",
+    "live_page": "https://amirreza-asadi.com/research/library/lateral-constraint-soft-material-compression/",
+    "live_sitemap_inclusion": true,
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "library_link_verified": true
+  },
+  "live_sitemap_reported_url_count": 93,
+  "resource": "research/library/geometric-scaling-mechanical-digital-twins/index.md",
+  "url": "https://amirreza-asadi.com/research/library/geometric-scaling-mechanical-digital-twins/",
+  "status": "new_standalone_staged_pending_coordinator",
+  "gap": "Sitemap and rendered library checked; pending PRs 107–110 are distinct. Prior preload topic already covered; geometric similitude of full-field forward solutions, forces, energy and structural stiffness is not a dedicated guide in current sitemap. Question bank checked for related intent; no claim of novel research.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published",
+    "evidence": "Published PDF abstract, Methods (synthetic FE loadings, strain stack, equilibrium and face-average boundary constraints) and limitations (no held-out loading, experimental validation pending). Scaling is proposed verification, not paper result."
+  },
+  "independent": [
+    {
+      "doi": "10.3390/biomimetics11100691",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42930243/",
+      "scope": "Published abstract and PMC search excerpt; direct PMC page returned challenge, not bypassed."
+    },
+    {
+      "source": "https://arxiv.org/abs/2608.20967",
+      "doi": "10.48550/arXiv.2608.20967",
+      "scope": "2026 preprint; official arXiv abstract and Methods 3.1 inspected; gravity-loaded beams and transfer across geometry/stiffness; no exact scaling validation claimed."
+    }
+  ],
+  "checks": {
+    "stress_kPa": 5.055555555555555,
+    "force_N": 0.5055555555555555,
+    "scaled_force_N": 2.022222222222222,
+    "displacement_mm": 3.999999999999999,
+    "scaled_displacement_mm": 7.999999999999998,
+    "tangent_N_per_mm": 0.10787037037037038,
+    "scaled_tangent_N_per_mm": 0.21574074074074076,
+    "work_N_mm": 1.0666666666666647,
+    "scaled_work_N_mm": 8.533333333333317,
+    "calculation": "Executed arithmetic and checked reference dimensions and assumptions; not FE or experiments.",
+    "journal_metrics": "Not audited; no quartile or output claims.",
+    "build": "Pending coordinator."
+  },
+  "handoff": {
+    "title": "How force and displacement scale in geometrically similar mechanical digital twins",
+    "canonical": "https://amirreza-asadi.com/research/library/geometric-scaling-mechanical-digital-twins/",
+    "library_navigation": "Add library index link and verify rendered navigation",
+    "sitemap": "Pending deployment",
+    "indexing": "Pending eligible live URL; no individual request",
+    "priority": "primary PI-UNet"
+  }
+}
