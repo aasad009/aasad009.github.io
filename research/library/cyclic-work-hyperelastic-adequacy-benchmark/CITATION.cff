@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this educational software, cite this resource and consult the related preprint for its separate methodology."
+title: "Cyclic work as a bounded-error test of hyperelastic model adequacy"
+type: software
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+version: 1.0.0
+date-released: 2026-12-12
+license: MIT
+url: "https://amirreza-asadi.com/research/library/cyclic-work-hyperelastic-adequacy-benchmark/"
+repository-code: "https://github.com/aasad009/aasad009.github.io/tree/main/research/library/cyclic-work-hyperelastic-adequacy-benchmark/"
+references:
+  - type: article
+    title: "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    journal: bioRxiv
+    doi: 10.64898/2026.10.12.758616

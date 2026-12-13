@@ -52,6 +52,17 @@ function run(){
   check("zero-row contradiction",feasible([{mode:"uniaxial",x:1,y:1,e:0}]).length===0);
   check("parameter bounds affect feasibility",feasible([shear,tension],1).length===0);
   let rejected=false;try{feasible([{...shear,e:-1}]);}catch{rejected=true;}check("negative uncertainty rejected",rejected);
+  const high={...tension,y:24}, threshold=2/3;
+  check("high tension alone MR feasible",feasible([high]).length>0);
+  check("high tension alone NH feasible",feasible([high],10,true).length>0);
+  check("separate tests have no common MR witness",feasible([shear,high]).length===0);
+  check("separate tests have no common NH witness",feasible([shear,high],10,true).length===0);
+  const withBound=e=>[{...shear,e},{...high,e}];
+  check("below critical tolerance excluded",feasible(withBound(threshold-1e-5)).length===0);
+  const at=feasible(withBound(threshold));
+  check("critical tolerance singleton",at.length===1&&near(at[0][0],20/3)&&near(at[0][1],0));
+  check("critical tolerance NH witness",feasible(withBound(threshold),10,true).length===1);
+  check("above threshold feasible",feasible(withBound(threshold+1e-5)).length>0);
   return {passed:tests.length,tests,shearOnly:{MR:bounds(a),NH:bounds(n1)},combined:{MR:z,NH:bounds(n2),vertices:b}};
 }
 

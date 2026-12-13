@@ -1,0 +1,307 @@
+{
+  "audit_date": "2026-12-12",
+  "main_at_audit": "3ba49506567545fd186fdc599121d84e23513622",
+  "previous_ledger": "_data/discovery_indexing/2026-12-11.json",
+  "previous_pr": {
+    "number": 91,
+    "merged": true,
+    "merge_commit": "99cf2abbfd3a6befb3bf6f22eb8df514fe0e17d5"
+  },
+  "pr2_verified_merged": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "open_pr_titles": [
+    "OED: selecting the next measurement and a precision stopping rule",
+    "Atlas: joint-feasibility threshold example and executable regression checks"
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 88,
+    "net_increase": 5,
+    "robots_allows_crawling": true,
+    "primary_paper_landings_in_sitemap": 3,
+    "verification": "Fresh TinyFish extracted sitemap and robots, rendered library links and five coordinated-batch pages. Technical link/metadata check, not independent scientific or publication-version verification. Count based on extracted sitemap; raw XML lastmod and full historical set difference not checked.",
+    "validated_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/equilibrium-traction-loss-gradient-balancing/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/lateral-constraint-soft-material-compression/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/mesh-convergence-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/missing-measurement-hyperelastic-experimental-design/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/single-frequency-viscoelastic-identifiability/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      }
+    ],
+    "presentation_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+        "sitemap": true,
+        "priority": "secondary",
+        "indexed_status": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+        "sitemap": true,
+        "priority": "secondary",
+        "indexed_status": "unknown"
+      }
+    ]
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/91c97e8a-c5ae-4e70-a306-56496480d97d",
+    "access": "Correct authorized account and Domain property reported; no access denial, CAPTCHA, automated-query warning, login challenge, 429 or quota warning.",
+    "report": {
+      "observed_date": "2026-12-12",
+      "report_date_display": "12/6/26",
+      "indexed_reported": 46,
+      "not_indexed_reported": 20,
+      "excluded": {
+        "alternate_canonical": 7,
+        "redirect": 2,
+        "discovered_not_indexed": 9,
+        "crawled_not_indexed": 2,
+        "not_found": 0
+      }
+    },
+    "sitemap": {
+      "status": "Success",
+      "submitted": "2026-08-03",
+      "last_read": "2026-12-05",
+      "discovered_pages": 42,
+      "resubmitted": false
+    },
+    "evidence_quality": "Browser UI transcription only, no direct API/screenshot. Exact UTC observation timestamp not captured. Temporary processing error for one inspected URL despite successful registered sitemap."
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/mooney-rivlin-identifiability/",
+      "observed_date": "2026-12-12",
+      "banner": "URL Inspection",
+      "page_indexing": "Page is indexed",
+      "url_is_on_google": true,
+      "last_crawl_display": "Dec 3, 2026, 8:58:45 PM",
+      "last_crawl_timezone": "not shown",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/mooney-rivlin-identifiability/",
+      "google_selected_canonical": "Inspected URL",
+      "referring_sitemap": null,
+      "discovery_warning": "Temporary processing error",
+      "referring_pages": [
+        "https://amirreza-asadi.com/research/library/",
+        "https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/"
+      ],
+      "fetch": "Successful",
+      "crawler": "Googlebot smartphone",
+      "crawl_allowed": true,
+      "indexing_allowed": true,
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI transcription, not direct API/screenshot evidence",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-19 to 2026-12-26; no re-request of unchanged indexed URL"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/constitutive-model-selection/",
+      "observed_date": "2026-12-12",
+      "banner": "URL Inspection",
+      "page_indexing": "Page is indexed",
+      "url_is_on_google": true,
+      "last_crawl_display": "Dec 4, 2026, 4:44:04 AM",
+      "last_crawl_timezone": "not shown",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/constitutive-model-selection/",
+      "google_selected_canonical": "Inspected URL",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": null,
+      "referring_pages": [
+        "https://amirreza-asadi.com/research/library/",
+        "https://amirreza-asadi.com/research/library/nested-hyperelastic-models/"
+      ],
+      "fetch": "Successful",
+      "crawler": "Googlebot smartphone",
+      "crawl_allowed": true,
+      "indexing_allowed": true,
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI transcription, not direct API/screenshot evidence",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-19 to 2026-12-26; no re-request of unchanged indexed URL"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/nonlinear-inverse-elastography/",
+      "observed_date": "2026-12-12",
+      "banner": "URL Inspection",
+      "page_indexing": "Page is indexed",
+      "url_is_on_google": true,
+      "last_crawl_display": "Dec 3, 2026, 8:41:35 PM",
+      "last_crawl_timezone": "not shown",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/nonlinear-inverse-elastography/",
+      "google_selected_canonical": "Inspected URL",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": null,
+      "referring_pages": [
+        "https://amirreza-asadi.com/research/library/"
+      ],
+      "fetch": "Successful",
+      "crawler": "Googlebot smartphone",
+      "crawl_allowed": true,
+      "indexing_allowed": true,
+      "indexed_confirmed": true,
+      "confidence": "consistent authorized browser-reported UI transcription, not direct API/screenshot evidence",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-19 to 2026-12-26; no re-request of unchanged indexed URL"
+    }
+  ],
+  "carry_forward": {
+    "previous_accepted": 28,
+    "new_attempts": 0,
+    "new_accepted": 0,
+    "historical_accepted": 28,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-08",
+    "last_restriction": "No new restriction; earlier Search Console access error superseded Dec 2; Scholar warning separate.",
+    "budget_note": "No requests in this session; check manual history before next request."
+  },
+  "pending_queue_delta": {
+    "validated_candidates_for_reconciliation": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/equilibrium-traction-loss-gradient-balancing/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/lateral-constraint-soft-material-compression/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/mesh-convergence-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/missing-measurement-hyperelastic-experimental-design/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/single-frequency-viscoelastic-identifiability/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile earlier ledger and manual history before submission",
+        "priority": "primary support"
+      }
+    ],
+    "secondary_candidates_retained": true,
+    "active_candidates": null,
+    "queue_count_note": "Five coordinated-batch pages verified; exact deduplicated historical pending count not established."
+  },
+  "next_actions": [
+    "Complete remaining Nov 30 reinspection: research/library/, noise-aware-inversion/, biomechanical-imaging-benchmarks/ (check prior observations before selecting).",
+    "Reconcile historical requests and newly validated primary support candidates; only submit eligible unrequested URLs within shared rolling budget.",
+    "Investigate persistent sitemap discovery discrepancy using registered sitemap evidence; do not routinely resubmit unchanged successful sitemap.",
+    "Coordinator integration only; no independent deployment."
+  ]
+}

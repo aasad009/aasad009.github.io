@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-13",
+  "base": "565627b8bee3516e48dc355b2cffdca1dbcfd334",
+  "producer_prs": [
+    90,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "previous_live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "count": 88,
+    "net_since_prior_report": 5,
+    "verified_doi_links": 5,
+    "source": "Fresh TinyFish fetch: five prior URLs self-canonical index/follow, direct DOI and library navigation; robots allow."
+  },
+  "new_pages": [
+    {
+      "pr": 100,
+      "title": "Choosing the next measurement in hyperelastic material calibration",
+      "url": "/research/library/sequential-hyperelastic-measurement-selection/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; deployment pending; auditor only after live"
+    },
+    {
+      "pr": 102,
+      "title": "How should missing displacement voxels be handled before strain reconstruction?",
+      "url": "/research/library/missing-displacement-mask-strain-reconstruction/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; deployment pending; auditor only after live"
+    },
+    {
+      "pr": 103,
+      "title": "Can a negative Mooney–Rivlin coefficient produce an unreliable compression response?",
+      "url": "/research/library/negative-mooney-rivlin-coefficient-stability/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; deployment pending; auditor only after live"
+    },
+    {
+      "pr": 104,
+      "title": "Can unintended bending bias a hyperelastic tensile calibration?",
+      "url": "/research/library/tensile-bending-alignment-hyperelastic-calibration/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; deployment pending; auditor only after live"
+    },
+    {
+      "pr": 105,
+      "title": "Cyclic work as a bounded-error test of hyperelastic model adequacy",
+      "url": "/research/library/cyclic-work-hyperelastic-adequacy-benchmark/",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "source validated; deployment pending; auditor only after live"
+    }
+  ],
+  "revision": {
+    "pr": 90,
+    "url": "/research/library/bounded-error-parameter-feasibility/",
+    "reason": "Same intent; add common-witness threshold, not a new canonical."
+  },
+  "validation": {
+    "checks": {
+      "sequential": [
+        [
+          2.0000000000000844,
+          4.295927481164588,
+          6.265135247803874
+        ],
+        [
+          62.23328512252593,
+          1.0061803018911202,
+          1.009508904292743
+        ],
+        [
+          783.5275870325635,
+          0.6398833448574024,
+          0.3616220475804943
+        ]
+      ],
+      "mask_J": 0.6,
+      "variance_ratio": 4,
+      "turning_stretch": 0.5531796395909201,
+      "bending_moduli": [
+        83.33333333333333,
+        125,
+        100
+      ],
+      "work": 1.5959999999999999,
+      "work_bound": 0.3,
+      "atlas_joint_threshold": 0.6666666666666666,
+      "atlas_gap": 2.1000000000000014
+    },
+    "files": 19,
+    "structural": "Changed paths distinct; compare showed only unrelated Daybreak change on main; complete pure-addition patches and Atlas files retrieved; JSON parsed; new unique permalinks, primary DOI links and internal link targets checked. No local Jekyll or Node CLI run.",
+    "sources": "OED Table 2 and §2.2; PI-UNet Methods equilibrium loss and voxel gradients checked from published Library PDFs. Atlas public PubMed record verifies preprint; PMC challenge stopped, reused producer verified Methods evidence, no new Atlas-specific claims."
+  },
+  "google": {
+    "source_pr": 101,
+    "observed": "2026-12-12",
+    "reported_indexed": 46,
+    "reported_unindexed": 20,
+    "report_date_display": "2026-12-06 (conflicting historical transcription)",
+    "new_indexing_requests": 0,
+    "historical_accepted": 28,
+    "newly_reported_indexed": [
+      "/research/library/mooney-rivlin-identifiability/",
+      "/research/library/constitutive-model-selection/",
+      "/research/library/nonlinear-inverse-elastography/"
+    ],
+    "evidence": "https://agent.tinyfish.ai/runs/91c97e8a-c5ae-4e70-a306-56496480d97d"
+  },
+  "portfolio": {
+    "central": "https://amirreza-asadi.com/",
+    "homepage_indexing": "unreconciled",
+    "new_project_launches": 0,
+    "new_deposits": 0
+  },
+  "indexing": "No producer requests. New URLs pending actual deployment and auditor reconciliation."
+}

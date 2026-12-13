@@ -98,6 +98,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Should different loading modes be tested on the same soft-tissue specimen?](/research/library/paired-specimen-loading-mode-comparison/)
 - [Centered stress-divergence stencil: a checkerboard verification benchmark](/research/library/centered-stress-divergence-checkerboard-benchmark/)
 
+- [Choosing the next measurement in hyperelastic material calibration](/research/library/sequential-hyperelastic-measurement-selection/)
+- [How should missing displacement voxels be handled before strain reconstruction?](/research/library/missing-displacement-mask-strain-reconstruction/)
+- [Can a negative Mooney–Rivlin coefficient produce an unreliable compression response?](/research/library/negative-mooney-rivlin-coefficient-stability/)
+- [Can unintended bending bias a hyperelastic tensile calibration?](/research/library/tensile-bending-alignment-hyperelastic-calibration/)
+- [Cyclic work as a bounded-error test of hyperelastic model adequacy](/research/library/cyclic-work-hyperelastic-adequacy-benchmark/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

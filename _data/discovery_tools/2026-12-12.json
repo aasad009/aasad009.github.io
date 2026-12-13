@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-12",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "paper": "10.64898/2026.10.12.758616",
+  "new_canonical_urls": [
+    "https://amirreza-asadi.com/research/library/cyclic-work-hyperelastic-adequacy-benchmark/"
+  ],
+  "prior_tool_verified_live": "https://amirreza-asadi.com/research/library/centered-stress-divergence-checkerboard-benchmark/",
+  "live_sitemap_count_before": 88,
+  "source_evidence": "PubMed 42999324 confirms bioRxiv preprint posted October 14, 2026; indexed full-text section 2.3 checked; direct PMC page encountered CAPTCHA and was not bypassed. Independent 2026 experimental study DOI 10.1007/s11340-026-01315-0, cyclic response results checked. No quartile/output assertions.",
+  "gap": "Live sitemap, question bank and open PRs 90,100–104 inspected. Existing preconditioning guide analyzes parameter rank, not discrete cyclic-work bounds; existing Atlas feasibility PR 90 modifies joint parameter feasibility, not this general fixed-state null diagnostic.",
+  "tests": {
+    "passed": 18,
+    "names": [
+      "default trapezoid work",
+      "analytic work",
+      "error bound",
+      "lower bound",
+      "default work rejection",
+      "default pointwise rejection",
+      "single-valued hyperelastic null",
+      "shared offset cancellation",
+      "sharp bound attained and no rejection at equality",
+      "signed cancellation hides matched gap",
+      "loop orientation sign",
+      "quadrature second-order for synthetic gap",
+      "large errors prevent rejection",
+      "reject descending",
+      "reject mismatched",
+      "reject negative error",
+      "reject nonfinite",
+      "reject invalid synthetic"
+    ],
+    "default": {
+      "signedLoopWork_kPa": 1.5960000000000005,
+      "workErrorBound_kPa": 0.30000000000000004,
+      "lowerWork_kPa": 1.2960000000000005,
+      "upperWork_kPa": 1.8960000000000006,
+      "maxMatchedStressGap_kPa": 4,
+      "matchedStressErrorBound_kPa": 0.5,
+      "workRejectsNull": true,
+      "pointwiseRejectsNull": true
+    },
+    "analytic": 1.6000000000000003,
+    "refined": 1.5990000000000004
+  },
+  "execution": "Actual mathematical core executed in V8 before staging. Node CLI and deployment unverified.",
+  "navigation_sitemap": "Coordinator: add library navigation, verify rendered canonical, downloadable assets, sitemap, then queue auditor.",
+  "indexing": "Pending deployment; no request",
+  "archive": "No archival deposit requested: educational diagnostic, no original dataset or scientific claim; citation metadata prepared."
+}
