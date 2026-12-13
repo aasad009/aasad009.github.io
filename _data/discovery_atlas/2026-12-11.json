@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-11",
+  "role": "Atlas",
+  "base_sha": "edfe8eeab79cb0a7ecf669734ac921e60cce85a4",
+  "ancestry": "main ahead 96 of df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "prior_resource": {
+    "pr": 82,
+    "merge_sha": "5879c4acca7309113053e99e14557763c828e868",
+    "url": "https://amirreza-asadi.com/research/library/finite-grid-constitutive-discrepancy/",
+    "status": "merged and linked in main library index; live rendering and sitemap inclusion unverified"
+  },
+  "screening": {
+    "open_prs": "one OED PR, no Atlas PR returned",
+    "question_bank": "main Atlas Q&A and library navigation read; existing feasibility guide already addresses joint constraints",
+    "live_sitemap": "TinyFish timeout, web read inaccessible; no live count inferred from Jekyll template",
+    "primary": "previous ledger records public Methods 2.1–2.4; current public search abstract still identifies preprint; direct PMC presented reCAPTCHA, stopped; no new paper-specific methodological claim"
+  },
+  "resource": {
+    "type": "proposed existing-guide improvement, not new page",
+    "target": "research/library/bounded-error-parameter-feasibility/index.md",
+    "url": "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/",
+    "status": "draft in ledger only; hold pending live verification and public source check",
+    "priority": "primary Atlas",
+    "reason": "Same research intent as existing runnable feasibility guide; new page would duplicate it. Add explicit critical tolerance and common-witness counterexample."
+  },
+  "draft": {
+    "heading": "When separate tests fit but no single parameter pair fits both",
+    "paragraphs": [
+      "For one material under the stated homogeneous, isotropic assumptions, each measured test must be satisfied by the same coefficient pair. The existence of a different feasible pair for each test does not establish joint compatibility.",
+      "Retain the coefficient box [0,10] kPa, shear γ=0.5 and tension λ=2 from the benchmark. In a second hypothetical case, set the shear observation to 6 kPa and the nominal tension observation to 24 kPa, each with an absolute tolerance of 0.2 kPa. Shear alone is consistent with (6,0); tension alone is consistent with (48/7,0). Both pairs lie in the coefficient box.",
+      "Joint feasibility fails: shear requires C₁₀+C₀₁≤6.2 kPa. Because C₀₁≥0, the tension prediction P=3.5C₁₀+1.75C₀₁≤3.5(6.2)=21.7 kPa, whereas tension requires P≥23.8 kPa. The contradiction is 2.1 kPa.",
+      "For a shared absolute tolerance ε in kPa, joint feasibility requires 24−ε≤3.5(6+ε), hence ε≥2/3 kPa. This bound is attained at (C₁₀,C₀₁)=(20/3,0) kPa, which gives predicted stresses 20/3 and 70/3 kPa. Both absolute residuals equal 2/3 kPa. This is the minimum common absolute tolerance for this synthetic box and these two observations, not a recommendation to increase experimental tolerance until a model fits.",
+      "The example is an author-associated educational calculation, not a reproduced Atlas result. It depends on the nonnegative coefficient box, stress conventions, a shared material state and the absolute-error rule. Correlated errors, specimen variation, uncertain deformation, or other parameter supports may change the conclusion. For the motivating framework see Asadi and Laksari (2026), Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization, bioRxiv preprint, https://doi.org/10.64898/2026.10.12.758616."
+    ]
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "public preprint; no later publication verified",
+      "evidence": "prior ledger verified methods; current public search abstract only"
+    },
+    {
+      "doi": "10.1016/j.cma.2026.119245",
+      "title": "Data-adaptive spline surfaces for non-separable hyperelastic energy functions",
+      "authors": "Wiesheier, Moreno Mateos and Steinmann",
+      "year": 2026,
+      "volume": 461,
+      "evidence": "FAU institutional research record abstract describes homogeneous stress calibration and constrained linear least squares; complementary method, not evidence for synthetic example",
+      "url": "https://www.dev.cris.fau-dev.tf.fau.de/publications/366829071/"
+    }
+  ],
+  "validation": {
+    "separate_pairs": [
+      [
+        6,
+        0
+      ],
+      [
+        6.857142857142857,
+        0
+      ]
+    ],
+    "joint_upper": 21.7,
+    "joint_lower": 23.8,
+    "critical_tolerance": 0.6666666666666666,
+    "attaining_pair": [
+      6.666666666666667,
+      0
+    ],
+    "predictions": [
+      6.666666666666667,
+      23.333333333333336
+    ],
+    "residuals": [
+      0.666666666666667,
+      0.6666666666666643
+    ],
+    "checks": "Analytic inequality and attaining point; JS arithmetic checked. Build and fresh full-text validation not performed."
+  },
+  "indexing": {
+    "state": "no new URL; previous deployment unverified",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "new_scholarly_deposits": 0,
+  "coordinator_handoff": "Hold draft; recheck live sitemap and prior page; confirm public preprint access through normal mechanisms; then review paragraph for redundancy and incorporate into existing guide if useful. No indexing request."
+}

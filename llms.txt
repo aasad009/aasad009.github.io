@@ -90,3 +90,10 @@
 - [How lateral constraints bias stiffness identification in soft-material compression](https://amirreza-asadi.com/research/library/lateral-constraint-soft-material-compression/)
 - [Mesh convergence of identified material parameters in inverse elasticity](https://amirreza-asadi.com/research/library/mesh-convergence-inverse-elasticity/)
 - [Can a single oscillation frequency identify a viscoelastic relaxation time?](https://amirreza-asadi.com/research/library/single-frequency-viscoelastic-identifiability/)
+
+## December 13 coordinated resources
+- [Choosing the next measurement in hyperelastic material calibration](https://amirreza-asadi.com/research/library/sequential-hyperelastic-measurement-selection/)
+- [How should missing displacement voxels be handled before strain reconstruction?](https://amirreza-asadi.com/research/library/missing-displacement-mask-strain-reconstruction/)
+- [Can a negative Mooney–Rivlin coefficient produce an unreliable compression response?](https://amirreza-asadi.com/research/library/negative-mooney-rivlin-coefficient-stability/)
+- [Can unintended bending bias a hyperelastic tensile calibration?](https://amirreza-asadi.com/research/library/tensile-bending-alignment-hyperelastic-calibration/)
+- [Cyclic work as a bounded-error test of hyperelastic model adequacy](https://amirreza-asadi.com/research/library/cyclic-work-hyperelastic-adequacy-benchmark/)

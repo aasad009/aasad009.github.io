@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-12",
+  "role": "Atlas",
+  "base_sha": "3ba49506567545fd186fdc599121d84e23513622",
+  "prior_draft": {
+    "pr": 90,
+    "head": "1db766324b7498c9b0c67e8f2347b1c6f4a53f7a",
+    "action": "Continue existing role branch, retain historical December 11 ledger. No new PR or new canonical page."
+  },
+  "prior_resource": {
+    "url": "https://amirreza-asadi.com/research/library/finite-grid-constitutive-discrepancy/",
+    "status": "Live TinyFish rendered, canonical and robots index/follow confirmed; present in sitemap. Indexing unmeasured.",
+    "note": "TinyFish Markdown extraction mangled some vertical-bar equations; actual rendering not conclusively diagnosed. Coordinator may inspect rendered math."
+  },
+  "resource": {
+    "type": "Existing-page substantive revision, not expansion",
+    "url": "https://amirreza-asadi.com/research/library/bounded-error-parameter-feasibility/",
+    "path": "research/library/bounded-error-parameter-feasibility/index.md",
+    "status": "Staged for coordinator; updated content not yet deployed",
+    "priority": "primary Atlas",
+    "reason": "88-URL live sitemap and question bank screened, ATLAS-021/031/161; existing guide already covers the same observation model, so add common-witness counterexample plus executable regression checks instead of creating a duplicate.",
+    "navigation": "Existing live URL already in sitemap; no new URL; coordinator update lastmod only after publication."
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint v1 posted 2026-10-14; PubMed PMID 42999324 confirms preprint; no later publication verified",
+      "evidence": "Prior 2026-12-10 ledger checked public Methods §§2.1–2.4; today's indexed public excerpt §2.3 corroborates normalization; no new manuscript-specific claims. Direct PMC returned reCAPTCHA, stopped; no browser or access workaround.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+    },
+    {
+      "doi": "10.1016/j.cma.2026.119245",
+      "status": "Journal article, CMAME 461, 119245 (2026)",
+      "evidence": "FAU record and article appendix excerpts verify linear-in-parameters spline calibration; complementary constrained least squares, not validation of our synthetic example.",
+      "url": "https://www.dev.cris.fau-dev.tf.fau.de/publications/366829071/"
+    }
+  ],
+  "validation": {
+    "actual_script_checks": [
+      "shear row",
+      "uniaxial row",
+      "reference stress zero",
+      "shear MR feasible",
+      "shear NH feasible",
+      "combined MR feasible",
+      "combined NH excluded",
+      "analytic C10 minimum",
+      "analytic C10 maximum",
+      "analytic C01 minimum",
+      "analytic C01 maximum",
+      "all vertices satisfy observed bounds",
+      "zero tolerance singleton",
+      "impossible shear measurement",
+      "zero-row contradiction",
+      "parameter bounds affect feasibility",
+      "negative uncertainty rejected",
+      "high tension alone MR feasible",
+      "high tension alone NH feasible",
+      "separate tests have no common MR witness",
+      "separate tests have no common NH witness",
+      "below critical tolerance excluded",
+      "critical tolerance singleton",
+      "critical tolerance NH witness",
+      "above threshold feasible"
+    ],
+    "critical_tolerance_kpa": 0.6666666666666666,
+    "analytic_witness": [
+      6.666666666666667,
+      0
+    ],
+    "joint_gap_at_point_two": 2.1,
+    "front_matter": "Preserved unchanged; links retained and original DOI displayed; new source DOI checked against institutional metadata.",
+    "build": "Pending coordinator build."
+  },
+  "live_checks": {
+    "provider": "TinyFish public fetch",
+    "sitemap_urls": 88,
+    "existing_feasibility_page": "Rendered; canonical correct; robots index/follow; existing content does not yet include revision",
+    "finite_grid_page": "Rendered; canonical correct; robots index/follow; sitemap included"
+  },
+  "indexing": {
+    "requested": false,
+    "indexed": "unmeasured",
+    "state": "Existing canonical URL; no request by Atlas producer"
+  },
+  "new_scholarly_deposits": 0,
+  "coordinator_handoff": "Review PR #90, merge only after checks; no central navigation changes required. Confirm updated rendered content after coordinated deployment."
+}
