@@ -14,6 +14,7 @@ journal: "bioRxiv (preprint; not peer reviewed)"
 year: 2026
 publication_date: "2026-10-14"
 doi: 10.64898/2026.10.12.758616
+code_url: "https://github.com/aasad009/constitutive-compatibility-atlas"
 bibliographic_records:
   - label: "PubMed"
     url: "https://pubmed.ncbi.nlm.nih.gov/42999324/"
@@ -23,6 +24,8 @@ bibliographic_records:
     url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
   - label: "Semantic Scholar (preprint record)"
     url: "https://www.semanticscholar.org/paper/bb6458f796c5bff9c44c67bb404565389a308856"
+  - label: "Sciety (preprint version history)"
+    url: "https://sciety.org/articles/activity/10.64898/2026.10.12.758616"
   - label: "Author ORCID (all works)"
     url: "https://orcid.org/0009-0004-6941-8808"
 abstract_html: >-
