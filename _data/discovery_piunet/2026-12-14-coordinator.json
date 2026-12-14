@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-14",
+  "base": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "producer_prs": [
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114
+  ],
+  "previous_live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_count": 93,
+    "net_new_since_last_report": 5,
+    "verified_doi_links": 5,
+    "verified": "TinyFish sitemap, five rendered pages, canonicals, robots and library navigation"
+  },
+  "new_pages": [
+    {
+      "pr": 107,
+      "title": "Checking finite-difference stress–material Jacobians before experimental design",
+      "url": "/research/library/finite-difference-stress-material-jacobian/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; deployment and indexing unconfirmed"
+    },
+    {
+      "pr": 108,
+      "title": "Estimating hyperelastic tangent stiffness under bounded stress noise",
+      "url": "/research/library/tangent-stiffness-bounded-stress-noise/",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "source validated; deployment and indexing unconfirmed"
+    },
+    {
+      "pr": 110,
+      "title": "Checking internal interface traction balance in physics-informed inverse elasticity",
+      "url": "/research/library/interface-traction-balance-inverse-elasticity/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; deployment and indexing unconfirmed"
+    },
+    {
+      "pr": 111,
+      "title": "How force and displacement scale in geometrically similar mechanical digital twins",
+      "url": "/research/library/geometric-scaling-mechanical-digital-twins/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; deployment and indexing unconfirmed"
+    },
+    {
+      "pr": 112,
+      "title": "Boundary-condition uncertainty and nuisance parameters in inverse elasticity",
+      "url": "/research/library/boundary-nuisance-parameter-identifiability/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; deployment and indexing unconfirmed"
+    },
+    {
+      "pr": 113,
+      "title": "How can temperature and cycling effects be separated in rubber stiffness measurements?",
+      "url": "/research/library/thermal-cycle-history-identifiability/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; deployment and indexing unconfirmed"
+    }
+  ],
+  "validation": {
+    "checks": {
+      "ogden": 0.5016637178468497,
+      "tangent_bound": 0.24,
+      "interface_jump_force_N": 0.05,
+      "similarity_force": 0.5055555555555554,
+      "nuisance_sd_ratio": 9.055385138137453,
+      "thermal_gram_determinant": 4
+    },
+    "structural": "14 distinct added producer paths, role JSON parsed, six unique front matters, primary DOI and internal link targets checked; library and llms navigation added. Dynamic sitemap already covers new paths. No local Jekyll build. Producer source evidence retained; published OED and PI-UNet Methods excerpts independently read, Atlas public bibliographic record verified; prior Atlas methods evidence retained.",
+    "question_bank": "_data/paper_question_bank.json confirmed; producer overlap checks retained."
+  },
+  "google": {
+    "source_pr": 109,
+    "observed": "2026-12-13",
+    "report_date_display": "2026-12-06",
+    "indexed_reported": 46,
+    "not_indexed_reported": 20,
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "confirmed": [
+      "/research/library/",
+      "/research/library/noise-aware-inversion/",
+      "/research/library/biomechanical-imaging-benchmarks/"
+    ],
+    "evidence": "https://agent.tinyfish.ai/runs/90be41b3-9b7c-491e-b279-3adee83eaf9e",
+    "sitemap_last_read": "2026-12-05",
+    "discovered_pages": 42,
+    "active_queue_count": "unreconciled"
+  },
+  "retrieval": {
+    "source_pr": 114,
+    "piunet_direct_hit": false,
+    "first_page_results": 10,
+    "control_hits": 0,
+    "openalex_oa": "closed; no repository full text identified",
+    "impressions": "unmeasured"
+  },
+  "portfolio": {
+    "central": "https://amirreza-asadi.com/",
+    "homepage_indexing": "unreconciled",
+    "new_projects": 0,
+    "new_deposits": 0,
+    "conference_records": 2,
+    "scholar_association": "unverified"
+  },
+  "indexing": "Auditor only after actual deployment; no new request by coordinator."
+}

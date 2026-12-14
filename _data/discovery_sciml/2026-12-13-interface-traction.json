@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-13",
+  "role": "scientific ML",
+  "base_commit": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "resource": {
+    "title": "Checking internal interface traction balance in physics-informed inverse elasticity",
+    "canonical": "https://amirreza-asadi.com/research/library/interface-traction-balance-inverse-elasticity/",
+    "path": "research/library/interface-traction-balance-inverse-elasticity/index.md",
+    "new_standalone_resource": true,
+    "priority": "PI-UNet",
+    "status": "staged_pending_coordinator"
+  },
+  "gap": "Fresh live 93-URL sitemap, three open PRs, actual _data/paper_question_bank.json, PI-UNet question collection and weak-form, regularization and finite-strain traction pages screened. Weak-form guide mentions interface continuity but does not provide a one-sided jump/control-volume diagnostic; boundary traction guide treats exterior boundaries. No duplicate intent found.",
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published 2026 Library original article, abstract and Methods sections checked"
+    },
+    {
+      "doi": "10.3934/math.20261218",
+      "status": "published 2026 publisher HTML abstract and method excerpt checked; forward compressible linear elasticity with spring-type interfaces; not evidence for PI-UNet performance"
+    }
+  ],
+  "checks": {
+    "matchedStressKPa": [
+      2,
+      2
+    ],
+    "mismatchedStressKPa": [
+      2,
+      2.5
+    ],
+    "tractionJumpKPa": 0.5,
+    "averageResidualKPaPerM": [
+      250,
+      125
+    ],
+    "integratedResidualKPa": [
+      0.5,
+      0.5
+    ],
+    "forceJumpN": 0.05
+  },
+  "previous": {
+    "pr": 92,
+    "merged": true,
+    "merge_commit": "99cf2abbfd3a6befb3bf6f22eb8df514fe0e17d5",
+    "canonical": "https://amirreza-asadi.com/research/library/equilibrium-traction-loss-gradient-balancing/",
+    "rendered": true,
+    "sitemap_inclusion": true,
+    "original_doi_link_verified": true,
+    "indexing": "not measured"
+  },
+  "handoff": {
+    "navigation": "Coordinator add resource to scientific machine learning section of library",
+    "sitemap": "Verify rendered canonical and sitemap inclusion after deployment",
+    "indexing": "Queue after live verification; no request by producer",
+    "build": "not run",
+    "journal_quartile_claims": "none"
+  }
+}

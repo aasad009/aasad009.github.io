@@ -104,6 +104,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Can unintended bending bias a hyperelastic tensile calibration?](/research/library/tensile-bending-alignment-hyperelastic-calibration/)
 - [Cyclic work as a bounded-error test of hyperelastic model adequacy](/research/library/cyclic-work-hyperelastic-adequacy-benchmark/)
 
+- [Checking finite-difference stress–material Jacobians before experimental design](/research/library/finite-difference-stress-material-jacobian/)
+- [Estimating hyperelastic tangent stiffness under bounded stress noise](/research/library/tangent-stiffness-bounded-stress-noise/)
+- [Checking internal interface traction balance in physics-informed inverse elasticity](/research/library/interface-traction-balance-inverse-elasticity/)
+- [How force and displacement scale in geometrically similar mechanical digital twins](/research/library/geometric-scaling-mechanical-digital-twins/)
+- [Boundary-condition uncertainty and nuisance parameters in inverse elasticity](/research/library/boundary-nuisance-parameter-identifiability/)
+- [How can temperature and cycling effects be separated in rubber stiffness measurements?](/research/library/thermal-cycle-history-identifiability/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

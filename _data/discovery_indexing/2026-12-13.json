@@ -1,0 +1,297 @@
+{
+  "audit_date": "2026-12-13",
+  "main_at_audit": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "previous_ledger": "_data/discovery_indexing/2026-12-12.json",
+  "previous_pr": {
+    "number": 101,
+    "merged": true,
+    "merge_commit": "519a347ee5ebddd4eac81cf2c5831530d1a99783"
+  },
+  "pr2_verified_merged_previously": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "open_pr_titles": [
+    "Atlas: estimating tangent stiffness under bounded stress noise",
+    "OED: checking finite-difference stress–material Jacobians"
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 93,
+    "net_increase": 5,
+    "robots_allows_crawling": true,
+    "library_child_urls": 77,
+    "library_child_urls_missing_from_rendered_library_links": 0,
+    "primary_paper_landings_in_sitemap": 3,
+    "verification": "Two fresh TinyFish fetch batches: extracted sitemap URLs, robots, navigation and five candidate pages; no raw XML lastmod or historical set difference verified. No claim that all pages were individually inspected or that each sampled URL was first deployed today. Technical audit only; not independent scientific or publisher-version verification.",
+    "validated_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/negative-mooney-rivlin-coefficient-stability/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/tensile-bending-alignment-hyperelastic-calibration/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/cyclic-work-hyperelastic-adequacy-benchmark/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/missing-displacement-mask-strain-reconstruction/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/sequential-hyperelastic-measurement-selection/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      }
+    ],
+    "presentation_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+        "sitemap": true,
+        "priority": "secondary",
+        "indexed_status": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+        "sitemap": true,
+        "priority": "secondary",
+        "indexed_status": "unknown"
+      }
+    ]
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "browser_evidence": "https://agent.tinyfish.ai/runs/90be41b3-9b7c-491e-b279-3adee83eaf9e",
+    "access": "Correct account and Domain property reported; no CAPTCHA, access denial, automated-query warning, 429, quota, reauth or unexpected account.",
+    "report": {
+      "observed_date": "2026-12-13",
+      "report_date_display": "12/6/26",
+      "filter": "All known pages",
+      "indexed_reported": 46,
+      "not_indexed_reported": 20,
+      "excluded": {
+        "alternate_canonical": 7,
+        "redirect": 2,
+        "discovered_not_indexed": 9,
+        "crawled_not_indexed": 2,
+        "not_found": 0
+      }
+    },
+    "sitemap": {
+      "status": "Success",
+      "submitted": "2026-08-03",
+      "last_read": "2026-12-05",
+      "discovered_pages": 42,
+      "detail_errors": "None shown",
+      "resubmitted": false
+    },
+    "evidence_quality": "Browser UI transcription only; exact UTC observation time and crawl timezone not captured. Library URL reports temporary processing error even though indexed and registered sitemap successful."
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/",
+      "observed_date": "2026-12-13",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/",
+      "google_selected_canonical": "Inspected URL",
+      "last_crawl_display": "Dec 9, 2026, 9:51:34 PM",
+      "last_crawl_timezone": null,
+      "fetch": "Successful",
+      "crawl_allowed": true,
+      "indexing_allowed": true,
+      "crawler": "Googlebot smartphone",
+      "referring_sitemap": null,
+      "discovery_warning": "Temporary processing error",
+      "indexed_confirmed": true,
+      "evidence": "Authorized browser UI transcription, not direct API or screenshot",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-20 to 2026-12-27; no duplicate request"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/noise-aware-inversion/",
+      "observed_date": "2026-12-13",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/noise-aware-inversion/",
+      "google_selected_canonical": "Inspected URL",
+      "last_crawl_display": "Nov 30, 2026, 1:40:47 PM",
+      "last_crawl_timezone": null,
+      "fetch": "Successful",
+      "crawl_allowed": true,
+      "indexing_allowed": true,
+      "crawler": "Googlebot smartphone",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": null,
+      "indexed_confirmed": true,
+      "evidence": "Authorized browser UI transcription, not direct API or screenshot",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-20 to 2026-12-27; no duplicate request"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/biomechanical-imaging-benchmarks/",
+      "observed_date": "2026-12-13",
+      "banner": "URL is on Google",
+      "page_indexing": "Page is indexed",
+      "user_declared_canonical": "https://amirreza-asadi.com/research/library/biomechanical-imaging-benchmarks/",
+      "google_selected_canonical": "Inspected URL",
+      "last_crawl_display": "Dec 3, 2026, 8:32:13 PM",
+      "last_crawl_timezone": null,
+      "fetch": "Successful",
+      "crawl_allowed": true,
+      "indexing_allowed": true,
+      "crawler": "Googlebot smartphone",
+      "referring_sitemap": "https://amirreza-asadi.com/sitemap.xml",
+      "discovery_warning": null,
+      "indexed_confirmed": true,
+      "evidence": "Authorized browser UI transcription, not direct API or screenshot",
+      "historical_request": "Nov 30 accepted; exact time unknown",
+      "request_outcome": "No request sent",
+      "next_review": "2026-12-20 to 2026-12-27; no duplicate request"
+    }
+  ],
+  "carry_forward": {
+    "previous_accepted": 28,
+    "new_attempts": 0,
+    "new_accepted": 0,
+    "historical_accepted": 28,
+    "historical_unconfirmed": 1,
+    "last_successful_request_date": "2026-12-08",
+    "last_restriction": "No new restriction; historical Search Console denial superseded Dec 2; Scholar warning separate.",
+    "historical_nov30_reconciliation": "All eleven Nov 30 accepted URLs now have consistent indexed observations across Dec 10–13 ledgers (2+3+3+3); historical observations, not simultaneous inspection."
+  },
+  "pending_queue_delta": {
+    "validated_candidates_for_reconciliation": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/negative-mooney-rivlin-coefficient-stability/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/tensile-bending-alignment-hyperelastic-calibration/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/cyclic-work-hyperelastic-adequacy-benchmark/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/missing-displacement-mask-strain-reconstruction/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/sequential-hyperelastic-measurement-selection/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap": true,
+        "linked_from_library": true,
+        "rendered_self_canonical": true,
+        "robots": "index, follow",
+        "author": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile existing ledgers and manual history before submission",
+        "priority": "primary support"
+      }
+    ],
+    "secondary_candidates_retained": true,
+    "active_candidates": null,
+    "queue_count_note": "Exact deduplicated active count unavailable; reconcile Dec 2–8 requests and all producer candidates before new submissions."
+  },
+  "next_actions": [
+    "Review Dec 2–3 accepted requests during 7–14 day window; do not repeat unchanged requests.",
+    "Reconcile unrequested primary candidates against historic and manual request ledger; inspect and submit only eligible within budget.",
+    "Investigate sitemap last-read lag and temporary URL-level processing error; no routine resubmission of successful sitemap.",
+    "Coordinator integration only; no independent deployment."
+  ]
+}
