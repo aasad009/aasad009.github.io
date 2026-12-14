@@ -1,0 +1,78 @@
+{
+  "audit_date": "2026-12-13",
+  "base_commit": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "previous_pr": {
+    "number": 98,
+    "merged": true
+  },
+  "scope": "PI-UNet priority: separate scholarly-search channel baseline and public metadata/access check; no scientific performance claims.",
+  "retrieval": {
+    "platform": "TinyFish research_paper search; first page, 10 results each, no author names, DOI, exact title or domain filter.",
+    "target": {
+      "doi": "10.1007/s10439-026-04321-4",
+      "query": "physics informed neural network reconstruct heterogeneous hyperelastic material parameters from volumetric displacement data",
+      "direct_hit": false,
+      "returned_urls": [
+        "https://link.springer.com/article/10.1007/s00466-024-02516-x",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/smtd.202400620",
+        "https://link.springer.com/chapter/10.1007/978-3-032-38236-8_34",
+        "https://www.nature.com/articles/s41524-026-02027-8",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.70427",
+        "https://asmedigitalcollection.asme.org/biomechanical/article-pdf/148/5/050801/7596864/bio-25-1180.pdf",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1111/str.12431",
+        "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202508445",
+        "https://pubs.rsc.org/sm/article-abstract/20/30/5915/871558",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.70193"
+      ]
+    },
+    "negative_control": {
+      "query": "chromatographic separation of volatile aromatic compounds in roasted coffee using gas chromatography",
+      "primary_paper_hits": 0,
+      "returned_urls": [
+        "https://www.mdpi.com/1420-3049/29/19/4723",
+        "https://www.sciencedirect.com/science/article/pii/S0308814620316836",
+        "https://pubs.acs.org/doi/abs/10.1021/jf061178t",
+        "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/jssc.200500026",
+        "https://www.sciencedirect.com/science/article/pii/S0021967304014086",
+        "https://journals.sagepub.com/doi/abs/10.7324/JAPS.2023.143318",
+        "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/jssc.200301662",
+        "https://www.mdpi.com/2304-8158/11/19/3146",
+        "https://www.sciencedirect.com/science/article/pii/S0308814615301345",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/njs.12708"
+      ]
+    },
+    "limitations": "One query in a separate search channel, not directly comparable to December 11 web search. OED and Atlas not retested. Independent AI retrieval, Scholar indexing and rankings unmeasured. Other papers are search-result candidates only; no claims of comparative novelty, quality, citations or quartiles."
+  },
+  "coverage": {
+    "source": "https://api.openalex.org/works/https://doi.org/10.1007/s10439-026-04321-4",
+    "record_id": "https://openalex.org/W7172208141",
+    "doi": "10.1007/s10439-026-04321-4",
+    "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "publication_date": "2026-08-02",
+    "version": "publishedVersion",
+    "oa_status": "closed",
+    "any_repository_has_fulltext": false,
+    "oa_url": null,
+    "next_action": "Confirm existing NIHMS/eScholarship deposit status, identify accepted manuscript and verify sharing permissions before deposit; no inference of noncompliance from aggregator absence."
+  },
+  "deployment": {
+    "url": "https://amirreza-asadi.com/publications/pi-unet/",
+    "canonical_confirmed": true,
+    "robots": "index, follow",
+    "doi_link_present": true,
+    "exact_citation_title_present": true,
+    "observed_links": [
+      "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "https://openalex.org/W7172208141",
+      "https://www.semanticscholar.org/paper/77518bc0743bb2ae96ef01b5f2ea16ea2bf97025",
+      "https://orcid.org/0009-0004-6941-8808"
+    ],
+    "note": "Rendered fetch with metadata and links, not index verification. Semantic Scholar target link observed, not independently reverified; extractor returns only first citation_author, not evidence of missing second tag."
+  },
+  "recommendation": "Preserve current canonical publication page; prioritize legitimate accepted-manuscript access rather than additional keyword pages. Potential content-agent evidence gap: compare the information required by existing heterogeneous inverse approaches (loading, boundary reaction, volume vs surface data) in an existing substantive resource only after full-text review. No ranking or journal quartile claims.",
+  "actions": "No public page edits, no indexing requests, no account creation, no deposits, no deployment. Ledger-only change for coordinated merge."
+}

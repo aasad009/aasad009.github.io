@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "role": "inverse identification",
+  "resource_id": "inverse-boundary-nuisance",
+  "title": "Boundary-condition uncertainty and nuisance parameters in inverse elasticity",
+  "path": "research/library/boundary-nuisance-parameter-identifiability/index.md",
+  "url": "https://amirreza-asadi.com/research/library/boundary-nuisance-parameter-identifiability/",
+  "base_commit": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "status": "source_verified_pending_merge",
+  "intent": "Conditional versus nuisance-adjusted material information: local Schur complement and independent boundary calibration. Not a fixture series-compliance example, a profile-likelihood refit tutorial, or forward predictive covariance propagation.",
+  "paper_focus": "PI-UNet",
+  "original_doi": "10.1007/s10439-026-04321-4",
+  "source_evidence": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "checked": "Published library PDF abstract, Methods (stress equilibrium and face-averaged boundary reactions), Discussion and Limitations (synthetic data, imperfect boundary conditions and misalignment).",
+      "limitation": "No reported nuisance-adjusted information calculation; example is general educational extension."
+    },
+    {
+      "doi": "10.1002/eng2.70767",
+      "checked": "Publisher abstract and Section 2.5 excerpts, first published 2026-04-12.",
+      "limitation": "Independent FEMU-F study, not PI-UNet or validation of hypothetical example."
+    }
+  ],
+  "checks": {
+    "previous_pr": 96,
+    "previous_pr_merged": true,
+    "previous_merge_commit": "99cf2abbfd3a6befb3bf6f22eb8df514fe0e17d5",
+    "previous_resource_live_verified": "https://amirreza-asadi.com/research/library/mesh-convergence-inverse-elasticity/",
+    "previous_page_in_sitemap": true,
+    "live_sitemap_urls": 93,
+    "question_bank": "No question matches nuisance, boundary condition uncertainty, marginalization, Schur complement or unknown boundary. Live sitemap and open PR titles checked; fixture compliance, profile likelihood and digital twin predictive uncertainty source excerpts examined.",
+    "calculation": {
+      "fixed_sd": 0.7071067811865475,
+      "rows": [
+        {
+          "r": 0,
+          "info": 0.024390243902438824,
+          "sd": 6.403124237432874,
+          "inflation": 9.055385138137453
+        },
+        {
+          "r": 1,
+          "info": 0.7727272727272725,
+          "sd": 1.1375929179890423,
+          "inflation": 1.6087993330796877
+        },
+        {
+          "r": 10,
+          "info": 1.7216494845360826,
+          "sd": 0.7621274980954915,
+          "inflation": 1.077811044064119
+        }
+      ]
+    },
+    "build": "Not run; coordinator verifies actual rendering, canonical and sitemap.",
+    "navigation": "Coordinator add to library and verify live internal link and sitemap."
+  },
+  "indexing": {
+    "state": "pending deployment; no request made",
+    "priority": "primary-linked new canonical",
+    "coordinator": "Search Visibility Auditor"
+  },
+  "next": "Coordinator batch merge, verify deployment and crawlability, queue eligible canonical URL for auditor."
+}

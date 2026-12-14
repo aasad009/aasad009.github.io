@@ -97,3 +97,11 @@
 - [Can a negative Mooney–Rivlin coefficient produce an unreliable compression response?](https://amirreza-asadi.com/research/library/negative-mooney-rivlin-coefficient-stability/)
 - [Can unintended bending bias a hyperelastic tensile calibration?](https://amirreza-asadi.com/research/library/tensile-bending-alignment-hyperelastic-calibration/)
 - [Cyclic work as a bounded-error test of hyperelastic model adequacy](https://amirreza-asadi.com/research/library/cyclic-work-hyperelastic-adequacy-benchmark/)
+
+## Additional December 14 mechanics guides
+- [Checking finite-difference stress–material Jacobians before experimental design](https://amirreza-asadi.com/research/library/finite-difference-stress-material-jacobian/)
+- [Estimating hyperelastic tangent stiffness under bounded stress noise](https://amirreza-asadi.com/research/library/tangent-stiffness-bounded-stress-noise/)
+- [Checking internal interface traction balance in physics-informed inverse elasticity](https://amirreza-asadi.com/research/library/interface-traction-balance-inverse-elasticity/)
+- [How force and displacement scale in geometrically similar mechanical digital twins](https://amirreza-asadi.com/research/library/geometric-scaling-mechanical-digital-twins/)
+- [Boundary-condition uncertainty and nuisance parameters in inverse elasticity](https://amirreza-asadi.com/research/library/boundary-nuisance-parameter-identifiability/)
+- [How can temperature and cycling effects be separated in rubber stiffness measurements?](https://amirreza-asadi.com/research/library/thermal-cycle-history-identifiability/)
