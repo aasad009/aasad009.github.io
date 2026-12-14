@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-13",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "63d2ac9b7d4467d76f5cd50224eb983604dd189a",
+  "previous_pr_97": {
+    "merged": true,
+    "merge_commit": "99cf2abbfd3a6befb3bf6f22eb8df514fe0e17d5",
+    "live_verified": "https://amirreza-asadi.com/research/library/single-frequency-viscoelastic-identifiability/",
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "sitemap_included": true
+  },
+  "live_sitemap_count": 93,
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "Published, J Mech Behav Biomed Mater 170, 107104 (2025)",
+    "evidence": "Library OED_ASADI.pdf abstract, Methods 2.1–2.2 excerpt, Table 2 context checked; sensitivity design for hyperelastic observations only."
+  },
+  "journal": {
+    "title": "Materials",
+    "issn": "1996-1944",
+    "scope": "Materials science and engineering, semimonthly",
+    "quartile": {
+      "system": "2025 JCR, released June 2026",
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/news/17122"
+    },
+    "output": {
+      "count": 299,
+      "definition": "Publisher-listed items, volume 19 issue 23, first December 2026 issue, snapshot retrieved Dec 13",
+      "source": "https://www.mdpi.com/1996-1944/19/23",
+      "note": "Snapshot count, not annual volume or research-article-only count."
+    }
+  },
+  "scouted": [
+    {
+      "doi": "10.3390/ma19224903",
+      "date": "2026-11-19",
+      "evidence": "Methods and discussion: no specimen temperature measurement; cycle/time/thermal effects confounded; no identified fatigue damage."
+    },
+    {
+      "doi": "10.3390/engproc2026157027",
+      "date": "2026-10-19",
+      "evidence": "Proceedings paper, Sections 2.3–3.1; dissipative heat source, heat conduction and idealized plane-strain model. No Q2/Q3 rank asserted."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "Separate temperature and loading history in cycling stiffness measurements",
+      "state": "new draft",
+      "reason": "Dec 11 candidate; 93 live URLs, question bank excerpts, open PRs 107–112 and existing preconditioning and single-frequency guides screened. Distinct controlled thermal/history contrasts, rather than branch factor or relaxation spectrum."
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/thermal-cycle-history-identifiability/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator",
+    "navigation": "coordinator add to OED library and shared sitemap/llms",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": true,
+    "primary_doi": true,
+    "design": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "gram": [
+      [
+        4,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "determinant": 4,
+    "predicted": [
+      1,
+      0.96,
+      0.94,
+      0.9
+    ],
+    "interaction": 0,
+    "site_build": "pending coordinator",
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "limitations": "Synthetic local additive probe model, not experiments or thermal damage identification."
+  }
+}
