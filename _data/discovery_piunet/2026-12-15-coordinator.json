@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-15",
+  "base": "1f987dcf9fc13c666359c64216126af196f3654a",
+  "producer_prs": [
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122
+  ],
+  "previous_live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_count": 99,
+    "net_new_since_last_report": 6,
+    "verified_doi_links": 6,
+    "verification": "TinyFish fresh sitemap, six rendered page metadata/link checks, library navigation and robots",
+    "pages": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/finite-difference-stress-material-jacobian/",
+        "doi": "10.1016/j.jmbbm.2025.107104",
+        "live": true,
+        "sitemap": true,
+        "canonical": true,
+        "robots": true,
+        "library_link": true,
+        "direct_doi": true,
+        "indexed": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/tangent-stiffness-bounded-stress-noise/",
+        "doi": "10.64898/2026.10.12.758616",
+        "live": true,
+        "sitemap": true,
+        "canonical": true,
+        "robots": true,
+        "library_link": true,
+        "direct_doi": true,
+        "indexed": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/interface-traction-balance-inverse-elasticity/",
+        "doi": "10.1007/s10439-026-04321-4",
+        "live": true,
+        "sitemap": true,
+        "canonical": true,
+        "robots": true,
+        "library_link": true,
+        "direct_doi": true,
+        "indexed": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/geometric-scaling-mechanical-digital-twins/",
+        "doi": "10.1007/s10439-026-04321-4",
+        "live": true,
+        "sitemap": true,
+        "canonical": true,
+        "robots": true,
+        "library_link": true,
+        "direct_doi": true,
+        "indexed": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/boundary-nuisance-parameter-identifiability/",
+        "doi": "10.1007/s10439-026-04321-4",
+        "live": true,
+        "sitemap": true,
+        "canonical": true,
+        "robots": true,
+        "library_link": true,
+        "direct_doi": true,
+        "indexed": "unknown"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/thermal-cycle-history-identifiability/",
+        "doi": "10.1016/j.jmbbm.2025.107104",
+        "live": true,
+        "sitemap": true,
+        "canonical": true,
+        "robots": true,
+        "library_link": true,
+        "direct_doi": true,
+        "indexed": "unknown"
+      }
+    ]
+  },
+  "new_pages": [
+    {
+      "pr": 116,
+      "title": "How a clipped stress measurement changes hyperelastic experimental design",
+      "url": "/research/library/censored-stress-hyperelastic-experimental-design/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 119,
+      "title": "How can volume-stitching artifacts bias strain reconstruction?",
+      "url": "/research/library/stitched-volume-strain-validation/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 120,
+      "title": "Why can planar and simple shear miss an entire polynomial hyperelastic coefficient?",
+      "url": "/research/library/invariant-diagonal-blind-coefficient/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 121,
+      "title": "Can force-channel cross-talk bias biaxial hyperelastic calibration?",
+      "url": "/research/library/biaxial-force-channel-crosstalk/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source reviewed; deployment and indexing pending"
+    },
+    {
+      "pr": 122,
+      "title": "Designing hyperelastic tests with shared instrument drift: a block-covariance benchmark",
+      "url": "/research/library/block-correlated-hyperelastic-design-benchmark/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source reviewed; deployment and indexing pending"
+    }
+  ],
+  "revisions": [
+    {
+      "pr": 117,
+      "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "reason": "public code repository and Sciety version record verified; no new manuscript claims"
+    }
+  ],
+  "validation": {
+    "structural": "17 distinct producer paths, role JSON parsed, five unique matching permalinks, direct DOI and internal guide targets checked; library and llms updated, dynamic sitemap retained.",
+    "source": "OED and PI-UNet Methods PDF pages 3–4 read, PubMed records verified, Atlas public preprint and Sciety records verified; code repository public; independent stitching institutional abstract verified; producer evidence retained.",
+    "question_bank": "_data/paper_question_bank.json excerpt, live sitemap, producer overlap checks reviewed",
+    "software": "JS equations and regression checks reviewed; independent CLI not run",
+    "local_build": "not run"
+  },
+  "google": {
+    "source_pr": 118,
+    "last_report_observed": "2026-12-13",
+    "report_date": "2026-12-06",
+    "indexed": 46,
+    "not_indexed": 20,
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed": 0,
+    "blocker": "Dec 14 Search Console connector required user input; no run ID and no provider restriction observed",
+    "queue": "unreconciled"
+  },
+  "portfolio": {
+    "central": "https://amirreza-asadi.com",
+    "homepage_indexing": "not newly inspected",
+    "new_projects": 0,
+    "new_deposits": 0,
+    "conference_records": 2,
+    "scholar_association": "unverified"
+  },
+  "indexing": "Auditor only; six live URLs eligible for reconciliation; five new pages await deployment."
+}

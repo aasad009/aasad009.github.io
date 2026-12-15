@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "paper": "10.1016/j.jmbbm.2025.107104",
+  "new_canonical_urls": [
+    "https://amirreza-asadi.com/research/library/block-correlated-hyperelastic-design-benchmark/"
+  ],
+  "prior_tool_verified_live": "https://amirreza-asadi.com/research/library/cyclic-work-hyperelastic-adequacy-benchmark/",
+  "live_sitemap_count_before": 99,
+  "source_evidence": "Published PubMed 40614648; library OED_ASADI.pdf sections 2.2, Table 2, Eq. 6 checked. Independent statistical paper DOI 10.1214/15-AOS1361 abstract checked; no quartile claims.",
+  "gap": "Question bank, live sitemap, open PRs 116–121 and existing correlated noise, paired specimens and cost allocation guides checked. Distinct executable two-session block allocation comparison, not another covariance explainer.",
+  "tests": {
+    "checks": [
+      "UT derivative",
+      "EB derivative",
+      "default exact determinant ratio",
+      "no block noise equivalence",
+      "general ratio",
+      "single-direction singularity",
+      "undeformed state singularity",
+      "block order invariance",
+      "noise scaling",
+      "inverse verification",
+      "explicit covariance inverse diagonal",
+      "explicit covariance inverse offdiagonal",
+      "invalid SD",
+      "invalid block SD",
+      "invalid stretch",
+      "invalid rows"
+    ],
+    "default": {
+      "s": 1,
+      "t": 2,
+      "ut": 1.5,
+      "eb": 1.3,
+      "mixed": {
+        "F": [
+          [
+            1.9368507262931423,
+            2.16419727634958
+          ],
+          [
+            2.16419727634958,
+            6.968925364889306
+          ]
+        ],
+        "det": 8.814018303509615,
+        "covariance": [
+          [
+            0.7906638181264476,
+            -0.24554036556604697
+          ],
+          [
+            -0.24554036556604697,
+            0.21974661948704102
+          ]
+        ]
+      },
+      "separated": {
+        "F": [
+          [
+            1.934648966985824,
+            2.256049666871794
+          ],
+          [
+            2.256049666871794,
+            3.137052545457168
+          ]
+        ],
+        "det": 0.9793353670566267,
+        "covariance": [
+          [
+            3.203246457733389,
+            -2.3036538276487524
+          ],
+          [
+            -2.3036538276487524,
+            1.9754713574782596
+          ]
+        ]
+      },
+      "detRatio": 8.999999999999973
+    }
+  },
+  "execution": "Actual JavaScript mathematical core executed in V8; Node CLI not separately checked.",
+  "navigation_sitemap": "PI-UNet coordinator: add library link, validate assets and canonical, deploy and queue auditor.",
+  "indexing": "Pending deployment; no request",
+  "archive": "Citation metadata prepared; educational example, no separate archival deposit."
+}

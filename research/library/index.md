@@ -111,6 +111,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Boundary-condition uncertainty and nuisance parameters in inverse elasticity](/research/library/boundary-nuisance-parameter-identifiability/)
 - [How can temperature and cycling effects be separated in rubber stiffness measurements?](/research/library/thermal-cycle-history-identifiability/)
 
+- [How a clipped stress measurement changes hyperelastic experimental design](/research/library/censored-stress-hyperelastic-experimental-design/)
+- [How can volume-stitching artifacts bias strain reconstruction?](/research/library/stitched-volume-strain-validation/)
+- [Why can planar and simple shear miss an entire polynomial hyperelastic coefficient?](/research/library/invariant-diagonal-blind-coefficient/)
+- [Can force-channel cross-talk bias biaxial hyperelastic calibration?](/research/library/biaxial-force-channel-crosstalk/)
+- [Designing hyperelastic tests with shared instrument drift: a block-covariance benchmark](/research/library/block-correlated-hyperelastic-design-benchmark/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

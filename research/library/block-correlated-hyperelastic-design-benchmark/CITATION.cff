@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If using this educational software, cite the software and the related original research article as appropriate."
+title: "Block-correlated hyperelastic design benchmark"
+type: software
+version: 1.0.0
+date-released: 2026-12-14
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+license: MIT
+repository-code: https://github.com/aasad009/aasad009.github.io
+url: https://amirreza-asadi.com/research/library/block-correlated-hyperelastic-design-benchmark/
+references:
+  - type: article
+    title: "Optimal experimental design for repeatable hyperelastic material characterization"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2025
+    doi: 10.1016/j.jmbbm.2025.107104
+    journal: Journal of the Mechanical Behavior of Biomedical Materials

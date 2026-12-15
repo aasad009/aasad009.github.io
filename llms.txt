@@ -105,3 +105,10 @@
 - [How force and displacement scale in geometrically similar mechanical digital twins](https://amirreza-asadi.com/research/library/geometric-scaling-mechanical-digital-twins/)
 - [Boundary-condition uncertainty and nuisance parameters in inverse elasticity](https://amirreza-asadi.com/research/library/boundary-nuisance-parameter-identifiability/)
 - [How can temperature and cycling effects be separated in rubber stiffness measurements?](https://amirreza-asadi.com/research/library/thermal-cycle-history-identifiability/)
+
+## Additional December 15 mechanics guides
+- [How a clipped stress measurement changes hyperelastic experimental design](https://amirreza-asadi.com/research/library/censored-stress-hyperelastic-experimental-design/)
+- [How can volume-stitching artifacts bias strain reconstruction?](https://amirreza-asadi.com/research/library/stitched-volume-strain-validation/)
+- [Why can planar and simple shear miss an entire polynomial hyperelastic coefficient?](https://amirreza-asadi.com/research/library/invariant-diagonal-blind-coefficient/)
+- [Can force-channel cross-talk bias biaxial hyperelastic calibration?](https://amirreza-asadi.com/research/library/biaxial-force-channel-crosstalk/)
+- [Designing hyperelastic tests with shared instrument drift: a block-covariance benchmark](https://amirreza-asadi.com/research/library/block-correlated-hyperelastic-design-benchmark/)

@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "role": "Atlas",
+  "base_sha": "1f987dcf9fc13c666359c64216126af196f3654a",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_resource": {
+    "pr": 108,
+    "merged": true,
+    "merge_sha": "f769942cf84110810929372e4766d5dba6309ba3",
+    "url": "https://amirreza-asadi.com/research/library/tangent-stiffness-bounded-stress-noise/",
+    "deployment": "unverified",
+    "sitemap_inclusion": "unverified",
+    "indexed": "unmeasured"
+  },
+  "screening": {
+    "open_prs": "OED clipped stress measurements; no pending Atlas PR returned",
+    "question_bank": "Atlas 20 topic groups inspected",
+    "live_sitemap": "TinyFish call requires user input in non-interactive mode; public web fetch also reported URL inaccessible. Repository sitemap is a Liquid template, not live XML.",
+    "decision": "Prioritize scholarly discovery and correct missing links on the authoritative publication page; do not create new educational pages without live coverage check."
+  },
+  "resource": {
+    "type": "existing publication metadata improvement",
+    "path": "_publications/constitutive-compatibility-atlas.md",
+    "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "priority": "primary Atlas",
+    "state": "staged for coordinator; rendering pending",
+    "new_pages": 0
+  },
+  "evidence": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "finding": "Matching original DOI, both authors, 2026-10-14, preprint type. No later peer-reviewed publication verified."
+    },
+    {
+      "url": "https://sciety.org/articles/activity/10.64898/2026.10.12.758616",
+      "finding": "Existing matching preprint version history, original DOI and both authors; not peer review or independent validation."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/pdf/#page=16",
+      "finding": "Publicly indexed data availability excerpt identifies code repo and archived v1 artifact; no manuscript text reproduced."
+    },
+    {
+      "url": "https://github.com/aasad009/constitutive-compatibility-atlas",
+      "finding": "GitHub API confirmed public repo, matching description, README and notebook code_V67 (2).ipynb. License metadata null; execution and completeness not verified; no redistribution or deposits."
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.22818725",
+      "finding": "Cited in public preprint data availability; direct public retrieval inaccessible, archive record/metadata not independently verified; do not add link until checked."
+    }
+  ],
+  "validation": {
+    "source_blob": "801e2c16055d79c1559f50bdf818a566200bcdae",
+    "front_matter": "Two additions only: code_url recognized by existing publication template, and Sciety in bibliographic_records; original DOI, title, status and permalink unchanged; no shared files changed.",
+    "build": "pending coordinator",
+    "live_links": "external Sciety public search result and code repo API verified; actual rendered site unverified"
+  },
+  "indexing": {
+    "requested": false,
+    "indexed": "unmeasured",
+    "new_deposits": 0
+  },
+  "handoff": "Coordinator review metadata PR and build centrally. Scholarly retrieval lead can record existing Sciety and code repository, check Zenodo relation/license before any further deposit. Auditor alone handles indexing. TinyFish user interaction required; no browser session or retries."
+}

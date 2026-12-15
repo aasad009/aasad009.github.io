@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-14",
+  "role": "UCR poster / PI-UNet imaging",
+  "base_commit": "1f987dcf9fc13c666359c64216126af196f3654a",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 102,
+    "merged": true,
+    "merge_commit": "519a347ee5ebddd4eac81cf2c5831530d1a99783",
+    "url": "https://amirreza-asadi.com/research/library/missing-displacement-mask-strain-reconstruction/",
+    "deployment": "TinyFish rendered correct canonical, index/follow and sitemap membership",
+    "index_status": "not inspected by role"
+  },
+  "poster": {
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "deployment": "TinyFish rendered live; sitemap membership",
+    "rights": "unconfirmed; no redistribution",
+    "scholar": "association unresolved; no retry"
+  },
+  "sitemap_count": 99,
+  "new_resource": {
+    "title": "How can volume-stitching artifacts bias strain reconstruction?",
+    "path": "research/library/stitched-volume-strain-validation/index.md",
+    "url": "https://amirreza-asadi.com/research/library/stitched-volume-strain-validation/",
+    "status": "staged; not deployed",
+    "priority": "PI-UNet primary support",
+    "gap_check": "99-URL sitemap and open PR titles; existing missing mask, observation operator and registration guides address different questions. Dedicated seam-stratified repeat-scan validation absent.",
+    "sources": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "Library published Methods, Fig. 2 and abstract re-read: synthetic FE-to-grid workflow, strain stack and equilibrium/reactions"
+      },
+      {
+        "doi": "10.1016/j.matchar.2026.116852",
+        "checked": "Lund institutional published metadata and abstract; DOI target displayed CAPTCHA; stopped. Only abstract-level scope used, no quantitative findings attributed."
+      }
+    ],
+    "checks": {
+      "h_mm": 1,
+      "differential_offset_mm": 0.1,
+      "gradient": 0.05,
+      "J": 1.05,
+      "E_xx": 0.05125000000000002
+    },
+    "validation": "JS arithmetic; existing front matter template, related URLs confirmed in live sitemap. Full site build pending."
+  },
+  "handoff": "Coordinator validate, add navigation/sitemap and merge in next batched build; auditor alone inspects index status and requests if appropriate.",
+  "indexing_requests": 0,
+  "new_deposits": 0
+}
