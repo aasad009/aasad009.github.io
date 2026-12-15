@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-15",
+  "role": "Atlas",
+  "base_sha": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_resource": {
+    "pr": 117,
+    "merged": true,
+    "merge_sha": "d8a970a4a9ea2564a7c5ae4bcf47069e397ffd2b",
+    "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "rendered": "TinyFish returned page title and body; specific new external links not independently verified in compact output",
+    "sitemap_inclusion": "verified in TinyFish 104-URL sitemap",
+    "indexed": "unmeasured"
+  },
+  "screening": {
+    "main": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+    "open_prs": "PR 124 OED; no Atlas PR returned",
+    "live_sitemap_urls": 104,
+    "question_bank": "_data/paper_question_bank.json ATLAS-127–140 Fisher arc-length and Sobol sampling topics; Atlas Q&A and live sitemap reviewed",
+    "reason": "Sampling-coordinate dependence of label frequencies is distinct from Bayesian evidence, model discrimination, and finite deformation-grid certification; no matching standalone URL in live sitemap."
+  },
+  "resource": {
+    "type": "new educational guide",
+    "path": "research/library/constitutive-atlas-sampling-frequencies/index.md",
+    "url": "https://amirreza-asadi.com/research/library/constitutive-atlas-sampling-frequencies/",
+    "priority": "primary Atlas",
+    "status": "staged for coordinator; not deployed",
+    "navigation": "Coordinator add library navigation and llms/registry if appropriate; confirm rendered canonical and sitemap, then auditor alone may request indexing."
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "status": "bioRxiv preprint 2026-10-14; PubMed PMID 42999324",
+      "sections": "2.3, 2.4 and results around Figure 3 read through public text; paper warns adaptive label frequencies are not population probabilities. No confidential revision used."
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.17892",
+      "authors": "Vincent C. Scholz; Phaedon-Stelios Koutsourelakis",
+      "status": "2026-11-13 preprint; abstract only",
+      "finding": "Population-law inference distinguishes specimen variability and measurement noise. No journal quartile/volume asserted."
+    }
+  ],
+  "validation": {
+    "checks": 8,
+    "midpoint_n": 10000,
+    "uniform_rho_count": 2000,
+    "uniform_u_count": 4472,
+    "analytic_fractions": [
+      0.2,
+      0.4472135954999579
+    ],
+    "limitations": "Synthetic fixed-reference diagnostic not family refit or Atlas score; front matter and known internal URL paths checked; full build/render pending."
+  },
+  "discovery": {
+    "draft": "prepared",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending new URL",
+    "requested": "not requested",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "tinyfish": "Public sitemap and publication page fetched; public sitemap 104 URLs. Web search also independently confirmed preprint; web sitemap request failed but TinyFish succeeded.",
+  "purchases": 0
+}
