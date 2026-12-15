@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "1f987dcf9fc13c666359c64216126af196f3654a",
+  "resource": {
+    "title": "Why can planar and simple shear miss an entire polynomial hyperelastic coefficient?",
+    "path": "research/library/invariant-diagonal-blind-coefficient/index.md",
+    "url": "https://amirreza-asadi.com/research/library/invariant-diagonal-blind-coefficient/",
+    "type": "standalone educational technical guide",
+    "status": "staged; coordinator merge and deployment pending",
+    "priority": "primary OED",
+    "gap": "Live sitemap (provider title 99 URLs), main library navigation, relevant OED question collection and open PR titles reviewed. Existing shear-normal-force guide addresses C10/C01 separation; this guide addresses an exactly invisible second-order polynomial direction even with normal stress channels. No new repo.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Why can planar and simple shear miss an entire polynomial hyperelastic coefficient?",
+      "sitemap": "verify canonical entry after coordinated deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025",
+      "checked": "PubMed metadata and published Library PDF Section 2.2 and Table 2 excerpts; claims limited to stress–material Jacobian and loading observations."
+    },
+    {
+      "doi": "10.1016/j.mechmat.2026.105656",
+      "status": "published 2026",
+      "checked": "Institutional abstract and bibliographic record; no quartile or publication-volume claims."
+    },
+    {
+      "url": "https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-fithyperconst.htm",
+      "checked": "Polynomial constitutive form and incompressible fitting assumptions."
+    }
+  ],
+  "validation": {
+    "coefficients_kpa": {
+      "C10": 3,
+      "C01": 2,
+      "A": 5
+    },
+    "max_stress_increment_fd_error_kpa": 7.932120960063571e-9,
+    "stretch_range": [
+      0.7,
+      1.8
+    ],
+    "increment": 0.01,
+    "fd_step": 0.00001,
+    "method": "Analytic invariant derivatives and independent central differences of reduced added energy; illustrative calculations only."
+  },
+  "previous_resource": {
+    "pr": 103,
+    "merged": true,
+    "live_url": "https://amirreza-asadi.com/research/library/negative-mooney-rivlin-coefficient-stability/",
+    "sitemap_verified": true,
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "live_sitemap_reported_count": 99
+  },
+  "new_scholarly_deposits": 0
+}
