@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-14",
+  "role": "SB3C discovery / practical OED",
+  "base_sha": "1f987dcf9fc13c666359c64216126af196f3654a",
+  "pr2_verified_merged": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 104,
+    "merged": true,
+    "merge_sha": "519a347ee5ebddd4eac81cf2c5831530d1a99783",
+    "url": "https://amirreza-asadi.com/research/library/tensile-bending-alignment-hyperelastic-calibration/",
+    "live": true,
+    "sitemap_present": true,
+    "index_status": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "canonical_verified": true,
+    "sitemap_present": true,
+    "abstract": "exact title public search returned program, no original full abstract; previous archive authorization restriction respected",
+    "scholar_association": "unverified; no retry"
+  },
+  "screening": {
+    "sitemap_urls": 99,
+    "question_bank": "_data/paper_question_bank.json OED-131–140 general biaxial testing, observations/noise",
+    "open_prs": "five titles inspected; OED clipping distinct",
+    "gap": "Existing unequal biaxial sensitivity, force zero offset, bending, fixture compliance, and correlated noise guides do not address systematic orthogonal force-channel gain mixing; standalone diagnostic justified."
+  },
+  "resource": {
+    "path": "research/library/biaxial-force-channel-crosstalk/index.md",
+    "url": "https://amirreza-asadi.com/research/library/biaxial-force-channel-crosstalk/",
+    "title": "Can force-channel cross-talk bias biaxial hyperelastic calibration?",
+    "status": "staged for coordinator",
+    "priority": "primary OED",
+    "indexing": "not requested"
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025",
+      "evidence": "Library OED_ASADI.pdf sections 2.1–2.2, Table 2 and Eq. 6; PubMed metadata reconfirmed. Public PMC attempted and browser challenge returned; stopped, used authorized library excerpts."
+    },
+    {
+      "doi": "10.69694/2309-8988/2026/v42a2",
+      "evidence": "Govender and Caine published 2026-08-20; original publisher abstract and bibliographic data checked, supports actual two-axis instrumentation and alignment context, not numerical example. No quartile or output volume claims."
+    }
+  ],
+  "calculation": {
+    "method": "JS evaluated two nominal Mooney–Rivlin stress equations and inverted 2x2 systems; illustrative only",
+    "stretches": [
+      1.3,
+      1.1
+    ],
+    "C_kPa": [
+      10,
+      5
+    ],
+    "true_stress_kPa": [
+      29.654931442951888,
+      24.185552572030645
+    ],
+    "gain_matrix": [
+      [
+        1,
+        0.03
+      ],
+      [
+        0.01,
+        1
+      ]
+    ],
+    "readout_kPa": [
+      30.380498020112807,
+      24.482101886460164
+    ],
+    "uncorrected_C_kPa": [
+      10.812342510540292,
+      4.653183882844749
+    ],
+    "corrected_C_kPa": [
+      10,
+      4.999999999999994
+    ]
+  },
+  "handoff": "Coordinator add library navigation and verify live canonical/sitemap; auditor alone considers indexing. No shared files edited. TinyFish fresh public fetch verified conference and prior guide plus sitemap. No Google browser session or requests."
+}
