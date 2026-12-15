@@ -1,0 +1,2 @@
+Block-correlated hyperelastic design benchmark v1.0.0 (2026-12-14)
+Node.js, no dependencies. Run node block-design.js --test; node block-design.js [s tau UT_stretch EB_stretch]. All values synthetic; see index.md for equations, assumptions, and source DOI 10.1016/j.jmbbm.2025.107104. Core tests executed in V8; Node CLI integration not yet separately checked. Do not use to infer real calibration drift without repeat measurements.
