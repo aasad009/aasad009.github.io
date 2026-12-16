@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-15",
+  "role": "inverse identification",
+  "resource_id": "inverse-bayesian-prior-sensitivity",
+  "title": "Prior sensitivity in Bayesian hyperelastic parameter identification",
+  "path": "research/library/bayesian-prior-sensitivity-hyperelastic-identification/index.md",
+  "url": "https://amirreza-asadi.com/research/library/bayesian-prior-sensitivity-hyperelastic-identification/",
+  "base_commit": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "status": "source_verified_pending_merge",
+  "intent": "Within-family posterior sensitivity to prior location, null direction and prior predictive conflict; distinct from family evidence, regularization attenuation and nuisance-information analysis.",
+  "paper_focus": "OED",
+  "original_doi": "10.1016/j.jmbbm.2025.107104",
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "checked": "PubMed published metadata; Library OED_ASADI.pdf pages 2–3, Section 2.2, Eqs. (1)–(7), Table 2; paper uses synthetic data and stress-material Jacobian for experiment design.",
+      "limitation": "Bayesian Gaussian example is independent educational theory, not reported OED results."
+    },
+    {
+      "doi": "10.1016/j.cma.2026.119034",
+      "checked": "TU Delft final published version metadata and abstract, CMAME 459 (2026) 119034; synthetic myocardial slabs, kinematics and sparse forces.",
+      "limitation": "Abstract-only claim; no independent validation of tutorial or clinical results. No quartile or volume-of-output claim."
+    }
+  ],
+  "checks": {
+    "previous_pr": 112,
+    "previous_pr_merged": true,
+    "previous_merge_commit": "f769942cf84110810929372e4766d5dba6309ba3",
+    "previous_resource_live_verified": "https://amirreza-asadi.com/research/library/boundary-nuisance-parameter-identifiability/",
+    "previous_page_in_sitemap": true,
+    "previous_page_canonical_verified": true,
+    "previous_page_doi": "Confirmed in repository source; not confirmed in extracted live content.",
+    "live_sitemap_urls": 104,
+    "live_sitemap_source": "TinyFish public fetch after web XML fetch error",
+    "question_bank": "Read question bank; no exact prior/posterior/Bayesian question match. Compared related existing pages and open PR titles (124–128); no new resource duplicates identified.",
+    "calculation": {
+      "q": {
+        "mean": 1.9950124688279303,
+        "sd": 0.09987523388778448,
+        "priorWeight": 0.002493765586034913
+      },
+      "rows": [
+        {
+          "sigma": 0.2,
+          "A": {
+            "mean": 0.5731707317073171,
+            "sd": 0.15617376188860607,
+            "priorWeight": 0.3902439024390244
+          },
+          "B": {
+            "mean": -0.20731707317073175,
+            "sd": 0.15617376188860607,
+            "priorWeight": 0.3902439024390244
+          },
+          "zA": -2.1864326664404845,
+          "zB": 4.060517809103757
+        },
+        {
+          "sigma": 0.05,
+          "A": {
+            "mean": 0.32692307692307687,
+            "sd": 0.04902903378454601,
+            "priorWeight": 0.038461538461538464
+          },
+          "B": {
+            "mean": 0.24999999999999994,
+            "sd": 0.04902903378454601,
+            "priorWeight": 0.038461538461538464
+          },
+          "zA": -2.745625891934576,
+          "zB": 5.0990195135927845
+        }
+      ]
+    },
+    "build": "Not run; coordinator verify actual rendering, canonical, navigation and sitemap.",
+    "navigation": "Coordinator add library listing, verify internal link and sitemap."
+  },
+  "indexing": {
+    "state": "pending deployment; no request made",
+    "priority": "primary-linked new canonical",
+    "coordinator": "Search Visibility Auditor"
+  },
+  "next": "Coordinator batch merge, verify rendering/crawlability, queue eligible canonical URL."
+}
