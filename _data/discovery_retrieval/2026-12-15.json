@@ -1,0 +1,108 @@
+{
+  "audit_date": "2026-12-15",
+  "base_commit": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "previous_pr": {
+    "number": 114,
+    "merged": true,
+    "merge_sha": "f769942cf84110810929372e4766d5dba6309ba3"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "scope": "Close previously unresolved Atlas archive verification gap; add a direct link to the existing primary publication page, not a new publication or duplicate deposit.",
+  "primary": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint v1 posted 2026-10-14; no later journal publication verified",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+    "source_section": "Data availability",
+    "evidence": "Full-text HTML data availability identifies Zenodo version DOI as archive for the atlas, certification, experimental validation outputs and analysis notebook."
+  },
+  "archive": {
+    "doi": "10.5281/zenodo.22818725",
+    "record_url": "https://zenodo.org/records/22818725",
+    "title": "Noise-Aware Constitutive Compatibility Atlas: Code and Data",
+    "creators": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "date": "2026-09-17",
+    "version": "v1",
+    "type": "dataset",
+    "access": "open as displayed by Zenodo",
+    "license_link": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "files": [
+      {
+        "name": "code_V67 (2).ipynb",
+        "size": "1.3 MB"
+      },
+      {
+        "name": "V68_practical_standard_protocols_complete_F_biological_compatibility_atlas-20260917T180606Z-1-001.zip",
+        "size": "74.9 MB"
+      }
+    ],
+    "observed_robots": "noindex, nofollow in TinyFish extraction; not proof of actual index status",
+    "limitations": "Archive files listed but not downloaded, executed or independently checked. DataCite registration metadata/relations not independently retrieved; no claim of index inclusion or file-level reproducibility. Dataset DOI is distinct from preprint DOI."
+  },
+  "deployment": {
+    "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "before": "TinyFish returned live page, self canonical, index/follow, original DOI, Sciety and code repository links, but no archive DOI link.",
+    "after": "Proposed revision, not deployed or indexing-requested."
+  },
+  "retrieval": {
+    "platform": "TinyFish web search; first page; 10 returned per query; no author name or DOI",
+    "query": "open dataset code benchmark hyperelastic constitutive model family compatibility under measurement noise",
+    "paper_hits": [
+      {
+        "position": 7,
+        "url": "https://www.biorxiv.org/content/10.64898/2026.10.12.758616v1.full-text"
+      },
+      {
+        "position": 10,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692"
+      }
+    ],
+    "archive_hits": 0,
+    "returned_urls": [
+      "https://github.com/mmc-group/ICKANs",
+      "https://github.com/EUCLID-code/EUCLID-hyperelasticity-NN",
+      "https://arxiv.org/html/2603.26517v2",
+      "https://www.researchgate.net/publication/391247391_Physics-Informed_Neural_Network-Based_Discovery_of_Hyperelastic_Constitutive_Models_from_Extremely_Scarce_Data",
+      "https://ml-research.github.io/papers/fernandez2020compMech.pdf",
+      "https://arxiv.org/html/2612.12827v1",
+      "https://www.biorxiv.org/content/10.64898/2026.10.12.758616v1.full-text",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090478/",
+      "https://arxiv.org/pdf/2509.16040",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692"
+    ],
+    "negative_control": {
+      "query": "open dataset code benchmark coastal sediment grain size classification from satellite imagery",
+      "primary_hits": 0,
+      "archive_hits": 0,
+      "returned_urls": [
+        "https://zenodo.org/records/15800285",
+        "https://cmgds.marine.usgs.gov/catalog/science.php?thcode=2&term=493",
+        "https://essd.copernicus.org/preprints/essd-2025-388/essd-2025-388.pdf",
+        "https://cmgds.marine.usgs.gov/catalog/pcmsc/DataReleases/CMGDS_DR_tool/DR_P92U1KPY/dgs_metadata.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9860036/",
+        "https://cmgds.marine.usgs.gov/catalog/pcmsc/DataReleases/CMGDS_DR_tool/DR_P94V9W0S/2009GrainSize_Distribution_ForeshoreBeach_metadata.html",
+        "https://eartharxiv.org/repository/object/4708/download/9398/",
+        "https://ieeexplore.ieee.org/document/11821319",
+        "https://catalog.data.gov/dataset/grain-size-analysis-data-from-sediment-samples-in-support-of-oceanographic-and-water--2021",
+        "https://data.cnra.ca.gov/dataset/the-ngdc-seafloor-sediment-grain-size-database"
+      ]
+    },
+    "limitations": "One distinct query and negative control; no baseline trend, Google rank, independent LLM retrieval or dataset indexing claim. Other primary manuscripts not retested."
+  },
+  "piunet": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "record": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+    "status": "published online 2026-08-02; existing NIHMS/eScholarship deposit not verified; no deposit attempted",
+    "live_page": "https://amirreza-asadi.com/publications/pi-unet/"
+  },
+  "validation": {
+    "source_blob": "fb17f831ccb11fb5dd394509db3a60ec3d2c7c4d",
+    "change": "One two-line list item; all other front matter unchanged. No new canonical URLs. JSON round-trip checked. Jekyll build not performed.",
+    "next": "Coordinator validates and merges; confirm rendered link. Do not request indexing for Zenodo via owned domain property. Do not make duplicate deposit."
+  }
+}
