@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-15",
+  "role": "mechanics_digital_twins",
+  "base_commit": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "previous_work": {
+    "pr": 111,
+    "merged": true,
+    "merge_commit": "f769942cf84110810929372e4766d5dba6309ba3",
+    "live_url": "https://amirreza-asadi.com/research/library/geometric-scaling-mechanical-digital-twins/",
+    "sitemap": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "navigation": "main library source contains link"
+  },
+  "live_sitemap_reported_url_count": 104,
+  "resource": "research/library/cavity-pressure-work-mechanical-digital-twins/index.md",
+  "url": "https://amirreza-asadi.com/research/library/cavity-pressure-work-mechanical-digital-twins/",
+  "status": "staged_pending_coordinator",
+  "gap": "Live sitemap (TinyFish), current main library, question bank and four open PR titles screened. Existing finite-strain traction guide verifies stress/area transformation; spherical inflation guide focuses on parameter sensitivity. No dedicated closed-cavity pressure-work/resultant-cancellation diagnostic found. New cylindrical manufactured example is distinct from both; no new research claim.",
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published",
+    "evidence": "Library PDF abstract and Methods snippets checked: synthetic FE benchmark loads, full-volume strain input, first Piola equilibrium and face-averaged reaction force. Pressure-driven extension proposed only."
+  },
+  "independent": [
+    {
+      "doi": "10.1002/cnm.70219",
+      "date": "2026-10-07",
+      "scope": "Publisher abstract and coupling excerpt, Eq. 27b context: cavity pressure traction; not evidence of cylinder calculation."
+    },
+    {
+      "doi": "10.1016/j.ijengsci.2026.104661",
+      "date": "2026-12-01",
+      "scope": "Technion institutional publication record and abstract: pressure-pole displacement, membrane equilibrium and clamping geometry; no claim of full-text inspection."
+    }
+  ],
+  "checks": {
+    "deltaV_mm3": 3669.3802193928786,
+    "work_Nmm": 18.346901096964395,
+    "initial_end_force_N": 1.5707963267948966,
+    "final_end_force_N": 2.261946710584651,
+    "final_radial_generalized_load_N": 8.293804605477055,
+    "fixed_area_relative_error_percent": -30.555555555555557,
+    "fd_radial_N": 8.293804605409605,
+    "fd_length_N": 2.2619467105414515,
+    "method": "Executed analytical arithmetic and central differences; no FE or experimental validation.",
+    "journal_metrics": "Not audited, no quartile or volume claims.",
+    "build": "Pending coordinator"
+  },
+  "handoff": {
+    "title": "Verifying follower pressure loads and cavity work in mechanical digital twins",
+    "canonical": "https://amirreza-asadi.com/research/library/cavity-pressure-work-mechanical-digital-twins/",
+    "library_navigation": "Coordinator to add link and verify rendered navigation",
+    "sitemap": "Pending deployment",
+    "indexing": "Pending eligible live canonical, no independent request",
+    "priority": "primary PI-UNet"
+  }
+}

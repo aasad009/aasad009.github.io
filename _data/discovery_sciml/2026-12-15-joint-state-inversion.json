@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-15",
+  "role": "scientific ML",
+  "base_commit": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "resource": {
+    "title": "Joint displacement and material estimation versus fixed-kinematics inverse elasticity",
+    "canonical": "https://amirreza-asadi.com/research/library/joint-displacement-material-inverse-elasticity/",
+    "path": "research/library/joint-displacement-material-inverse-elasticity/index.md",
+    "new_standalone_resource": true,
+    "priority": "PI-UNet",
+    "status": "staged_pending_coordinator"
+  },
+  "gap": "Live sitemap reported 104 URLs; actual _data/paper_question_bank.json, three pending PRs, differentiable FEM and observation-operator guides screened. Existing reduced-space/fixed-state comparison does not derive finite-penalty joint state/material profiling. Distinct state-estimation question.",
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published Library article; abstract and Methods equations 2–8 reviewed"
+    },
+    {
+      "doi": "10.1088/1361-6420/ae7f46",
+      "status": "published July 13 2026, publisher HTML abstract and Sections 2–3 excerpts checked; linear elasticity, not PI-UNet validation"
+    }
+  ],
+  "checks": {
+    "fixed": 0.7,
+    "exact": 0.7142857142857143,
+    "joint": 0.7047191962370362,
+    "latent": [
+      1.1390391542964968,
+      2.946246507092072
+    ],
+    "loss": 0.06696562634074722,
+    "finite_difference_step": 0.000001,
+    "centered_gradient": -2.0816681711721685e-11
+  },
+  "previous": {
+    "pr": 110,
+    "merged": true,
+    "canonical": "https://amirreza-asadi.com/research/library/interface-traction-balance-inverse-elasticity/",
+    "rendered": true,
+    "sitemap_inclusion": true,
+    "original_doi_link_verified": true,
+    "indexing": "not measured"
+  },
+  "handoff": {
+    "navigation": "Coordinator add scientific ML guide to library navigation",
+    "sitemap": "Verify rendered canonical and sitemap inclusion after coordinated deployment",
+    "indexing": "Queue after live verification; no request by producer",
+    "build": "not run",
+    "journal_quartile_claims": "none",
+    "access": "Auditor open PR #126 reports Google reauthentication needed; no Search Console action attempted by this role"
+  }
+}

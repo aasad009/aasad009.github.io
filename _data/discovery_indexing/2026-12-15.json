@@ -1,0 +1,201 @@
+{
+  "audit_date": "2026-12-15",
+  "main_at_audit": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "previous_ledger": "_data/discovery_indexing/2026-12-14.json",
+  "previous_pr": {
+    "number": 118,
+    "merged": true,
+    "merge_commit": "d8a970a4a9ea2564a7c5ae4bcf47069e397ffd2b"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "open_pr_titles": [
+    "Atlas: explain why sampled compatibility frequencies are not material probabilities",
+    "OED: guide to reproducing original MATLAB and archived example calculations"
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_live_count": 104,
+    "previous_verified_count": 93,
+    "previous_verified_date": "2026-12-13",
+    "retrieval": "TinyFish public fetch succeeded; extracted sitemap URL list, not raw XML; count reported by fetch title; no raw XML lastmod check",
+    "robots": {
+      "url": "https://amirreza-asadi.com/robots.txt",
+      "allow_all": true,
+      "sitemap_directive": "https://amirreza-asadi.com/sitemap.xml"
+    },
+    "library": {
+      "url": "https://amirreza-asadi.com/research/library/",
+      "canonical_matches": true,
+      "robots": "index, follow",
+      "six_candidate_links_observed": true
+    },
+    "secondary_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ]
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "run_id": "65c6d7a9-ee2e-420a-9d9d-b199aad40ed2",
+    "run_date_utc": "2026-12-15",
+    "exact_challenge_timestamp": null,
+    "access": "blocked at Google account re-verification before property selection; no report or inspections retrieved",
+    "exact_message": "Verify it's you\nTo help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console.",
+    "restriction_type": "reauthentication challenge; not a demonstrated bot block or quota warning",
+    "next_eligible_action": "Only after user completes normal Google sign-in and saves authorized session; no automatic browser retries until restored",
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "observed_date": "2026-12-13",
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "new_requests": 0,
+    "resubmitted": false
+  },
+  "url_observations": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/",
+      "paper": "oed",
+      "primary_doi": "10.1016/j.jmbbm.2025.107104",
+      "historical_request": "Accepted 2026-12-02; exact time unknown",
+      "indexed_status": "not re-inspected; authorization blocked",
+      "request_outcome": "no repeat request",
+      "next_review": "after restored authorized session"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/physics-informed-ai-solid-mechanics/",
+      "paper": "pi",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "historical_request": "Accepted 2026-12-02; exact time unknown",
+      "indexed_status": "not re-inspected; authorization blocked",
+      "request_outcome": "no repeat request",
+      "next_review": "after restored authorized session"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/physics-informed-loss-identifiability/",
+      "paper": "pi",
+      "primary_doi": "10.1007/s10439-026-04321-4",
+      "historical_request": "Accepted 2026-12-02; exact time unknown",
+      "indexed_status": "not re-inspected; authorization blocked",
+      "request_outcome": "no repeat request",
+      "next_review": "after restored authorized session"
+    }
+  ],
+  "pending_queue_delta": {
+    "validated_live_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/boundary-nuisance-parameter-identifiability/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-15",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "library_link": true,
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/finite-difference-stress-material-jacobian/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-15",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "library_link": true,
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/geometric-scaling-mechanical-digital-twins/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-15",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "library_link": true,
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/interface-traction-balance-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-15",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "library_link": true,
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/tangent-stiffness-bounded-stress-noise/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-15",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "library_link": true,
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/thermal-cycle-history-identifiability/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-15",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "library_link": true,
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed"
+      }
+    ],
+    "secondary_candidates": "Retain both conference/poster records in previous ledger; sitemap listing now observed; no proceedings DOI or indexing confirmation",
+    "active_candidates": null
+  },
+  "carry_forward": {
+    "historical_accepted": 28,
+    "historical_unconfirmed": 1,
+    "new_confirmed_indexed": 0,
+    "last_successful_request_date": "2026-12-08",
+    "historical_nov30": "11/11 historically confirmed across Dec 10–13; not re-inspected today"
+  },
+  "next_actions": [
+    "User completes normal Google sign-in before further Search Console browser interaction.",
+    "Continue public crawlability work; read-only recheck Dec 2 cohort and registered sitemap after restored authorization.",
+    "No independent deploy, sitemap resubmission or duplicate requests."
+  ]
+}
