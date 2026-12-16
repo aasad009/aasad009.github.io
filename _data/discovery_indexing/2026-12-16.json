@@ -1,0 +1,200 @@
+{
+  "audit_date": "2026-12-16",
+  "main_at_audit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "previous_ledger": "_data/discovery_indexing/2026-12-15.json",
+  "previous_pr": {
+    "number": 126,
+    "merged": true,
+    "merge_commit": "6a1cc43bc2932385141e4ef9c226bbee70f31acd"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "open_pr_titles": [
+    "Atlas: explain fixed-shape stiffness-scale feasibility",
+    "OED: residual degrees of freedom and measurement noise estimation"
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_live_count": 110,
+    "extracted_url_count": 110,
+    "unique_url_count": 110,
+    "previous_reported_count": 104,
+    "previous_date": "2026-12-15",
+    "retrieval": "TinyFish public fetch; extracted sitemap list independently counted; raw XML and lastmod not exposed; no claim about raw XML validity or HTTP response headers",
+    "robots": {
+      "url": "https://amirreza-asadi.com/robots.txt",
+      "allow_all": true,
+      "sitemap_directive": "https://amirreza-asadi.com/sitemap.xml"
+    },
+    "library": {
+      "url": "https://amirreza-asadi.com/research/library/",
+      "canonical_matches": true,
+      "all_six_candidate_links_observed": true
+    },
+    "secondary_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "public_search": "A narrow site-restricted public search returned no results; not Google Search Console or proof of exclusion. Separate web sitemap open returned internal error; TinyFish public fetch succeeded."
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Not attempted today: prior explicit Google reauthentication challenge remains unresolved in available evidence. No browser session opened.",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "run_id": "65c6d7a9-ee2e-420a-9d9d-b199aad40ed2",
+      "message": "Verify it's you\nTo help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console.",
+      "type": "reauthentication, not quota or bot block"
+    },
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "observed_date": "2026-12-13",
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "After user completes normal Google sign-in and saves the authorized session, select the verified domain property and review Dec 2 cohort and sitemap; no automatic retry of access challenge."
+  },
+  "pending_queue_delta": {
+    "validated_live_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/bayesian-prior-sensitivity-hyperelastic-identification/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-16",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after restored authorized session"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/cavity-pressure-work-mechanical-digital-twins/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-16",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after restored authorized session"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/constitutive-atlas-sampling-frequencies/",
+        "paper": "atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-16",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after restored authorized session"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/contact-onset-compression-calibration/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-16",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after restored authorized session"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/joint-displacement-material-inverse-elasticity/",
+        "paper": "pi",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-16",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after restored authorized session"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/reproducing-published-hyperelastic-experimental-design/",
+        "paper": "oed",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-16",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request; no new requests",
+        "stage": "live fetched and sitemap listed; not Google-confirmed indexed",
+        "priority": "high: original published paper reproduction guide",
+        "next_review": "after restored authorized session"
+      }
+    ],
+    "secondary_candidates": "Both previously recorded presentation pages remain sitemap-listed; no new indexing evidence or proceedings DOI verification.",
+    "active_candidates": null
+  },
+  "carry_forward": {
+    "historical_accepted": 28,
+    "historical_unconfirmed": 1,
+    "historical_nov30": "11/11 historically confirmed across Dec 10–13; not re-inspected today",
+    "dec2_cohort": "Three accepted, one unconfirmed attempt; no repeat requests; review after restored access."
+  },
+  "limitations": [
+    "Raw sitemap XML lastmod and response headers unavailable in extracted results.",
+    "No fresh Google indexing, performance, or registered sitemap data.",
+    "No scientific claims added; technical linkage checks only, not independent revalidation of all cited papers.",
+    "No aggregate pending queue count asserted."
+  ],
+  "next_actions": [
+    "Prioritize original OED reproduction guide after access restoration and request-history reconciliation.",
+    "Continue technical public audits; retain historical records without overwriting.",
+    "No independent deploy, sitemap resubmission or duplicate requests."
+  ]
+}
