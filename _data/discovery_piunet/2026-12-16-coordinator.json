@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-16",
+  "base": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "producer_prs": [
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131
+  ],
+  "previous_live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_count": 104,
+    "net_new_since_last_report": 5,
+    "verified_doi_links": 5,
+    "pages": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/censored-stress-hyperelastic-experimental-design/",
+        "paper": "OED",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_doi": true,
+        "indexed": "unconfirmed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/stitched-volume-strain-validation/",
+        "paper": "PI-UNet",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_doi": true,
+        "indexed": "unconfirmed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/invariant-diagonal-blind-coefficient/",
+        "paper": "OED",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_doi": true,
+        "indexed": "unconfirmed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/biaxial-force-channel-crosstalk/",
+        "paper": "OED",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_doi": true,
+        "indexed": "unconfirmed"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/block-correlated-hyperelastic-design-benchmark/",
+        "paper": "OED",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_doi": true,
+        "indexed": "unconfirmed"
+      }
+    ],
+    "verification": "TinyFish rendered pages, unique extracted sitemap URLs, library links and page metadata; previous Pages workflow 49583153064 successful"
+  },
+  "new_resources": [
+    {
+      "pr": 124,
+      "title": "Reproducing the published hyperelastic experimental-design calculations",
+      "url": "/research/library/reproducing-published-hyperelastic-experimental-design/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source reviewed; deployment/indexing pending"
+    },
+    {
+      "pr": 125,
+      "title": "Why constitutive atlas label frequencies are not material probabilities",
+      "url": "/research/library/constitutive-atlas-sampling-frequencies/",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "source reviewed; deployment/indexing pending"
+    },
+    {
+      "pr": 127,
+      "title": "Joint displacement and material estimation versus fixed-kinematics inverse elasticity",
+      "url": "/research/library/joint-displacement-material-inverse-elasticity/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source reviewed; deployment/indexing pending"
+    },
+    {
+      "pr": 128,
+      "title": "Verifying follower pressure loads and cavity work in mechanical digital twins",
+      "url": "/research/library/cavity-pressure-work-mechanical-digital-twins/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source reviewed; deployment/indexing pending"
+    },
+    {
+      "pr": 129,
+      "title": "Prior sensitivity in Bayesian hyperelastic parameter identification",
+      "url": "/research/library/bayesian-prior-sensitivity-hyperelastic-identification/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source reviewed; deployment/indexing pending"
+    },
+    {
+      "pr": 130,
+      "title": "Can contact onset be mistaken for hyperelastic strain stiffening in compression?",
+      "url": "/research/library/contact-onset-compression-calibration/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source reviewed; deployment/indexing pending"
+    }
+  ],
+  "revisions": [
+    {
+      "pr": 131,
+      "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "reason": "Public preprint data availability and Zenodo archive corroborate separate dataset DOI 10.5281/zenodo.22818725; no new deposit"
+    }
+  ],
+  "validation": {
+    "structural": "Unique producer paths, JSON parse, matching new permalinks, source DOI and internal navigation links; sitemap template automatically includes research pages.",
+    "source": "Published OED and PI-UNet Methods excerpts read from Library; all primary PubMed records checked; public Atlas data availability and Zenodo dataset checked. Producer method evidence retained; no independent local Jekyll build.",
+    "question_bank": "_data/paper_question_bank.json opening excerpt, sitemap and producer overlap review",
+    "local_build": "not run"
+  },
+  "google": {
+    "source_pr": 126,
+    "latest_aggregate_observed": "2026-12-13",
+    "indexed": 46,
+    "not_indexed": 20,
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed": 0,
+    "blocker": "Dec 15 auditor recorded explicit Google reauthentication challenge; stop until normal sign-in",
+    "queue": "unreconciled; previous five verified live eligible for auditor inspection"
+  },
+  "retrieval": {
+    "source_pr": 131,
+    "atlas": "original preprint at positions 7 and 10 in one neutral TinyFish web query; archive absent; negative control no matches; no Google or LLM claim"
+  },
+  "portfolio": {
+    "central": "https://amirreza-asadi.com",
+    "launch_readiness": "existing site deployed; no new project",
+    "homepage_indexing": "not newly inspected",
+    "new_projects": 0,
+    "new_deposits": 0,
+    "conference_records": 2,
+    "scholar_association": "unverified"
+  },
+  "indexing": "Auditor alone; six proposed pages require deployment verification; previous five public candidates available for inspection."
+}

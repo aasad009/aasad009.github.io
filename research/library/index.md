@@ -117,6 +117,13 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Can force-channel cross-talk bias biaxial hyperelastic calibration?](/research/library/biaxial-force-channel-crosstalk/)
 - [Designing hyperelastic tests with shared instrument drift: a block-covariance benchmark](/research/library/block-correlated-hyperelastic-design-benchmark/)
 
+- [Reproducing the published hyperelastic experimental-design calculations](/research/library/reproducing-published-hyperelastic-experimental-design/)
+- [Why constitutive atlas label frequencies are not material probabilities](/research/library/constitutive-atlas-sampling-frequencies/)
+- [Joint displacement and material estimation versus fixed-kinematics inverse elasticity](/research/library/joint-displacement-material-inverse-elasticity/)
+- [Verifying follower pressure loads and cavity work in mechanical digital twins](/research/library/cavity-pressure-work-mechanical-digital-twins/)
+- [Prior sensitivity in Bayesian hyperelastic parameter identification](/research/library/bayesian-prior-sensitivity-hyperelastic-identification/)
+- [Can contact onset be mistaken for hyperelastic strain stiffening in compression?](/research/library/contact-onset-compression-calibration/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

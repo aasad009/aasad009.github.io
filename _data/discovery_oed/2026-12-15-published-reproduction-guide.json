@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-15",
+  "role": "OED",
+  "resource_id": "oed-published-reproduction-guide",
+  "title": "Reproducing the published hyperelastic experimental-design calculations",
+  "path": "research/library/reproducing-published-hyperelastic-experimental-design/index.md",
+  "url": "https://amirreza-asadi.com/research/library/reproducing-published-hyperelastic-experimental-design/",
+  "base_commit": "4cd77af39c7b10ca5f09dc714b2951954265635d",
+  "status": "validated_source_pending_merge",
+  "intent": "Direct route to the original published paper, NIH archived example files and MATLAB scripts; code-to-equation reproducibility and metadata. OED-003/004/008/009, Q010/Q011/Q014.",
+  "overlap_review": "Live TinyFish sitemap reports 104 URLs; question bank and benchmark excerpts reviewed. Existing two-test calculator expressly does not reproduce published optimization. Publication landing page already links DOI, PubMed, PMC, OpenAlex and original repository; no duplicate deposit or metadata page. New guide adds a substantive file-level map, script-specific checks and versioned source links, not another calculator.",
+  "prior_resource": {
+    "pr": 116,
+    "merged": true,
+    "merge_commit": "d8a970a4a9ea2564a7c5ae4bcf47069e397ffd2b",
+    "url": "https://amirreza-asadi.com/research/library/censored-stress-hyperelastic-experimental-design/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "indexed": "unconfirmed"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025, volume 170, 107104",
+      "locator": "Library OED_ASADI.pdf excerpts Methods 2.1–2.2 Table 2; PMC author manuscript sections 2.2–2.3, supplementary materials and data availability; PubMed 40614648",
+      "claim": "Original Jacobian, loading design, publicly listed supplementary files",
+      "limitation": "No reproduction of published numerical results claimed."
+    },
+    {
+      "url": "https://github.com/klaksari/optimal_hyperelastic_parameter_ID/tree/e804ecdcaba5c31f8e1ae5d501a237609a4bc98a",
+      "locator": "README, root directory, MooneyRivlin.m lines 1–90, OptimalvsRandomvsLinear.m lines 1–115; repository metadata",
+      "claim": "Original script map; matrix metrics and percentage noise settings; latest source revision",
+      "limitation": "No explicit license returned; link only; no original MATLAB execution or binary supplementary audit."
+    },
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "status": "published 2026-04-21, Experimental Mechanics 66, 877–908",
+      "locator": "Publisher abstract and introductory excerpt",
+      "claim": "Global/local observations in independent natural-rubber calibration and model discovery",
+      "limitation": "Not a reproduction of OED."
+    }
+  ],
+  "checks": {
+    "method": "Independent NumPy SVD, determinant identity, numerical rank at three stretch pairs",
+    "max_determinant_identity_absolute_error": 3.958424808786968e-15,
+    "volume": [
+      0.3557613168724285,
+      0,
+      1.3348429676832048
+    ],
+    "condition": [
+      22.920908051879692,
+      null,
+      13.791700806753477
+    ],
+    "front_matter": "matches prior research-topic template",
+    "internal_links": "all in live sitemap",
+    "build": "pending coordinator"
+  },
+  "scholarly_records": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+    "openalex": "https://openalex.org/W4411507806",
+    "existing_landing_page_links_verified": true,
+    "new_deposits": 0,
+    "version": "NIH author manuscript, published DOI retained",
+    "rights": "link only"
+  },
+  "scouting": {
+    "method": "Web search, TinyFish research search and PMC public read",
+    "quartile_and_annual_output": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "library": "research/library/index.md",
+    "sitemap": "include after coordinated merge with accurate lastmod",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "pending deployment",
+    "priority": "normal",
+    "requested": false,
+    "indexed": "unmeasured"
+  }
+}

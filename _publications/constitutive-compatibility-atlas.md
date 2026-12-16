@@ -26,6 +26,8 @@ bibliographic_records:
     url: "https://www.semanticscholar.org/paper/bb6458f796c5bff9c44c67bb404565389a308856"
   - label: "Sciety (preprint version history)"
     url: "https://sciety.org/articles/activity/10.64898/2026.10.12.758616"
+  - label: "Zenodo: archived code and data (v1; separate dataset DOI)"
+    url: "https://doi.org/10.5281/zenodo.22818725"
   - label: "Author ORCID (all works)"
     url: "https://orcid.org/0009-0004-6941-8808"
 abstract_html: >-

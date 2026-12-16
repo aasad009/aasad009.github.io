@@ -112,3 +112,11 @@
 - [Why can planar and simple shear miss an entire polynomial hyperelastic coefficient?](https://amirreza-asadi.com/research/library/invariant-diagonal-blind-coefficient/)
 - [Can force-channel cross-talk bias biaxial hyperelastic calibration?](https://amirreza-asadi.com/research/library/biaxial-force-channel-crosstalk/)
 - [Designing hyperelastic tests with shared instrument drift: a block-covariance benchmark](https://amirreza-asadi.com/research/library/block-correlated-hyperelastic-design-benchmark/)
+
+## Additional December 16 mechanics guides
+- [Reproducing the published hyperelastic experimental-design calculations](https://amirreza-asadi.com/research/library/reproducing-published-hyperelastic-experimental-design/)
+- [Why constitutive atlas label frequencies are not material probabilities](https://amirreza-asadi.com/research/library/constitutive-atlas-sampling-frequencies/)
+- [Joint displacement and material estimation versus fixed-kinematics inverse elasticity](https://amirreza-asadi.com/research/library/joint-displacement-material-inverse-elasticity/)
+- [Verifying follower pressure loads and cavity work in mechanical digital twins](https://amirreza-asadi.com/research/library/cavity-pressure-work-mechanical-digital-twins/)
+- [Prior sensitivity in Bayesian hyperelastic parameter identification](https://amirreza-asadi.com/research/library/bayesian-prior-sensitivity-hyperelastic-identification/)
+- [Can contact onset be mistaken for hyperelastic strain stiffening in compression?](https://amirreza-asadi.com/research/library/contact-onset-compression-calibration/)
