@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If using this educational software, cite the software and the related original research article as appropriate."
+title: "Boundary face traction quadrature on nonuniform meshes: a runnable verification"
+type: software
+version: 1.0.0
+date-released: 2026-12-16
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+license: MIT
+repository-code: https://github.com/aasad009/aasad009.github.io
+url: https://amirreza-asadi.com/research/library/boundary-face-traction-quadrature-benchmark/
+references:
+  - type: article
+    title: "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    doi: 10.1007/s10439-026-04321-4
+    journal: Annals of Biomedical Engineering
