@@ -1,0 +1,192 @@
+{
+  "date": "2026-12-17",
+  "base": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "producer_prs": [
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+  ],
+  "historical_pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "live_snapshot": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "distinct_urls": 110,
+    "standalone_library_guides": 91,
+    "question_collection_pages": 3,
+    "net_new_since_previous_report": 6,
+    "verified_direct_primary_doi_links": 6,
+    "pages": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/reproducing-published-hyperelastic-experimental-design/",
+        "paper": "OED",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_primary_doi": true,
+        "indexed": "unmeasured"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/constitutive-atlas-sampling-frequencies/",
+        "paper": "Atlas",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_primary_doi": true,
+        "indexed": "unmeasured"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/joint-displacement-material-inverse-elasticity/",
+        "paper": "PI-UNet",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_primary_doi": true,
+        "indexed": "unmeasured"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/cavity-pressure-work-mechanical-digital-twins/",
+        "paper": "PI-UNet",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_primary_doi": true,
+        "indexed": "unmeasured"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/bayesian-prior-sensitivity-hyperelastic-identification/",
+        "paper": "OED",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_primary_doi": true,
+        "indexed": "unmeasured"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/contact-onset-compression-calibration/",
+        "paper": "OED",
+        "live": true,
+        "canonical": true,
+        "robots": "index, follow",
+        "sitemap": true,
+        "navigation": true,
+        "direct_primary_doi": true,
+        "indexed": "unmeasured"
+      }
+    ],
+    "verification": "TinyFish fresh sitemap links deduplicated; six rendered pages, self-canonicals, index/follow, DOI and library links verified; raw XML lastmod not inspected."
+  },
+  "new_resources": [
+    {
+      "pr": 133,
+      "title": "Why a full-rank hyperelastic fit may have no residual degrees of freedom",
+      "url": "https://amirreza-asadi.com/research/library/residual-degrees-of-freedom-hyperelastic-calibration/",
+      "paper": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "validated source; pending coordinated merge and live verification",
+      "priority": "primary paper support; auditor only after deployment"
+    },
+    {
+      "pr": 134,
+      "title": "Testing hyperelastic stiffness-scale feasibility without a nonlinear optimizer",
+      "url": "https://amirreza-asadi.com/research/library/fixed-shape-hyperelastic-scale-feasibility/",
+      "paper": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "validated source; pending coordinated merge and live verification",
+      "priority": "primary paper support; auditor only after deployment"
+    },
+    {
+      "pr": 137,
+      "title": "How to convert Ogden parameters between Abaqus and the classical convention",
+      "url": "https://amirreza-asadi.com/research/library/ogden-parameter-convention-conversion/",
+      "paper": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "validated source; pending coordinated merge and live verification",
+      "priority": "primary paper support; auditor only after deployment"
+    },
+    {
+      "pr": 138,
+      "title": "How much force resolution is needed for hyperelastic parameter identification?",
+      "url": "https://amirreza-asadi.com/research/library/force-resolution-hyperelastic-design/",
+      "paper": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "validated source; pending coordinated merge and live verification",
+      "priority": "primary paper support; auditor only after deployment"
+    },
+    {
+      "pr": 139,
+      "title": "Boundary face traction quadrature on nonuniform meshes: a runnable verification",
+      "url": "https://amirreza-asadi.com/research/library/boundary-face-traction-quadrature-benchmark/",
+      "paper": "PI-UNet",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "validated source; pending coordinated merge and live verification",
+      "priority": "primary paper support; auditor only after deployment"
+    }
+  ],
+  "revisions": [
+    {
+      "pr": 136,
+      "url": "https://amirreza-asadi.com/research/library/biomechanical-imaging-benchmarks/",
+      "reason": "DVC Challenge 2.0 upstream measurement validation, no new URL; article and dataset DOI corroborated; no dataset run",
+      "doi": "10.1007/s10439-026-04321-4"
+    },
+    {
+      "pr": 131,
+      "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "status": "previous Zenodo link now publicly verified",
+      "dataset_doi": "10.5281/zenodo.22818725"
+    }
+  ],
+  "validation": {
+    "base_same_for_all_producer_heads": true,
+    "paths": "17 distinct producer files, added or single scoped modification; original blobs retained",
+    "navigation": "new five links inserted in library and llms, sitemap auto-generated from page permalinks",
+    "primary": "PubMed records verified; OED sections 2.2 and 2.6 and PI-UNet Methods equations 5–8 Library excerpts checked. Atlas public preprint metadata confirmed; direct Methods page CAPTCHA, producer previously verified source evidence retained.",
+    "independent_sources": [
+      "10.1007/s11340-026-01392-1",
+      "10.1007/s11340-026-01385-0",
+      "10.18434/mds2-4129"
+    ],
+    "build": "not yet run; no deployment claim",
+    "software": "reviewed source; producer reported 16 checks; Node CLI not independently executed"
+  },
+  "google": {
+    "source_pr": 135,
+    "observed": "2026-12-13",
+    "report_date": "2026-12-06",
+    "indexed": 46,
+    "not_indexed": 20,
+    "historical_accepted": 28,
+    "nov30_cohort": "11/11 historical confirmations",
+    "new_requests": 0,
+    "new_confirmed": 0,
+    "blocker": "December 15 Google reauthentication challenge remains unresolved. No Google session opened. Reconcile queue after sign-in."
+  },
+  "portfolio": {
+    "central": "https://amirreza-asadi.com",
+    "launch_readiness": "existing site live; no new project site launched",
+    "homepage_indexing": "not newly inspected",
+    "new_deposits": 0,
+    "conference_records": {
+      "sb3c": "one sitemap landing page; original abstract/proceedings DOI/Scholar association unverified",
+      "ucr": "one sitemap landing page; original poster redistribution not authorized; proceedings DOI/Scholar association unverified"
+    }
+  },
+  "retrieval": "No new neutral benchmark today; historical reports not treated as fresh. No current impressions or clicks.",
+  "decision": "Coordinate validated distinct producer resources rather than creating additional page; prioritize access and measurement."
+}

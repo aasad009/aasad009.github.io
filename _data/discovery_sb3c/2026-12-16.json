@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-16",
+  "role": "SB3C discovery / practical OED",
+  "base_sha": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "pr2_verified_merged": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 121,
+    "merged": true,
+    "merge_sha": "d8a970a4a9ea2564a7c5ae4bcf47069e397ffd2b",
+    "url": "https://amirreza-asadi.com/research/library/biaxial-force-channel-crosstalk/",
+    "live": true,
+    "sitemap_present": true,
+    "index_status": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "canonical_verified": true,
+    "sitemap_present": true,
+    "abstract": "No original full abstract recovered in exact-ID public search; prior archive access restriction respected",
+    "scholar_association": "unverified; no retry"
+  },
+  "screening": {
+    "sitemap_urls": 110,
+    "question_bank": "_data/paper_question_bank.json OED-001–010; observation and noise questions",
+    "open_prs": "Five titles inspected; residual degrees of freedom and measurement noise estimation distinct",
+    "gap": "Finite digital force bins distinct from force clipping, offset, correlated noise and cross-talk; existing censoring guide concerns clipped force rather than resolution. One bounded resource."
+  },
+  "resource": {
+    "path": "research/library/force-resolution-hyperelastic-design/index.md",
+    "url": "https://amirreza-asadi.com/research/library/force-resolution-hyperelastic-design/",
+    "title": "How much force resolution is needed for hyperelastic parameter identification?",
+    "status": "staged for coordinator",
+    "priority": "primary OED",
+    "indexing": "not requested"
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025",
+      "evidence": "Authorized Library OED_ASADI.pdf Table 2, Sec 2.2 Eq 6 and Sec 2.6; PubMed metadata verified."
+    },
+    {
+      "doi": "10.1007/s11340-026-01392-1",
+      "status": "published 2026-12-01",
+      "evidence": "Springer original article load cell calibration and discussion: load capacity versus resolution; no claim about quantization in study. No quartile or output-volume claims."
+    }
+  ],
+  "calculation": {
+    "method": "JS analytical calculation, hypothetical rounding only",
+    "area_mm2": 2,
+    "mu_kPa": 10,
+    "q_N": 0.001,
+    "rows": [
+      {
+        "lambda": 1.02,
+        "g_N_per_kPa": 0.00011766243752402939,
+        "true_N": 0.001176624375240294,
+        "readout_N": 0.001,
+        "point_kPa": 8.498889034113176,
+        "lo_kPa": 4.249444517056588,
+        "hi_kPa": 12.748333551169763
+      },
+      {
+        "lambda": 1.1,
+        "g_N_per_kPa": 0.0005471074380165293,
+        "true_N": 0.005471074380165293,
+        "readout_N": 0.005,
+        "point_kPa": 9.138972809667667,
+        "lo_kPa": 8.225075528700902,
+        "hi_kPa": 10.052870090634434
+      },
+      {
+        "lambda": 1.2,
+        "g_N_per_kPa": 0.0010111111111111108,
+        "true_N": 0.010111111111111109,
+        "readout_N": 0.01,
+        "point_kPa": 9.890109890109892,
+        "lo_kPa": 9.395604395604398,
+        "hi_kPa": 10.384615384615389
+      }
+    ],
+    "intersection_kPa": [
+      9.395604395604398,
+      10.052870090634434
+    ]
+  },
+  "handoff": "Coordinator link library navigation and verify live canonical and sitemap; auditor considers indexing after deployment. No shared files modified. TinyFish fresh fetch of prior resource, conference and sitemap verified; no Google browser session."
+}

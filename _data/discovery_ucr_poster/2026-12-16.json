@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-16",
+  "role": "UCR poster / PI-UNet imaging",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 119,
+    "merged": true,
+    "merge_commit": "d8a970a4a9ea2564a7c5ae4bcf47069e397ffd2b",
+    "url": "https://amirreza-asadi.com/research/library/stitched-volume-strain-validation/",
+    "deployment": "TinyFish verified rendered page, self canonical, index/follow, live sitemap membership",
+    "index_status": "not inspected by this role"
+  },
+  "poster": {
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "deployment": "TinyFish verified rendered page, self canonical, index/follow, live sitemap membership",
+    "rights": "unconfirmed; no redistribution",
+    "scholar": "association unresolved; no retry"
+  },
+  "sitemap_count": 110,
+  "change": {
+    "type": "substantive existing-page revision, zero new URLs",
+    "path": "research/library/biomechanical-imaging-benchmarks/index.md",
+    "url": "https://amirreza-asadi.com/research/library/biomechanical-imaging-benchmarks/",
+    "status": "staged; revised content not deployed",
+    "priority": "PI-UNet primary support",
+    "gap_check": "Live 110-URL sitemap, current open PRs, question bank, existing benchmark page. DVC measurement benchmarking is the same broad intent as the existing guide; avoid a redundant canonical page.",
+    "sources": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "Library published Methods, Fig. 2, assessment and noise sections; synthetic workflow and no held-out loading verified"
+      },
+      {
+        "doi": "10.1007/s11340-026-01385-0",
+        "checked": "TinyFish and web publisher full-text Methods, Noise Analysis Discussion, Data/Code Availability; published 2026-12-02"
+      },
+      {
+        "doi": "10.18434/mds2-4129",
+        "checked": "Publisher Data Availability cites NIST DOI; direct web retrieval unsuccessful; no dataset files downloaded or processed"
+      }
+    ],
+    "checks": {
+      "errors_mm": [
+        -0.02,
+        0,
+        0.02,
+        0.04
+      ],
+      "bias_mm": 0.01,
+      "scatter_mm": 0.022360679774997897,
+      "rmse_mm": 0.024494897427831782,
+      "identity_verified": true,
+      "front_matter_unchanged": true
+    },
+    "validation": "Source scope checked, arithmetic identity tested, related URLs verified in live sitemap. No dataset processing or full site build."
+  },
+  "handoff": "Coordinator validate build and merge in next batched deployment. Existing canonical URL unchanged; auditor alone assesses index status, no repeat request merely for revision.",
+  "indexing_requests": 0,
+  "new_deposits": 0
+}

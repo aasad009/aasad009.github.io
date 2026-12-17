@@ -124,6 +124,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Prior sensitivity in Bayesian hyperelastic parameter identification](/research/library/bayesian-prior-sensitivity-hyperelastic-identification/)
 - [Can contact onset be mistaken for hyperelastic strain stiffening in compression?](/research/library/contact-onset-compression-calibration/)
 
+- [Why a full-rank hyperelastic fit may have no residual degrees of freedom](/research/library/residual-degrees-of-freedom-hyperelastic-calibration/)
+- [Testing hyperelastic stiffness-scale feasibility without a nonlinear optimizer](/research/library/fixed-shape-hyperelastic-scale-feasibility/)
+- [How to convert Ogden parameters between Abaqus and the classical convention](/research/library/ogden-parameter-convention-conversion/)
+- [How much force resolution is needed for hyperelastic parameter identification?](/research/library/force-resolution-hyperelastic-design/)
+- [Boundary face traction quadrature on nonuniform meshes: a runnable verification](/research/library/boundary-face-traction-quadrature-benchmark/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)
