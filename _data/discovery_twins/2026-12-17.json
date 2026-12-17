@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-17",
+  "role": "mechanics_digital_twins",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_work": {
+    "pr": 128,
+    "merged": true,
+    "merge_commit": "6a1cc43bc2932385141e4ef9c226bbee70f31acd",
+    "live_url": "https://amirreza-asadi.com/research/library/cavity-pressure-work-mechanical-digital-twins/",
+    "sitemap": true,
+    "canonical": true,
+    "robots": "index, follow (TinyFish public fetch)",
+    "navigation": "main library source contains link",
+    "indexed": "unmeasured"
+  },
+  "live_sitemap_reported_url_count": 110,
+  "screening": {
+    "question_bank": "_data/paper_question_bank.json PIUNET-003–014 (especially PIUNET-008 independent validation); current main library and live sitemap screened; nine open PR titles screened, none matches this intent.",
+    "gap": "Structural branch stability under finite machine stiffness is distinct from local positive series compliance, local material stability, pressure virtual work and parameter sensitivity; no corresponding standalone URL found.",
+    "web_sitemap": "web open failed; TinyFish public read returned 110 URLs and previous guide with canonical/robots."
+  },
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "Published 2026-08-02, PubMed PMID 42542989",
+    "evidence": "Library published Methods and limitations excerpts checked: Eq. 2/5–8 stress equilibrium and face mean traction, prescribed load assessment without held-out loads; proposed downstream structural stability test only."
+  },
+  "independent": [
+    {
+      "doi": "10.1016/j.euromechsol.2026.106217",
+      "date": "2026-11",
+      "scope": "Journal publication metadata and abstract indexed in ADS; cuts/support separation change structural bifurcations; no full text claim."
+    },
+    {
+      "doi": "10.1063/5.0359377",
+      "date": "2026-12",
+      "scope": "Publisher indexed abstract and metadata; spring tether changes fluid-loaded kirigami response; direct open inaccessible, abstract only."
+    }
+  ],
+  "resource": {
+    "title": "Why equilibrium alone does not validate a mechanical digital twin",
+    "path": "research/library/equilibrium-stability-mechanical-digital-twins/index.md",
+    "url": "https://amirreza-asadi.com/research/library/equilibrium-stability-mechanical-digital-twins/",
+    "status": "staged_pending_coordinator",
+    "priority": "primary PI-UNet",
+    "navigation": "Coordinator to integrate link in library, sitemap/llms/registry as appropriate; verify build and live canonical, queue auditor only."
+  },
+  "checks": {
+    "force_control_zero_load_roots": [
+      {
+        "q_mm": -1,
+        "residual_N": 0,
+        "tangent_N_per_mm": 4
+      },
+      {
+        "q_mm": 0,
+        "residual_N": 0,
+        "tangent_N_per_mm": -2
+      },
+      {
+        "q_mm": 1,
+        "residual_N": 0,
+        "tangent_N_per_mm": 4
+      }
+    ],
+    "soft_machine_K1_roots": [
+      {
+        "q_mm": -0.7071067811865476,
+        "residual_N": -1.1102230246251565e-16,
+        "tangent_N_per_mm": 2.0000000000000004
+      },
+      {
+        "q_mm": 0,
+        "residual_N": 0,
+        "tangent_N_per_mm": -1
+      },
+      {
+        "q_mm": 0.7071067811865476,
+        "residual_N": 1.1102230246251565e-16,
+        "tangent_N_per_mm": 2.0000000000000004
+      }
+    ],
+    "stiff_machine_K3_midpoint_tangent": 1,
+    "limit_force_magnitude_N": 0.7698003589195009,
+    "finite_difference_midpoint_K1": -0.999999993922529,
+    "finite_difference_midpoint_K3": 0.999999993922529,
+    "method": "Executed analytic derivatives, residual evaluation and centered energy second differences; front matter, unique slug against library/sitemap and known internal link paths checked; no FE or experimental validation.",
+    "journal_metrics": "No quartile or annual publication volume claims; metrics not audited.",
+    "build": "Pending coordinator"
+  },
+  "discovery": {
+    "draft": "prepared",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "not requested",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "purchases": 0
+}
