@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-17",
+  "role": "scientific ML",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "resource": {
+    "title": "Separating measurement uncertainty from optimizer variability in physics-informed inverse elasticity",
+    "canonical": "https://amirreza-asadi.com/research/library/nested-ensemble-uncertainty-inverse-elasticity/",
+    "path": "research/library/nested-ensemble-uncertainty-inverse-elasticity/index.md",
+    "new_standalone_resource": true,
+    "priority": "PI-UNet",
+    "status": "staged_pending_coordinator"
+  },
+  "gap": "Live sitemap reported 110 URLs; library navigation, question-bank content, eight open PRs, existing noise-aware and predictive uncertainty guides checked. Existing guides mention ensemble caveats but do not give a nested acquisition/seed design and variance decomposition. No duplicate URL in sitemap.",
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published Library article: abstract, Methods (architecture and equations 1–8), noise robustness and limitations checked."
+    },
+    {
+      "doi": "10.1121/10.0047523",
+      "status": "Published November 2026, AIP publisher abstract and section 2.2 excerpts and PubMed 43037486 verified; acoustic plate not hyperelastic imaging."
+    }
+  ],
+  "checks": {
+    "groups": [
+      [
+        9,
+        11
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        17,
+        19
+      ]
+    ],
+    "within": 1,
+    "between": 10.666666666666666,
+    "total": 11.666666666666666,
+    "between_fraction": 0.9142857142857143,
+    "pooled_sd": 3.415650255319866,
+    "identity_error": 0
+  },
+  "previous": {
+    "pr": 127,
+    "merged": true,
+    "merge_commit": "6a1cc43bc2932385141e4ef9c226bbee70f31acd",
+    "canonical": "https://amirreza-asadi.com/research/library/joint-displacement-material-inverse-elasticity/",
+    "rendered": true,
+    "sitemap_inclusion": true,
+    "original_doi_link_verified": true,
+    "robots": "index, follow",
+    "indexing": "not measured"
+  },
+  "handoff": {
+    "navigation": "Coordinator add new guide to scientific ML library section",
+    "sitemap": "Verify deployed canonical and sitemap inclusion",
+    "indexing": "Queue after verified deployment; no producer request",
+    "build": "not run",
+    "journal_quartile_claims": "none",
+    "limitations": "Sitemap extracted via public fetch (not raw XML); no indexing/coverage measurements; no manuscript text copied."
+  }
+}
