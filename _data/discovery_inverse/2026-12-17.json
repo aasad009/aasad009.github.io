@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-17",
+  "role": "inverse identification",
+  "resource_id": "inverse-robust-loss-outliers",
+  "title": "Robust loss functions and outliers in hyperelastic parameter identification",
+  "path": "research/library/robust-loss-outliers-hyperelastic-inversion/index.md",
+  "url": "https://amirreza-asadi.com/research/library/robust-loss-outliers-hyperelastic-inversion/",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "status": "source_verified_pending_merge",
+  "paper_focus": "OED",
+  "original_doi": "10.1016/j.jmbbm.2025.107104",
+  "intent": "Residual influence and leverage after calibration; not robust design, censoring, missing observations or covariance-only weighting.",
+  "screening": {
+    "prior_pr": 129,
+    "prior_merged": true,
+    "prior_merge": "6a1cc43bc2932385141e4ef9c226bbee70f31acd",
+    "historical_pr2_merge": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+    "prior_live_url": "https://amirreza-asadi.com/research/library/bayesian-prior-sensitivity-hyperelastic-identification/",
+    "prior_live_body_verified": true,
+    "prior_sitemap_inclusion": true,
+    "live_sitemap_urls": 110,
+    "question_bank": "_data/paper_question_bank.json; screened for robust loss, outliers, Huber, heavy tails, influence function; no matches",
+    "open_prs": "10 open titles inspected, no same intent; relevant existing noise, correlation, held-out and OED guides screened"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "checked": "PubMed published metadata; Library OED_ASADI.pdf pp. 2–3, Section 2.2 and Table 2; synthetic data and stress–material Jacobian",
+      "limit": "Huber tutorial is independent theory"
+    },
+    {
+      "doi": "10.1080/17415977.2014.995184",
+      "checked": "published metadata and abstract, Inverse Problems in Science and Engineering 24(2) 177–194 (2016)",
+      "limit": "different robust weighting method"
+    },
+    {
+      "doi": "10.1002/fld.70069",
+      "checked": "published February 20 2026, International Journal for Numerical Methods in Fluids 98(7) 804–839; publisher abstract and Huber/IRLS section",
+      "limit": "fluid PDE local regression, not inverse hyperelastic validation; no quartile or publication-output assertion"
+    }
+  ],
+  "validation": {
+    "rows": [
+      {
+        "ls": 15,
+        "hub": 10.666666666666668,
+        "score": -3.552713678800501e-15,
+        "residuals": [
+          -0.6666666666666679,
+          -0.6666666666666679,
+          -0.6666666666666679,
+          19.333333333333332
+        ],
+        "huberLoss": 37.333333333333336,
+        "huberLossAtLS": 52
+      },
+      {
+        "ls": 11.941747572815533,
+        "hub": 11.941747572815533,
+        "score": 1.5987211554602254e-13,
+        "residuals": [
+          -1.9417475728155331,
+          -1.9417475728155331,
+          -1.9417475728155331,
+          0.5825242718446759
+        ],
+        "huberLoss": 5.8252427184466065,
+        "huberLossAtLS": 5.8252427184466065
+      }
+    ],
+    "checks": "bisection roots, score residual <1e-10, Huber objective no worse than LS, analytic roots match",
+    "links": "all internal target paths in live sitemap; front matter matches prior page template",
+    "build": "not run; coordinator to verify rendered page"
+  },
+  "discovery": {
+    "draft": "prepared",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "not requested",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured",
+    "priority": "primary-linked",
+    "handoff": "PI-UNet coordinator add library navigation and verify canonical/rendering/sitemap before auditor eligibility; no shared-file edits"
+  },
+  "purchases": 0
+}
