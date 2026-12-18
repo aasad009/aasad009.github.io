@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-16",
+  "role": "Atlas",
+  "base_sha": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_resource": {
+    "pr": 125,
+    "merged": true,
+    "merge_sha": "6a1cc43bc2932385141e4ef9c226bbee70f31acd",
+    "url": "https://amirreza-asadi.com/research/library/constitutive-atlas-sampling-frequencies/",
+    "rendered": "TinyFish confirmed rendered title, direct DOI, matching canonical and index/follow directive; library page links to it",
+    "sitemap": "present, 110 total live URLs",
+    "indexed": "unmeasured"
+  },
+  "screening": {
+    "open_prs": "OED residual degrees of freedom; no Atlas PR returned",
+    "question_bank": "Atlas 006–013 and 055–074 excerpts inspected; prior Atlas source ledger and neutral benchmark consulted",
+    "reason": "Existing stress normalization discusses near-zero scales and aggregate error; existing feasibility tool uses fixed absolute bounds and two linear coefficients. No standalone reciprocal positive-scale feasibility method in live sitemap."
+  },
+  "resource": {
+    "title": "Testing hyperelastic stiffness-scale feasibility without a nonlinear optimizer",
+    "path": "research/library/fixed-shape-hyperelastic-scale-feasibility/index.md",
+    "url": "https://amirreza-asadi.com/research/library/fixed-shape-hyperelastic-scale-feasibility/",
+    "priority": "primary Atlas",
+    "status": "staged, pending coordinator",
+    "navigation": "Coordinator add library link and sitemap/llms if appropriate; auditor alone handles indexing."
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv v1 posted 2026-10-14; PubMed 42999324",
+      "sections": "Public PMC full text §§2.1–2.4, Table 3 and §4.5; checked Eq. 7–9 and stiffness scaling. No private revision used."
+    },
+    {
+      "doi": "10.1002/jbm.b.70145",
+      "status": "2026-08-22 published",
+      "title": "Nonlinear Hyperelastic Characterization of the PolyJet Digital Anatomy Material Library and Selection Methodology for Tissue-Mimicking Anatomical Models",
+      "finding": "Scouted public methods/results on R-squared and fit assessment; not used to substantiate reciprocal-scale method. No quartile or volume claim."
+    }
+  ],
+  "scholarly": {
+    "archive": {
+      "url": "https://doi.org/10.5281/zenodo.22818725",
+      "canonical": "https://zenodo.org/records/22818725",
+      "title": "Noise-Aware Constitutive Compatibility Atlas: Code and Data",
+      "version": "v1",
+      "date": "2026-09-17",
+      "creators": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "type": "Dataset",
+      "files": "Notebook and ZIP listed; contents not downloaded or executed",
+      "robots": "TinyFish metadata reports noindex,nofollow; verify raw provider directive before diagnosing, not proof of index state",
+      "relation": "Preprint data availability explicitly identifies dataset DOI; live publication page already links it. No duplicate deposit."
+    }
+  },
+  "validation": {
+    "checks": 11,
+    "grid_points": 100001,
+    "gridBad": 0,
+    "gridGood": 412,
+    "mismatch": 0,
+    "feasible_modulus_kpa": [
+      5.144230769230768,
+      5.181347150259067
+    ],
+    "infeasible_modulus": null,
+    "front_matter": "Matches existing research-topic layout; canonical path matches; related links confirmed live sitemap; exact original DOI; full build pending"
+  },
+  "discovery": {
+    "draft": "prepared",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "no",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "tinyfish": "Fetched 110-URL sitemap, prior rendered guide, library navigation, publication page and Zenodo record; no browser interaction or access challenge. Dataset noindex observation referred to scholarly lead; external provider not controlled.",
+  "purchases": 0
+}

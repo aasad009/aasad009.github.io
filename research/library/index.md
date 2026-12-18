@@ -124,6 +124,17 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Prior sensitivity in Bayesian hyperelastic parameter identification](/research/library/bayesian-prior-sensitivity-hyperelastic-identification/)
 - [Can contact onset be mistaken for hyperelastic strain stiffening in compression?](/research/library/contact-onset-compression-calibration/)
 
+- [Why a full-rank hyperelastic fit may have no residual degrees of freedom](/research/library/residual-degrees-of-freedom-hyperelastic-calibration/)
+- [Testing hyperelastic stiffness-scale feasibility without a nonlinear optimizer](/research/library/fixed-shape-hyperelastic-scale-feasibility/)
+- [How to convert Ogden parameters between Abaqus and the classical convention](/research/library/ogden-parameter-convention-conversion/)
+- [How much force resolution is needed for hyperelastic parameter identification?](/research/library/force-resolution-hyperelastic-design/)
+- [Boundary face traction quadrature on nonuniform meshes: a runnable verification](/research/library/boundary-face-traction-quadrature-benchmark/)
+
+- [Separating measurement uncertainty from optimizer variability in physics-informed inverse elasticity](/research/library/nested-ensemble-uncertainty-inverse-elasticity/)
+- [Why equilibrium alone does not validate a mechanical digital twin](/research/library/equilibrium-stability-mechanical-digital-twins/)
+- [Robust loss functions and outliers in hyperelastic parameter identification](/research/library/robust-loss-outliers-hyperelastic-inversion/)
+- [Can a nonuniform tensile gauge create apparent hyperelastic softening?](/research/library/variable-cross-section-hyperelastic-calibration/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

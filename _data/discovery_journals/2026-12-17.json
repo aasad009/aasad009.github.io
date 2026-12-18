@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-17",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_pr_130": {
+    "merged": true,
+    "merge_commit": "6a1cc43bc2932385141e4ef9c226bbee70f31acd",
+    "url": "https://amirreza-asadi.com/research/library/contact-onset-compression-calibration/",
+    "live_verified": true,
+    "sitemap_included": true,
+    "method": "TinyFish live public extraction"
+  },
+  "live_sitemap_count": 110,
+  "screening": {
+    "question_bank": "_data/paper_question_bank.json; screened OED questions; no matching uniform/geometry/spatial/averaging intent returned",
+    "open_prs": "11 open PR titles reviewed; no variable cross-section calibration guide",
+    "related_existing": [
+      "reference-area-stiffness-identifiability",
+      "fixture-compliance-soft-material-digital-twin"
+    ],
+    "reason": "Distinct known nonuniform geometry within gauge, rather than unknown global area or fixture compliance."
+  },
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "Published, October 2025, JMBBM 170:107104",
+    "metadata": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "evidence": "Library Methods 2.1–2.2, Table 2, and limitations excerpts: engineering stress and stress-material Jacobian; extension not tested in paper."
+  },
+  "journal": {
+    "title": "Materials",
+    "issn": "1996-1944",
+    "scope": "Semimonthly materials science and engineering journal",
+    "quartile": {
+      "system": "2025 JCR released June 2026",
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/journal/materials/news-and-conferences/news/17122"
+    },
+    "output": {
+      "count": 154,
+      "definition": "Publisher-listed items in volume 19 issue 24, December-2 2026, retrieved December 17; evolving issue count, not annual output",
+      "source": "https://www.mdpi.com/1996-1944/19/24"
+    }
+  },
+  "scouted": [
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "date": "2026-04-21",
+      "status": "Published Experimental Mechanics 66:877–908",
+      "evidence": "Discovery from Global Data; Uniaxial Tension Test; Tensile Tests: uniform ROI for global stress conversion, complex geometry uses force-displacement and DIC."
+    },
+    {
+      "doi": "10.3390/ma19112265",
+      "status": "Published Materials 19(11):2265 (2026)",
+      "evidence": "Section 2.3: synchronized load-displacement and DIC, local strain gradient uncertainty; steel study, not hyperelastic validation."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "Can a nonuniform tensile gauge create apparent hyperelastic softening?",
+      "state": "new standalone draft"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/variable-cross-section-hyperelastic-calibration/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator",
+    "navigation": "Coordinator add to OED library, shared sitemap/llms, verify canonical and hand off to auditor",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": true,
+    "primary_doi": true,
+    "related_paths_verified_in_live_sitemap": true,
+    "numeric_check": {
+      "A1": 100,
+      "A2": 47.89473684210525,
+      "F": 5.0555555555555545,
+      "lambda_bar": 1.35,
+      "mean_area": 73.94736842105263,
+      "apparent_nominal_stress": 0.06836694345591142,
+      "mu_MPa": 0.1,
+      "mu_app_MPa": 0.08531969832981154,
+      "bias_percent": -14.680301670188467
+    },
+    "site_build": "pending coordinator",
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "limitations": "Idealized one-dimensional serial segments, synthetic calculation; not experiment or validated correction."
+  }
+}

@@ -49,11 +49,39 @@ A clamped circular membrane is not a uniformly stretched sphere. Its curvature, 
 
 For a real setup, choose feasible volume levels, compute the pressure sensitivities from the actual geometry, check the smallest singular value and parameter covariance, and validate against independent measurements. An unknown thickness or reference radius can confound stiffness scale; pressure zero, volume calibration, gas compressibility, leaks and shared sensor error can alter the information model. Pressure-controlled loading may encounter limit points; a prescribed-volume calculation does not establish stability, rupture safety or validity of a hyperelastic model at high strain. Time-dependent effects and anisotropy require different assumptions. A surrogate should be checked for derivative accuracy as well as forward prediction error.
 
+## Pressure control changes the observation Jacobian
+
+The preceding example assumes that volume is prescribed and pressure is measured. If pressure is prescribed and stretch (or a displacement related to stretch) is observed instead, the sensitivity matrix must reflect that observation. On a smooth, locally single-valued equilibrium branch, differentiating p(λ, θ) = p_set at fixed p_set gives
+
+∂λ/∂θ = −(∂p/∂θ)/(∂p/∂λ).
+
+For the spherical model above,
+
+∂p/∂λ = 4(H/R)[C10(−λ⁻² + 7λ⁻⁸) + C01(1 + 5λ⁻⁶)].
+
+Thus the pressure-controlled stretch sensitivity can be large near a turning point of the pressure–stretch curve. This is not by itself evidence of a better experiment. Pressure-setting error is also amplified by the inverse slope. With independent small pressure error of SD s_p and stretch error of SD s_λ, first-order propagation gives a stretch residual variance s_λ² + s_p²/(∂p/∂λ)². Equivalently the locally weighted pressure sensitivity row is J_p / sqrt(s_p² + (∂p/∂λ)²s_λ²), up to an overall sign. This equivalence freezes the noise weights at the nominal equilibrium and is not a complete likelihood for nonlinear errors in both variables.
+
+For illustration, use H/R = 0.02, C10 = 10 kPa, C01 = 0.5 kPa, s_p = 0.02 kPa and s_λ = 0.002. The following numbers are calculated, not experimental. The last column is the Euclidean norm of the locally weighted row (units kPa⁻¹); two or more independently directed rows are still required for two-parameter estimation.
+
+| Stretch | Pressure (kPa) | Pressure slope (kPa) | ∂λ/∂C10 (kPa⁻¹) | Propagated stretch SD | Weighted row norm (kPa⁻¹) |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1.10 | 0.33591 | 2.10418 | −0.01505 | 0.00971 | 2.433 |
+| 1.30 | 0.52912 | 0.29456 | −0.16563 | 0.06793 | 4.788 |
+| 1.40 | 0.54410 | 0.03786 | −1.30898 | 0.52831 | 5.452 |
+
+For reproducibility, evaluate the pressure and slope formulas at each stretch, use the two-component pressure sensitivity derived above, and apply the chain rule and variance expression. Independent numerical root solves at fixed pressure, with central coefficient perturbations of 10⁻⁶ kPa, agree with both analytic stretch sensitivities within 1.8 × 10⁻⁸ kPa⁻¹ at these three nominal states.
+
+In this particular ideal model the slope first vanishes near λ = 1.42448. At λ = 1.40 the formal propagated stretch SD is much larger than the distance to that turning point: the small-error approximation is not credible there. The row norm in that row is therefore only an algebraic diagnostic, not a reliable information estimate. An equilibrium branch may disappear or become inaccessible under pressure control; apparatus compliance, stability and loading history matter. Do not select an operating pressure from these numbers. For real pressure-controlled tests, simulate the actual observation and controller, check stability and feasible perturbations, and model noise in both commanded and observed variables.
+
+A recent independent example is [Kulshrestha, Goswami and Volokh (2026)](https://doi.org/10.1016/j.ijengsci.2026.104661), whose published abstract describes a coupled inverse finite-element approach using experimental pressure–pole displacement data from clamped membranes. That is a different geometry and inverse method from the spherical calculation here. It illustrates why the measured displacement and equilibrium model must be specified before selecting sensitivity criteria; it does not validate the illustrative numerical values.
+
 See also the [Fisher information guide](/research/library/fisher-information-hyperelasticity/), [unequal biaxial loading guide](/research/library/unequal-biaxial-stretch-identifiability/) and [stretch measurement uncertainty guide](/research/library/stretch-measurement-uncertainty/).
 
 ## References
 
 - Amirreza Asadi and Kaveh Laksari (2025). [Optimal experimental design for repeatable hyperelastic material characterization](https://doi.org/10.1016/j.jmbbm.2025.107104). Journal of the Mechanical Behavior of Biomedical Materials, 170, 107104. Published journal article.
 - Sabir Hussain, Saif Shakeel, Affan Khan, Mohammad Rashid Zafar, Arshad Hussain Khan, Thimmappa Shetty Guruprasad and Vishwanath Managuli (2026). [Surrogate-Assisted Genetic Optimization for Inverse Identification of Hyperelastic Material Parameters from Membrane Inflation Data](https://doi.org/10.3390/modelling7040175). Modelling, 7(4), 175.
+
+- Rishi Kulshrestha, Mohit Goswami and Konstantin Volokh (2026). [A fully coupled inverse finite-element framework for material parameter calibration of hyperelastic membranes subjected to bulge test](https://doi.org/10.1016/j.ijengsci.2026.104661). International Journal of Engineering Science, 229, 104661. Published December 1, 2026; abstract and bibliographic record consulted.
 
 [All research guides](/research/library/)

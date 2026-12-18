@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "role": "reproducible mechanics tools",
+  "status": "staged_pending_coordinator",
+  "base_sha": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "paper": "10.1007/s10439-026-04321-4",
+  "new_canonical_urls": [
+    "https://amirreza-asadi.com/research/library/boundary-face-traction-quadrature-benchmark/"
+  ],
+  "prior_resource": {
+    "pr": 122,
+    "merged": true,
+    "merge_sha": "d8a970a4a9ea2564a7c5ae4bcf47069e397ffd2b",
+    "url": "https://amirreza-asadi.com/research/library/block-correlated-hyperelastic-design-benchmark/",
+    "live_canonical_verified": true,
+    "sitemap_inclusion": true,
+    "indexing": "unmeasured"
+  },
+  "live_sitemap_count_before": 110,
+  "source_evidence": "PubMed PMID 42542989 published article; original library s10439-026-04321-4.pdf Methods Eqs. 5–8 and mean boundary reaction description checked; Haber DOI 10.1002/nme.1620211106 abstract and FEniCSx tour checked. No journal quartile or volume-output claims.",
+  "gap": "Live 110-URL sitemap, question bank, open PRs 133–138, finite-strain traction, interface traction and reaction moments guides screened. Prior finite-strain tool explicitly assumes uniform traction and notes quadrature as limitation; this is distinct runnable nonuniform mesh affine vector integration.",
+  "tests": {
+    "checks": [
+      "reference face area",
+      "analytic affine vector mean",
+      "analytic resultant in N",
+      "unweighted mean bias",
+      "unweighted resultant bias",
+      "uniform split equal means",
+      "nonuniform remeshing invariance",
+      "triangle order invariance",
+      "vertex order invariance with traction order",
+      "constant vector exact",
+      "tilted triangle geometric area",
+      "translation invariance of geometric area",
+      "degenerate triangle rejected",
+      "nonfinite traction rejected",
+      "empty mesh rejected",
+      "invalid split rejected"
+    ],
+    "example": {
+      "areaMM2": 100,
+      "meanKPa": [
+        5,
+        0,
+        -0.5000000000000001
+      ],
+      "forceN": [
+        0.5,
+        0,
+        -0.05000000000000001
+      ],
+      "unweightedMeanKPa": [
+        4.1,
+        0,
+        -0.6499999999999999
+      ],
+      "unweightedForceN": [
+        0.41,
+        0,
+        -0.06499999999999999
+      ]
+    }
+  },
+  "execution": "Exact mathematical functions serialized from executed V8 source; Node CLI wrapper not independently run.",
+  "navigation_sitemap": "PI-UNet coordinator: add library link, validate assets and canonical, deploy and queue auditor.",
+  "indexing": "Pending deployment; no individual request",
+  "archive": "Citation metadata prepared, no separate deposit."
+}

@@ -1,0 +1,2 @@
+Boundary face traction quadrature benchmark v1.0.0 (2026-12-16)
+Node.js, no dependencies. Run node face-quadrature.js --test or node face-quadrature.js [split-mm]. Inputs and outputs are manufactured. See index.md for assumptions and primary DOI 10.1007/s10439-026-04321-4. Core tests executed in V8; Node CLI wrapper not independently executed. No mesh topology validation. MIT license applies only to new educational software.

@@ -1,0 +1,103 @@
+{
+  "audit_date": "2026-12-17",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "previous_pr": {
+    "number": 131,
+    "merged": true,
+    "merge_sha": "6a1cc43bc2932385141e4ef9c226bbee70f31acd"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "scope": "Verify deployed Atlas archive link, DataCite coverage, and PI-UNet scholarly search with negative control; no new scientific claims.",
+  "primary_records": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "status": "published journal article, October 2025",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+      "version": "NIH manuscript record NIHMS2148083"
+    },
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "status": "published online 2026-08-02; no PMC or NIHMS identifier displayed in retrieved record",
+      "full_text": "not verified; exact-title eScholarship web search returned no results, not evidence of absence"
+    },
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "status": "bioRxiv preprint posted 2026-10-14; no later journal publication verified",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    }
+  ],
+  "archive": {
+    "doi": "10.5281/zenodo.22818725",
+    "record": "https://commons.datacite.org/doi.org/10.5281/zenodo.22818725",
+    "status": "DataCite Commons verified via TinyFish public fetch",
+    "title": "Noise-Aware Constitutive Compatibility Atlas: Code and Data",
+    "creators": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "year": 2026,
+    "type": "Dataset",
+    "license": "CC-BY-4.0",
+    "oai": "oai:zenodo.org:22818725",
+    "related_dataset_doi": "10.5281/zenodo.22818724",
+    "relation_note": "Commons lists related dataset and versionOf filter. No paper relation displayed; raw DataCite API unavailable via web tool, so absence of a registered paper relation is not established. No metadata change or new deposit attempted.",
+    "access": "Prior Zenodo open access verified 2026-12-15; files not tested today."
+  },
+  "deployment": {
+    "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "platform": "TinyFish public fetch, ttl 0",
+    "status": "live page returned with self canonical, index/follow, original paper DOI and new archive DOI link",
+    "index_status": "not measured; no individual requests",
+    "note": "Extracted citation_author field is singular; extractor may collapse repeated meta tags; no author omission claimed."
+  },
+  "retrieval": {
+    "platform": "TinyFish research_paper search, first page",
+    "query": "three dimensional inverse elastography heterogeneous hyperelastic tissue parameter maps equilibrium boundary traction displacement neural network",
+    "returned_urls": [
+      "https://www.nature.com/articles/s41524-026-02027-8",
+      "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+      "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.600718/full",
+      "https://arxiv.org/abs/2506.08146",
+      "https://www.sciencedirect.com/science/article/pii/S1742706124003532",
+      "https://arxiv.org/abs/2611.34310",
+      "https://search.proquest.com/openview/1e57609a235e21b5feb65439059ccc83/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.70427",
+      "https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2025.1703081/full",
+      "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202508445"
+    ],
+    "hit": {
+      "position": 2,
+      "doi": "10.1007/s10439-026-04321-4"
+    },
+    "negative_control": {
+      "query": "three dimensional inverse estimation of ocean salinity from satellite microwave radiometry neural network",
+      "primary_hits": 0,
+      "returned_urls": [
+        "https://www.mdpi.com/2072-4292/17/12/2005",
+        "https://spj.science.org/doi/abs/10.34133/space.0080",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2021JC017605",
+        "https://www.mdpi.com/2077-1312/12/4/534",
+        "https://ieeexplore.ieee.org/abstract/document/10772133/",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1168486/full",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1218514/full",
+        "https://ieeexplore.ieee.org/abstract/document/10459259/",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2006RG000200",
+        "https://essd.copernicus.org/articles/14/5037/2022/"
+      ]
+    },
+    "limitations": "Different query from previous audits; cannot infer ranking trend. Not Google ranking or independent AI retrieval. OED and Atlas not retested via author-neutral searches.",
+    "candidate_sources_for_content_coordinators": [
+      "https://doi.org/10.1038/s41524-026-02027-8",
+      "https://doi.org/10.1002/nme.70427"
+    ],
+    "candidate_source_note": "Returned as relevant candidates, not reviewed for scientific claims, journal quartile or volume. No citations added."
+  },
+  "next_action": "Verify PI-UNet accepted manuscript deposit status and permissions before deposit; inspect existing archive relation metadata only through normal authorized route if useful. Do not duplicate deposit. No site changes needed this run.",
+  "validation": "JSON round-trip and URL syntax checked; ledger only, no front matter or public page changes; no Jekyll build performed."
+}

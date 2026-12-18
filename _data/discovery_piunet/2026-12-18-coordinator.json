@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-18",
+  "base": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "recovered_commit": "347676a1ed0c359ec5bf78e4a9dccb0dd3e40f38",
+  "producer_prs": [
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145
+  ],
+  "new_urls_from_prior_batch": 5,
+  "new_urls_from_current_batch": 4,
+  "resources_current": [
+    {
+      "title": "Separating measurement uncertainty from optimizer variability in physics-informed inverse elasticity",
+      "url": "https://amirreza-asadi.com/research/library/nested-ensemble-uncertainty-inverse-elasticity/",
+      "paper": "PI-UNet",
+      "status": "staged, not deployed",
+      "indexing": "not requested"
+    },
+    {
+      "title": "Why equilibrium alone does not validate a mechanical digital twin",
+      "url": "https://amirreza-asadi.com/research/library/equilibrium-stability-mechanical-digital-twins/",
+      "paper": "PI-UNet",
+      "status": "staged, not deployed",
+      "indexing": "not requested"
+    },
+    {
+      "title": "Robust loss functions and outliers in hyperelastic parameter identification",
+      "url": "https://amirreza-asadi.com/research/library/robust-loss-outliers-hyperelastic-inversion/",
+      "paper": "OED",
+      "status": "staged, not deployed",
+      "indexing": "not requested"
+    },
+    {
+      "title": "Can a nonuniform tensile gauge create apparent hyperelastic softening?",
+      "url": "https://amirreza-asadi.com/research/library/variable-cross-section-hyperelastic-calibration/",
+      "paper": "OED",
+      "status": "staged, not deployed",
+      "indexing": "not requested"
+    }
+  ],
+  "total_new_by_paper": {
+    "OED": 4,
+    "PI-UNet": 3,
+    "Atlas": 2
+  },
+  "revisions": [
+    {
+      "pr": 136,
+      "topic": "DVC Challenge 2.0"
+    },
+    {
+      "pr": 140,
+      "topic": "pressure-controlled inflation sensitivity"
+    }
+  ],
+  "live_snapshot": {
+    "reported_urls": 110,
+    "new_live_verified": 0,
+    "prior_count": 110,
+    "source": "TinyFish public sitemap and library extraction"
+  },
+  "primary": {
+    "OED": "2025 published; PubMed, Library Methods 2.2/Table 2",
+    "PIUNet": "2026 published; PubMed, Library methods and limitations checked",
+    "Atlas": "bioRxiv preprint; PubMed, PMC metadata; full-text recheck challenge; prior validated producer evidence"
+  },
+  "retrieval": {
+    "source_pr": 145,
+    "query": "three dimensional inverse elastography heterogeneous hyperelastic tissue parameter maps equilibrium boundary traction displacement neural network",
+    "position": 2,
+    "negative_control_hits": 0,
+    "platform": "TinyFish research_paper, Dec 17 producer observation; different query from earlier misses"
+  },
+  "indexing": {
+    "historical_indexed": 46,
+    "historical_accepted": 28,
+    "status": "Google reauthentication unresolved per prior audit; no request made"
+  },
+  "portfolio": {
+    "central": "existing site; public sitemap retrieved",
+    "homepage_indexing": "not newly measured",
+    "new_sites": 0,
+    "new_deposits": 0,
+    "SB3C": "one existing landing page; DOI and Scholar association not verified",
+    "UCR": "one existing landing page; DOI and Scholar association not verified"
+  },
+  "journal": {
+    "name": "Materials",
+    "JCR_year": 2025,
+    "category": "Materials Science, Multidisciplinary",
+    "quartile": "Q2",
+    "rank": "236/472",
+    "issue": "19(24), December-2",
+    "listed_articles": 185,
+    "observed": "2026-12-18",
+    "source": "https://www.mdpi.com/1996-1944/19/24"
+  },
+  "validation": "Prior batch compare ahead 8 behind 0; current producer patches reviewed and original manuscript excerpts checked; distinct paths; navigation added; no Jekyll build or Node CLI executed; deployment pending.",
+  "decision": "Recover prior batch and integrate current producer contributions rather than add a redundant standalone resource."
+}

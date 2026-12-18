@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-16",
+  "role": "OED",
+  "title": "Why a full-rank hyperelastic fit may have no residual degrees of freedom",
+  "path": "research/library/residual-degrees-of-freedom-hyperelastic-calibration/index.md",
+  "url": "https://amirreza-asadi.com/research/library/residual-degrees-of-freedom-hyperelastic-calibration/",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "status": "validated_source_pending_merge",
+  "intent": "Residual degrees of freedom when stress noise is unknown; distinction between minimal identifiable design, noise estimation, and independent repeatability.",
+  "overlap_review": "TinyFish live sitemap reports 110 URLs; no dedicated residual degrees-of-freedom guide. Existing Fisher-information and profile-likelihood guides assume known covariance/SD. Question bank OED-001/002/005/006/008/009 screened. Distinct standalone practical planning question.",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_resource": {
+    "pr": 124,
+    "merged": true,
+    "merge_commit": "6a1cc43bc2932385141e4ef9c226bbee70f31acd",
+    "url": "https://amirreza-asadi.com/research/library/reproducing-published-hyperelastic-experimental-design/",
+    "verified_live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "sitemap": true,
+    "library_navigation": true,
+    "direct_doi": true,
+    "indexed": "unmeasured"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025; PubMed 40614648; volume 170, 107104",
+      "locator": "Library OED_ASADI.pdf, Table 2, sections 2.2, 2.6, 4.3, Figures 4–5",
+      "claim": "Stress-material Jacobian and synthetic repeatability tests with prescribed percentage-dependent noise",
+      "limitation": "Constant additive noise and finite-sample t intervals are separate educational theory."
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm",
+      "claim": "Residual variance denominator n-p",
+      "status": "NIST engineering statistics handbook"
+    },
+    {
+      "doi": "10.1002/pamm.70250",
+      "status": "Published 2026, PAMM 26:e70250",
+      "locator": "Public abstract",
+      "claim": "Fit, identification stability and validation are distinct",
+      "limitation": "Not evidence for example; no journal quartile or volume-output claims."
+    }
+  ],
+  "checks": {
+    "method": "Independent NumPy inverse Gram and SciPy quantiles; all designs rank 2; comparison to SVD covariance checked in source review",
+    "df": [
+      0,
+      1,
+      4
+    ],
+    "known_halfwidths": [
+      [
+        0.21746315,
+        0.36841937
+      ],
+      [
+        0.20599171,
+        0.35880055
+      ],
+      [
+        0.12555241,
+        0.21270702
+      ]
+    ],
+    "estimated_halfwidths": [
+      null,
+      [
+        1.33541886,
+        2.3260597
+      ],
+      [
+        0.17785499,
+        0.30131644
+      ]
+    ],
+    "assumptions": "Illustrative exact stretches and σ or hypothetical s=0.05 kPa; not measured data. Independent Gaussian equal variance, unconstrained fit.",
+    "front_matter": "existing research-topic layout",
+    "internal_links": "both targets verified live sitemap",
+    "build": "pending coordinator"
+  },
+  "navigation_handoff": "Coordinator include library navigation, sitemap with accurate lastmod and llms if appropriate; verify deployed canonical and DOI. Auditor alone may request indexing.",
+  "indexing": {
+    "priority": "normal",
+    "state": "pending deployment",
+    "requested": false,
+    "indexed": "unmeasured"
+  },
+  "scouting": {
+    "method": "Web search for 2026 studies and NIST; TinyFish live sitemap and rendered related pages",
+    "quartile_and_annual_output": "not verified; no claims"
+  }
+}
