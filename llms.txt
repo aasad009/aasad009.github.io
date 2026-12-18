@@ -127,3 +127,9 @@
 - [How to convert Ogden parameters between Abaqus and the classical convention](https://amirreza-asadi.com/research/library/ogden-parameter-convention-conversion/)
 - [How much force resolution is needed for hyperelastic parameter identification?](https://amirreza-asadi.com/research/library/force-resolution-hyperelastic-design/)
 - [Boundary face traction quadrature on nonuniform meshes: a runnable verification](https://amirreza-asadi.com/research/library/boundary-face-traction-quadrature-benchmark/)
+
+## Additional mechanics reference guides (December 18, 2026)
+- [Separating measurement uncertainty from optimizer variability in physics-informed inverse elasticity](https://amirreza-asadi.com/research/library/nested-ensemble-uncertainty-inverse-elasticity/)
+- [Why equilibrium alone does not validate a mechanical digital twin](https://amirreza-asadi.com/research/library/equilibrium-stability-mechanical-digital-twins/)
+- [Robust loss functions and outliers in hyperelastic parameter identification](https://amirreza-asadi.com/research/library/robust-loss-outliers-hyperelastic-inversion/)
+- [Can a nonuniform tensile gauge create apparent hyperelastic softening?](https://amirreza-asadi.com/research/library/variable-cross-section-hyperelastic-calibration/)

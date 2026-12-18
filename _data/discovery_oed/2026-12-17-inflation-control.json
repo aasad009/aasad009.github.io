@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-17",
+  "role": "OED",
+  "resource_id": "oed-inflation-control-clarification",
+  "type": "existing_resource_substantive_revision",
+  "path": "research/library/spherical-inflation-pressure-volume-identifiability/index.md",
+  "url": "https://amirreza-asadi.com/research/library/spherical-inflation-pressure-volume-identifiability/",
+  "base_commit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "status": "validated_source_pending_coordinator",
+  "intent": "Explain the distinct pressure-controlled displacement observation, noise propagation and turning-point limits within the existing spherical inflation resource.",
+  "overlap_review": "TinyFish fresh sitemap 110 URLs; library index, OED question bank and benchmark excerpts checked. Existing inflation guide already mentions pressure-controlled limit points, so this belongs there rather than a near-duplicate new URL. Two OED PRs remain open; no extra new URL.",
+  "pending_prs": [
+    {
+      "number": 133,
+      "head_sha": "69d2b1bf36b01475d6cd8828882d99a03691803d",
+      "state": "open",
+      "mergeable": true
+    },
+    {
+      "number": 138,
+      "state": "open",
+      "scope": "force resolution"
+    }
+  ],
+  "prior_coverage": {
+    "sitemap_count": 110,
+    "pr2_merged_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+    "publication_landing": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+    "landing_canonical_and_robots_verified": true
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "authors": "Amirreza Asadi; Kaveh Laksari",
+      "status": "published 2025, JMBBM 170, 107104",
+      "locator": "PubMed 40614648; PMC13128257 public author manuscript sections 2.2–2.4 read via TinyFish",
+      "scope": "stress–material sensitivity and deformation-controlled design; pressure-control chain rule is an educational extension, not original paper evidence"
+    },
+    {
+      "doi": "10.1016/j.ijengsci.2026.104661",
+      "status": "published 2026-12-01, IJES 229, 104661",
+      "locator": "https://cris.bgu.ac.il/en/publications/a-fully-coupled-inverse-finite-element-framework-for-material-par/",
+      "scope": "institutional abstract and bibliographic metadata verified with web search and TinyFish; real clamped membrane pressure–pole displacement inverse calibration; no full-text or citation relationship claim"
+    }
+  ],
+  "checks": {
+    "method": "NumPy analytical slope and SciPy brentq fixed-pressure roots; central parameter perturbations 1e-6 kPa",
+    "max_abs_sensitivity_error": 1.7118546136174473e-8,
+    "first_turning_stretch": 1.424483506403251,
+    "assumptions": "ideal thin spherical membrane; H/R=.02, C10=10, C01=.5 kPa, independent pressure and stretch error SD .02 kPa and .002; local weights frozen; near turning point propagation invalid",
+    "front_matter": "unchanged",
+    "internal_links": "unchanged",
+    "build": "pending coordinator"
+  },
+  "scholarly_records": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+    "openalex": "https://openalex.org/W4411507806",
+    "university_of_arizona": "https://experts.arizona.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+    "europe_pmc": "article shell only; record unverified",
+    "new_deposits": 0
+  },
+  "scouting": {
+    "quartile_and_annual_volume": "not independently verified; no claims"
+  },
+  "navigation_handoff": {
+    "new_url": false,
+    "existing_sitemap_url": true,
+    "lastmod": "update only after coordinated deployment if supported",
+    "llms": "no new entry required"
+  },
+  "indexing": {
+    "state": "existing URL; revised content pending merge",
+    "requested": false,
+    "indexed": "unconfirmed",
+    "priority": "normal; no separate request for minor revision"
+  }
+}

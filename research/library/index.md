@@ -130,6 +130,11 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [How much force resolution is needed for hyperelastic parameter identification?](/research/library/force-resolution-hyperelastic-design/)
 - [Boundary face traction quadrature on nonuniform meshes: a runnable verification](/research/library/boundary-face-traction-quadrature-benchmark/)
 
+- [Separating measurement uncertainty from optimizer variability in physics-informed inverse elasticity](/research/library/nested-ensemble-uncertainty-inverse-elasticity/)
+- [Why equilibrium alone does not validate a mechanical digital twin](/research/library/equilibrium-stability-mechanical-digital-twins/)
+- [Robust loss functions and outliers in hyperelastic parameter identification](/research/library/robust-loss-outliers-hyperelastic-inversion/)
+- [Can a nonuniform tensile gauge create apparent hyperelastic softening?](/research/library/variable-cross-section-hyperelastic-calibration/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)
