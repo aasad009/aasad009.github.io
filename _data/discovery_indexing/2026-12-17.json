@@ -1,0 +1,81 @@
+{
+  "audit_date": "2026-12-17",
+  "main_at_audit": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+  "previous_ledger": "_data/discovery_indexing/2026-12-16.json",
+  "previous_pr": {
+    "number": 135,
+    "state": "open",
+    "merged": false,
+    "mergeable": true,
+    "head_at_check": "f58b8297d5d1ccbad437ba3733e7c3aad14c07bd"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_live_count": 110,
+    "previous_reported_count": 110,
+    "retrieval": "TinyFish fresh public fetch returned sitemap listing titled Sitemap (110 URLs), no new count growth; raw XML/HTTP headers not captured",
+    "robots": "Public TinyFish extraction: wildcard allow, sitemap directive points to canonical sitemap.",
+    "sitemap_source": {
+      "ref": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+      "path": "sitemap.xml",
+      "blob_sha": "7e129734c7b6925d5457f31712294aef7f2d4a84",
+      "lastmod": "Template emits no lastmod element. Omission is preferable to inaccurate dates; no lastmod change proposed. Deployed raw XML not inspected."
+    },
+    "secondary_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "public_search": {
+      "query": "site:amirreza-asadi.com research library hyperelastic experimental design PI UNet constitutive atlas",
+      "observed_urls": [
+        "https://amirreza-asadi.com/research/library/",
+        "https://amirreza-asadi.com/publications/pi-unet/",
+        "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/",
+        "https://amirreza-asadi.com/research/library/stress-constrained-unet/",
+        "https://amirreza-asadi.com/research/library/model-discrimination/"
+      ],
+      "qualification": "Public web search results, not Google Search Console or Google Scholar confirmations; no rank/performance inference."
+    }
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Not attempted; Dec 15 reauthentication restriction remains unresolved in available evidence.",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "message": "Verify it's you. To help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console."
+    },
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "After normal user reauthentication, inspect Dec 2 accepted cohort and reconcile requests before considering OED reproduction guide. No automatic retry."
+  },
+  "pending_queue_delta": {
+    "new_candidates": [],
+    "active_candidates": null,
+    "carry_forward": "Retain Dec 16 candidates and both secondary records. No repeat requests. Primary manuscript landing pages remain ahead of secondary candidates."
+  },
+  "limitations": [
+    "Main SHA unchanged from Dec 16; no new deployment asserted.",
+    "Public search returned relevant pages but cannot establish Google index status.",
+    "Follow-up TinyFish metadata fetch produced no usable extracted rows in this run; no fresh individual metadata confirmations asserted.",
+    "No raw XML, HTTP headers, current Google report or reconciled total queue count.",
+    "No new manuscript claims or content; no changes to shared site files."
+  ],
+  "decision": "Consolidate this small dated delta in the existing open audit PR rather than create a competing PR. Unique new ledger path; checked branch head, contents connector does not expose a SHA lease for file creation. No merge or deployment."
+}

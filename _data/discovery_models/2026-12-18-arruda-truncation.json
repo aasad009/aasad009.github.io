@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "d8b9190133247c1164ba79341a6f831aadf39bb3",
+  "resource": {
+    "title": "Does the five-term Arruda–Boyce model preserve chain locking?",
+    "path": "research/library/arruda-boyce-series-locking-limit/index.md",
+    "url": "https://amirreza-asadi.com/research/library/arruda-boyce-series-locking-limit/",
+    "type": "standalone educational guide",
+    "status": "staged; coordinator merge and deployment pending",
+    "priority": "primary Atlas preprint",
+    "gap": "119-URL live sitemap, main search for Arruda (no matches), question-bank relevant excerpts and open PR titles reviewed. Gent domain already covered; full-chain vs polynomial truncation and normalization are distinct.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Does the five-term Arruda–Boyce model preserve chain locking?",
+      "sitemap": "verify canonical entry after coordinated deployment",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint October 14 2026; PubMed and PMC PDF text verified Dec 18",
+      "checked": "Section 2.1 Table 1, Section 2.2 domain; Arruda–Boyce not included. PDF screenshot attempt failed; extracted section readable."
+    },
+    {
+      "doi": "10.1016/0022-5096(93)90013-6",
+      "checked": "publisher metadata and abstract"
+    },
+    {
+      "doi": "10.1007/s00707-025-04235-7",
+      "checked": "Section 4.2.2 polynomial energy"
+    },
+    {
+      "url": "https://docs.software.vt.edu/abaqusv2026/English/SIMACAEMATRefMap/simamat-c-hyperelastic.htm",
+      "checked": "calibration and hyperelastic definitions"
+    }
+  ],
+  "literature_scout": {
+    "doi": "10.1016/j.jnnfm.2026.105610",
+    "note": "2026 abstract about inverse Langevin approximation in polymer-solution dynamics; not cited as evidence for solid model; no quartile/volume claims"
+  },
+  "validation": {
+    "N": 5,
+    "x": [
+      0.5,
+      0.7,
+      0.8,
+      0.9,
+      0.95,
+      0.99,
+      1
+    ],
+    "normalized_exact": [
+      1.0428789661,
+      1.3696100447,
+      1.8129957901,
+      3.2245735338,
+      6.1097185265,
+      29.3143060616,
+      null
+    ],
+    "normalized_polynomial": [
+      1.0423558908,
+      1.3365416265,
+      1.6320318412,
+      2.1225266074,
+      2.4794512698,
+      2.8382496491,
+      2.939915482
+    ],
+    "max_inverse_langevin_residual": 1.1102230246251565e-16,
+    "solver_execution": false,
+    "notes": "100 iterations bisection, independent JS computation; no fit or empirical data"
+  },
+  "previous_resource": {
+    "pr": 137,
+    "merged": true,
+    "merge_commit": "347676a1ed0c359ec5bf78e4a9dccb0dd3e40f38",
+    "live_url": "https://amirreza-asadi.com/research/library/ogden-parameter-convention-conversion/",
+    "sitemap_verified": true,
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "live_sitemap_reported_count": 119
+  },
+  "new_scholarly_deposits": 0
+}

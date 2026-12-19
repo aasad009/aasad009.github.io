@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-18",
+  "role": "Atlas",
+  "base_sha": "d8b9190133247c1164ba79341a6f831aadf39bb3",
+  "decision": "Recover stranded scholarly metadata handoff, rather than create another page: previous article is already live and PR #134 diverged after coordinator recovery. Preserve the December 17 follow-up separately; no shared files edited.",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_pr": {
+    "number": 134,
+    "head_sha": "ac542d10a2560a8723983c38c5dadb4aa8ce4b46",
+    "state_at_read": "open, not mergeable",
+    "guide_blob_sha_main_and_branch": "628edc1e58046504cecc7b042a9c5c54392e17a6",
+    "note": "Guide byte-identical on main and role branch. Main contains initial Dec 16 ledger but lacks Dec 17 follow-up. Preserve follow-up below; no need to reintroduce guide."
+  },
+  "resource": {
+    "url": "https://amirreza-asadi.com/research/library/fixed-shape-hyperelastic-scale-feasibility/",
+    "priority": "primary Atlas",
+    "draft": "complete",
+    "merged": "content integrated on main independently of PR closure",
+    "deployed": "TinyFish rendered title and body on Dec 18",
+    "canonical": "matching",
+    "robots": "index, follow",
+    "sitemap": "present; sitemap extractor reports 119 URLs (previous 110)",
+    "navigation": "library link found in TinyFish extraction",
+    "requested": "no request by producer; auditor status not checked",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "source_status": {
+    "doi": "10.64898/2026.10.12.758616",
+    "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "status": "bioRxiv preprint posted October 14 2026; PubMed 42999324 and Sciety search results",
+    "data_availability": "Public search indexed excerpt from preprint data availability names Zenodo DOI and public code repository; prior Dec 16 full-text evidence reused. Direct PMC find returned reCAPTCHA, stopped. No new manuscript method claims.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "https://sciety.org/articles/activity/10.64898/2026.10.12.758616",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    ]
+  },
+  "archive_recheck": {
+    "url": "https://zenodo.org/records/22818725",
+    "datacite": "https://api.datacite.org/dois/10.5281/zenodo.22818725",
+    "state": "findable",
+    "descriptions": [],
+    "subjects": [],
+    "creator_identifiers": "empty for both",
+    "related_identifiers": [
+      {
+        "relatedIdentifier": "10.5281/zenodo.22818724",
+        "relationType": "IsVersionOf"
+      }
+    ],
+    "metadata_updated": "2026-09-17T18:56:59.000Z",
+    "robots": "TinyFish reports noindex, nofollow; actual Google index state not checked",
+    "action": "metadata proposal remains unsubmitted; verify authorization and coauthor permissions before edit"
+  },
+  "fresh_scout": {
+    "title": "Polyconvex quantum constitutive networks: Physics-constrained learning of hyperelastic material behaviour",
+    "author": "Ameya Rege",
+    "url": "https://arxiv.org/abs/2612.22582",
+    "date": "2026-12-14",
+    "scope": "Public abstract: admissible constitutive learning and cross-mode rubber validation; possible future comparison of admissibility and bounded-error compatibility, not used for scientific claims; preprint, no quartile claim"
+  },
+  "screening": "Live sitemap, pending PRs, Atlas question bank 006–011, prior ledger and coordinator Dec 18 ledger checked; recovery takes precedence over expansion.",
+  "recovered_followup": {
+    "date": "2026-12-17",
+    "role": "Atlas",
+    "main_sha": "c1da1cd99c1c55c4e8f667fcd8239cd3b79c2dae",
+    "pr2": {
+      "merged": true,
+      "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+    },
+    "pending_resource": {
+      "pr": 134,
+      "head_before": "72965b9326b50497a0e7a75af270b6168d837f84",
+      "state": "open, mergeable at read",
+      "url": "https://amirreza-asadi.com/research/library/fixed-shape-hyperelastic-scale-feasibility/",
+      "http_status": 404,
+      "sitemap": "absent from 110-URL live sitemap",
+      "indexing": "not requested or measured"
+    },
+    "decision": "Prior Atlas PR still open; no additional educational page or parallel PR. Prioritize primary manuscript scholarly metadata and record handoff without changing shared site files.",
+    "checked_publication": {
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "status": "bioRxiv preprint v1, posted 2026-10-14; PubMed 42999324 and Sciety version record",
+      "page": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "page_checks": "TinyFish rendered page, matching canonical, index/follow, direct preprint and dataset DOI links; index status unmeasured",
+      "full_text": "Prior 2026-12-16 ledger records public data-availability DOI link. Today's PMC open returned reCAPTCHA; stopped. No new methodological claims."
+    },
+    "scholarly_metadata": {
+      "dataset_doi": "10.5281/zenodo.22818725",
+      "concept_doi": "10.5281/zenodo.22818724",
+      "sources": [
+        "https://zenodo.org/api/records/22818725",
+        "https://api.datacite.org/dois/10.5281/zenodo.22818725",
+        "https://zenodo.org/records/22818725",
+        "https://support.datacite.org/docs/contributing-citations-and-references",
+        "https://support.datacite.org/docs/connecting-to-works",
+        "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+      ],
+      "verified": {
+        "zenodo": "published, open, CC BY 4.0, 2026-09-17, dataset v1, two creators; notebook V67 and ZIP V68 listed; contents not inspected",
+        "datacite_state": "findable",
+        "related_identifiers": [
+          {
+            "relatedIdentifier": "10.5281/zenodo.22818724",
+            "relatedIdentifierType": "DOI",
+            "relationType": "IsVersionOf"
+          }
+        ],
+        "descriptions": [],
+        "subjects": [],
+        "creator_name_identifiers": "empty arrays for both creators",
+        "provider_reported_usage": {
+          "views": 31,
+          "unique_views": 28,
+          "downloads": 7,
+          "unique_downloads": 7
+        },
+        "robots": "TinyFish extracted noindex,nofollow again; raw origin directive and Google index state unconfirmed"
+      },
+      "proposed_metadata_patch": {
+        "status": "prepared only; not submitted; scholarly metadata lead to confirm existing record edit authorization, coauthor permissions and dataset scope before changing record",
+        "preserve_existing_version_relation": true,
+        "add_related_identifier": {
+          "relatedIdentifier": "10.64898/2026.10.12.758616",
+          "relatedIdentifierType": "DOI",
+          "relationType": "IsReferencedBy",
+          "basis": "Prior full-text ledger records explicit data availability link from preprint to this archive. Confirm citation relationship before submission; do not count as independent citation."
+        },
+        "description": "Companion code and data archive associated with Asadi and Laksari's 2026 bioRxiv preprint (DOI 10.64898/2026.10.12.758616). Contains a V67 notebook and V68 atlas ZIP. The exact correspondence to the manuscript's final computational inputs has not been independently checked.",
+        "suggested_subjects": [
+          "hyperelasticity",
+          "constitutive model selection",
+          "bounded-error compatibility",
+          "computational biomechanics"
+        ],
+        "creator_orcids_to_verify": [
+          {
+            "name": "Amirreza Asadi",
+            "orcid": "0009-0004-6941-8808"
+          },
+          {
+            "name": "Kaveh Laksari",
+            "orcid": "0000-0002-7570-4796"
+          }
+        ],
+        "restrictions": "No duplicate deposit; no new DOI; no file replacement; no claimed new citation or indexing. Retain existing creators, version relation, license and file checksums."
+      }
+    },
+    "fresh_literature_scout": {
+      "doi": "10.1007/s11340-026-01290-6",
+      "title": "Discovery of Hyperelastic Constitutive Laws from Experimental Data with EUCLID",
+      "publication": "Experimental Mechanics 66(5), 877–908 (2026), online 2026-04-21",
+      "scope": "Public abstract describes rubber experiments, full-field displacement and force data; no new scientific page or quartile claim."
+    },
+    "report": "For PI-UNet coordinator and AI Retrieval and Metadata lead: prior PR #134 awaits review; verify deploy before indexing. Existing dataset DOI is findable in DataCite, but missing preprint related identifier and descriptive metadata. No external write, new page, build, indexing request or purchase."
+  },
+  "report": "Coordinator: integrate ledger only, not duplicate article. Scholarly lead: verify/edit existing Zenodo metadata if authorized; preserve DOI, files, rights, creators and existing concept relation. Auditor: deployed guide is eligible for normal queue subject to budget; no request made by Atlas.",
+  "purchases": 0
+}

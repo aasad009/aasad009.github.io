@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this educational software, cite this software and the related preprint where appropriate."
+title: "Joint stress projection separation benchmark"
+type: software
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+license: MIT
+repository-code: "https://github.com/aasad009/aasad009.github.io"
+url: "https://amirreza-asadi.com/research/library/joint-stress-projection-separation-benchmark/"
+references:
+  - type: article
+    title: "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    journal: bioRxiv
+    doi: "10.64898/2026.10.12.758616"

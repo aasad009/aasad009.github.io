@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-18",
+  "role": "OED",
+  "resource_id": "oed-fiber-direction-biaxial",
+  "type": "new_standalone_resource",
+  "path": "research/library/fiber-direction-biaxial-identifiability/index.md",
+  "url": "https://amirreza-asadi.com/research/library/fiber-direction-biaxial-identifiability/",
+  "base_commit": "d8b9190133247c1164ba79341a6f831aadf39bb3",
+  "status": "validated_source_pending_coordinator",
+  "intent": "Distinguish fiber orientation reflection ambiguity from isotropic coefficient rank; design signed shear observations.",
+  "overlap_review": "Fresh TinyFish sitemap reports 119 URLs; OED question bank loading-mode/rank entries, benchmark Q001–Q004 and recent OED ledger checked. Existing unequal biaxial guide is isotropic; no dedicated fiber-direction guide in sitemap or exact repository search. No shared file changes.",
+  "prior_prs": [
+    {
+      "number": 2,
+      "merged": true,
+      "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+    },
+    {
+      "number": 133,
+      "merged": true
+    },
+    {
+      "number": 138,
+      "merged": true
+    },
+    {
+      "number": 140,
+      "merged": true,
+      "sha": "13af857e36ce74c648490d56089d88a57ca8e07d"
+    }
+  ],
+  "prior_deployment": {
+    "sitemap_reported_count": 119,
+    "checked_by": "TinyFish fetch_content ttl 0",
+    "urls": [
+      "https://amirreza-asadi.com/research/library/residual-degrees-of-freedom-hyperelastic-calibration/",
+      "https://amirreza-asadi.com/research/library/force-resolution-hyperelastic-design/",
+      "https://amirreza-asadi.com/research/library/spherical-inflation-pressure-volume-identifiability/"
+    ],
+    "canonical_and_robots_verified": true,
+    "library_navigation_links_verified": true,
+    "inflation_revision_text_verified": true,
+    "force_and_inflation_doi_link_verified": true,
+    "residual_doi_visible_verified": true
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "authors": "Amirreza Asadi; Kaveh Laksari",
+      "status": "published 2025, JMBBM 170, 107104",
+      "locator": "Library published PDF pages 3–4 Section 2.2, PubMed 40614648; public PMC endpoint presented browser challenge, not retried",
+      "scope": "Jacobian of multiple stress observations; isotropic scope; new fiber example educational only"
+    },
+    {
+      "doi": "10.3389/fbioe.2026.1840657",
+      "status": "published 2026-08-26, Frontiers in Bioengineering and Biotechnology 14:1840657",
+      "locator": "publisher HTML Section 2.1, orientation marking and force control",
+      "scope": "independent example of anisotropic testing; not validation of the derivation"
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2018.06.024",
+      "status": "published 2018, JMBBM 88:201–216",
+      "locator": "PubMed 30179794 abstract",
+      "scope": "misalignment and finite element parameter recovery; abstract only"
+    }
+  ],
+  "checks": {
+    "method": "JavaScript direct tensor outer product and central finite differences h=1e-5; analytic determinant identity",
+    "D_kPa": 6.336000000000003,
+    "shear_kPa": 5.487136958378202,
+    "determinant": 32.115916799999994,
+    "max_abs_jacobian_error": 1.627988410746184e-9,
+    "assumptions": "single tensile fiber family, homogeneous prescribed equal stretch, k=10 kPa, angle 30 degrees; illustrative not experiment",
+    "front_matter": "matches existing research-topic template",
+    "internal_links": "three existing canonical routes from sitemap",
+    "build": "pending coordinator"
+  },
+  "scholarly_records": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "openalex": "https://openalex.org/W4411507806",
+    "institutional": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+    "new_deposits": 0
+  },
+  "scouting": {
+    "quartile_and_annual_volume": "not independently verified; no claims"
+  },
+  "navigation_handoff": {
+    "new_url": true,
+    "canonical": "https://amirreza-asadi.com/research/library/fiber-direction-biaxial-identifiability/",
+    "add_to_library_navigation": true,
+    "sitemap": "verify after coordinator deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "not deployed; eligible only after deployment",
+    "requested": false,
+    "indexed": "unconfirmed",
+    "priority": "normal; auditor only"
+  }
+}

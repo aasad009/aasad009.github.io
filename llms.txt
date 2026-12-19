@@ -133,3 +133,10 @@
 - [Why equilibrium alone does not validate a mechanical digital twin](https://amirreza-asadi.com/research/library/equilibrium-stability-mechanical-digital-twins/)
 - [Robust loss functions and outliers in hyperelastic parameter identification](https://amirreza-asadi.com/research/library/robust-loss-outliers-hyperelastic-inversion/)
 - [Can a nonuniform tensile gauge create apparent hyperelastic softening?](https://amirreza-asadi.com/research/library/variable-cross-section-hyperelastic-calibration/)
+
+## December 19 coordinated resources
+- [Can biaxial normal stresses identify an unknown fiber direction?](https://amirreza-asadi.com/research/library/fiber-direction-biaxial-identifiability/)
+- [Does a good image registration score establish accurate finite strain?](https://amirreza-asadi.com/research/library/image-similarity-strain-identifiability/)
+- [Does the five-term Arruda–Boyce model preserve chain locking?](https://amirreza-asadi.com/research/library/arruda-boyce-series-locking-limit/)
+- [How can transverse stretch measurements test the incompressibility assumption?](https://amirreza-asadi.com/research/library/uniaxial-volume-ratio-incompressibility-check/)
+- [Joint stress projection separation: a runnable hyperelastic compatibility benchmark](https://amirreza-asadi.com/research/library/joint-stress-projection-separation-benchmark/)
