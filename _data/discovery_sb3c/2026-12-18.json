@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-18",
+  "role": "SB3C discovery / practical OED",
+  "base_sha": "d8b9190133247c1164ba79341a6f831aadf39bb3",
+  "pr2_verified_merged": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 138,
+    "merged": true,
+    "merge_sha": "347676a1ed0c359ec5bf78e4a9dccb0dd3e40f38",
+    "url": "https://amirreza-asadi.com/research/library/force-resolution-hyperelastic-design/",
+    "live": true,
+    "sitemap_present": true,
+    "index_status": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "sitemap_present": true,
+    "canonical_verified": true,
+    "abstract": "Exact-ID public search yielded no verified original; prior archive restriction respected",
+    "scholar_association": "unverified; no retry"
+  },
+  "screening": {
+    "sitemap_urls": 119,
+    "question_bank": "OED-001–020; assumptions, observations and uncertainty",
+    "open_prs": "Five titles checked including biaxial fiber-direction identifiability",
+    "gap": "Independent thickness/volume check of incompressibility is distinct from bulk-modulus inversion and axial stretch error propagation; inspected existing guides."
+  },
+  "resource": {
+    "path": "research/library/uniaxial-volume-ratio-incompressibility-check/index.md",
+    "url": "https://amirreza-asadi.com/research/library/uniaxial-volume-ratio-incompressibility-check/",
+    "title": "How can transverse stretch measurements test the incompressibility assumption?",
+    "status": "staged for coordinator",
+    "priority": "primary OED",
+    "indexing": "not requested"
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published 2025",
+      "evidence": "Library full-text excerpts Sec 2.2, Table 2, Eq 6; PubMed PMID 40614648"
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2024.106689",
+      "status": "published 2024",
+      "evidence": "PubMed PMID 39153409 abstract: DIC longitudinal and both transverse stretches"
+    },
+    {
+      "doi": "10.1039/d6sm00307a",
+      "status": "published 2026",
+      "evidence": "PubMed PMID 42684993 abstract: rate-dependent compression and fluid pressure in model tissues"
+    }
+  ],
+  "calculation": {
+    "stretches": [
+      1.3,
+      0.9,
+      0.8
+    ],
+    "independent_standard_uncertainty": 0.005,
+    "J": 0.936,
+    "sd_J": 0.008615248110182319,
+    "approx_95_interval": [
+      0.9191141137040428,
+      0.9528858862959575
+    ],
+    "incompressible_thickness": 0.8547008547008546,
+    "relative_Cauchy_stress_error": -0.064
+  },
+  "handoff": "Coordinator add navigation and verify live canonical/sitemap; auditor alone requests indexing. No shared file modified. TinyFish fresh fetch confirmed previous page, conference and sitemap. No quartile or output volume claims."
+}
