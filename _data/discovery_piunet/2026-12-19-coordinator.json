@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-19",
+  "base": "d8b9190133247c1164ba79341a6f831aadf39bb3",
+  "historical_pr2": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "producer_prs": [
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    135
+  ],
+  "producer_heads": {
+    "135": "57fb879836706fd04d0dbcc252913fd4194d5bda",
+    "147": "a73d20a6d63384a8b4c5dd15c01a919f791b82a7",
+    "148": "5781940ababf8fb5a293a8e7c76430bc6c6742e4",
+    "149": "638a9280aafd91423788f3db7aaafe83b62600e2",
+    "150": "634094a7eb39403bde68ea9524e913f7ce050b1f",
+    "151": "73aa9ba3fa51ba88c7906297d98f3520677264ff",
+    "152": "ed05664eadbfa659d202ab1f9fa02b7ccceec5b9"
+  },
+  "decision": "Integrate five distinct producer resources plus Atlas and indexing evidence; no duplicate standalone coordinator guide. Sitemap is dynamic, no template change needed.",
+  "new_resources": [
+    {
+      "pr": 147,
+      "url": "/research/library/fiber-direction-biaxial-identifiability/",
+      "title": "Can biaxial normal stresses identify an unknown fiber direction?",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; deployment and indexing pending"
+    },
+    {
+      "pr": 149,
+      "url": "/research/library/image-similarity-strain-identifiability/",
+      "title": "Does a good image registration score establish accurate finite strain?",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "source validated; deployment and indexing pending"
+    },
+    {
+      "pr": 150,
+      "url": "/research/library/arruda-boyce-series-locking-limit/",
+      "title": "Does the five-term Arruda–Boyce model preserve chain locking?",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "source validated; deployment and indexing pending"
+    },
+    {
+      "pr": 151,
+      "url": "/research/library/uniaxial-volume-ratio-incompressibility-check/",
+      "title": "How can transverse stretch measurements test the incompressibility assumption?",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "source validated; deployment and indexing pending"
+    },
+    {
+      "pr": 152,
+      "url": "/research/library/joint-stress-projection-separation-benchmark/",
+      "title": "Joint stress projection separation: a runnable hyperelastic compatibility benchmark",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "source validated; deployment and indexing pending"
+    }
+  ],
+  "prior_live": {
+    "count": 119,
+    "library_resources": 103,
+    "newly_verified": 9,
+    "by_paper": {
+      "OED": 4,
+      "PIUNet": 3,
+      "Atlas": 2
+    },
+    "checks": "TinyFish fresh public sitemap unique count, library links, nine page canonicals and robots and direct DOI links verified, robots sitemap directive observed; raw XML not checked"
+  },
+  "source_status": {
+    "OED": "Published 2025 PubMed 40614648 and Library Section 2.2/Table 2",
+    "PIUNet": "Published Aug 2 2026 PubMed 42542989; Library methods, synthetic FE benchmarks and loss",
+    "Atlas": "bioRxiv preprint PubMed 42999324 and Sciety; use producer checked public methods, no confidential revision or new empirical claims"
+  },
+  "retrieval": {
+    "query": "physics informed neural network reconstruct heterogeneous hyperelastic material parameters from volumetric displacement data",
+    "platform": "TinyFish research_paper",
+    "returned": 10,
+    "original_PIUNet_in_top10": false,
+    "first": "10.1007/s00466-024-02516-x",
+    "note": "Repeat earlier benchmark; not Google or LLM rankings"
+  },
+  "indexing": {
+    "historical_indexed": 46,
+    "historical_accepted": 28,
+    "latest": "Google reauthentication unresolved per Dec18 audit; no independent requests"
+  },
+  "portfolio": {
+    "central": "Existing site, 119 distinct live sitemap URLs",
+    "homepage_indexing": "not newly measured",
+    "new_sites": 0,
+    "SB3C": "existing sitemap-listed record, DOI and individual Scholar association unverified",
+    "UCR": "existing sitemap-listed record, DOI and individual Scholar association unverified",
+    "new_deposits": 0
+  },
+  "piunet_access": {
+    "status": "No verified open full text; published PDF exclusive license. General Springer policy distinguishes personal website and institutional/funder repository; verify actual signed agreement, correct accepted manuscript, coauthor permission and NIH award applicability before release.",
+    "policy": "https://www.springernature.com/gp/open-science/policies/journal-policies",
+    "funder_policy": "https://www.springernature.com/gp/open-science/us-federal-agency-compliance"
+  },
+  "validation": "Producer pages reviewed, distinct permalink and direct primary DOI, internal links checked against repository paths or verified existing live publication, no unrelated files, navigation and llms appended. No local Jekyll or Node CLI executed; deployment pending."
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-18",
+  "role": "discovery_tools",
+  "base_sha": "d8b9190133247c1164ba79341a6f831aadf39bb3",
+  "prior": {
+    "pr": 139,
+    "merged": true,
+    "merge_sha": "347676a1ed0c359ec5bf78e4a9dccb0dd3e40f38",
+    "url": "https://amirreza-asadi.com/research/library/boundary-face-traction-quadrature-benchmark/",
+    "live": "TinyFish rendered page, matching canonical, index/follow and sitemap inclusion; Node CLI unverified"
+  },
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "screening": {
+    "sitemap_count": 119,
+    "source": "TinyFish fresh sitemap extraction",
+    "question_bank": "Opening OED question-bank excerpts examined; bounded-error, fixed-shape, robust-separation and pairwise pages compared directly. Open PRs examined; no competing tool PR.",
+    "gap": "Existing scalar separation guide explicitly leaves vector marginal overlap inconclusive; new executable signed contrast certifies joint separation for a two-stretch observation vector."
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint v1 October 14 2026; PubMed PMID 42999324",
+      "sections": "Public PDF extracted §§2.1–2.4 and Table 1, Eqs. 3–9; screenshot endpoint unavailable, text sufficient; no private manuscript used."
+    },
+    {
+      "doi": "10.1088/2053-1591/ae638f",
+      "status": "published May 4 2026; Materials Research Express 13 095301",
+      "scope": "independent foam compression conformal prediction; complementary not validating this deterministic example",
+      "journal_metrics": "SCImago 2025 Polymers and Plastics Q2; multidisciplinary materials scope verified; annual output not asserted because sources differ"
+    }
+  ],
+  "resource": {
+    "title": "Joint stress projection separation: a runnable hyperelastic compatibility benchmark",
+    "url": "https://amirreza-asadi.com/research/library/joint-stress-projection-separation-benchmark/",
+    "path": "research/library/joint-stress-projection-separation-benchmark/index.md",
+    "priority": "primary Atlas",
+    "status": "staged pending coordinator",
+    "handoff": "Verify build, Node CLI and asset links; add library navigation and sitemap/llms as appropriate, queue auditor. No independent indexing."
+  },
+  "validation": {
+    "runtime": "JavaScript V8 mathematical core executed; Node CLI not run",
+    "checks": [
+      "first NH",
+      "first MR",
+      "second NH",
+      "second MR",
+      "NH contrast",
+      "MR contrast",
+      "both marginals overlap",
+      "positive joint gap",
+      "zero error gap",
+      "touching threshold",
+      "larger bound no certificate",
+      "restricted MR reversed contrast",
+      "nested support includes NH",
+      "all corner projections",
+      "reversed bounds rejected",
+      "negative error rejected"
+    ],
+    "result": {
+      "first": {
+        "NH": [
+          0.9,
+          8.1
+        ],
+        "MR": [
+          2.5,
+          9.299999999999999
+        ]
+      },
+      "second": {
+        "NH": [
+          0.9,
+          8.1
+        ],
+        "MR": [
+          1.9,
+          8.1
+        ]
+      },
+      "difference": {
+        "NH": [
+          -0.2,
+          0.2
+        ],
+        "MR": [
+          0.4000000000000001,
+          1.4000000000000001
+        ]
+      },
+      "gaps": [
+        -5.6,
+        -6.199999999999999,
+        0.20000000000000007
+      ]
+    },
+    "limitations": "No rigorous floating-point certificate near boundary; exact box extrema in exact arithmetic. No original data.",
+    "front_matter": "research-topic pattern, matching permalink and original DOI, related paths verified against live sitemap"
+  },
+  "discovery": {
+    "draft": "prepared",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "no",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "purchases": 0
+}

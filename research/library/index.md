@@ -135,6 +135,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Robust loss functions and outliers in hyperelastic parameter identification](/research/library/robust-loss-outliers-hyperelastic-inversion/)
 - [Can a nonuniform tensile gauge create apparent hyperelastic softening?](/research/library/variable-cross-section-hyperelastic-calibration/)
 
+- [Can biaxial normal stresses identify an unknown fiber direction?](/research/library/fiber-direction-biaxial-identifiability/)
+- [Does a good image registration score establish accurate finite strain?](/research/library/image-similarity-strain-identifiability/)
+- [Does the five-term Arruda–Boyce model preserve chain locking?](/research/library/arruda-boyce-series-locking-limit/)
+- [How can transverse stretch measurements test the incompressibility assumption?](/research/library/uniaxial-volume-ratio-incompressibility-check/)
+- [Joint stress projection separation: a runnable hyperelastic compatibility benchmark](/research/library/joint-stress-projection-separation-benchmark/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

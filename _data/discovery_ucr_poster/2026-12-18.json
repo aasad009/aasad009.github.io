@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-18",
+  "role": "UCR poster / PI-UNet imaging",
+  "base_commit": "d8b9190133247c1164ba79341a6f831aadf39bb3",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 136,
+    "merge_commit": "347676a1ed0c359ec5bf78e4a9dccb0dd3e40f38",
+    "url": "https://amirreza-asadi.com/research/library/biomechanical-imaging-benchmarks/",
+    "deployment": "TinyFish live rendered DVC section, self canonical, index/follow, sitemap membership",
+    "indexed": "not inspected"
+  },
+  "poster": {
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "deployment": "TinyFish rendered record and sitemap membership verified",
+    "rights": "unconfirmed",
+    "scholar": "unresolved, no retry"
+  },
+  "sitemap_count": 119,
+  "change": {
+    "type": "new standalone guide",
+    "path": "research/library/image-similarity-strain-identifiability/index.md",
+    "url": "https://amirreza-asadi.com/research/library/image-similarity-strain-identifiability/",
+    "status": "staged; not live",
+    "priority": "PI-UNet primary support",
+    "gap_check": "119-URL live sitemap, open PRs, PI-UNet question bank, plane-motion and observation-operator guides inspected; directional texture ambiguity despite identical intensity is distinct from missing through-plane observations and spatial averaging",
+    "sources": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "published Library Methods and Fig. 2 workflow excerpts"
+      },
+      {
+        "doi": "10.3390/bioengineering13060656",
+        "checked": "published June 3, 2026, publisher Methods and Results, RF quality metric scope"
+      }
+    ],
+    "excluded_source": "SMURF PMC full text browser CAPTCHA; no access circumvention; not cited",
+    "checks": {
+      "F": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0.1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "E": [
+        [
+          0.0050000000000000044,
+          0.05,
+          0
+        ],
+        [
+          0.05,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "J": 1,
+      "max_texture_difference": 0,
+      "front_matter": "matches existing research-topic template",
+      "links": "related internal paths listed in live sitemap; direct DOI sources checked",
+      "build": "not run; coordinator required"
+    }
+  },
+  "handoff": "Coordinator add navigation/sitemap/registry and build/merge in batch; verify live canonical and crawlability then auditor assesses indexing. No shared files edited.",
+  "indexing_requests": 0,
+  "new_deposits": 0
+}
