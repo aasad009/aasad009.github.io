@@ -1,0 +1,4 @@
+Joint stress projection separation benchmark
+Version 1.0.0 (2026-12-18)
+Run: node projection-separation.js [normalized absolute error in kPa] or --test.
+No dependencies. Exported projectionRange(rows,weights,box,errors) computes the exact-arithmetic extrema of a linear contrast over independent parameter and error boxes; floating-point rounding applies. gap returns signed separation; only strictly positive values beyond numerical uncertainty certify disjoint sets. example demonstrates restricted NH/MR supports. The mathematical core was executed in a JavaScript runtime: 16 checks passed; Node CLI not separately run. No measured data, peer review, or full Atlas reproduction. See index.md and https://doi.org/10.64898/2026.10.12.758616. Software only MIT licensed. Do not interpret the manufactured example as a clinical or material stability result.
