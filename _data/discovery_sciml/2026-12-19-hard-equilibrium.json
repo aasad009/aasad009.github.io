@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-19",
+  "role": "scientific ML",
+  "base_commit": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "resource": {
+    "title": "Equilibrium by construction versus constitutive consistency in inverse elasticity",
+    "canonical": "https://amirreza-asadi.com/research/library/hard-equilibrium-versus-constitutive-consistency/",
+    "path": "research/library/hard-equilibrium-versus-constitutive-consistency/index.md",
+    "new_standalone_resource": true,
+    "priority": "PI-UNet",
+    "status": "staged_pending_coordinator"
+  },
+  "gap": "124 unique URLs from current public TinyFish sitemap extraction; PI-UNet question bank, 3 open PRs, overview, weak/strong form, interface and joint stress projection pages checked. Existing pages address penalty forms, interface continuity and observation projection; none of checked coverage provides a hard-equilibrium auxiliary stress versus constitutive mismatch diagnostic.",
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published Library abstract, Methods eqs 1–8 and limitations checked; PubMed 42542989 verified."
+    },
+    {
+      "doi": "10.1016/j.jcp.2026.114745",
+      "status": "Published 2026 EquiNO author announcement and DOI bibliographic record verified; forward multiscale surrogate."
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.07738",
+      "status": "May 8 2026 preprint abstract verified, not assumed peer-reviewed."
+    }
+  ],
+  "checks": {
+    "n": 256,
+    "mean_transverse_kPa": -3.599551212651875e-17,
+    "rms_constitutive_mismatch_kPa": 0.4242640687119287,
+    "expected_rms_kPa": 0.42426406871192845,
+    "max_interior_divergence": 0,
+    "passed": true
+  },
+  "previous": {
+    "pr": 141,
+    "merged": true,
+    "merge_commit": "13af857e36ce74c648490d56089d88a57ca8e07d",
+    "canonical": "https://amirreza-asadi.com/research/library/nested-ensemble-uncertainty-inverse-elasticity/",
+    "rendered": true,
+    "sitemap_inclusion": true,
+    "original_doi_link_verified": true,
+    "robots": "index, follow",
+    "indexing": "not measured"
+  },
+  "handoff": {
+    "navigation": "Coordinator add to scientific ML library section",
+    "sitemap": "Verify canonical and sitemap inclusion after merge",
+    "indexing": "Auditor only; no producer request",
+    "build": "not run",
+    "journal_quartile_claims": "none",
+    "limitations": "Web sitemap open inaccessible; TinyFish fetched sitemap and prior guide. No raw XML or index coverage measurement. No manuscript text copied."
+  }
+}
