@@ -1,0 +1,110 @@
+{
+  "audit_date": "2026-12-19",
+  "base_commit": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "previous_pr": {
+    "number": 145,
+    "merged": true,
+    "merge_sha": "13af857e36ce74c648490d56089d88a57ca8e07d"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "scope": "Fixed-query retrieval repeat and targeted bibliographic evidence; no new scientific claims or public content pages.",
+  "primary_records": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "status": "published October 2025, volume 170, 107104",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+      "version": "NIH manuscript NIHMS2148083"
+    },
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "status": "published online August 2, 2026; ahead of print in retrieved PubMed record",
+      "full_text": "repository full text unverified; exact title eScholarship search and DOI repository search did not establish deposit",
+      "next_action": "Verify existing NIHMS or institutional deposit, accepted manuscript and permissions before submission."
+    },
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "status": "bioRxiv preprint October 14, 2026; later journal publication not verified",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    }
+  ],
+  "additional_records": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "database": "Sciety",
+      "record": "https://sciety.org/articles/activity/10.64898/2026.10.12.758616",
+      "verified_metadata": {
+        "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+        "authors": [
+          "Amirreza Asadi",
+          "Kaveh Laksari"
+        ],
+        "event": "bioRxiv version posted October 14, 2026"
+      },
+      "status": "existing preprint activity record verified via web fetch; no review or list membership displayed; not evidence of peer review",
+      "full_text": "links to original DOI; not separate full-text deposit",
+      "next_action": "Retain original DOI as canonical; no account, duplicate deposit or public cross-link needed."
+    }
+  ],
+  "citation_evidence": {
+    "cited_doi": "10.1016/j.jmbbm.2025.107104",
+    "citing_title": "Rectification of Material Model for Fibrous Materials in Compressive Mode",
+    "citing_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13073756/",
+    "reference_number": 47,
+    "authors": [
+      "Jūratė Jolanta Petronienė",
+      "Rimantas Stonkus",
+      "Andrius Dzedzickis",
+      "Vytautas Bučinskas"
+    ],
+    "verification": "Full-text reference 47 and in-text discussion confirmed; authors do not overlap with cited paper. Existing external citation, not necessarily newly accrued. No global citation count, quartile or volume assertion. GitHub search did not return this PMC ID, not conclusive proof it was absent from all prior ledgers."
+  },
+  "retrieval": {
+    "platform": "TinyFish research_paper search, first page",
+    "query": "three dimensional inverse elastography heterogeneous hyperelastic tissue parameter maps equilibrium boundary traction displacement neural network",
+    "returned_urls": [
+      "https://www.nature.com/articles/s41524-026-02027-8",
+      "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+      "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2021.600718/full",
+      "https://arxiv.org/abs/2506.08146",
+      "https://www.sciencedirect.com/science/article/pii/S1742706124003532",
+      "https://arxiv.org/abs/2611.34310",
+      "https://search.proquest.com/openview/1e57609a235e21b5feb65439059ccc83/1?pq-origsite=gscholar&cbl=18750&diss=y",
+      "https://onlinelibrary.wiley.com/doi/abs/10.1002/nme.70427",
+      "https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2025.1703081/full",
+      "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202508445"
+    ],
+    "hit": {
+      "position": 2,
+      "doi": "10.1007/s10439-026-04321-4"
+    },
+    "negative_control": {
+      "query": "three dimensional inverse estimation of ocean salinity from satellite microwave radiometry neural network",
+      "returned_urls": [
+        "https://www.mdpi.com/2072-4292/17/12/2005",
+        "https://spj.science.org/doi/abs/10.34133/space.0080",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2021JC017605",
+        "https://www.mdpi.com/2077-1312/12/4/534",
+        "https://ieeexplore.ieee.org/abstract/document/10772133/",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1168486/full",
+        "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2023.1218514/full",
+        "https://ieeexplore.ieee.org/abstract/document/10459259/",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2006RG000200",
+        "https://essd.copernicus.org/articles/14/5037/2022/"
+      ],
+      "primary_hits": 0
+    },
+    "comparison": "Both queries and first ten URLs match December 17 exactly, except negative control tenth URL was returned as article landing page while the prior ledger used PDF URL. Same PI-UNet position. Provider cache or upstream stability not distinguishable; no improvement claim.",
+    "limitations": "Targeted retrieval only, not Google rank, independent AI retrieval, or broad query generalization. OED/Atlas not retested author-neutral."
+  },
+  "deployment": {
+    "status": "No new deployment; public web open of Atlas landing returned inaccessible via this tool; prior successful TinyFish deployment evidence retained, current live status not inferred from error."
+  },
+  "secondary_records": "No change attempted; existing conference/poster evidence retained; Scholar mapping unverified this run.",
+  "validation": "JSON round-trip and HTTP URL syntax checked; ledger-only commit; no site build performed."
+}
