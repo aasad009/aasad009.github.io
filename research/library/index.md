@@ -157,3 +157,10 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](/research/presentations/sb3c-2025-optimal-experiment/)
+
+- [Can measurement order reduce the effect of linear force drift in hyperelastic calibration?](/research/library/measurement-order-linear-drift-hyperelastic-calibration/)
+- [Does matching hyperelastic strain energy imply matching stress?](/research/library/energy-versus-stress-discrepancy/)
+- [Equilibrium by construction versus constitutive consistency in inverse elasticity](/research/library/hard-equilibrium-versus-constitutive-consistency/)
+- [When is a quasi-static mechanical digital twin biased by inertia?](/research/library/inertia-quasistatic-mechanical-digital-twins/)
+- [Active parameter bounds and confidence intervals in hyperelastic calibration](/research/library/active-parameter-bounds-hyperelastic-calibration/)
+- [When does solid-cylinder torsion measure the local hyperelastic shear law?](/research/library/solid-cylinder-torsion-stress-calibration/)

@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-19",
+  "role": "Atlas",
+  "base_sha": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "previous_pr": {
+    "number": 148,
+    "merged": true,
+    "merge_commit": "94c7d4b68951d93674ef34056399319db4ae4e04"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "live_sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "tinyfish_reported_count": 124,
+    "previous_count": 119,
+    "checked": "2026-12-19"
+  },
+  "screening": "Live sitemap, main head, open PR search (OED drift only returned), Atlas question bank ATLAS-003/007/009, existing cyclic work, finite grid, piecewise energy, stress normalization and joint projection pages. Distinct intent: comparing two conservative laws in energy/work space rather than stress; no new site.",
+  "resource": {
+    "title": "Does matching hyperelastic strain energy imply matching stress?",
+    "path": "research/library/energy-versus-stress-discrepancy/index.md",
+    "proposed_url": "https://amirreza-asadi.com/research/library/energy-versus-stress-discrepancy/",
+    "priority": "primary Atlas",
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "not verified",
+    "sitemap": "pending coordinator",
+    "navigation": "add to library by coordinator",
+    "requested": "not requested by producer",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint 2026-10-14, confirmed PubMed 42999324 and Sciety",
+    "methods_evidence": "Reuse previously checked Sections 2.1–2.4 summarized in existing finite-grid and joint-projection guides; no new manuscript-specific method claims. PMC find returned CAPTCHA; stopped.",
+    "public_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "https://sciety.org/articles/activity/10.64898/2026.10.12.758616"
+    ]
+  },
+  "independent": {
+    "doi": "10.1016/j.cma.2026.119245",
+    "source": "https://www.dev.cris.fau-dev.tf.fau.de/publications/366829071/",
+    "scope": "published article 461, 119245; public abstract only, no quartile or output-volume claim"
+  },
+  "fresh_scout": {
+    "doi": "10.48550/arXiv.2612.13813",
+    "source": "https://scixplorer.org/abs/2026arXiv261213813B/abstract?ads_compat=1&fromADS=true",
+    "scope": "December 2026 preprint on compressible Carroll energy extensions; not used in guide"
+  },
+  "validation": {
+    "checks_passed": 9,
+    "grid_points": 10001,
+    "max_energy_difference": 0.12499999995401634,
+    "max_stress_difference": 1,
+    "integrated_signed_stress_difference": 4.999999566750223e-9,
+    "internal_links": "all four internal URLs in live sitemap",
+    "limitations": "synthetic, not manuscript results; full build pending"
+  },
+  "handoff": "PI-UNet coordinator owns navigation/sitemap/merge; auditor alone coordinates requests. Existing archive metadata handoff merged; no Zenodo modification or deposit."
+}

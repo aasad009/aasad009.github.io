@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "role": "inverse identification",
+  "resource_id": "inverse-active-parameter-bounds",
+  "title": "Active parameter bounds and confidence intervals in hyperelastic calibration",
+  "path": "research/library/active-parameter-bounds-hyperelastic-calibration/index.md",
+  "url": "https://amirreza-asadi.com/research/library/active-parameter-bounds-hyperelastic-calibration/",
+  "base_commit": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "status": "source_verified_pending_merge",
+  "paper_focus": "OED",
+  "original_doi": "10.1016/j.jmbbm.2025.107104",
+  "intent": "Exact constrained sampling distribution and calibrated boundary test, not general profile construction or deterministic bounded-error feasibility",
+  "screening": {
+    "prior_pr": 143,
+    "prior_merged": true,
+    "prior_merge": "13af857e36ce74c648490d56089d88a57ca8e07d",
+    "historical_pr2_merge": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+    "prior_live_url": "https://amirreza-asadi.com/research/library/robust-loss-outliers-hyperelastic-inversion/",
+    "prior_live_body_verified": true,
+    "prior_canonical_verified": true,
+    "prior_sitemap_inclusion": true,
+    "prior_live_doi_link": "not independently extracted; repository source checked",
+    "live_sitemap_urls": 124,
+    "question_bank": "_data/paper_question_bank.json: active bound/constraint-aware/one-sided/nonregular/likelihood ratio screening; related general parameter-bound adequacy question only",
+    "existing_pages": "profile likelihood flags bounds but does not derive boundary null; bounded-error feasibility uses deterministic intervals, not sampling distributions",
+    "open_prs": "five open PR titles inspected; no same intent"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "checked": "PubMed published metadata; Library OED_ASADI.pdf Section 2.2, Table 2 and equations 5–6 retrieved from full text",
+      "limit": "boundary-specific example is general theory; public PMC page challenged, Library available"
+    },
+    {
+      "doi": "10.1093/biomet/asad062",
+      "checked": "Biometrika 111(2), 591–607, June 2024; abstract and introduction",
+      "limit": "statistical theory, not hyperelastic experiment"
+    },
+    {
+      "doi": "10.1137/25M1789056",
+      "checked": "SIAM/ASA Journal on Uncertainty Quantification publisher abstract, retrieved 2026-12-19; published 2026",
+      "limit": "abstract only; no quartile or journal-output assertions"
+    }
+  ],
+  "validation": {
+    "s": 0.28284271247461906,
+    "critical": 2.705543454095413,
+    "meanAtBoundary": 0.11283791670955129,
+    "cases": [
+      {
+        "u": 4.9,
+        "v": 5.05,
+        "z": -0.29999999999999893,
+        "b": 0,
+        "a": 4.975,
+        "lr": 0,
+        "closed": 0
+      },
+      {
+        "u": 5.25,
+        "v": 5,
+        "z": 0.5,
+        "b": 0.5,
+        "a": 4.75,
+        "lr": 3.125,
+        "closed": 3.1249999999999987
+      }
+    ],
+    "checks": "direct profiled squared residual differences equal closed form to 1e-10; exact normal quantile derivation; related link paths present in 124-URL sitemap; front matter matches existing layout",
+    "build": "not run; coordinator to verify"
+  },
+  "discovery": {
+    "draft": "prepared",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "not requested",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured",
+    "priority": "primary-linked",
+    "handoff": "PI-UNet coordinator integrate library navigation, verify rendered canonical, DOI link and sitemap, then auditor eligibility; no shared file edits"
+  },
+  "purchases": 0
+}

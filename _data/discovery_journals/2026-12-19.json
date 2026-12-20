@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-19",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_pr_144": {
+    "merged": true,
+    "merge_commit": "13af857e36ce74c648490d56089d88a57ca8e07d",
+    "url": "https://amirreza-asadi.com/research/library/variable-cross-section-hyperelastic-calibration/",
+    "live_verified": true,
+    "canonical_matching": true,
+    "robots": "index, follow",
+    "sitemap_included": true
+  },
+  "live_sitemap_count_reported": 124,
+  "sitemap_method": "TinyFish public extraction, December 19; web XML fetch unavailable. Count is extractor's reported total, not independent raw XML count.",
+  "screening": {
+    "main_tree": "50db62427293390475717f82e39017521e762810",
+    "open_prs_reviewed": 6,
+    "question_bank": "_data/paper_question_bank.json; screened OED source scope and related measurement intent",
+    "reason": "No torsion-specific guide in main tree or live sitemap; pending PR subjects are distinct. Distinct torque integration versus uniform simple shear, geometry scaling and axial constraint."
+  },
+  "primary": {
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "Published October 2025, JMBBM 170:107104",
+    "metadata": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "evidence": "Library Methods 2.1–2.2 and Table 2 excerpts, stress–material Jacobian and stress measures. Educational torque example not a claimed result."
+  },
+  "journal": {
+    "title": "Materials",
+    "scope": "Semimonthly materials science and engineering",
+    "issn": "1996-1944",
+    "quartile": {
+      "system": "2025 JCR, released June 2026",
+      "category": "Materials Science, Multidisciplinary",
+      "rank": "236/472",
+      "quartile": "Q2",
+      "source": "https://www.mdpi.com/journal/materials/news-and-conferences/news/17122"
+    },
+    "output": {
+      "period": "Volume 19 issue 24, December-2 2026",
+      "source": "https://www.mdpi.com/1996-1944/19/24",
+      "header_count": 233,
+      "article_list_count": 186,
+      "note": "Different counters on same retrieved page; not a reconciled final article count. Developing issue. Includes at least one retraction notice; not a count of original research."
+    }
+  },
+  "scouted": [
+    {
+      "doi": "10.1016/j.jmbbm.2026.107540",
+      "status": "Published October 2026, 182:107540",
+      "evidence": "PubMed abstract and public indexed PMC Methods excerpt (equations 3–5, initial linear range). Direct PMC open encountered CAPTCHA; no bypass.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42462485/"
+    },
+    {
+      "doi": "10.1016/j.ijengsci.2025.104254",
+      "status": "Published 2025, 211",
+      "evidence": "University repository abstract describes free and restrained torsion and axial responses; not used as validation of calculation.",
+      "url": "https://iris.unimore.it/handle/11380/1374815"
+    },
+    {
+      "doi": "10.1016/j.polymertesting.2026.109298",
+      "status": "2026 publication per institutional repository",
+      "evidence": "Abstract: geometry-dependent effective properties under small-strain compression and torsion; potential future reading, no quartile claim.",
+      "url": "https://deustoteka.deusto.es/items/1aa96213-b057-4c0e-8628-4fb7a1955473"
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "When does solid-cylinder torsion measure the local hyperelastic shear law?",
+      "state": "new standalone draft"
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/solid-cylinder-torsion-stress-calibration/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator",
+    "navigation": "Coordinator add to OED library, sitemap/llms; verify deployed canonical and direct DOI, then hand off to auditor",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": "matched existing research-topic template",
+    "internal_links": "three paths verified in live sitemap",
+    "numeric": {
+      "R_m": 0.005,
+      "mu_Pa": 100000,
+      "beta_Pa": 60000,
+      "gamma_outer": 1,
+      "torque_exact_Nm": 0.027488935718910694,
+      "torque_midpoint_20000_Nm": 0.027488935669823293,
+      "outer_stress_Pa": 160000,
+      "linear_conversion_Pa": 140000,
+      "bias_percent": -12.5
+    },
+    "site_build": "pending coordinator",
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "limitations": "Ideal fixed-length circular cylinder, synthetic stable-branch calculation. No private manuscript content."
+  }
+}

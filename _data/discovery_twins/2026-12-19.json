@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-19",
+  "role": "mechanics_digital_twins",
+  "base_commit": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_work": {
+    "pr": 142,
+    "merged": true,
+    "merge_commit": "13af857e36ce74c648490d56089d88a57ca8e07d",
+    "live_url": "https://amirreza-asadi.com/research/library/equilibrium-stability-mechanical-digital-twins/",
+    "sitemap": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "navigation": true,
+    "indexed": "unmeasured"
+  },
+  "screening": {
+    "live_sitemap_reported_count": 124,
+    "question_bank": "_data/paper_question_bank.json, PIUNET-008 independent validation",
+    "open_prs": "four returned; no inertia-specific overlap",
+    "gap": "Existing preloaded reference guide makes geometry topic redundant; existing single-frequency viscoelastic guide treats constitutive relaxation rather than inertial structural response. No standalone inertia audit found in public sitemap extraction.",
+    "source": "TinyFish rendered sitemap/library and previous page; web sitemap open unavailable"
+  },
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "published 2026; PubMed 42542989",
+    "evidence": "Library published abstract, Methods workflow and stress balance, Limitations and Future Directions checked; synthetic static validation only, no dynamic or clinical claims."
+  },
+  "independent": [
+    {
+      "doi": "10.1007/s00466-026-02774-x",
+      "date": "2026-03-25",
+      "evidence": "publisher abstract and introduction excerpt explicitly distinguish static neglect of inertia"
+    },
+    {
+      "doi": "10.1088/1361-6560/ae6af4",
+      "date": "2026-05-26",
+      "evidence": "publisher abstract and metadata; dynamic shear-wave inversion proof of concept"
+    }
+  ],
+  "resource": {
+    "title": "When is a quasi-static mechanical digital twin biased by inertia?",
+    "path": "research/library/inertia-quasistatic-mechanical-digital-twins/index.md",
+    "url": "https://amirreza-asadi.com/research/library/inertia-quasistatic-mechanical-digital-twins/",
+    "priority": "primary PI-UNet",
+    "status": "staged_pending_coordinator",
+    "handoff": "Coordinator integrate library navigation, sitemap/llms/registry if appropriate, verify build and live page before auditor queue; no producer indexing request."
+  },
+  "checks": {
+    "f_Hz": 5.032921210448704,
+    "static_force_N": 0.01,
+    "tip_N": 0.00915243860856226,
+    "base_N": 0.010429148214667441,
+    "base_minus_tip_N": 0.0012767096061051808,
+    "inertia_integral_N": 0.0012767096061051812,
+    "momentum_balance_error_N": 4.336808689942018e-19,
+    "tip_bias_percent": -8.4756139143774,
+    "base_bias_percent": 4.291482146674408,
+    "static_limit_ratio_at_z_0_0001": 0.9999999966666666,
+    "method": "Executed exact analytic ratios, integral and static-limit test; four internal links present in live sitemap extraction; front matter follows prior guide. No FE simulation or experimental verification.",
+    "journal_metrics": "No quartile or annual volume claims; not audited.",
+    "build": "pending coordinator"
+  },
+  "discovery": {
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "not requested by producer",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "purchases": 0
+}

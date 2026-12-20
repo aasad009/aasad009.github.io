@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-20",
+  "base": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "historical_pr2": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "producer_prs": [
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161
+  ],
+  "producer_heads": [
+    "f78afcb67f716f073f657e645600082e3dd44068",
+    "0e800a88c7c0a86928058a48487631d942f9afc8",
+    "6ea916aac68b2274e931c36e7c49fb3f0fcfe040",
+    "c34c56f1adb6b24b0a208fcaa5aa0811907031b8",
+    "6280c44fc8992355f7d53a1531f7fd7eb29f877a",
+    "53eac3edd7a9004a9af8da828fc36ff2820cf55b",
+    "d20fcf8b84f778d5200741042cc9a4acb562f0e4",
+    "f0ca609e389b4168f5f44f33cb2403f3bde3a407"
+  ],
+  "decision": "Batch six distinct producer guides; no extra duplicate coordinator article. Source front matter, unique paths, DOI links, ledger JSON and internal navigation checked. Dynamic sitemap unchanged.",
+  "new_resources": [
+    {
+      "url": "https://amirreza-asadi.com/research/library/measurement-order-linear-drift-hyperelastic-calibration/",
+      "title": "Can measurement order reduce the effect of linear force drift in hyperelastic calibration?",
+      "paper": "OED",
+      "status": "source validated; merge, deployment, sitemap and indexing pending"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/energy-versus-stress-discrepancy/",
+      "title": "Does matching hyperelastic strain energy imply matching stress?",
+      "paper": "Atlas",
+      "status": "source validated; merge, deployment, sitemap and indexing pending"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/hard-equilibrium-versus-constitutive-consistency/",
+      "title": "Equilibrium by construction versus constitutive consistency in inverse elasticity",
+      "paper": "PI-UNet",
+      "status": "source validated; merge, deployment, sitemap and indexing pending"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/inertia-quasistatic-mechanical-digital-twins/",
+      "title": "When is a quasi-static mechanical digital twin biased by inertia?",
+      "paper": "PI-UNet",
+      "status": "source validated; merge, deployment, sitemap and indexing pending"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/active-parameter-bounds-hyperelastic-calibration/",
+      "title": "Active parameter bounds and confidence intervals in hyperelastic calibration",
+      "paper": "OED",
+      "status": "source validated; merge, deployment, sitemap and indexing pending"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/library/solid-cylinder-torsion-stress-calibration/",
+      "title": "When does solid-cylinder torsion measure the local hyperelastic shear law?",
+      "paper": "OED",
+      "status": "source validated; merge, deployment, sitemap and indexing pending"
+    }
+  ],
+  "live_before": {
+    "unique_sitemap_urls": 124,
+    "library_descendants": 108,
+    "newly_verified": 5,
+    "direct_doi_links_verified": 5,
+    "method": "TinyFish fresh sitemap and rendered page metadata, links and library navigation",
+    "indexing": "not measured"
+  },
+  "primary_records": {
+    "OED": "PubMed 40614648, published 2025; PMC13128257",
+    "PI_UNet": "PubMed 42542989, published online Aug 2 2026; public repository full text unverified",
+    "Atlas": "PubMed 42999324 and PMC13742692, bioRxiv preprint Oct 14 2026"
+  },
+  "retrieval": "Producer PR 161 fixed-query repeat: position 2 for PI-UNet, negative control no hit; not Google or generative AI ranking.",
+  "indexing": "Auditor PR 156: no new requests or confirmations, Google reauthentication unresolved.",
+  "limitations": "No local Jekyll build; producer validation retained; Atlas previously verified method scope; no deposit or account changes.",
+  "project_launch": "No new project launch in batch; independent project homepage indexing not measured."
+}

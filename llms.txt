@@ -140,3 +140,10 @@
 - [Does the five-term Arruda–Boyce model preserve chain locking?](https://amirreza-asadi.com/research/library/arruda-boyce-series-locking-limit/)
 - [How can transverse stretch measurements test the incompressibility assumption?](https://amirreza-asadi.com/research/library/uniaxial-volume-ratio-incompressibility-check/)
 - [Joint stress projection separation: a runnable hyperelastic compatibility benchmark](https://amirreza-asadi.com/research/library/joint-stress-projection-separation-benchmark/)
+
+- [Can measurement order reduce the effect of linear force drift in hyperelastic calibration?](https://amirreza-asadi.com/research/library/measurement-order-linear-drift-hyperelastic-calibration/)
+- [Does matching hyperelastic strain energy imply matching stress?](https://amirreza-asadi.com/research/library/energy-versus-stress-discrepancy/)
+- [Equilibrium by construction versus constitutive consistency in inverse elasticity](https://amirreza-asadi.com/research/library/hard-equilibrium-versus-constitutive-consistency/)
+- [When is a quasi-static mechanical digital twin biased by inertia?](https://amirreza-asadi.com/research/library/inertia-quasistatic-mechanical-digital-twins/)
+- [Active parameter bounds and confidence intervals in hyperelastic calibration](https://amirreza-asadi.com/research/library/active-parameter-bounds-hyperelastic-calibration/)
+- [When does solid-cylinder torsion measure the local hyperelastic shear law?](https://amirreza-asadi.com/research/library/solid-cylinder-torsion-stress-calibration/)

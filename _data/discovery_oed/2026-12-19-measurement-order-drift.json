@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "role": "OED",
+  "resource_id": "oed-measurement-order-linear-drift",
+  "type": "new_standalone_resource",
+  "path": "research/library/measurement-order-linear-drift-hyperelastic-calibration/index.md",
+  "url": "https://amirreza-asadi.com/research/library/measurement-order-linear-drift-hyperelastic-calibration/",
+  "base_commit": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "status": "validated_source_pending_coordinator",
+  "intent": "Time ordering of fixed stretch levels with additive linear instrument drift; differs from constant-offset, paired-specimen and hold-time guides.",
+  "overlap_review": "TinyFish fresh sitemap (124 URLs), rendered OED question bank, constant-offset and paired-specimen guides checked; no dedicated measurement-order drift title. Existing constant-offset guide explicitly excludes varying offset. GitHub _data directory and guessed question bank filename failed; previous evidence ledger recovered from PR #147 commit diff. Internal benchmark files not located in this run.",
+  "prior_deployment": {
+    "pr": 147,
+    "merged": true,
+    "merge_sha": "94c7d4b68951d93674ef34056399319db4ae4e04",
+    "url": "https://amirreza-asadi.com/research/library/fiber-direction-biaxial-identifiability/",
+    "sitemap_reported_count": 124,
+    "canonical_robots_navigation_doi_verified": true,
+    "method": "TinyFish fetch_content ttl 0"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "authors": "Amirreza Asadi; Kaveh Laksari",
+      "status": "Published October 2025, JMBBM 170, 107104",
+      "locator": "Published Library OED_ASADI.pdf pages 3–4 §2.2–2.3, PubMed 40614648",
+      "scope": "stress-material Jacobian and local information, not a drift experiment"
+    },
+    {
+      "url": "https://itl.nist.gov/div898/handbook/mpc/section3/mpc3312.htm",
+      "locator": "NIST engineering statistics handbook section 2.3.3.1.2",
+      "scope": "linear drift and equally spaced comparison measurements"
+    },
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "status": "Published 2026-04-21, Experimental Mechanics 66:877–908",
+      "locator": "Publisher abstract and introduction via TinyFish, volume/pages and authors via linked public code repository",
+      "scope": "experimental natural rubber force and full-field observations, no drift claim"
+    }
+  ],
+  "checks": {
+    "method": "JavaScript centered columns and orthogonal projection onto complement of time; symmetric time cross product exactly zero",
+    "det_known_slope": 0.16875481944374,
+    "det_unknown_grouped": 0.014464698809463349,
+    "det_unknown_symmetric": 0.16875481944373938,
+    "assumptions": "illustrative known noise and reference area, path independent elastic response, additive linear baseline",
+    "front_matter": "matches existing research-topic template",
+    "internal_links": "four URLs in live sitemap",
+    "build": "pending coordinator"
+  },
+  "scholarly_records": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "openalex": "https://openalex.org/W4411507806",
+    "institutional": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+    "new_deposits": 0
+  },
+  "scouting": {
+    "quartile_and_annual_volume": "not verified; no claims"
+  },
+  "navigation_handoff": {
+    "new_url": true,
+    "canonical": "https://amirreza-asadi.com/research/library/measurement-order-linear-drift-hyperelastic-calibration/",
+    "add_to_library_navigation": true,
+    "sitemap": "verify after coordinator deployment",
+    "llms": "coordinator review"
+  },
+  "indexing": {
+    "state": "not deployed",
+    "requested": false,
+    "indexed": "unconfirmed",
+    "priority": "normal; auditor only"
+  }
+}
