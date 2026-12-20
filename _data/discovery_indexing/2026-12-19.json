@@ -1,0 +1,163 @@
+{
+  "audit_date": "2026-12-19",
+  "main_at_audit": "974b7dd6c1bf03e606f13ca07618eca54107ea28",
+  "prior_audit_pr": {
+    "number": 135,
+    "merged": true,
+    "merged_at": "2026-12-19T16:04:42Z",
+    "merge_commit": "94c7d4b68951d93674ef34056399319db4ae4e04"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "other_open_prs": [
+    154,
+    155
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_extracted_urls": 124,
+    "prior_reported_count": 119,
+    "all_listed_library_descendants_linked": true,
+    "library_unique_outbound_links": 133,
+    "robots": "Public extraction: wildcard Allow: / and sitemap declaration",
+    "secondary_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "public_search": {
+      "query": "site:amirreza-asadi.com/research/library hyperelastic experimental design traction quadrature",
+      "observed": [
+        "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/",
+        "https://amirreza-asadi.com/research/library/",
+        "https://amirreza-asadi.com/research/library/model-discrimination/",
+        "https://amirreza-asadi.com/research/library/nonlinear-inverse-elastography/"
+      ],
+      "qualification": "Public search retrieval only, not Google or Scholar indexing confirmation."
+    }
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Not attempted; no evidence of normal reauthorization following Dec 15 challenge.",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "run_id": "65c6d7a9-ee2e-420a-9d9d-b199aad40ed2",
+      "message": "Verify it's you. To help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console."
+    },
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "Normal user reauthentication, then reconcile prior requests and registered sitemap before any new submission."
+  },
+  "pending_queue_delta": {
+    "validated_live_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/arruda-boyce-series-locking-limit/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-19",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/fiber-direction-biaxial-identifiability/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-19",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/image-similarity-strain-identifiability/",
+        "paper": "PIUNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-19",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/joint-stress-projection-separation-benchmark/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-19",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "high: executable supporting benchmark; not executed in audit",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/uniaxial-volume-ratio-incompressibility-check/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-19",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      }
+    ],
+    "active_total": null,
+    "carry_forward": "All earlier requests and conference/poster candidates retained; no duplicate request."
+  },
+  "limitations": [
+    "TinyFish extracted list counted programmatically; raw XML, HTTP headers and lastmod not checked. Direct public web open of sitemap and robots returned inaccessible, TinyFish public fetch succeeded.",
+    "No fresh Google or Scholar provider counts; exact queue total unreconciled.",
+    "Metadata and navigation only, no new manuscript scientific claims, publication-status verification or benchmark execution.",
+    "Data-only change; no central merge/deployment or changes to sitemap."
+  ]
+}
