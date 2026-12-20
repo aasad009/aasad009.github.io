@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-20",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "resource": {
+    "title": "How do you eliminate thickness stretch in a compressible hyperelastic plane-stress model?",
+    "path": "research/library/plane-stress-hyperelastic-thickness-stretch/index.md",
+    "url": "https://amirreza-asadi.com/research/library/plane-stress-hyperelastic-thickness-stretch/",
+    "priority": "primary Atlas preprint",
+    "type": "standalone educational guide",
+    "status": "staged for coordinator; not deployed",
+    "gap": "Live sitemap (reported 130 URLs), question bank Atlas topics, open PRs, existing bulk modulus and lateral constraint guides reviewed. Distinct constitutive plane-stress elimination and consistent tangent, not volumetric identification or small-strain confinement.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "How do you eliminate thickness stretch in a compressible hyperelastic plane-stress model?",
+      "sitemap": "coordinator add and verify",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint, Oct 14 2026, PubMed 42999324 verified December 20",
+      "checked": "PMC search-indexed PDF excerpt Section 2.2 (volume-preserving stretches), abstract and previous role evidence. Direct PMC full-text and PDF opening showed CAPTCHA; no further access attempts; no new claims beyond checked section."
+    },
+    {
+      "doi": "10.1007/s00707-025-04310-z",
+      "checked": "Acta Mechanica 236 (2025) 3975–3994, publisher full-text Section 3.1 and 3.1.2 equation 3.22. Independent primary paper. No quartile/output-volume claim."
+    }
+  ],
+  "validation": {
+    "method": "36 combinations of a,b and k/mu; centered differences h=1e-6",
+    "max_plane_stress_numerator_residual_kPa": 2.0694557179012918e-12,
+    "max_nominal_tangent_error_kPa": 8.70218741511053e-9,
+    "max_energy_gradient_error_kPa": 2.199660453783281e-9,
+    "solver_execution": false,
+    "front_matter": "matches existing research-topic convention",
+    "links": "related internal routes observed in live sitemap; DOI records verified"
+  },
+  "previous_resource": {
+    "pr": 150,
+    "merged": true,
+    "merge_commit": "94c7d4b68951d93674ef34056399319db4ae4e04",
+    "live_url": "https://amirreza-asadi.com/research/library/arruda-boyce-series-locking-limit/",
+    "sitemap_verified": true,
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "live_sitemap_reported_count": 130,
+    "checked": "2026-12-20",
+    "actual_indexing": "unmeasured"
+  },
+  "new_scholarly_deposits": 0
+}
