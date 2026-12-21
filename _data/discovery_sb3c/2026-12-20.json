@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-20",
+  "role": "SB3C / practical OED",
+  "base_sha": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous": {
+    "pr": 151,
+    "merged": true,
+    "merge_sha": "94c7d4b68951d93674ef34056399319db4ae4e04",
+    "url": "https://amirreza-asadi.com/research/library/uniaxial-volume-ratio-incompressibility-check/",
+    "live": true,
+    "sitemap": true,
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "indexed": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "sitemap": true,
+    "canonical_verified": true,
+    "abstract": "Exact-ID public search found no verified original; prior restricted archive not retried",
+    "scholar": "association unverified"
+  },
+  "screening": {
+    "sitemap_count": 130,
+    "question_bank": "OED-002–010, assumptions, observations, design and uncertainty",
+    "open_prs": "five titles inspected; no matching curvature guide",
+    "gap": "Local pole curvature inferred from height versus measured profile; existing spherical inflation resource addresses pressure-volume parameter sensitivity and variable-cross-section guide addresses axial tensile geometry. Distinct local observation-model diagnostic."
+  },
+  "resource": {
+    "title": "Can a spherical-cap assumption bias stress inferred from a bulge test?",
+    "path": "research/library/bulge-pole-curvature-stress-calibration/index.md",
+    "url": "https://amirreza-asadi.com/research/library/bulge-pole-curvature-stress-calibration/",
+    "status": "staged for coordinator",
+    "priority": "primary OED",
+    "navigation": "pending",
+    "sitemap": "pending",
+    "indexing": "not requested; unmeasured"
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "evidence": "Library OED_ASADI.pdf Section 2.2/Table 2 excerpt; PubMed 40614648 published 2025"
+    },
+    {
+      "doi": "10.1016/j.ijengsci.2026.104661",
+      "evidence": "BGU institutional publication abstract, published 2026-12-01, volume 229"
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2025.106965",
+      "evidence": "PubMed 40153949 abstract, published July 2025, volume 167; synthetic bulge datasets"
+    }
+  ],
+  "calculation": {
+    "a_mm": 10,
+    "w_mm": 4,
+    "h_mm": 0.5,
+    "p_kPa": 2,
+    "Rcap_mm": 14.5,
+    "Rlocal_mm": 12.5,
+    "stress_cap_kPa": 29,
+    "stress_local_kPa": 25,
+    "relative_bias": 0.15999999999999992
+  },
+  "validation": "Numerical assertion on radius/stress ratio passed; known internal links in live sitemap; front matter matches existing pattern; full build pending. No quartile or annual output claims.",
+  "handoff": "Coordinator owns central navigation, sitemap, merge and deployment; auditor alone handles indexing. No shared files modified."
+}
