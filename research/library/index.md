@@ -141,6 +141,18 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [How can transverse stretch measurements test the incompressibility assumption?](/research/library/uniaxial-volume-ratio-incompressibility-check/)
 - [Joint stress projection separation: a runnable hyperelastic compatibility benchmark](/research/library/joint-stress-projection-separation-benchmark/)
 
+- [Can measurement order reduce the effect of linear force drift in hyperelastic calibration?](/research/library/measurement-order-linear-drift-hyperelastic-calibration/)
+- [Does matching hyperelastic strain energy imply matching stress?](/research/library/energy-versus-stress-discrepancy/)
+- [Equilibrium by construction versus constitutive consistency in inverse elasticity](/research/library/hard-equilibrium-versus-constitutive-consistency/)
+- [When is a quasi-static mechanical digital twin biased by inertia?](/research/library/inertia-quasistatic-mechanical-digital-twins/)
+- [Active parameter bounds and confidence intervals in hyperelastic calibration](/research/library/active-parameter-bounds-hyperelastic-calibration/)
+- [When does solid-cylinder torsion measure the local hyperelastic shear law?](/research/library/solid-cylinder-torsion-stress-calibration/)
+
+- [Does fitting stress and its derived tangent double-count information?](/research/library/derived-tangent-stress-information/)
+- [Why a hyperelastic prediction envelope can hide incompatible observations](/research/library/disconnected-hyperelastic-prediction-sets/)
+- [How do you eliminate thickness stretch in a compressible hyperelastic plane-stress model?](/research/library/plane-stress-hyperelastic-thickness-stretch/)
+- [Can a spherical-cap assumption bias stress inferred from a bulge test?](/research/library/bulge-pole-curvature-stress-calibration/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)
@@ -157,10 +169,3 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 
 - [Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging](/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/)
 - [Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment](/research/presentations/sb3c-2025-optimal-experiment/)
-
-- [Can measurement order reduce the effect of linear force drift in hyperelastic calibration?](/research/library/measurement-order-linear-drift-hyperelastic-calibration/)
-- [Does matching hyperelastic strain energy imply matching stress?](/research/library/energy-versus-stress-discrepancy/)
-- [Equilibrium by construction versus constitutive consistency in inverse elasticity](/research/library/hard-equilibrium-versus-constitutive-consistency/)
-- [When is a quasi-static mechanical digital twin biased by inertia?](/research/library/inertia-quasistatic-mechanical-digital-twins/)
-- [Active parameter bounds and confidence intervals in hyperelastic calibration](/research/library/active-parameter-bounds-hyperelastic-calibration/)
-- [When does solid-cylinder torsion measure the local hyperelastic shear law?](/research/library/solid-cylinder-torsion-stress-calibration/)
