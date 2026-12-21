@@ -43,6 +43,24 @@ For illustration, let the independent additive stress standard deviation be 0.02
 
 The relative weight is s_P²/s_eff². Smaller weights mean that treating stretch as exact would overstate the corresponding local weighted sensitivity. This does not mean that small stretches are always inferior: the material sensitivity row also varies with stretch, and the whole design matrix determines parameter separability.
 
+## Runnable extension: shared reference-length uncertainty
+
+If all stretches use the same measured reference length, write L₀,m = L₀(1 + δ), with centered small relative error δ of standard deviation s_ref. With independently measured current lengths, the common stretch error is approximately −λᵢδ. In the stress residual its contribution is +λᵢP_λ,i δ. Let gᵢ = λᵢP_λ,i. Under independent additional stress and stretch errors, the frozen first-order residual covariance is Σ = diag(s_P² + P_λ,i² s_λ²) + s_ref² ggᵀ. This describes a random reference-length error across independent realizations of an otherwise identical measurement protocol, not an unknown fixed bias or a full likelihood. The reference area is assumed independently known.
+
+Download [stretch-covariance.js](stretch-covariance.js), a dependency-free Node.js example. It whitens the material Jacobian using a Cholesky factor of Σ and computes the two-parameter information determinant by summing squared row minors. The default uses the four stretches and coefficients above, independent stretch SD 0.005, stress SD 0.02 kPa, and a shared reference-length relative SD 0.005 (0.5%). Compare the full covariance with a diagonal approximation that preserves exactly the same marginal residual variances:
+
+| Assumption | Local information determinant (kPa⁻⁴) |
+| --- | ---: |
+| Exact reference length, independent residual noise | 11820153.02653 |
+| Shared reference length, full covariance | 4923934.39760 |
+| Same marginal variances, off-diagonals discarded | 4599706.97895 |
+
+The diagonal/full determinant ratio is 0.934 for this synthetic example. Discarding correlations can change both the precision magnitude and the shape of the inferred covariance ellipse; the direction of the change is not universal. Repeating measurements that share an error source is not equivalent to collecting independent measurements. The reference uncertainty is small and centered here; a substantial or fixed unknown reference error should be explicitly estimated or constrained using independent measurements. These are illustrative calculations rather than experimental findings or a validation of the OED paper.
+
+Run `node stretch-covariance.js` for the default and `node stretch-covariance.js --test` for 17 regression checks. The numerical core was executed in a JavaScript runtime; the separate Node CLI wrapper has not been independently invoked. [README](stretch-covariance-README.txt) · [MIT license](stretch-covariance-LICENSE.txt) · [Software citation metadata](stretch-covariance-CITATION.cff).
+
+As complementary experimental context, Abbasi et al. (2026), [Discovery of Hyperelastic Constitutive Laws from Experimental Data with EUCLID](https://doi.org/10.1007/s11340-026-01290-6), *Experimental Mechanics*, 66, 877–908, compares constitutive identification with experimental force and displacement observations. That work does not validate this particular shared-reference covariance approximation.
+
 ## How to use this in a test plan
 
 1. Calibrate force, reference area and the local stretch measurement; estimate their errors with appropriate repeated measurements.

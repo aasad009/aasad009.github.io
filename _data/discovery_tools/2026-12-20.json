@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-20",
+  "role": "discovery_tools",
+  "base_sha": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "prior": {
+    "pr": 152,
+    "merged": true,
+    "merge_sha": "94c7d4b68951d93674ef34056399319db4ae4e04",
+    "url": "https://amirreza-asadi.com/research/library/joint-stress-projection-separation-benchmark/",
+    "live": "TinyFish fresh rendered page and canonical, index/follow, DOI and linked assets; sitemap 130 URLs; Node CLI unverified"
+  },
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "screening": {
+    "sitemap_count": 130,
+    "question_bank": "_data/paper_question_bank.json opening OED entries; repository tree, open PRs, existing stretch uncertainty, reference area, block-correlated guides inspected",
+    "choice": "Existing guide already explicitly covers this intent, so add runnable shared-reference covariance extension rather than duplicate page. No new canonical URL."
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published October 2025; PMID 40614648",
+      "sections": "Publisher PDF pp. 2–3, Methods 2.1–2.2 and Table 2 checked"
+    },
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "status": "published April 21 2026, Experimental Mechanics 66, 877–908",
+      "scope": "global force and local displacement constitutive model discovery, not validation of covariance",
+      "journal_metrics": "SCImago 2025 Mechanics of Materials Q2; annual output not verified, no high-output claim"
+    }
+  ],
+  "resource": {
+    "title": "How stretch measurement uncertainty affects hyperelastic calibration",
+    "url": "https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/",
+    "priority": "primary OED",
+    "status": "existing page revision staged",
+    "handoff": "Coordinator verify CLI, build and download assets; update lastmod if supported; do not submit redundant indexing request."
+  },
+  "validation": {
+    "runtime": "V8 mathematical core, exact function source serialized",
+    "checks": [
+      "finite difference at 1.05",
+      "finite difference at 1.25",
+      "finite difference at 1.5",
+      "finite difference at 2",
+      "same marginal covariance",
+      "positive shared off-diagonal",
+      "zero shared limit",
+      "two-row exact determinant",
+      "information inverse",
+      "same stretch rank deficiency",
+      "unloaded design rank deficiency",
+      "permutation invariance",
+      "additional covariance cannot improve determinant versus exact reference",
+      "stress-only diagonal information",
+      "negative error",
+      "zero stress SD",
+      "invalid stretch"
+    ],
+    "result": {
+      "shared": 4923934.39760446,
+      "diagonal": 4599706.978945205,
+      "exactReference": 11820153.026529066,
+      "diagonalFullRatio": 0.9341527744933006
+    },
+    "limitations": "Node CLI unverified; illustrative first-order covariance, not experimental evidence."
+  },
+  "discovery": {
+    "new_pages": 0,
+    "revision": "staged",
+    "merged": "pending",
+    "deployed": "pending",
+    "requested": "no",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "purchases": 0
+}
