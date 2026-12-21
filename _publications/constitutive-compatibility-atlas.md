@@ -28,10 +28,18 @@ bibliographic_records:
     url: "https://sciety.org/articles/activity/10.64898/2026.10.12.758616"
   - label: "Zenodo: archived code and data (v1; separate dataset DOI)"
     url: "https://doi.org/10.5281/zenodo.22818725"
-  - label: "Author ORCID (all works)"
+  - label: "DataCite: registered dataset metadata (JSON)"
+    url: "https://api.datacite.org/dois/10.5281/zenodo.22818725"
+  - label: "Amirreza Asadi — ORCID"
     url: "https://orcid.org/0009-0004-6941-8808"
+  - label: "Kaveh Laksari — ORCID"
+    url: "https://orcid.org/0000-0002-7570-4796"
 abstract_html: >-
   <p>This preprint studies which candidate incompressible isotropic hyperelastic families can reproduce responses within a declared deformation domain and discrepancy tolerance. Multiple compatible families or no compatible family are valid outcomes. The results are conditional on the model library, parameter bounds and error model.</p><p>See the <a href="https://pubmed.ncbi.nlm.nih.gov/42999324/">PubMed record</a> for the original abstract and publication status.</p>
+seo_sections:
+  - heading: "Reproducibility and version-specific citation"
+    body: >-
+      <p>For the scientific method and findings, cite Asadi and Laksari (2026), <a href="https://doi.org/10.64898/2026.10.12.758616">Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization</a>, the bioRxiv preprint posted October 14, 2026 (not peer reviewed).</p><p>For the associated code and data, cite Asadi and Laksari (2026), <em>Noise-Aware Constitutive Compatibility Atlas: Code and Data</em>, Zenodo, <a href="https://doi.org/10.5281/zenodo.22818725">version-specific dataset DOI 10.5281/zenodo.22818725</a>. The preprint's data-availability statement identifies the archived atlas, certification and experimental-validation outputs, and analysis notebook. The <a href="https://github.com/aasad009/constitutive-compatibility-atlas">working code repository</a> may evolve independently of the archived version. The dataset DOI is not a second publication of the manuscript.</p>
 contributions:
   - Set-valued constitutive compatibility under bounded error
   - Identification of potentially separating deformations
