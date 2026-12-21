@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-21",
+  "role": "OED",
+  "base_commit": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "resource": {
+    "path": "research/library/replicate-lack-of-fit-hyperelastic-calibration/index.md",
+    "url": "https://amirreza-asadi.com/research/library/replicate-lack-of-fit-hyperelastic-calibration/",
+    "title": "Can replicate stress measurements distinguish noise from hyperelastic model lack of fit?",
+    "status": "draft_validated_pending_coordinator",
+    "priority": "primary OED",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending",
+    "navigation": "pending",
+    "requested": false,
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "overlap_review": "TinyFish live sitemap reported 134 URLs. Internal question bank OED-005/006/008, benchmark Q001–Q014 and prior derived-tangent evidence reviewed. Existing residual-degrees-of-freedom guide mentions lack of fit but does not derive the replicate test; model selection and discrimination pages cover different criteria. New resource adds pure-error partition and worked F-test.",
+  "prior_deployment": {
+    "pr": 163,
+    "merge_sha": "d2c5bd87ee680ed2a5cd04facb1da36585903981",
+    "url": "https://amirreza-asadi.com/research/library/derived-tangent-stress-information/",
+    "live_canonical_robots_doi_and_sitemap_verified": true,
+    "sitemap_reported_count": 134,
+    "method": "TinyFish fetch_content ttl 0; live sitemap and rendered page metadata with direct DOI link"
+  },
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published October 2025",
+    "locator": "OED_ASADI.pdf §2.2, Eqs. 3, 6–7, Table 2; PubMed 40614648",
+    "scope": "Jacobian and information framework; replicate test is independent general statistical illustration"
+  },
+  "independent": [
+    {
+      "url": "https://itl.nist.gov/div898/handbook/pmd/section4/pmd446.htm",
+      "scope": "classical replicate-based lack-of-fit test"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.13001",
+      "status": "preprint submitted 2026-09-11; journal version not verified",
+      "scope": "abstract only, deformation coverage and generalization; not evidence for F-test"
+    }
+  ],
+  "validation": {
+    "n": 6,
+    "g": 3,
+    "p": 2,
+    "theta": [
+      8.25533123,
+      7.85931831
+    ],
+    "pure_error": 0.060000000000001,
+    "lack_of_fit": 0.7114702814983158,
+    "sse": 0.7714702814983169,
+    "F": 35.573514074915195,
+    "p_value": 0.009429483244553265,
+    "method": "Python NumPy least squares and SciPy F survival function executed; synthetic data only",
+    "front_matter": "matches main template; all internal links appear in current sitemap",
+    "build": "pending coordinator"
+  },
+  "handoff": "Add new canonical to library navigation and sitemap via PI-UNet coordinator; verify live before auditor queue. No indexing requested.",
+  "limitations": "Journal quartiles and annual output not verified; no claims. No new scholarly deposit or independent indexing."
+}
