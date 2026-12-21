@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-20",
+  "role": "OED",
+  "base_commit": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "resource": {
+    "path": "research/library/derived-tangent-stress-information/index.md",
+    "url": "https://amirreza-asadi.com/research/library/derived-tangent-stress-information/",
+    "title": "Does fitting stress and its derived tangent double-count information?",
+    "status": "draft_validated_pending_coordinator",
+    "priority": "primary OED",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending",
+    "navigation": "pending",
+    "requested": false,
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "overlap_review": "Fresh TinyFish sitemap reported 130 URLs, rendered OED question bank and _data/paper_question_bank.json OED-002/003/006, discovery_benchmark.json Q001–Q006, prior drift ledger and Atlas tangent stiffness guide reviewed. Distinct question: joint likelihood of deterministic derived slope versus raw observations, not increment selection or correlated independently acquired noise.",
+  "prior_deployment": {
+    "pr": 154,
+    "merge_sha": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2",
+    "url": "https://amirreza-asadi.com/research/library/measurement-order-linear-drift-hyperelastic-calibration/",
+    "live_canonical_robots_doi_and_sitemap_verified": true,
+    "method": "TinyFish fetch_content ttl 0",
+    "sitemap_reported_count": 130
+  },
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published October 2025",
+    "locator": "OED_ASADI.pdf pages 3–4 §2.2–2.3; PubMed 40614648",
+    "scope": "stress-material Jacobian and information matrix; derived tangent example separate"
+  },
+  "independent": {
+    "doi": "10.1098/rspa.2026.0254",
+    "status": "published 2026-10-07, volume 482 issue 2347",
+    "sources": [
+      "https://www.institut-langevin.espci.fr/materials_resonances_and_interfaces_mri",
+      "https://orcid.org/0000-0003-1342-2539"
+    ],
+    "scope": "institutional abstract and Crossref-sourced ORCID record only; no quartile or annual volume claim"
+  },
+  "scholarly_records": {
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "openalex": "https://openalex.org/W4411507806",
+    "institutional": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+    "status": "existing matching DOI records verified via public search; not new deposits"
+  },
+  "validation": {
+    "det_raw": 0.18422776396121066,
+    "det_naive": 0.3487886110133118,
+    "ratio": 1.8932467263009805,
+    "derived_variance": 12.5,
+    "method": "JavaScript direct Gram and outer product; joint equality proven by full-column-rank identity. Python reproduction included but not executed in this call.",
+    "front_matter": "matches prior template; internal links in fetched sitemap",
+    "build": "pending coordinator"
+  },
+  "handoff": "Add canonical URL to library navigation and sitemap through PI-UNet coordinator; verify live canonical and sitemap before auditor queue. No independent indexing requests."
+}

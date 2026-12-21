@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-21",
+  "base": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "producer_prs": [
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169
+  ],
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "decision": "Four distinct educational guides; two substantive revisions rather than duplicate pages; correct six misclassified library links. Retain producer evidence. No extra coordinator page.",
+  "new_resources": [
+    {
+      "title": "Does fitting stress and its derived tangent double-count information?",
+      "url": "https://amirreza-asadi.com/research/library/derived-tangent-stress-information/",
+      "paper": "OED",
+      "status": "validated source; pending merge, deployment, sitemap confirmation and indexing"
+    },
+    {
+      "title": "Why a hyperelastic prediction envelope can hide incompatible observations",
+      "url": "https://amirreza-asadi.com/research/library/disconnected-hyperelastic-prediction-sets/",
+      "paper": "Atlas",
+      "status": "validated source; pending merge, deployment, sitemap confirmation and indexing"
+    },
+    {
+      "title": "How do you eliminate thickness stretch in a compressible hyperelastic plane-stress model?",
+      "url": "https://amirreza-asadi.com/research/library/plane-stress-hyperelastic-thickness-stretch/",
+      "paper": "Atlas",
+      "status": "validated source; pending merge, deployment, sitemap confirmation and indexing"
+    },
+    {
+      "title": "Can a spherical-cap assumption bias stress inferred from a bulge test?",
+      "url": "https://amirreza-asadi.com/research/library/bulge-pole-curvature-stress-calibration/",
+      "paper": "OED",
+      "status": "validated source; pending merge, deployment, sitemap confirmation and indexing"
+    }
+  ],
+  "revisions": [
+    "/research/library/noise-aware-inversion/",
+    "/research/library/stretch-measurement-uncertainty/",
+    "/research/library/ (navigation fix)"
+  ],
+  "live_before": {
+    "unique_sitemap_urls": 130,
+    "library_descendants": 114,
+    "newly_verified": 6,
+    "doi_links_verified": 6,
+    "method": "TinyFish extracted sitemap and rendered page metadata/links; all six linked from library. Raw XML/header audit not performed."
+  },
+  "indexing": "Auditor ledger PR165: 46 historical indexed, 20 historical unindexed, 28 accepted requests, none new, December 15 reauthentication unresolved.",
+  "primary": "PubMed records 40614648,42542989,42999324 verified; OED and PI-UNet library methods checked; Atlas preprint, fresh PMC access challenged, prior checked method evidence retained.",
+  "limitations": "Source review, not a full Jekyll build or Node CLI test; no new deposit, indexing request or project launch. Current per-paper impressions, rankings and homepage indexing unmeasured."
+}

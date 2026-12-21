@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-20",
+  "role": "Atlas",
+  "base_sha": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "prior_pr": {
+    "number": 155,
+    "merged": true,
+    "merge_commit": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2",
+    "live_url": "https://amirreza-asadi.com/research/library/energy-versus-stress-discrepancy/",
+    "tinyfish": "rendered, self-canonical, index/follow, direct DOI, linked from library and in sitemap; indexing unknown"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "live_sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "tinyfish_reported_count": 130,
+    "previous_count": 124
+  },
+  "screening": "Main, open PR #163 (OED derived tangent), Atlas Q&A, question bank and benchmark structure, robust separation and empty-set guides, sitemap, code search for disconnected prediction. Separate intent: adequacy of pooled predictive union vs outer envelope, not pairwise separation.",
+  "resource": {
+    "title": "Why a hyperelastic prediction envelope can hide incompatible observations",
+    "path": "research/library/disconnected-hyperelastic-prediction-sets/index.md",
+    "proposed_url": "https://amirreza-asadi.com/research/library/disconnected-hyperelastic-prediction-sets/",
+    "priority": "Atlas primary supporting",
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "not verified",
+    "sitemap": "pending coordinator",
+    "navigation": "pending coordinator",
+    "requested": "not requested by producer",
+    "indexed": "unknown",
+    "traffic": "unmeasured"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint Oct 14 2026; PubMed 42999324 and Sciety checked",
+    "method_evidence": "Previously checked methods summarized in existing robust-separating-deformation and Q&A; PMC fresh find returned CAPTCHA, stopped; no new manuscript-specific claims.",
+    "public_urls": [
+      "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "https://sciety.org/articles/activity/10.64898/2026.10.12.758616"
+    ]
+  },
+  "independent": {
+    "doi": "10.1080/00207170110090642",
+    "scope": "publisher metadata and abstract only, nonlinear estimation, vol 74(18), 1772–1782; no quartile or volume claim"
+  },
+  "fresh_scout": {
+    "url": "https://arxiv.org/abs/2612.02550",
+    "scope": "Dec 1 2026 preprint on statistical distillation of inelastic constitutive models; probabilistic, not used to support deterministic union"
+  },
+  "validation": {
+    "checks_passed": 12,
+    "intervals": [
+      [
+        4.65,
+        5.35
+      ],
+      [
+        9.6375,
+        10.8625
+      ]
+    ],
+    "unsupported_gap_kPa": 4.2875,
+    "reading_kPa": 7.5,
+    "internal_links": "five destinations present in sitemap extraction",
+    "limits": "analytic extrema and JS arithmetic checks; full build pending"
+  },
+  "handoff": "Coordinator add navigation and sitemap, build and verify; auditor reconcile request status. No private files, requests, shared edits or deposits."
+}

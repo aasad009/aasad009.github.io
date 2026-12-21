@@ -1,0 +1,188 @@
+{
+  "audit_date": "2026-12-20",
+  "main_at_audit": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "prior_audit_pr": {
+    "number": 156,
+    "merged": true,
+    "merged_at": "2026-12-20T16:02:02Z",
+    "merge_commit": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_extracted_count": 130,
+    "prior_reported_count": 124,
+    "qualification": "TinyFish public sitemap title and extracted URL list, not independently parsed raw XML",
+    "secondary_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "public_search": {
+      "query": "site:amirreza-asadi.com research library hyperelastic Asadi optimal experimental design PI-UNet constitutive atlas",
+      "observed": [
+        "https://amirreza-asadi.com/publications/pi-unet/",
+        "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/",
+        "https://amirreza-asadi.com/research/library/physics-informed-ai-solid-mechanics/",
+        "https://amirreza-asadi.com/research/library/model-discrimination/"
+      ],
+      "qualification": "Public search retrieval only; not Google Search Console or Scholar."
+    }
+  },
+  "coordinator_action": {
+    "severity": "navigation semantics / usability, not a crawl block",
+    "source": "research/library/index.md",
+    "source_blob": "51be8e71d76ab38b2f5bc4380526bce6f15a590c",
+    "finding": "Six new technical guide links are appended beneath Conference presentations and posters, both in main source and public extraction. They are reachable but misclassified.",
+    "proposed_fix": "Move these six existing links above Research question collections into the technical guide list, preserving exact hrefs and the two presentation links. Coordinator should integrate with subsequent content additions; no direct shared-page edit from auditor."
+  },
+  "atlas_status": {
+    "observed": "PubMed lists bioRxiv preprint, October 14 2026; bioRxiv collection and Sciety activity match. No later journal version verified.",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "https://sciety.org/articles/activity/10.64898/2026.10.12.758616"
+    ],
+    "doi": "10.64898/2026.10.12.758616"
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Not attempted; no evidence of normal reauthorization",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "run_id": "65c6d7a9-ee2e-420a-9d9d-b199aad40ed2",
+      "message": "Verify it's you. To help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console."
+    },
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "Normal user reauthentication, then reconcile earlier accepted requests, registered sitemap and eligible pending candidates."
+  },
+  "pending_queue_delta": {
+    "validated_live_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/active-parameter-bounds-hyperelastic-calibration/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-20",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/energy-versus-stress-discrepancy/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-20",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/hard-equilibrium-versus-constitutive-consistency/",
+        "paper": "PIUNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-20",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/inertia-quasistatic-mechanical-digital-twins/",
+        "paper": "PIUNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-20",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/measurement-order-linear-drift-hyperelastic-calibration/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-20",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/solid-cylinder-torsion-stress-calibration/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-20",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      }
+    ],
+    "active_total": null,
+    "carry_forward": "Prior ledger retained; both presentation URLs retained."
+  },
+  "limitations": [
+    "TinyFish public extraction, not raw XML or HTTP header validation; exact aggregate pending count unresolved.",
+    "No new manuscript scientific claims, independent reference verification or benchmark execution; no new Google/Scholar counts.",
+    "No independent deployment or sitemap submission."
+  ]
+}

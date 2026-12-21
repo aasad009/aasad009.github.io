@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-20",
+  "role": "UCR poster / PI-UNet imaging",
+  "base_commit": "a75414c2c974931d377492fbd5c43d558da7f580",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 149,
+    "merge_commit": "94c7d4b68951d93674ef34056399319db4ae4e04",
+    "url": "https://amirreza-asadi.com/research/library/image-similarity-strain-identifiability/",
+    "deployment": "TinyFish rendered page, self-canonical, index/follow and live sitemap membership",
+    "indexed": "not inspected"
+  },
+  "poster": {
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "deployment": "TinyFish rendered, canonical, index/follow and sitemap membership",
+    "rights": "unconfirmed",
+    "scholar": "unresolved"
+  },
+  "sitemap_count": 130,
+  "change": {
+    "type": "substantive existing guide revision",
+    "path": "research/library/noise-aware-inversion/index.md",
+    "url": "https://amirreza-asadi.com/research/library/noise-aware-inversion/",
+    "status": "staged revision, existing URL live; revision not deployed",
+    "reason": "Existing noise-aware guide directly covers gradient noise; adding nonlinear finite-strain bias there avoids competing pages. Question bank, sitemap, open PRs and related guides checked.",
+    "sources": [
+      {
+        "doi": "10.1007/s10439-026-04321-4",
+        "checked": "published Library Methods, Fig. 2 and input normalization excerpts"
+      },
+      {
+        "doi": "10.1007/s40799-025-00828-y",
+        "checked": "publisher abstract, bibliographic record and Crossmark (online 2025-07-22, print 2026-06); attribution limited to abstract"
+      }
+    ],
+    "scouting": "2026 ultrasound tracking and Fourier neural operator research surfaced; TinyFish PubMed FNO fetch returned browser challenge, stopped; not cited.",
+    "checks": {
+      "rows": [
+        {
+          "h": 2,
+          "s": 0.017677669529663688,
+          "bias": 0.00015625,
+          "exact": 0.0001562499999999828
+        },
+        {
+          "h": 1,
+          "s": 0.035355339059327376,
+          "bias": 0.000625,
+          "exact": 0.0006250000000000006
+        },
+        {
+          "h": 0.5,
+          "s": 0.07071067811865475,
+          "bias": 0.0025,
+          "exact": 0.00250000000000003
+        }
+      ],
+      "front_matter": "unchanged",
+      "links": "existing direct DOI and new verified DOI",
+      "build": "coordinator required"
+    }
+  },
+  "handoff": "Coordinator review existing page diff, update lastmod if applicable, merge in batch, verify rendered revision; no new URL or independent indexing request.",
+  "indexing_requests": 0,
+  "new_deposits": 0
+}

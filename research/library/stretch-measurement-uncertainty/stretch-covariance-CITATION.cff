@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Cite this educational software and its motivating original article as appropriate."
+title: "Shared reference-length covariance example for hyperelastic calibration"
+type: software
+version: 1.0.0
+date-released: 2026-12-20
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+license: MIT
+url: https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/
+references:
+  - type: article
+    title: "Optimal experimental design for repeatable hyperelastic material characterization"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2025
+    journal: "Journal of the Mechanical Behavior of Biomedical Materials"
+    volume: 170
+    doi: 10.1016/j.jmbbm.2025.107104
