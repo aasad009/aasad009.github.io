@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "role": "UCR poster / PI-UNet imaging",
+  "base_sha": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 166,
+    "merged": true,
+    "merge_commit": "d2c5bd87ee680ed2a5cd04facb1da36585903981",
+    "url": "https://amirreza-asadi.com/research/library/noise-aware-inversion/",
+    "deployed": "TinyFish rendered revised nonlinear bias content, self-canonical and index/follow; sitemap contains URL",
+    "indexed": "unknown"
+  },
+  "poster": {
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "deployed": "TinyFish rendered, self-canonical, index/follow, sitemap listed",
+    "rights": "unconfirmed",
+    "scholar": "unresolved"
+  },
+  "sitemap_count": 139,
+  "decision": "Question bank spatial resolution and phantom validation; compared actual sitemap, benchmark, registration and regularization guides. Distinct reporting-estimand question, not another noise or resolution model. Open PR titles cover audit, Atlas triplets and OED Jacobian; no overlapping intent.",
+  "resource": {
+    "path": "research/library/interface-excluded-material-map-validation/index.md",
+    "url": "https://amirreza-asadi.com/research/library/interface-excluded-material-map-validation/",
+    "priority": "PI-UNet supporting technical guide",
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "not verified",
+    "sitemap": "pending coordinator",
+    "requested": "not requested",
+    "indexed": "unknown",
+    "measured": "not measured"
+  },
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published, PubMed online August 2 2026",
+      "checked": "Library Methods: Network Outputs, Derived Fields, and Post-training Assessment Metrics; Gray/White Matter results; Fig 2 and stress loss Methods",
+      "scope": "interior-only numerical errors for gray/white benchmark; interface retained in full-field and overlap analyses; no specific exclusion width asserted"
+    },
+    {
+      "doi": "10.1007/s10237-026-02056-8",
+      "status": "published March 30 2026; vol 25 article 34",
+      "checked": "publisher Methods 2.4–2.5, introduction and abstract",
+      "scope": "separate sample reference testing; not evidence of mask erosion or PI-UNet validation",
+      "journal_scout": "SCImago 2025 Q2 Mechanical Engineering and Biomedical Engineering; scope experimental/computational biomechanics; annual count not independently verified; no high-output assertion",
+      "ranking_source": "https://www.scimagojr.com/journalsearch.php?clean=0&q=16294&tip=sid"
+    }
+  ],
+  "checks": {
+    "arithmetic": [
+      {
+        "R": 5,
+        "retained": 0.5120000000000001,
+        "full": 0.16175999999999996
+      },
+      {
+        "R": 10,
+        "retained": 0.7290000000000001,
+        "full": 0.10316999999999997
+      },
+      {
+        "R": 20,
+        "retained": 0.8573749999999999,
+        "full": 0.06850875000000003
+      }
+    ],
+    "front_matter": "matches existing layout and permalink convention",
+    "internal_links": "all paths checked against live sitemap",
+    "build": "coordinator pending"
+  },
+  "handoff": "Coordinator add guide to crawlable library navigation and sitemap, llms if appropriate, validate build, merge batch and verify live canonical and metadata. Auditor only handles indexing request after deployment.",
+  "indexing_requests": 0,
+  "new_deposits": 0
+}
