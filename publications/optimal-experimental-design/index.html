@@ -78,7 +78,7 @@
     "Sensitivity analysis",
     "Reproducibility"
   ],
-  "abstract": "Reliable identification of hyperelastic material parameters is essential for modeling the mechanical behavior of materials, including biological tissues. Yet experimental configurations often lack quantitative design guidelines, which can produce high variance and poor reproducibility. This work introduces a stress–material Jacobian framework for selecting the loading mode, loading level, and number of experiments used in hyperelastic material characterization.\n \n \nBy analyzing the determinant and condition number of the Jacobian that relates stress space to material-parameter space, the framework identifies experimental configurations that reduce sensitivity to noise, improve robustness, and limit the number of required tests. The approach is demonstrated for Neo-Hookean, Mooney–Rivlin, and Ogden models under multiple loading conditions, and the results show improved parameter-identification reproducibility and robustness to measurement uncertainty.",
+  "abstract": "Reliable identification of hyperelastic material parameters is essential for modeling the mechanical behavior of materials, including biological tissues. Yet experimental configurations often lack quantitative design guidelines, which can produce high variance and poor reproducibility. This work introduces a stress–material Jacobian framework for selecting the loading mode, loading level, and number of experiments used in hyperelastic material characterization.\n \n \nBy evaluating the determinant and condition number of the Gram matrix JᵀJ formed from the stress–material Jacobian J, the framework compares experimental configurations for sensitivity to measurement noise and repeatability. The square roots of these two metrics are used in the paper to describe the information volume and conditioning of J. The approach is demonstrated for Neo-Hookean, Mooney–Rivlin, and Ogden models under multiple loading conditions, and the results show improved parameter-identification reproducibility and robustness to measurement uncertainty.",
   "inLanguage": "en",
   "pagination": "107104"
 }
@@ -512,7 +512,7 @@
 Reliable identification of hyperelastic material parameters is essential for modeling the mechanical behavior of materials, including biological tissues. Yet experimental configurations often lack quantitative design guidelines, which can produce high variance and poor reproducibility. This work introduces a stress–material Jacobian framework for selecting the loading mode, loading level, and number of experiments used in hyperelastic material characterization.
 </p>
 <p>
-By analyzing the determinant and condition number of the Jacobian that relates stress space to material-parameter space, the framework identifies experimental configurations that reduce sensitivity to noise, improve robustness, and limit the number of required tests. The approach is demonstrated for Neo-Hookean, Mooney–Rivlin, and Ogden models under multiple loading conditions, and the results show improved parameter-identification reproducibility and robustness to measurement uncertainty.
+By evaluating the determinant and condition number of the Gram matrix JᵀJ formed from the stress–material Jacobian J, the framework compares experimental configurations for sensitivity to measurement noise and repeatability. The square roots of these two metrics are used in the paper to describe the information volume and conditioning of J. The approach is demonstrated for Neo-Hookean, Mooney–Rivlin, and Ogden models under multiple loading conditions, and the results show improved parameter-identification reproducibility and robustness to measurement uncertainty.
 </p>
 
         </div>
@@ -537,7 +537,8 @@ By analyzing the determinant and condition number of the Jacobian that relates s
             <div class="methods">
               <div class="method-item"><strong>Inputs</strong><span>Candidate loading modes, stretch levels, and measurement sets</span></div>
 <div class="method-item"><strong>Information object</strong><span>Stress–material Jacobian and its information matrix</span></div>
-<div class="method-item"><strong>Design criteria</strong><span>Determinant, condition number, robustness, and reproducibility</span></div>
+<div class="method-item"><strong>Design criteria</strong><span>Square roots of det(JᵀJ) and cond(JᵀJ); noise-aware design uses the Fisher information JᵀR⁻¹J for stress-error covariance R</span></div>
+<div class="method-item"><strong>Scope</strong><span>Full column rank is a local sensitivity criterion; conditioning also depends on units and parameter scaling. The synthetic noise-recovery study is not a clinical or experimental validation.</span></div>
 <div class="method-item"><strong>Output</strong><span>An experimentally efficient and better-conditioned characterization protocol</span></div>
             </div>
           </article>
