@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-21",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_pr_160": {
+    "merged": true,
+    "merge_commit": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2",
+    "url": "https://amirreza-asadi.com/research/library/solid-cylinder-torsion-stress-calibration/",
+    "rendered_content_retrieved": true,
+    "sitemap_included": true,
+    "indexed": "unmeasured"
+  },
+  "live_sitemap": {
+    "reported_count": 134,
+    "source": "https://amirreza-asadi.com/sitemap.xml",
+    "method": "TinyFish extracted public sitemap; reported total, not independently counted raw XML"
+  },
+  "screening": {
+    "main_tree": "e9b6046b5e21cd61604c95c3699d71209ceea23e",
+    "open_pr_titles_reviewed": 6,
+    "question_bank": "_data/paper_question_bank.json; OED source scope and rank/observation candidates",
+    "reason": "No indentation path in current main tree or retrieved sitemap; distinct contact geometry ambiguity, not same intent as reference area, platen constraint, or prior integrated torsion guide."
+  },
+  "primary": {
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "Published October 2025, JMBBM 170:107104",
+    "metadata": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "evidence": "Library Methods 2.1–2.2 and Eq. 3, Table 2 excerpts checked. Indentation example general theory, not paper result."
+  },
+  "journals": [
+    {
+      "title": "Materials",
+      "scope": "Materials science and engineering, semimonthly",
+      "quartile": {
+        "system": "2025 JCR released June 2026",
+        "category": "Materials Science, Multidisciplinary",
+        "rank": "236/472",
+        "quartile": "Q2",
+        "source": "https://www.mdpi.com/journal/materials/news-and-conferences/news/17122"
+      },
+      "output": {
+        "period": "Volume 19 issue 24 December-2 2026, developing",
+        "issue_page_count": 267,
+        "volume_page_count": 245,
+        "sources": [
+          "https://www.mdpi.com/1996-1944/19/24",
+          "https://www.mdpi.com/1996-1944/19"
+        ],
+        "note": "Snapshots disagree; issue header and article-list count agree at 267, volume listing differs; not a final total."
+      }
+    },
+    {
+      "title": "Coatings",
+      "scope": "Coatings and surface engineering, monthly",
+      "quartile": {
+        "system": "2025 JCR (2026 release)",
+        "category": "Materials Science, Coatings & Films",
+        "rank": "11/25",
+        "quartile": "Q2",
+        "source": "https://www.mdpi.com/journal/coatings%20/history",
+        "note": "Q2 follows rank position; separate SJR 2025 Q2 in Surfaces, Coatings and Films (49/147) at https://www.scimagojr.com/journalsearch.php?clean=0&q=21100872725&tip=sid"
+      },
+      "output": {
+        "period": "February 2026 volume 16 issue 2",
+        "publisher_listed_articles": 123,
+        "source": "https://www.mdpi.com/2079-6412/16/2"
+      }
+    }
+  ],
+  "scouted": [
+    {
+      "doi": "10.3390/coatings16020252",
+      "status": "Published February 16 2026",
+      "evidence": "Publisher full-text excerpts abstract, experimental methods, equation 2, results and discussion; PVC, AFM, non-spherical tips."
+    },
+    {
+      "doi": "10.1039/D5SM00502G",
+      "status": "Published 2025 Soft Matter",
+      "evidence": "Indexed publisher abstract checked; direct open unavailable. Not claimed as validation of Hertz example."
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.30971",
+      "status": "June 2026 preprint as retrieved",
+      "evidence": "Abstract screened only; not used as published evidence."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "Can shallow spherical indentation distinguish modulus from probe radius?",
+      "state": "new standalone draft",
+      "question_bank_related": [
+        "OED-011",
+        "OED-013",
+        "OED-015"
+      ]
+    }
+  ],
+  "url": {
+    "canonical": "https://amirreza-asadi.com/research/library/spherical-indentation-radius-identifiability/",
+    "merged": false,
+    "deployed": false,
+    "sitemap": "pending coordinator",
+    "navigation": "Coordinator add library navigation, sitemap/llms handoff; verify live canonical and DOI before auditor",
+    "indexing_request": "not requested",
+    "indexed": "unmeasured",
+    "priority": "normal"
+  },
+  "validation": {
+    "front_matter": "matched prior research-topic template",
+    "internal_links": "three paths in retrieved sitemap",
+    "numeric": {
+      "nu": 0.5,
+      "depth_m": 0.00004,
+      "radii_m": [
+        0.004,
+        0.009
+      ],
+      "moduli_Pa": [
+        90000,
+        60000
+      ],
+      "forces_N": [
+        0.00256,
+        0.00256
+      ],
+      "contact_radii_m": [
+        0.0004,
+        0.0006
+      ],
+      "log_sensitivity_determinant": 0.5
+    },
+    "site_build": "pending coordinator",
+    "new_draft_urls": 1,
+    "new_live_urls": 0,
+    "limitations": "Hertz ideal shallow contact; illustrative calculations only; no private manuscript material."
+  }
+}

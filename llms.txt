@@ -147,3 +147,9 @@
 - [When is a quasi-static mechanical digital twin biased by inertia?](https://amirreza-asadi.com/research/library/inertia-quasistatic-mechanical-digital-twins/)
 - [Active parameter bounds and confidence intervals in hyperelastic calibration](https://amirreza-asadi.com/research/library/active-parameter-bounds-hyperelastic-calibration/)
 - [When does solid-cylinder torsion measure the local hyperelastic shear law?](https://amirreza-asadi.com/research/library/solid-cylinder-torsion-stress-calibration/)
+
+- [Can replicate stress measurements distinguish noise from hyperelastic model lack of fit?](https://amirreza-asadi.com/research/library/replicate-lack-of-fit-hyperelastic-calibration/)
+- [Rotation consistency in physics-informed inverse elasticity](https://amirreza-asadi.com/research/library/rotation-consistency-physics-informed-inverse-elasticity/)
+- [How drainage length changes calibration of hydrated mechanical digital twins](https://amirreza-asadi.com/research/library/drainage-length-poroelastic-digital-twins/)
+- [Fixed-design bootstrap for hyperelastic parameter uncertainty](https://amirreza-asadi.com/research/library/fixed-design-bootstrap-hyperelastic-calibration/)
+- [Can shallow spherical indentation distinguish modulus from probe radius?](https://amirreza-asadi.com/research/library/spherical-indentation-radius-identifiability/)

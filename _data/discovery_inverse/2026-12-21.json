@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-21",
+  "role": "inverse identification",
+  "resource_id": "inverse-fixed-design-bootstrap",
+  "title": "Fixed-design bootstrap for hyperelastic parameter uncertainty",
+  "path": "research/library/fixed-design-bootstrap-hyperelastic-calibration/index.md",
+  "url": "https://amirreza-asadi.com/research/library/fixed-design-bootstrap-hyperelastic-calibration/",
+  "base_commit": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "paper_focus": "OED",
+  "original_doi": "10.1016/j.jmbbm.2025.107104",
+  "status": "source_verified_pending_merge",
+  "screening": {
+    "historical_pr2_merge": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+    "prior_pr": 159,
+    "prior_merged": true,
+    "prior_merge": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2",
+    "prior_live_url": "https://amirreza-asadi.com/research/library/active-parameter-bounds-hyperelastic-calibration/",
+    "prior_live_canonical_verified": true,
+    "prior_live_doi_verified": true,
+    "prior_sitemap_inclusion": true,
+    "live_sitemap_urls": 134,
+    "question_bank": "screened bootstrap/resampling keywords; no dedicated intent",
+    "open_prs": "five titles inspected, no bootstrap topic; replicate pure error addresses a different estimand",
+    "main_tree": "recursive tree and code search no bootstrap-specific path",
+    "distinction": "conditional fixed-design sampling distribution vs changing design in pairs resampling; not residual degrees of freedom or prior sensitivity"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "checked": "published institutional metadata and PubMed; Library full-text section 2.2 equations 5–7, Table 2, Figure 5 caption",
+      "limit": "bootstrap example is explanatory theory, not method tested by OED"
+    },
+    {
+      "doi": "10.3390/ma18184382",
+      "checked": "2025 Materials 18(18) 4382, full text Section 2.2",
+      "limit": "nanoindentation instrument calibration, not hyperelastic validation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.17858",
+      "checked": "2024 preprint abstract",
+      "limit": "fatigue damage block bootstrap; no verified later publication"
+    }
+  ],
+  "fresh_scout": {
+    "doi": "10.1016/j.cma.2026.119245",
+    "checked": "2026 institutional abstract and bibliographic record; repeated calibration relevance; not cited as bootstrap evidence"
+  },
+  "validation": {
+    "ordered_pairs_draws": 27,
+    "singular_draws": 9,
+    "conditional_sd_A": 0.21213203435596426,
+    "conditional_sd_B": 0.2449489742783178,
+    "cov_AB": -0.05,
+    "checks": "enumerated all ordered draws; closed-form moments from independent Gaussian group means; front matter matches existing page; four related paths observed in live sitemap; illustrative code not executed",
+    "build": "pending coordinator"
+  },
+  "discovery": {
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "navigation": "pending",
+    "requested": "not requested",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured",
+    "priority": "primary-linked",
+    "handoff": "PI-UNet coordinator integrate navigation, verify rendering/canonical/DOI/sitemap before auditor handoff"
+  },
+  "purchases": 0
+}

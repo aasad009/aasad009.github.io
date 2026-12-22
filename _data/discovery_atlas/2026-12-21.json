@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-21",
+  "role": "Atlas",
+  "base_sha": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_pr": {
+    "number": 164,
+    "merged": true,
+    "merge_commit": "d2c5bd87ee680ed2a5cd04facb1da36585903981",
+    "live_url": "https://amirreza-asadi.com/research/library/disconnected-hyperelastic-prediction-sets/",
+    "verification": "TinyFish rendered, self-canonical, index/follow, direct DOI, sitemap and library navigation verified; Google indexing unknown"
+  },
+  "live_sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "tinyfish_reported_count": 134,
+    "previous_count": 130
+  },
+  "decision": "Primary scholarly discovery improvement, not a new guide: clarify manuscript vs versioned dataset citation and both author identifiers on the existing authoritative page. Sitemap and Q&A reviewed, question bank located; no new educational intent selected. Open PR #171 OED is unrelated.",
+  "resource": {
+    "path": "_publications/constitutive-compatibility-atlas.md",
+    "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "priority": "primary manuscript",
+    "change": "Add reproducibility and citation section, both named ORCID links, registered DataCite metadata link.",
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "existing page live; revision not deployed",
+    "sitemap": "existing URL listed",
+    "requested": "not requested by producer",
+    "indexed": "unknown",
+    "traffic": "unmeasured"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint October 14 2026, PubMed and Sciety records",
+    "public_evidence": [
+      "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "https://sciety.org/articles/activity/10.64898/2026.10.12.758616",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    ],
+    "scope": "Public search excerpt from data-availability section identifies archive and code repository; public PMC metadata identifies both author ORCIDs. Fresh direct PMC find challenged by reCAPTCHA; stopped. No new methodology claims."
+  },
+  "archive": {
+    "doi": "10.5281/zenodo.22818725",
+    "metadata": "https://api.datacite.org/dois/10.5281/zenodo.22818725",
+    "state": "findable",
+    "license": "CC BY 4.0 per registered metadata",
+    "missing": [
+      "descriptions",
+      "subjects",
+      "creator nameIdentifiers",
+      "relatedIdentifier for original preprint"
+    ],
+    "existing_relation": {
+      "relationType": "IsVersionOf",
+      "relatedIdentifier": "10.5281/zenodo.22818724"
+    },
+    "proposed_creator_identifiers": [
+      "https://orcid.org/0009-0004-6941-8808",
+      "https://orcid.org/0000-0002-7570-4796"
+    ],
+    "proposed_relationship": {
+      "relationType": "IsSupplementTo",
+      "relatedIdentifier": "10.64898/2026.10.12.758616",
+      "relatedIdentifierType": "DOI"
+    },
+    "blocker": "Zenodo landing page timed out; owner edit not performed. Existing correction handoff remains pending; no deposit."
+  },
+  "fresh_scout": {
+    "url": "https://arxiv.org/abs/2611.30378",
+    "date": "2026-11-23",
+    "scope": "Geisler, Jailin and Baranger, sparse constitutive neural networks, abstract only; synthetic demonstrations; not cited as validation or independent support for archive metadata."
+  },
+  "validation": {
+    "checks_passed": 10,
+    "scope": "Source preservation, front matter boundaries, DOI/author/status and link presence; full Jekyll build pending."
+  },
+  "handoff": "PI-UNet coordinator: validate and integrate only this page and ledger; no shared template changes. Confirm both citation_author tags directly in raw HTML (TinyFish metadata extraction reports one; may collapse repeated tags). Scholarly lead: correct existing archive metadata via authorized owner workflow, not a new deposit. Auditor: no new URL, assess existing page only as appropriate."
+}

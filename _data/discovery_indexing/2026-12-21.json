@@ -1,0 +1,150 @@
+{
+  "audit_date": "2026-12-21",
+  "main_at_audit": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "prior_audit_pr": {
+    "number": 165,
+    "merged": true,
+    "merged_at": "2026-12-21T16:05:18Z",
+    "merge_commit": "d2c5bd87ee680ed2a5cd04facb1da36585903981"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "open_prs_observed": [
+    171,
+    172
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_extracted_urls": 134,
+    "prior_extracted_urls": 130,
+    "library_descendants": 118,
+    "library_descendants_without_library_link": 0,
+    "robots": "Public extraction permits crawling and references sitemap",
+    "method": "TinyFish public extraction, deduplicated URL links programmatically, rendered metadata and links; not raw XML or HTTP header inspection.",
+    "navigation_correction": "Previous six misclassified guides now appear in technical list before Research question collections. Coordinator ledger confirms move.",
+    "secondary_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "public_search": {
+      "observed": [
+        "https://amirreza-asadi.com/publications/pi-unet/",
+        "https://amirreza-asadi.com/research/hyperelastic-material-characterization/",
+        "https://amirreza-asadi.com/"
+      ],
+      "qualification": "Fresh public search result retrieval, not Google Search Console or Scholar evidence."
+    }
+  },
+  "atlas_status": {
+    "observed": "PubMed still labels bioRxiv record Preprint; no subsequent journal publication verified.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+    "doi": "10.64898/2026.10.12.758616"
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Not attempted; no evidence of normal reauthorization",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "run_id": "65c6d7a9-ee2e-420a-9d9d-b199aad40ed2",
+      "message": "Verify it's you. To help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console."
+    },
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "Normal user reauthentication; then reconcile historical requests and current eligible pending URLs before requests."
+  },
+  "pending_queue_delta": {
+    "validated_live_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/derived-tangent-stress-information/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-21",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/bulge-pole-curvature-stress-calibration/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-21",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/disconnected-hyperelastic-prediction-sets/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-21",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/plane-stress-hyperelastic-thickness-stretch/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-21",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      }
+    ],
+    "active_total": null,
+    "carry_forward": "Prior ledger retained, including presentation URLs; source revisions noise-aware-inversion and stretch-measurement-uncertainty are not new canonical pages."
+  },
+  "limitations": [
+    "No new scientific claims, independent source or benchmark execution today; technical audit only.",
+    "Raw sitemap XML and HTTP headers not verified; exact aggregate pending count not reconciled.",
+    "No Google or Scholar interactions, independent deployment or sitemap submission."
+  ]
+}
