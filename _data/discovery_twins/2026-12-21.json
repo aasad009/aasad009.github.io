@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-21",
+  "role": "mechanics_digital_twins",
+  "base_commit": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_work": {
+    "pr": 158,
+    "merged": true,
+    "merge_commit": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2",
+    "live_url": "https://amirreza-asadi.com/research/library/inertia-quasistatic-mechanical-digital-twins/",
+    "sitemap": true,
+    "live_content": "TinyFish returned rendered guide; canonical/meta/navigation not independently rechecked",
+    "indexed": "unmeasured"
+  },
+  "screening": {
+    "sitemap_reported_count": 134,
+    "source": "Fresh TinyFish public sitemap and previous page; web sitemap fetch unavailable",
+    "question_bank": "PIUNET-008 independent validation; PIUNET-181 phantom validation",
+    "open_prs": "Four returned: rotation consistency, visibility audit, Atlas citation clarification, OED pure error; no drainage topic overlap",
+    "gap": "Hold-time guide addresses time bias generally; new guide changes drainage boundary conditions and length scale at fixed material/time; no dedicated drainage or poroelastic page in retrieved sitemap."
+  },
+  "primary": {
+    "doi": "10.1007/s10439-026-04321-4",
+    "status": "Published 2026; PubMed 42542989 and Library published article",
+    "evidence": "Read abstract, Materials and Methods workflow/stress loss, limitations and future directions (synthetic, isotropic, homogeneous bulk modulus, no poroelastic validation)."
+  },
+  "independent": [
+    {
+      "doi": "10.1002/admi.70580",
+      "date": "2026-07-06",
+      "evidence": "Publisher metadata, abstract, section 2.2.3 and figure 4 text checked."
+    },
+    {
+      "doi": "10.1039/d6sm00307a",
+      "date": "2026-09-23",
+      "evidence": "PubMed metadata and abstract; publisher DOI fetch inaccessible, claims limited to abstract."
+    }
+  ],
+  "resource": {
+    "title": "How drainage length changes calibration of hydrated mechanical digital twins",
+    "path": "research/library/drainage-length-poroelastic-digital-twins/index.md",
+    "url": "https://amirreza-asadi.com/research/library/drainage-length-poroelastic-digital-twins/",
+    "priority": "Primary PI-UNet",
+    "status": "staged_pending_coordinator",
+    "handoff": "Add to library navigation and eligible sitemap/llms/registry; verify live canonical/robots and enqueue for auditor after deployment."
+  },
+  "checks": {
+    "H_m": 0.002,
+    "D_m2_s": 1e-8,
+    "t_s": 60,
+    "tau_two_s": 40.52847345693511,
+    "tau_one_s": 162.11389382774044,
+    "mean_two_at_60": 0.18443501645907706,
+    "mean_one_at_60": 0.5630500404816041,
+    "mean_one_at_240": 0.18443501645907706,
+    "scale_error": 0,
+    "series_terms": 200,
+    "method": "Executed mean pressure series, scale equality, initial normalization and ordering checks; five internal destinations observed in live sitemap. Front matter follows previous guide; no coupled simulation or experimental result.",
+    "journal_metrics": "Quartiles and annual volume not audited; no claims."
+  },
+  "discovery": {
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "not requested by producer",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "purchases": 0
+}

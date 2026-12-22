@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-22",
+  "base": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "producer_prs": [
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178
+  ],
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "decision": "Five distinct producer resources; one Atlas citation revision; two audit ledgers. No additional overlapping coordinator page. Existing question bank retained.",
+  "new_resources": [
+    {
+      "title": "Can replicate stress measurements distinguish noise from hyperelastic model lack of fit?",
+      "paper": "OED",
+      "url": "https://amirreza-asadi.com/research/library/replicate-lack-of-fit-hyperelastic-calibration/",
+      "status": "source validated, pending merge/deployment/indexing"
+    },
+    {
+      "title": "Rotation consistency in physics-informed inverse elasticity",
+      "paper": "PI-UNet",
+      "url": "https://amirreza-asadi.com/research/library/rotation-consistency-physics-informed-inverse-elasticity/",
+      "status": "source validated, pending merge/deployment/indexing"
+    },
+    {
+      "title": "How drainage length changes calibration of hydrated mechanical digital twins",
+      "paper": "PI-UNet",
+      "url": "https://amirreza-asadi.com/research/library/drainage-length-poroelastic-digital-twins/",
+      "status": "source validated, pending merge/deployment/indexing"
+    },
+    {
+      "title": "Fixed-design bootstrap for hyperelastic parameter uncertainty",
+      "paper": "OED",
+      "url": "https://amirreza-asadi.com/research/library/fixed-design-bootstrap-hyperelastic-calibration/",
+      "status": "source validated, pending merge/deployment/indexing"
+    },
+    {
+      "title": "Can shallow spherical indentation distinguish modulus from probe radius?",
+      "paper": "OED",
+      "url": "https://amirreza-asadi.com/research/library/spherical-indentation-radius-identifiability/",
+      "status": "source validated, pending merge/deployment/indexing"
+    }
+  ],
+  "revision": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+  "live_before": {
+    "unique_sitemap_urls": 134,
+    "library_descendants": 118,
+    "missing_library_navigation": 0,
+    "newly_verified": 4,
+    "primary_doi_links_verified": 4,
+    "method": "TinyFish live extraction of sitemap, library and four pages, canonical/robots/link verification; not raw headers"
+  },
+  "retrieval": "PR178 TinyFish research_paper search: OED rank 1, PI-UNet rank 4 for new targeted neutral OED query; negative control zero. Not comparable with previous queries.",
+  "indexing": "PR173: Google Dec 15 reauthentication unresolved; historical 46 indexed, 20 unindexed, 28 accepted requests. No new request or measurement.",
+  "primary": "PubMed three records confirmed; OED and PI-UNet Methods excerpts reviewed; Atlas preprint metadata, DOI and ORCIDs checked. Deposit status PI-UNet unverified.",
+  "project_launch": "No new project, homepage indexing not newly measured.",
+  "limitations": "Source structural checks and producer numerical evidence, no local Jekyll build; no independent execution of every numerical example; no actual impressions or generative AI retrieval."
+}

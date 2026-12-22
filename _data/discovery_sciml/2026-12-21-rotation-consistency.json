@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-21",
+  "role": "scientific ML",
+  "base_commit": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "resource": {
+    "title": "Rotation consistency in physics-informed inverse elasticity",
+    "path": "research/library/rotation-consistency-physics-informed-inverse-elasticity/index.md",
+    "canonical": "https://amirreza-asadi.com/research/library/rotation-consistency-physics-informed-inverse-elasticity/",
+    "priority": "PI-UNet",
+    "new_standalone_resource": true,
+    "status": "staged_pending_coordinator",
+    "merged": "pending",
+    "deployed": "not verified",
+    "sitemap": "pending",
+    "requested": "not requested by producer",
+    "indexed": "unknown",
+    "measured": "unmeasured"
+  },
+  "gap": "Main library index, actual PI-UNet question bank (20 topic groups), prior registration guide and open PR titles screened; the registration guide checks the input transform, not inverse-map rotation consistency under a superposed rotation. TinyFish live sitemap reported 134 URLs. No matching question or title in checked coverage.",
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published Library original article pages 1, 5–7, equations 1–8; DOI resolver inaccessible in web tool; full-text Library verified."
+    },
+    {
+      "url": "https://proceedings.mlr.press/v306/kim26bp.html",
+      "status": "ICML 2026 proceedings abstract verified; exact discrete equivariance, not an inverse material mapping result."
+    },
+    {
+      "doi": "10.1007/s10598-026-09752-1",
+      "status": "Published 9 October 2026 publisher page and invariant-based motivation verified."
+    }
+  ],
+  "checks": {
+    "rotated_B": [
+      [
+        1.2500000000000002,
+        0.7500000000000002,
+        0
+      ],
+      [
+        0.7500000000000002,
+        1.2500000000000002,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "trace": 3.5000000000000004,
+    "second_invariant": 3.500000000000001,
+    "determinant": 1.0000000000000004,
+    "max_matrix_error": 2.220446049250313e-16,
+    "passed": true
+  },
+  "previous": {
+    "pr": 157,
+    "merged": true,
+    "merge_commit": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2",
+    "canonical": "https://amirreza-asadi.com/research/library/hard-equilibrium-versus-constitutive-consistency/",
+    "rendered": true,
+    "sitemap_inclusion": true,
+    "original_doi_link_verified": true,
+    "robots": "index, follow",
+    "indexing": "unknown"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "handoff": {
+    "navigation": "Coordinator add page to scientific ML library",
+    "sitemap": "Coordinator verify live canonical and sitemap after deploy",
+    "indexing": "Auditor only",
+    "build": "not run",
+    "journal_quartile_claims": "none; source selected for methodological relevance",
+    "limitations": "Sitemap retrieved through TinyFish extracted result, not raw XML. No trained-model results or clinical claims."
+  }
+}

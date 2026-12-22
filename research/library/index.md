@@ -153,6 +153,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [How do you eliminate thickness stretch in a compressible hyperelastic plane-stress model?](/research/library/plane-stress-hyperelastic-thickness-stretch/)
 - [Can a spherical-cap assumption bias stress inferred from a bulge test?](/research/library/bulge-pole-curvature-stress-calibration/)
 
+- [Can replicate stress measurements distinguish noise from hyperelastic model lack of fit?](/research/library/replicate-lack-of-fit-hyperelastic-calibration/)
+- [Rotation consistency in physics-informed inverse elasticity](/research/library/rotation-consistency-physics-informed-inverse-elasticity/)
+- [How drainage length changes calibration of hydrated mechanical digital twins](/research/library/drainage-length-poroelastic-digital-twins/)
+- [Fixed-design bootstrap for hyperelastic parameter uncertainty](/research/library/fixed-design-bootstrap-hyperelastic-calibration/)
+- [Can shallow spherical indentation distinguish modulus from probe radius?](/research/library/spherical-indentation-radius-identifiability/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)
