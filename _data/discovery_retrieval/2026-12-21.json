@@ -1,0 +1,119 @@
+{
+  "audit_date": "2026-12-21",
+  "base_commit": "67b7edce964c4e5c514e7c55dbff957d8f867ded",
+  "previous_pr": {
+    "number": 161,
+    "merged": true,
+    "merge_sha": "ed8c927675a71f5fb445a2397d4b38fdccb39ed2"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "scope": "Targeted scholarly retrieval test emphasizing OED, with matched unrelated control; DOI metadata recheck for three primary works. No new scientific or clinical claims.",
+  "primary_records": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "status": "Published October 2025, volume 170, article 107104",
+      "version": "NIHMS2148083",
+      "full_text_record": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+      "next_action": "Retain primary DOI and existing manuscript link; no duplicate deposit."
+    },
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "status": "Published 2026; previous online date August 2, 2026 retained from prior audit",
+      "version": "Published article; accepted manuscript deposit unverified",
+      "full_text": "DOI-specific repository search did not establish an accepted-manuscript deposit; not proof of absence",
+      "next_action": "Check authorized NIHMS and UC institutional deposit status before submitting."
+    },
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "status": "Preprint posted October 14, 2026; no later publication established by search",
+      "version": "bioRxiv preprint",
+      "full_text_record": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "next_action": "Preserve preprint labeling; no duplicate deposit."
+    }
+  ],
+  "retrieval": {
+    "platform": "TinyFish research_paper search, page 0, first ten results",
+    "query": "hyperelastic material parameter identification optimal loading modes stress sensitivity Jacobian experimental design repeatability",
+    "returned_urls": [
+      "https://www.sciencedirect.com/science/article/pii/S1751616125002206",
+      "https://link.springer.com/article/10.1007/s40964-026-02139-z",
+      "https://arxiv.org/abs/2612.21848",
+      "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7537384",
+      "https://link.springer.com/article/10.1007/s11340-024-01034-4",
+      "https://www.mdpi.com/1996-1944/19/7/1329",
+      "https://search.proquest.com/openview/8031ed23f227fc4a90978154519ca7c5/1?pq-origsite=gscholar&cbl=51922",
+      "https://royalsocietypublishing.org/rspa/article-abstract/482/2345/20251043/483199",
+      "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1143304/full"
+    ],
+    "hits": [
+      {
+        "position": 1,
+        "doi": "10.1016/j.jmbbm.2025.107104",
+        "match": "title, authors and publisher PII S1751616125002206 match PubMed"
+      },
+      {
+        "position": 4,
+        "doi": "10.1007/s10439-026-04321-4",
+        "match": "publisher DOI URL and title"
+      }
+    ],
+    "negative_control": {
+      "query": "optimal experimental design for estimating ocean salinity from satellite microwave radiometry",
+      "returned_urls": [
+        "https://ieeexplore.ieee.org/abstract/document/9512019/",
+        "https://ieeexplore.ieee.org/abstract/document/4157444/",
+        "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/4167/0000/SMOS-a-satellite-mission-to-measure-ocean-surface-salinity/10.1117/12.413825.short",
+        "https://www.tandfonline.com/doi/abs/10.1080/0143116031000115175",
+        "https://ieeexplore.ieee.org/abstract/document/885211/",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2003GL018964",
+        "https://ieeexplore.ieee.org/abstract/document/7770265/",
+        "https://journals.ametsoc.org/view/journals/atot/25/5/2007jtecho461_1.xml",
+        "https://ieeexplore.ieee.org/abstract/document/921423/",
+        "https://www.mdpi.com/1424-8220/20/18/5396"
+      ],
+      "primary_hits": 0
+    },
+    "limitations": "New query, not directly comparable with December 19 fixed PI-UNet query. Highly targeted terminology; not general search performance, Google rank, citation count, or independent AI retrieval. Atlas not returned in top ten; not a test of its primary research intent. No independent AI evaluation."
+  },
+  "fresh_source_lead": {
+    "title": "DiffHYPER: Differentiable Finite Element Framework for Region-Specific Multiaxial Hyperelastic Characterization of Human Brain Tissue",
+    "url": "https://arxiv.org/abs/2612.21848",
+    "status": "Retrieved as candidate preprint at position 3; full-text HTML inaccessible via web tool and follow-up citation query empty. No citation relationship or substantive claims verified.",
+    "next_action": "Content agents may assess relevance when normal public full text is accessible; do not assert a citation or publication."
+  },
+  "public_web_queries": [
+    "\"10.1007/s10439-026-04321-4\" repository accepted manuscript PMC eScholarship",
+    "\"10.64898/2026.10.12.758616\" published journal",
+    "\"10.1016/j.jmbbm.2025.107104\" CORE repository"
+  ],
+  "secondary_records": "Not retested; existing records and unresolved Scholar title mappings retained.",
+  "deployment": {
+    "status": "Ledger only; no new canonical resources or revisions, no deployment or indexing requests."
+  },
+  "validation": "JSON round trip, URL syntax and position checks; no front matter or public content changes; no site build."
+}
