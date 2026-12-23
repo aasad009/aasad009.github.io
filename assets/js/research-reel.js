@@ -21,9 +21,16 @@
       film.pause();state(false);return;
     }
     film.muted = true;
-    if (!film.getAttribute('src')) film.src = film.dataset.film;
+    if (!film.getAttribute('src')) {
+      const compact = film.dataset.compact;
+      const preferSmall = mobileData || matchMedia('(max-width: 740px)').matches ||
+        ['slow-2g', '2g', '3g'].includes(navigator.connection?.effectiveType) ||
+        !film.canPlayType('video/mp4; codecs="avc1.640033"');
+      film.src = compact && preferSmall ? compact : film.dataset.film;
+    }
+    const source = film.src;
     film.play().catch(e => {
-      if (film === videos[position] && e.name !== 'AbortError') {
+      if (film === videos[position] && source === film.src && e.name !== 'AbortError' && !film.error) {
         active = false;state(false);
       }
     });
@@ -49,6 +56,11 @@
       if (i===position && film.duration) tabs[i].style.setProperty('--played', (100*film.currentTime/film.duration)+'%');
     };
     film.onerror = () => {
+      if (film.dataset.compact && film.getAttribute('src') === film.dataset.film) {
+        film.src = film.dataset.compact;
+        if (i === position) playback();
+        return;
+      }
       if (i===position) {active=false;state(false);}
       film.removeAttribute('src');film.load();
     };
