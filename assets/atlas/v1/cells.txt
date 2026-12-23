@@ -1,0 +1,160 @@
+HuBMAP Human Reference Atlas • Anatomical Structures, Cell Types, plus Biomarkers (ASCT+B)
+Quardokus, Ellen, Bruce W. Herr II, Lisel Record, and Katy Börner. 2026. “HuBMAP ASCT+B Tables.” https://humanatlas.io/asctb-tables
+Source catalog https://cdn.humanatlas.io/digital-objects/catalog.json
+Adaptation of the 38 CSV tables cited below. All source tables and this extract are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). https://creativecommons.org/licenses/by/4.0/
+
+Paths begin with the source table topic. It groups related structures, including vessels and adjacent structures. Intermediate names come from the anatomical structure columns in source order. A repeated topic or adjacent duplicate name is collapsed. Lung paths rooted at the lung omit the broader respiratory tract ancestors. The final label identifies the reported cell type, with more specific subtypes included when supplied. A two-element path means the source named no finer region. Labels may include provisional terms or study-specific clusters.
+Rows without both anatomy and cell type were omitted. Whitespace and topic capitalization were standardized. Repeated paths were merged, including across the two full-term placenta releases. Biomarkers, IDs and other fields remain available in the cited originals. These reference associations do not establish cell counts, spatial boundaries, material properties or specimen-level correspondence.
+The Knee v1.4 catalog entry and downloaded table share the same DOI. The internal CSV version field reads v1.3.
+
+Brain (633 distinct paths in this table)
+Miller, Jeremy A., Kimberly Siletti, and Richard H. Scheuermann. 2026. "HuBMAP ASCT+B Tables. Brain v1.10." https://doi.org/10.48539/HBM557.CQWB.632.
+https://cdn.humanatlas.io/digital-objects/asct-b/allen-brain/v1.10/assets/asct-b-allen-brain.csv
+
+Blood/Pelvis (24 distinct paths in this table)
+Haniffa, Muzlifah A., Laura Jardine, and Sarah A. Teichmann. 2024. "HuBMAP ASCT+B Tables. Blood/Pelvis v1.4." https://doi.org/10.48539/HBM326.VLJC.467.
+https://cdn.humanatlas.io/digital-objects/asct-b/blood-pelvis/v1.4/assets/asct-b-vh-blood-pelvis.csv
+
+Blood Vasculature (3646 distinct paths in this table)
+Weber, Griffin, Sujin Lee, and Rajeev Malhotra. 2026. "HuBMAP ASCT+B Tables. Blood Vasculature v1.11." https://doi.org/10.48539/HBM837.SFMZ.439.
+https://cdn.humanatlas.io/digital-objects/asct-b/blood-vasculature/v1.11/assets/asct-b-vh-blood-vasculature.csv
+
+Bone Marrow (56 distinct paths in this table)
+Haniffa, Muzlifah A., Laura Jardine, Sarah A. Teichmann, and Dongmei Li. 2026. "HuBMAP ASCT+B Tables. Bone Marrow v1.7." https://doi.org/10.48539/HBM723.VJXT.964.
+https://cdn.humanatlas.io/digital-objects/asct-b/bone-marrow/v1.7/assets/asct-b-vh-bone-marrow.csv
+
+Bone Marrow/Pelvis (45 distinct paths in this table)
+Haniffa, Muzlifah A., Laura Jardine, and Sarah A. Teichmann. 2021. "HuBMAP ASCT+B Tables. Bone Marrow/Pelvis v1.3." https://doi.org/10.48539/HBM846.XXGG.898.
+https://cdn.humanatlas.io/digital-objects/asct-b/bonemarrow-pelvis/v1.3/assets/asct-b-vh-bonemarrow-pelvis.csv
+
+Eye (36 distinct paths in this table)
+Kruse, Angela, Kevin Schey, and Christine Curcio. 2026. "HuBMAP ASCT+B Tables. Eye v1.6." https://doi.org/10.48539/HBM964.GNNS.876.
+https://cdn.humanatlas.io/digital-objects/asct-b/eye/v1.6/assets/asct-b-vh-eye.csv
+
+Fallopian Tube (86 distinct paths in this table)
+O'Neill, Kathleen, and Stephen Fisher. 2026. "HuBMAP ASCT+B Tables. Fallopian Tube v1.6." https://doi.org/10.48539/HBM963.WXPM.625.
+https://cdn.humanatlas.io/digital-objects/asct-b/fallopian-tube/v1.6/assets/asct-b-fallopian-tube.csv
+
+Heart (219 distinct paths in this table)
+Lin, Shin, Marc Halushka, and Avinash Boppana. 2026. "HuBMAP ASCT+B Tables. Heart v1.7." https://doi.org/10.48539/HBM662.RRDP.687.
+https://cdn.humanatlas.io/digital-objects/asct-b/heart/v1.7/assets/asct-b-vh-heart.csv
+
+Kidney (78 distinct paths in this table)
+Jain, Sanjay, M. Todd Valerius, Yongqun He, Tarek El-Achkar, Michael Eadon, and Jeffrey Spraggins. 2026. "HuBMAP ASCT+B Tables. Kidney v1.9." https://doi.org/10.48539/HBM743.MJQV.789.
+https://cdn.humanatlas.io/digital-objects/asct-b/kidney/v1.9/assets/asct-b-vh-kidney.csv
+
+Knee (20 distinct paths in this table)
+Rowe, David, Martin Lotz, Peter Maye, and Dong-Guk Shin. 2026. "HuBMAP ASCT+B Tables. Knee v1.4." https://doi.org/10.48539/HBM354.DWML.238.
+https://cdn.humanatlas.io/digital-objects/asct-b/knee/v1.4/assets/asct-b-vh-knee.csv
+
+Large Intestine (1338 distinct paths in this table)
+Longacre, Teri A., John Hickey, and Yiing Lin. 2025. "HuBMAP ASCT+B Tables. Large Intestine v1.5." https://doi.org/10.48539/HBM779.MRXG.925.
+https://cdn.humanatlas.io/digital-objects/asct-b/large-intestine/v1.5/assets/asct-b-vh-large-intestine.csv
+
+Liver (33 distinct paths in this table)
+Masci, Anna Maria, Tim Kendall, and Ayako Suzuki. 2026. "HuBMAP ASCT+B Tables. Liver v1.6." https://doi.org/10.48539/HBM836.NQLW.556.
+https://cdn.humanatlas.io/digital-objects/asct-b/liver/v1.6/assets/asct-b-vh-liver.csv
+
+Lung (134 distinct paths in this table)
+Pryhuber, Gloria. 2026. "HuBMAP ASCT+B Tables. Lung v1.6." https://doi.org/10.48539/HBM459.QMXK.379.
+https://cdn.humanatlas.io/digital-objects/asct-b/lung/v1.6/assets/asct-b-vh-lung.csv
+
+Lymph Node (86 distinct paths in this table)
+Jorgensen, Marda, Andrea J. Radtke, and Natalie Rodriguez. 2024. "HuBMAP ASCT+B Tables. Lymph Node v1.4." https://doi.org/10.48539/HBM653.DWLS.438.
+https://cdn.humanatlas.io/digital-objects/asct-b/lymph-node/v1.4/assets/asct-b-vh-lymph-node.csv
+
+Lymph Vasculature (124 distinct paths in this table)
+Singhal, Dhruv, Maxim Itkin, and Avinash Boppana. 2026. "HuBMAP ASCT+B Tables. Lymph Vasculature v1.6." https://doi.org/10.48539/HBM456.NQPQ.293.
+https://cdn.humanatlas.io/digital-objects/asct-b/lymph-vasculature/v1.6/assets/asct-b-vh-lymph-vasculature.csv
+
+Main Bronchus (25 distinct paths in this table)
+Pryhuber, Gloria. 2026. "HuBMAP ASCT+B Tables. Main Bronchus v1.4." https://doi.org/10.48539/HBM295.WTKZ.986.
+https://cdn.humanatlas.io/digital-objects/asct-b/main-bronchus/v1.4/assets/asct-b-vh-main-bronchus.csv
+
+Mouth (87 distinct paths in this table)
+Byrd, Kevin M., Ellen M. Quardokus, Angelo Rosso Llantada, and Quinn Easter. 2026. "HuBMAP ASCT+B Tables. Mouth v1.3." https://doi.org/10.48539/HBM432.DZSS.392.
+https://cdn.humanatlas.io/digital-objects/asct-b/mouth/v1.3/assets/asct-b-vh-mouth.csv
+
+Muscular System (386 distinct paths in this table)
+Gustilo, Katherine S., and Griffin Weber. 2026. "Muscular System, v1.3." https://doi.org/10.48539/HBM556.MVMS.622.
+https://cdn.humanatlas.io/digital-objects/asct-b/muscular-system/v1.4/assets/asct-b-vh-muscular-system.csv
+
+Ovary (817 distinct paths in this table)
+O'Neill, Kathleen, Monica M Laronda, Jacqueline Maher, Veronica Gomez-Lobo, and Stephen Fisher. 2026. "HuBMAP ASCT+B Tables. Ovary v1.5." https://doi.org/10.48539/HBM856.RQZX.823.
+https://cdn.humanatlas.io/digital-objects/asct-b/ovary/v1.5/assets/asct-b-vh-ovary.csv
+
+Palatine tonsil (49 distinct paths in this table)
+Müller, Werner, Silvia Rüberg, and Andreas Bosio. 2026. "HuBMAP ASCT+B Tables. Palatine Tonsil v1.2." https://doi.org/10.48539/HBM225.MFHR.293.
+https://cdn.humanatlas.io/digital-objects/asct-b/palatine-tonsil/v1.2/assets/asct-b-vh-palatine-tonsil.csv
+
+Pancreas (29 distinct paths in this table)
+Campbell-Thompson, Martha, Adel Eskaros, and Diane Saunders. 2026. "HuBMAP ASCT+B Tables. Pancreas v1.5." https://doi.org/10.48539/HBM432.QVVS.288.
+https://cdn.humanatlas.io/digital-objects/asct-b/pancreas/v1.5/assets/asct-b-vh-pancreas.csv
+
+Peripheral Nervous System (123 distinct paths in this table)
+Ziogas, Ilias, Fahim Imam, Nazanin Ebrahimi, and Bernard de Bono. 2026. "HuBMAP ASCT+B Tables. Peripheral Nervous System v1.4." https://doi.org/10.48539/HBM522.KSSW.474.
+https://cdn.humanatlas.io/digital-objects/asct-b/peripheral-nervous-system/v1.4/assets/asct-b-vh-peripheral-nervous-system.csv
+
+Placenta Full Term (103 distinct paths in this table)
+Parast, Mana, Valentina Stanley, and Scott A Lindsay. 2026. "HuBMAP ASCT+B Tables. Placenta Full Term v1.4." https://doi.org/10.48539/HBM527.HMVD.247.
+https://cdn.humanatlas.io/digital-objects/asct-b/placenta/v1.4/assets/asct-b-vh-placenta.csv
+
+Placenta Full Term (97 distinct paths in this table)
+Parast, Mana, Valentina Stanley, and Scott A. Lindsay. 2024. "HuBMAP ASCT+B Tables. Placenta Full Term v1.1." https://doi.org/10.48539/HBM555.XTKB.342.
+https://cdn.humanatlas.io/digital-objects/asct-b/placenta-full-term/v1.1/assets/asct-b-vh-placenta-full-term.csv
+
+Prostate (10 distinct paths in this table)
+Strand, Douglas, Chad Vezina, and Emily Paterson-Rees. 2026. "HuBMAP ASCT+B Tables. Prostate v1.2." https://doi.org/10.48539/HBM588.GQZX.995.
+https://cdn.humanatlas.io/digital-objects/asct-b/prostate/v1.2/assets/asct-b-vh-prostate.csv
+
+Prostate Female (4 distinct paths in this table)
+Strand, Douglas, Chad Vezina, and Emily Paterson-Rees. 2026. "HuBMAP ASCT+B Tables. Prostate Female v1.0." https://doi.org/10.48539/HBM347.LQPD.594.
+https://cdn.humanatlas.io/digital-objects/asct-b/prostate-female/v1.0/assets/asct-b-vh-prostate-female.csv
+
+Skeleton (1072 distinct paths in this table)
+Gustilo, Katherine S, Griffin Weber, and Jie Zheng. 2026. "HuBMAP ASCT+B Tables. Skeleton v1.4." https://doi.org/10.48539/HBM245.LZZW.537.
+https://cdn.humanatlas.io/digital-objects/asct-b/skeleton/v1.4/assets/asct-b-vh-skeleton.csv
+
+Skin (63 distinct paths in this table)
+Ginty, Fiona, Jonhan Ho, Joel Sunshine, and Arivarasan Karunamurthy. 2026. "HuBMAP ASCT+B Tables. Skin v1.6." https://doi.org/10.48539/HBM539.LSRX.978.
+https://cdn.humanatlas.io/digital-objects/asct-b/skin/v1.7/assets/asct-b-vh-skin.csv
+
+Small Intestine (112 distinct paths in this table)
+Longacre, Teri, and John Hickey. 2026. "HuBMAP ASCT+B Tables. Small Intestine v1.5." https://doi.org/10.48539/HBM476.NBVL.432.
+https://cdn.humanatlas.io/digital-objects/asct-b/small-intestine/v1.5/assets/asct-b-vh-small-intestine.csv
+
+Spinal Cord (51 distinct paths in this table)
+Menon, Vilas. 2024. "HuBMAP ASCT+B Tables. Spinal Cord v1.1." https://doi.org/10.48539/HBM943.HDLM.983. December 15, 2024.
+https://cdn.humanatlas.io/digital-objects/asct-b/spinal-cord/v1.1/assets/asct-b-vh-spinal-cord.csv
+
+Spleen (132 distinct paths in this table)
+Jorgensen, Marda, Andrea J. Radtke, and Rebecca T. Beuschel. 2026. "HuBMAP ASCT+B Tables. Spleen v1.7." https://doi.org/10.48539/HBM576.DRDG.669.
+https://cdn.humanatlas.io/digital-objects/asct-b/spleen/v1.7/assets/asct-b-vh-spleen.csv
+
+Thymus (71 distinct paths in this table)
+Brusko, Maigan, Rebecca T. Beuschel, and Andrea J. Radtke. 2024. "HuBMAP ASCT+B Tables. Thymus v1.5." https://doi.org/10.48539/HBM682.DVWX.968.
+https://cdn.humanatlas.io/digital-objects/asct-b/thymus/v1.5/assets/asct-b-vh-thymus.csv
+
+Trachea (23 distinct paths in this table)
+Gloria Pryhuber. 2026. HuBMAP ASCT+B Tables. Trachea v1.1. https://doi.org/10.48539/HBM862.ZQRC.294
+https://cdn.humanatlas.io/digital-objects/asct-b/trachea/v1.1/assets/asct-b-vh-trachea.csv
+
+Ureter (15 distinct paths in this table)
+Strand, Douglas, and Emily Paterson-Rees. 2026. "HuBMAP ASCT+B Tables. Ureter v1.1." https://doi.org/10.48539/HBM549.WMDV.824.
+https://cdn.humanatlas.io/digital-objects/asct-b/ureter/v1.1/assets/ASCT-B_VH_Ureter.csv
+
+Urethra Female (19 distinct paths in this table)
+Strand, Douglas, Chad Vezina, and Emily Paterson-Rees. 2026. "HuBMAP ASCT+B Tables. Urethra Female v1.0." https://doi.org/10.48539/HBM322.QLLX.556.
+https://cdn.humanatlas.io/digital-objects/asct-b/urethra-female/v1.0/assets/asct-b-vh-urethra-female.csv
+
+Urethra Male (6 distinct paths in this table)
+Strand, Douglas, Chad Vezina, and Emily Paterson-Rees. 2026. "HuBMAP ASCT+B Tables. Urethra Male v1.0." https://doi.org/10.48539/HBM626.ZGZQ.547.
+https://cdn.humanatlas.io/digital-objects/asct-b/urethra-male/v1.0/assets/asct-b-vh-urethra-male.csv
+
+Urinary Bladder (11 distinct paths in this table)
+Strand, Douglas, and Emily Paterson-Rees. 2026. "HuBMAP ASCT+B Tables. Urinary Bladder v1.1." https://doi.org/10.48539/HBM654.HFWG.638.
+https://cdn.humanatlas.io/digital-objects/asct-b/urinary-bladder/v1.1/assets/ASCT-B_VH_Urinary_Bladder.csv
+
+Uterus (398 distinct paths in this table)
+O'Neill, Kathleen. 2026. "HuBMAP ASCT+B Tables. Uterus v1.4." https://doi.org/10.48539/HBM654.KDKV.576.
+https://cdn.humanatlas.io/digital-objects/asct-b/uterus/v1.4/assets/ASCT-B_VH_Uterus.csv

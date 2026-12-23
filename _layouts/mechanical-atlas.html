@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ page.lang }}" dir="{{ page.dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#081e2b">
+{% include seo.html %}
+<link rel="icon" type="image/svg+xml" href="/assets/atlas/mark.svg">
+<link rel="stylesheet" href="/assets/atlas/atlas.css?v=10">
+<link rel="preload" href="/assets/atlas/v1/atlas.json" as="fetch" crossorigin>
+{% if page.lang == "fa" %}<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">{% endif %}
+<script defer src="/assets/atlas/structure.js?v=10"></script>
+<script defer src="/assets/atlas/render.js?v=10"></script>
+<script defer src="/assets/atlas/atlas.js?v=10"></script>
+</head>
+<body>{{ content }}</body>
+</html>
