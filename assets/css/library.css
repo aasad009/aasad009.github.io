@@ -259,3 +259,22 @@ html { scroll-padding-top: 82px; }
 .lang-fa .nav-inner .nav-actions { margin-inline-start:auto; }
 .lang-fa .library-article .topic-content li { unicode-bidi:plaintext; }
 .library-article .topic-content > bdi[dir=ltr] { display:block; margin-block:1em; color:#113e51; text-align:center; }
+
+/* Keep the chart, axis labels and model key clear of the film edges. */
+.homepage .reel-stage video[data-film*="/atlas."] {
+  mask-image:linear-gradient(to right,transparent,black 5%,black 95%,transparent);
+}
+@media(max-width:720px) {
+  .homepage .reel-stage video { max-width:100%; }
+  .homepage .reel-stage { margin-bottom:22px; }
+  .homepage .reel-controls { bottom:-21px; }
+}
+
+/* Reserve the tallest translation, even when captions wrap during auto-advance. */
+.homepage .film-summaries { display:grid; }
+.homepage .film-summaries > article { grid-area:1 / 1; min-width:0; }
+.homepage .film-summaries > article[hidden] { display:block !important; visibility:hidden; pointer-events:none; }
+@media(min-width:721px) {
+  .homepage .reel-stage { padding-bottom:24px; }
+  .homepage .reel-controls { bottom:8px; }
+}

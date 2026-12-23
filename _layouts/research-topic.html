@@ -4,8 +4,8 @@ layout: default
 {% assign is_fa = false %}{% if page.lang == 'fa' %}{% assign is_fa = true %}{% endif %}
 <main class="topic-page{% if page.url contains '/research/library/' %} library-article{% endif %}">
   <header class="topic-hero">
-    <canvas id="field"></canvas>
-    <div class="container topic-hero-inner">
+    <div class="container topic-hero-inner reel-heading">
+      <div class="reel-copy">
       {% if page.url contains '/research/library/' %}
       {% if is_fa %}<a class="breadcrumb" href="{{ '/fa/research/library/' | relative_url }}">یادداشت‌ها و ابزارها ←</a>{% else %}<a class="breadcrumb" href="{{ '/research/library/' | relative_url }}">← Articles &amp; tools</a>{% endif %}
       {% else %}
@@ -15,6 +15,8 @@ layout: default
       <h1>{{ page.title }}</h1>
       <p class="topic-lede">{{ page.lede }}</p>
       {% if page.topic_terms %}<div class="topic-terms">{% for term in page.topic_terms %}<span>{{ term }}</span>{% endfor %}</div>{% endif %}
+      </div>
+      {% assign fa = is_fa %}{% include compact-reel.html %}
     </div>
   </header>
   <article class="topic-content container">

@@ -3,7 +3,8 @@ layout: default
 ---
 {% assign fa = false %}{% if page.lang == 'fa' %}{% assign fa = true %}{% endif %}
 <main class="archive" data-archive>
-  <header class="archive-head container">
+  <header class="archive-head container reel-heading">
+      <div class="reel-copy">
     <span class="kicker">{% if fa %}کتابخانهٔ بیومکانیک محاسباتی{% else %}Computational mechanics library{% endif %}</span>
     <h1>{{ page.title | escape }}</h1>
     <p>{% if fa %}یادداشت‌های فنی، مثال‌های حل‌شده و پرسش و پاسخ‌ها را به فارسی یا انگلیسی جست‌وجو کنید. برای بررسی شواهد پژوهشی به <a href="#studies">منابع اصلی</a> مراجعه کنید.{% else %}Search technical guides, worked examples and research Q&amp;A. These are educational resources. For the underlying evidence, see the <a href="#studies">original studies</a>.{% endif %}</p>
@@ -22,6 +23,8 @@ layout: default
       </div>
     </form>
     <noscript>{% if fa %}برای جست‌وجو از قابلیت یافتن در صفحهٔ مرورگر استفاده کنید.{% else %}Use Find in Page to search the complete list below.{% endif %}</noscript>
+      </div>
+      {% include compact-reel.html %}
   </header>
   <section class="container archive-body" aria-labelledby="list-heading">
     <div class="list-heading">

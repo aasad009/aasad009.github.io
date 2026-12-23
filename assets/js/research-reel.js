@@ -5,11 +5,13 @@
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const mobileData = navigator.connection?.saveData;
   const videos = [...root.querySelectorAll('video')];
-  const cards = [...root.querySelectorAll('article')];
+  const cards = [...root.querySelectorAll('.film-summaries > *')];
   const tabs = [...root.querySelectorAll('.reel-tabs button')];
   const stage = root.querySelector('.reel-stage');
   const play = root.querySelector('[data-play]');
-  let position = 0, active = !reduced.matches && !mobileData, visible = true;
+  const mini = root.classList.contains('mini-reel');
+  let position = Number(root.dataset.start || 0);
+  let active = !mini && !reduced.matches && !mobileData, visible = !('IntersectionObserver' in window);
   function state(playing) {
     play.setAttribute('aria-label', playing ? (fa?'مکث':'Pause') : (fa?'پخش':'Play'));
     play.querySelector('path').setAttribute('d', playing ? 'M5 4h5v16H5zM14 4h5v16h-5z' : 'M6 4v16l14-8z');
@@ -68,6 +70,23 @@
   });
   root.querySelectorAll('[data-shift]').forEach(b => b.onclick=()=>select(position+Number(b.dataset.shift)));
   play.onclick = () => {active = videos[position].paused;playback();};
+  if (mini) {
+    videos.forEach(film => film.onclick = () => play.click());
+    const expand = root.querySelector('[data-expand]');
+    if (document.fullscreenEnabled && root.requestFullscreen) {
+      expand.hidden = false;
+      expand.onclick = () => {
+        const action = document.fullscreenElement === root ? document.exitFullscreen() : root.requestFullscreen();
+        action.catch(() => { expand.hidden = true; });
+      };
+      document.addEventListener('fullscreenchange', () => {
+        const full = document.fullscreenElement === root;
+        expand.setAttribute('aria-label', full ? (fa?'خروج از تمام‌صفحه':'Exit full screen') : (fa?'تمام‌صفحه':'Full screen'));
+        expand.querySelector('path').setAttribute('d', full ?
+          'M9 3v6H3m18 0h-6V3m0 18v-6h6M3 15h6v6' : 'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6');
+      });
+    }
+  }
   let start;
   stage.addEventListener('touchstart', e => {start = e.touches.length===1 ? e.touches[0] : null;},{passive:true});
   stage.addEventListener('touchend', e => {
@@ -85,5 +104,5 @@
     visible=entry.isIntersecting;playback();
   },{threshold:0}).observe(root);
   root.querySelector('.reel-controls').hidden=root.querySelector('.reel-tabs').hidden=false;
-  select(0);
+  select(position);
 })();

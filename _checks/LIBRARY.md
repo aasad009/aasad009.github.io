@@ -50,3 +50,7 @@ lede: "ترجمهٔ مقدمهٔ مطلب"
 Translate the full text, headings, tables, examples, interactive form text and results, caveats and link labels. Keep the article's data, code, equations, quantities, units, references and anchors. Use left-to-right isolation for math inside Persian paragraphs. Avoid bare vertical bars in Markdown formulas outside code, since Kramdown can misinterpret them as table delimiters. Use `&#124;` where needed. Point translated local reading links at the Persian pages. Keep shared downloads and scripts at their original absolute paths.
 
 Before release, run the built-site check above. It checks both complete inventories, the number of headings, table rows and code blocks, the correct language links, canonical and alternate URLs, diagrams, and the newest five articles. Review translated paragraphs and scientific claims against their sources as well. A missing or incomplete pair must be completed before the coordinated merge.
+
+## Research films
+
+The shared layout adds the three research films automatically. Set `library_topic` on the English article so both editions open with the same relevant film. The article title remains the sole H1. The compact player loads a single preview and waits for the reader to start playback. The built-site check verifies these properties and paired film selection.

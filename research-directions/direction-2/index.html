@@ -1,3 +1,6 @@
+---
+layout: none
+---
 <!DOCTYPE html>
 
 <html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
@@ -116,8 +119,18 @@ header p,.lede{color:#dce6d7!important}
 .soma-path>div{min-width:0;border:1px solid #cddccc;border-radius:10px;padding:10px 9px;background:#fffdf5}.soma-path span{display:block;font-size:9px;font-weight:800;letter-spacing:.7px;color:#558069}.soma-path strong{font-size:13px;color:#254b38;line-height:1.35;display:block;margin:7px 0 3px}.soma-path small{font-size:11px;color:#597261;line-height:1.4;display:block}.soma-path>b{color:#517c5a;font-size:19px;align-self:center;text-align:center}
 .soma-bridge .soma-caution{border-left:3px solid #b68c4e;background:#f7eed9;border-radius:0 6px 6px 0;padding:10px 14px;margin-top:9px!important;font-size:12px!important}
 @media(max-width:760px){.soma-bridge{padding:16px}.soma-bridge-top{grid-template-columns:1fr;gap:13px}.soma-path{grid-template-columns:1fr;gap:5px}.soma-path>b{transform:rotate(90deg);font-size:17px;padding:0;line-height:1;text-align:center}.soma-play-links a{text-align:left}.soma-bridge h3{font-size:20px!important}}
-</style><link href="../assets/rainforest-audio.css" rel="stylesheet"/></head><body><nav class="return-nav"><a href="../">← Return to the connected research pathway</a><a href="#full-proposal">Read full proposal ↓</a></nav><span aria-hidden="true" id="top-of-demo"></span><main>
-<header><div><div class="kicker">CONSTITUTIVE ATLAS × EVOLUTIONARY BIOMECHANICS</div><h1>When do soft tissues change our interpretation of joint function?</h1><div style="background:rgba(117,221,204,.1);border:1px solid #316b69;padding:12px 16px;border-radius:12px;color:#b8e5e0;margin:16px 0 20px;font:14px system-ui"><strong>Evolutionary hypothesis:</strong> the same fossil skeletal geometry can support multiple plausible tissue anatomies/material laws. Compare whether a functional contrast remains robust when mechanics is uncertain. These examples do not represent measured fossil soft tissues.</div><p>Select one mechanical response for each tissue. <b style="color:#f2ffff">All four selections together</b> determine the joint's admissible movement.</p><div class="evo-accuracy-banner">MODEL LIMIT: The 2-DOF hip, PCA tissue priors, and shaded prior regions are illustrative—not tegu/opossum measurements or validated fossil reconstructions.</div></div><div class="scope">Interactive demonstration<br/><strong>PCA atlas → tissue mechanics → joint motion</strong></div></header>
+</style><link href="../assets/rainforest-audio.css" rel="stylesheet"/>
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="stylesheet" href="/assets/css/compact-reel.css?v={{ site.asset_version }}">
+<script defer src="/assets/js/research-reel.js?v={{ site.asset_version }}"></script>
+<style>.direction-feature{justify-self:center;width:100%;max-width:440px}.direction-feature .scope{margin-top:12px;text-align:center;max-width:none}</style>
+</head><body><nav class="return-nav"><a href="../">← Return to the connected research pathway</a><a href="#full-proposal">Read full proposal ↓</a></nav><span aria-hidden="true" id="top-of-demo"></span><main>
+<header class="standalone-reel-intro"><div><div class="kicker">CONSTITUTIVE ATLAS × EVOLUTIONARY BIOMECHANICS</div><h1>When do soft tissues change our interpretation of joint function?</h1><div style="background:rgba(117,221,204,.1);border:1px solid #316b69;padding:12px 16px;border-radius:12px;color:#b8e5e0;margin:16px 0 20px;font:14px system-ui"><strong>Evolutionary hypothesis:</strong> the same fossil skeletal geometry can support multiple plausible tissue anatomies/material laws. Compare whether a functional contrast remains robust when mechanics is uncertain. These examples do not represent measured fossil soft tissues.</div><p>Select one mechanical response for each tissue. <b style="color:#f2ffff">All four selections together</b> determine the joint's admissible movement.</p><div class="evo-accuracy-banner">MODEL LIMIT: The 2-DOF hip, PCA tissue priors, and shaded prior regions are illustrative—not tegu/opossum measurements or validated fossil reconstructions.</div></div>
+<div class="direction-feature">
+{% assign fa = false %}
+{% include compact-reel.html start=2 %}
+<div class="scope">Interactive demonstration<br/><strong>PCA atlas → tissue mechanics → joint motion</strong></div>
+</div></header>
 <div class="topline"><span class="tiny-circle">1</span> Select a response for each tissue <span class="arrow">→</span> <span>Selections are retained when switching tabs</span><span class="step2"><span class="tiny-circle">2</span> The joint updates from all four</span></div>
 <nav aria-label="Choose tissue atlas" class="tabs" id="tabs"></nav>
 <div class="layout">
