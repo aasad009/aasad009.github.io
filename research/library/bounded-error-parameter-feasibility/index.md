@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/bounded-error-parameter-feasibility/
+alternate_url: /fa/research/library/bounded-error-parameter-feasibility/
 lang: en
 dir: ltr
 title: "Bounded-error parameter feasibility for Mooney–Rivlin and Neo-Hookean models"

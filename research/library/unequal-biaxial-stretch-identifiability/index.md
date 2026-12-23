@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/unequal-biaxial-stretch-identifiability/
+alternate_url: /fa/research/library/unequal-biaxial-stretch-identifiability/
 lang: en
 dir: ltr
 title: "Can a single unequal biaxial test identify two Mooney–Rivlin parameters?"
@@ -45,7 +46,7 @@ Assume independent, zero-mean nominal-stress errors of known standard deviation 
 
 The last row describes a plane-strain-like deformation with a measured constraint reaction on the y axis, not an ordinary uniaxial test with a free lateral surface. The example also shows that a larger determinant does not necessarily minimize every marginal parameter variance. No optimum over a feasible continuous stretch domain is claimed.
 
-To reproduce the table, evaluate A and B, build J, and compute the determinant. For the stated noise SD, the marginal standard deviations equal the Euclidean norms of the second and first columns of J, respectively, divided by |det J|, with the stress SD restored as a multiplicative factor. Independent central differences of the reduced energy for unit coefficient vectors check all sixteen sensitivities in this table; the maximum absolute discrepancy is below 5 × 10⁻¹⁰ using a stretch step of 10⁻⁵.
+To reproduce the table, evaluate A and B, build J, and compute the determinant. For the stated noise SD, the marginal standard deviations equal the Euclidean norms of the second and first columns of J, respectively, divided by &#124;det J&#124;, with the stress SD restored as a multiplicative factor. Independent central differences of the reduced energy for unit coefficient vectors check all sixteen sensitivities in this table; the maximum absolute discrepancy is below 5 × 10⁻¹⁰ using a stretch step of 10⁻⁵.
 
 ## Practical interpretation and limitations
 

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/plane-stress-hyperelastic-thickness-stretch/
+alternate_url: /fa/research/library/plane-stress-hyperelastic-thickness-stretch/
 lang: en
 dir: ltr
 title: "How do you eliminate thickness stretch in a compressible hyperelastic plane-stress model?"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/lateral-constraint-soft-material-compression/
+alternate_url: /fa/research/library/lateral-constraint-soft-material-compression/
 lang: en
 dir: ltr
 title: "How lateral constraints bias stiffness identification in soft-material compression"

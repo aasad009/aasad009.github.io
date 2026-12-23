@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/ultrasound-plane-motion-elastography/
+alternate_url: /fa/research/library/ultrasound-plane-motion-elastography/
 lang: en
 dir: ltr
 title: "Can 2D ultrasound displacement measurements support 3D hyperelastic inversion?"

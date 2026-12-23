@@ -7,7 +7,7 @@ layout: default
     <canvas id="field"></canvas>
     <div class="container topic-hero-inner">
       {% if page.url contains '/research/library/' %}
-      <a class="breadcrumb" href="{{ '/research/library/' | relative_url }}">← Articles &amp; tools</a>
+      {% if is_fa %}<a class="breadcrumb" href="{{ '/fa/research/library/' | relative_url }}">یادداشت‌ها و ابزارها ←</a>{% else %}<a class="breadcrumb" href="{{ '/research/library/' | relative_url }}">← Articles &amp; tools</a>{% endif %}
       {% else %}
       <a class="breadcrumb" href="{% if is_fa %}{{ '/fa/#research' | relative_url }}{% else %}{{ '/#research' | relative_url }}{% endif %}">{% if is_fa %}← حوزه‌های پژوهشی{% else %}← Research themes{% endif %}</a>
       {% endif %}
@@ -18,7 +18,9 @@ layout: default
     </div>
   </header>
   <article class="topic-content container">
-    {% if page.url contains '/research/library/' %}{% include graphical-abstract.html doc=page full=true %}{% endif %}
+    {% if page.url contains '/research/library/' %}{% assign diagram_source = page %}
+    {% if is_fa %}{% assign diagram_source = site.pages | where: 'url', page.alternate_url | first %}{% endif %}
+    {% include graphical-abstract.html doc=diagram_source full=true %}{% endif %}
     {{ content }}
     {% if page.related_pages %}<section class="topic-related"><h2>{% if is_fa %}صفحات مرتبط{% else %}Related pages{% endif %}</h2><div class="topic-related-grid">{% for item in page.related_pages %}<a class="card" href="{{ item.url | relative_url }}"><strong>{{ item.title }}</strong><span>{{ item.description }}</span></a>{% endfor %}</div></section>{% endif %}
   </article>

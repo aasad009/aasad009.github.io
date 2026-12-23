@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/bulk-hyperelastic-calibration-lattice-impact/
+alternate_url: /fa/research/library/bulk-hyperelastic-calibration-lattice-impact/
 lang: en
 dir: ltr
 title: "When can bulk hyperelastic calibration predict lattice impact?"

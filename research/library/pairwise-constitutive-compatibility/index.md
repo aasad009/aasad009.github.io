@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/pairwise-constitutive-compatibility/
+alternate_url: /fa/research/library/pairwise-constitutive-compatibility/
 lang: en
 dir: ltr
 title: "Why pairwise hyperelastic compatibility is not transitive"

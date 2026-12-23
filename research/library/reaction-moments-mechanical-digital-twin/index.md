@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/reaction-moments-mechanical-digital-twin/
+alternate_url: /fa/research/library/reaction-moments-mechanical-digital-twin/
 lang: en
 dir: ltr
 title: "Using reaction moments to validate heterogeneous mechanical digital twins"

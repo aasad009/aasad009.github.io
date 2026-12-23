@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/fixed-design-bootstrap-hyperelastic-calibration/
+alternate_url: /fa/research/library/fixed-design-bootstrap-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Fixed-design bootstrap for hyperelastic parameter uncertainty"

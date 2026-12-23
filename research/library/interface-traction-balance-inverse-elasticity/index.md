@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/interface-traction-balance-inverse-elasticity/
+alternate_url: /fa/research/library/interface-traction-balance-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Checking internal interface traction balance in physics-informed inverse elasticity"

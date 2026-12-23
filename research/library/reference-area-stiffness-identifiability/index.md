@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/reference-area-stiffness-identifiability/
+alternate_url: /fa/research/library/reference-area-stiffness-identifiability/
 lang: en
 dir: ltr
 title: "Can additional tensile loading identify stiffness when specimen area is uncertain?"

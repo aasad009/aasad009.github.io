@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/correlated-measurement-noise-inverse-elasticity/
+alternate_url: /fa/research/library/correlated-measurement-noise-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Correlated measurement noise in full-field inverse elasticity"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/rotation-consistency-physics-informed-inverse-elasticity/
+alternate_url: /fa/research/library/rotation-consistency-physics-informed-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Rotation consistency in physics-informed inverse elasticity"

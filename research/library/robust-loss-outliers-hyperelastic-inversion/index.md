@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/robust-loss-outliers-hyperelastic-inversion/
+alternate_url: /fa/research/library/robust-loss-outliers-hyperelastic-inversion/
 lang: en
 dir: ltr
 title: "Robust loss functions and outliers in hyperelastic parameter identification"
@@ -17,8 +18,8 @@ The published study by Asadi and Laksari (2025), [Optimal experimental design fo
 
 Write a scalar standardized residual as r_i = (y_i − f_i(θ))/s_i, where y_i is the observed stress, f_i is the model prediction, and s_i is a positive independently estimated error scale in the same stress units. For independent observations, least squares minimizes the sum of r_i²/2. Huber regression instead minimizes the sum of ρδ(r_i), where δ > 0:
 
-- For |r| ≤ δ, ρδ(r) = r²/2.
-- For |r| > δ, ρδ(r) = δ|r| − δ²/2.
+- For &#124;r&#124; ≤ δ, ρδ(r) = r²/2.
+- For &#124;r&#124; > δ, ρδ(r) = δ&#124;r&#124; − δ²/2.
 
 The derivative ψδ(r) is r within the quadratic region and δ times sign(r) outside it. Thus large standardized residuals have bounded residual score. In a nonlinear calibration, their contributions to the parameter gradient are still proportional to the corresponding scaled stress sensitivities J_i/s_i. Robust residual penalties do not bound those sensitivities or repair missing independent loading directions.
 

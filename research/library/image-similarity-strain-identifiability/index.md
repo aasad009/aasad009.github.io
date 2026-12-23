@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/image-similarity-strain-identifiability/
+alternate_url: /fa/research/library/image-similarity-strain-identifiability/
 lang: en
 dir: ltr
 title: "Does a good image registration score establish accurate finite strain?"

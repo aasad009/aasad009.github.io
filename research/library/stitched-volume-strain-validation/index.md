@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/stitched-volume-strain-validation/
+alternate_url: /fa/research/library/stitched-volume-strain-validation/
 lang: en
 dir: ltr
 title: "How can volume-stitching artifacts bias strain reconstruction?"

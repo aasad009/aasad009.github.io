@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/measurement-order-linear-drift-hyperelastic-calibration/
+alternate_url: /fa/research/library/measurement-order-linear-drift-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Can measurement order reduce the effect of linear force drift in hyperelastic calibration?"

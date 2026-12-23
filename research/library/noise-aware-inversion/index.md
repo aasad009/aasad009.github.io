@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/noise-aware-inversion/
+alternate_url: /fa/research/library/noise-aware-inversion/
 lang: en
 dir: ltr
 title: "Noise-aware hyperelastic inverse problems"

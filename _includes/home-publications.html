@@ -40,7 +40,7 @@
               </time>
               <span class="pub-journal">{{ entry.journal | escape }}</span>
             </div>
-            <h3><a lang="{{ entry.lang }}" dir="{{ entry.dir | default: 'ltr' }}" href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
+            <h3><a lang="{{ entry.lang }}" dir="{% if entry.lang == 'fa' %}rtl{% else %}ltr{% endif %}" href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
             <p class="publication-authors">{% if entry.lang == 'fa' %}{{ entry.authors | join: ' و ' | escape }}{% else %}<bdi dir="ltr">{{ paper.authors | join: ' and ' | escape }}</bdi>{% endif %}</p>
             <div class="publication-actions">
               <a class="pill primary-link" href="{{ entry.url | relative_url }}">{% if entry.lang == 'fa' %}خلاصهٔ فارسی{% elsif fa %}صفحهٔ پژوهش (انگلیسی){% elsif paper.journal contains 'preprint' %}Preprint details{% else %}Paper details{% endif %}</a>

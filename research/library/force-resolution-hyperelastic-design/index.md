@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/force-resolution-hyperelastic-design/
+alternate_url: /fa/research/library/force-resolution-hyperelastic-design/
 lang: en
 dir: ltr
 title: "How much force resolution is needed for hyperelastic parameter identification?"
@@ -39,7 +40,7 @@ For a single tensile state, the rounding-only modulus half-width before imposing
 
 For a multi-parameter material model, let JF be the force–parameter Jacobian. If measurement noise before digitization is approximately independent Gaussian with standard deviation σ, the probability of a particular rounded value y for predicted force F(θ) is
 
-Pr(y | θ) = Φ((y + q/2 − F(θ))/σ) − Φ((y − q/2 − F(θ))/σ),
+Pr(y &#124; θ) = Φ((y + q/2 − F(θ))/σ) − Φ((y − q/2 − F(θ))/σ),
 
 where Φ is the standard normal cumulative distribution. This assumes fixed known q and σ, no clipping, and rounding to the nearest increment. The likelihood uses bin probabilities rather than treating every displayed number as an exact continuous measurement. In the rounding-only limit, intersect the force-bin constraints for all observations. The resulting feasible parameter region can be broad even when JF has full rank. With correlated noise, use a joint observation model rather than multiplying marginal probabilities.
 

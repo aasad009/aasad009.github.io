@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/reproducing-published-hyperelastic-experimental-design/
+alternate_url: /fa/research/library/reproducing-published-hyperelastic-experimental-design/
 lang: en
 dir: ltr
 title: "Reproducing the published hyperelastic experimental-design calculations"
@@ -44,7 +45,7 @@ j(λ) = [2(λ − λ⁻²), 2(1 − λ⁻³)].
 
 For two scalar observations, stack the rows as J. With consistent parameter and stress units, the unweighted metrics displayed in the mapping script satisfy
 
-* √det(JᵀJ) = |det(J)| = s₁s₂;
+* √det(JᵀJ) = &#124;det(J)&#124; = s₁s₂;
 * √cond₂(JᵀJ) = s₁/s₂ for full column rank,
 
 where s₁ and s₂ are the singular values of J. A numerically stable check uses singular values directly rather than forming the Gram matrix for the condition number.

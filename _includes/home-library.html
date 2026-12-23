@@ -1,21 +1,7 @@
 {% assign fa = false %}{% if page.lang == 'fa' %}{% assign fa = true %}{% endif %}
 {% assign archive = '/research/library/' %}{% if fa %}{% assign archive = '/fa/research/library/' %}{% endif %}
-<header class="hero home-intro">
-  <canvas id="field" aria-hidden="true"></canvas>
-  {% include science-background.html %}
-  <div class="container hero-content">
-    <div class="hero-copy">
-      <div class="eyebrow">{% if fa %}امیررضا اسدی · دانشجوی دکتری مهندسی مکانیک · دانشگاه کالیفرنیا، ریورساید{% else %}Amirreza Asadi · PhD Candidate · UC Riverside{% endif %}</div>
-      <h1><span class="gradient-text">{% if fa %}بیومکانیک محاسباتی{% else %}Computational biomechanics{% endif %}</span></h1>
-      <p class="hero-subtitle">{% if fa %}از تصاویر پزشکی و داده‌های تغییر شکل برای تهیهٔ نقشهٔ خواص مکانیکی غیرخطی بافت نرم استفاده می‌کنم.{% else %}I use medical images and deformation measurements to map the nonlinear mechanical properties of soft tissue.{% endif %}</p>
-      <div class="hero-actions">
-        <a class="button primary" href="{{ archive | relative_url }}">{% if fa %}همهٔ یادداشت‌ها{% else %}Browse articles{% endif %}</a>
-        <a class="button secondary" href="#tools">{% if fa %}ابزارهای تعاملی{% else %}Interactive tools{% endif %}</a>
-        <a class="shortcut" href="#publications">{% if fa %}مقالات علمی ←{% else %}Publications →{% endif %}</a>
-      </div>
-    </div>
-  </div>
-</header>
+{% assign local_root = '' %}{% if fa %}{% assign local_root = '/fa' %}{% endif %}
+{% include research-reel.html %}
 <section id="articles" class="latest" aria-labelledby="articles-title">
   <div class="container">
     <div class="list-heading">
@@ -34,11 +20,11 @@
       <a href="{{ archive | relative_url }}?topic={{ subject.id }}">{{ subject[page.lang] }}</a>
     {% endfor %}</div>
     <div class="home-questions">
-      <h3>{% if fa %}پرسش و پاسخ پژوهشی (انگلیسی){% else %}Research Q&amp;A{% endif %}</h3>
+      <h3>{% if fa %}پرسش و پاسخ پژوهشی{% else %}Research Q&amp;A{% endif %}</h3>
       <ul>
-        <li><a href="/research/library/questions/oed/" hreflang="en">{% if fa %}کدام بارگذاری‌ها شناسایی پارامترها را آسان‌تر می‌کنند؟{% else %}Which loads make material parameters easier to identify?{% endif %}</a></li>
-        <li><a href="/research/library/questions/piunet/" hreflang="en">{% if fa %}چگونه می‌توان خواص بافت را از تصاویر تغییر شکل برآورد کرد؟{% else %}How can images of deformation reveal tissue properties?{% endif %}</a></li>
-        <li><a href="/research/library/questions/atlas/" hreflang="en">{% if fa %}کدام مدل‌های رفتاری با داده‌های آزمایش سازگارند؟{% else %}Which material models agree with the measurements?{% endif %}</a></li>
+        <li><a href="{{ local_root }}/research/library/questions/oed/">{% if fa %}کدام بارگذاری‌ها شناسایی پارامترها را آسان‌تر می‌کنند؟{% else %}Which loads make material parameters easier to identify?{% endif %}</a></li>
+        <li><a href="{{ local_root }}/research/library/questions/piunet/">{% if fa %}چگونه می‌توان خواص بافت را از تصاویر تغییر شکل برآورد کرد؟{% else %}How can images of deformation reveal tissue properties?{% endif %}</a></li>
+        <li><a href="{{ local_root }}/research/library/questions/atlas/">{% if fa %}کدام مدل‌های رفتاری با داده‌های آزمایش سازگارند؟{% else %}Which material models agree with the measurements?{% endif %}</a></li>
       </ul>
     </div>
   </div>
@@ -47,17 +33,17 @@
   <div class="container">
     <h2 id="tools-title">{% if fa %}ابزارهای تعاملی{% else %}Interactive tools{% endif %}</h2>
     <div class="tool-list">
-      <a href="{{ '/research/library/mooney-rivlin-two-test-design-calculator/' | relative_url }}" hreflang="en">
+      <a href="{{ local_root }}/research/library/mooney-rivlin-two-test-design-calculator/">
         <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M4 2v30h40M7 28Q29 26 39 3M7 28Q27 19 40 15"/><circle cx="28" cy="17" r="2.7"/><circle cx="40" cy="15" r="2.7"/></svg>
         <h3>{% if fa %}ماشین‌حساب مونی–ریولین{% else %}Mooney–Rivlin calculator{% endif %}</h3>
-        <span>{% if fa %}دو آزمون کشش را با توجه به محدودهٔ بارگذاری و نویز مقایسه کنید. (انگلیسی){% else %}Compare two stretch tests under different loading limits and noise levels.{% endif %}</span>
+        <span>{% if fa %}دو آزمون کشش را با توجه به محدودهٔ بارگذاری و نویز مقایسه کنید.{% else %}Compare two stretch tests under different loading limits and noise levels.{% endif %}</span>
       </a>
       <a href="{% if fa %}/fa{% endif %}/publications/optimal-experimental-design/#interactive-demo">
         <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M5 5Q22 50 43 5"/><circle cx="9" cy="14" r="3"/><circle cx="23" cy="27" r="3"/><circle cx="34" cy="21" r="3"/><circle cx="40" cy="11" r="3"/></svg>
         <h3>{% if fa %}شبیه‌سازی نمونه‌برداری{% else %}Sampling simulation{% endif %}</h3>
         <span>{% if fa %}نقاط اندازه‌گیری را جابه‌جا کنید و تأثیر آن را بر دقت برآورد پارامترها ببینید.{% else %}Move the measurement points and see how they affect parameter estimates.{% endif %}</span>
       </a>
-      <a href="{% if fa %}/fa/publications/pi-unet/#piunet-convergence-demo{% else %}/piunet/index.html{% endif %}">
+      <a href="/piunet/index.html{% if fa %}?lang=fa{% endif %}">
         <svg viewBox="0 0 48 36" aria-hidden="true"><path d="m24 2 19 9-19 9-19-9zM5 18l19 9 19-9M5 25l19 9 19-9"/><circle cx="24" cy="11" r="3"/></svg>
         <h3>{% if fa %}نمایش سه‌بعدی <bdi>PI-UNet</bdi>{% else %}3D PI-UNet viewer{% endif %}</h3>
         <span>{% if fa %}در مراحل مختلف بازسازی، نقشه‌های پیش‌بینی‌شده را با مقادیر مرجع مقایسه کنید.{% else %}Compare predicted tissue properties with the reference maps at each saved iteration.{% endif %}</span>

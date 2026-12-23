@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/biomechanical-imaging-benchmarks/
+alternate_url: /fa/research/library/biomechanical-imaging-benchmarks/
 lang: en
 dir: ltr
 title: "Benchmarks for voxel-wise nonlinear biomechanical imaging"

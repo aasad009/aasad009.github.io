@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/equilibrium-traction-loss-gradient-balancing/
+alternate_url: /fa/research/library/equilibrium-traction-loss-gradient-balancing/
 lang: en
 dir: ltr
 title: "Balancing equilibrium and traction losses in physics-informed inverse elasticity"

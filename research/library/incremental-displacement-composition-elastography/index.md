@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/incremental-displacement-composition-elastography/
+alternate_url: /fa/research/library/incremental-displacement-composition-elastography/
 lang: en
 dir: ltr
 title: "How should incremental displacement maps be accumulated for finite-strain elastography?"

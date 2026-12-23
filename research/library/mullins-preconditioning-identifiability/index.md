@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/mullins-preconditioning-identifiability/
+alternate_url: /fa/research/library/mullins-preconditioning-identifiability/
 lang: en
 dir: ltr
 title: "How does preconditioning affect hyperelastic parameter identifiability?"

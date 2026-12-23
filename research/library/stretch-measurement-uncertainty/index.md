@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/stretch-measurement-uncertainty/
+alternate_url: /fa/research/library/stretch-measurement-uncertainty/
 lang: en
 dir: ltr
 title: "How stretch measurement uncertainty affects hyperelastic calibration"

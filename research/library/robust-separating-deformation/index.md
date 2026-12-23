@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/robust-separating-deformation/
+alternate_url: /fa/research/library/robust-separating-deformation/
 lang: en
 dir: ltr
 title: "When is an additional loading test guaranteed to distinguish hyperelastic models?"

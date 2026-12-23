@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/missing-displacement-mask-strain-reconstruction/
+alternate_url: /fa/research/library/missing-displacement-mask-strain-reconstruction/
 lang: en
 dir: ltr
 title: "How should missing displacement voxels be handled before strain reconstruction?"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/nested-ensemble-uncertainty-inverse-elasticity/
+alternate_url: /fa/research/library/nested-ensemble-uncertainty-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Separating measurement uncertainty from optimizer variability in physics-informed inverse elasticity"
@@ -17,7 +18,7 @@ With a single dataset D, independent starts estimate the distribution of Q condi
 
 A separate acquisition ensemble can estimate sensitivity to measurement variability. Refit the inverse problem for each acquisition, with several independent starts per acquisition, to separate the two contributions. For a specified joint experiment with finite second moments, the law of total variance gives
 
-**Var(Q) = E_D[Var_S(Q | D)] + Var_D(E_S[Q | D]).**
+**Var(Q) = E_D[Var_S(Q &#124; D)] + Var_D(E_S[Q &#124; D]).**
 
 The first term measures conditional fitting variability averaged across datasets; the second measures variation of the conditional mean estimate across datasets. Neither term automatically represents uncertainty about the unknown true material field.
 

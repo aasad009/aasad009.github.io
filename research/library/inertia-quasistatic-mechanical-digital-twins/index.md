@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/inertia-quasistatic-mechanical-digital-twins/
+alternate_url: /fa/research/library/inertia-quasistatic-mechanical-digital-twins/
 lang: en
 dir: ltr
 title: "When is a quasi-static mechanical digital twin biased by inertia?"

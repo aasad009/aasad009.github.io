@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/pca-constitutive-compatibility/
+alternate_url: /fa/research/library/pca-constitutive-compatibility/
 lang: en
 dir: ltr
 title: "Can PCA establish constitutive model compatibility?"

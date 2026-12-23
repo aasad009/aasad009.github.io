@@ -1,0 +1,53 @@
+{% assign local_root = '' %}{% if fa %}{% assign local_root = '/fa' %}{% endif %}
+<header class="reel" aria-label="{% if fa %}ویدئوهای پژوهشی{% else %}Research films{% endif %}" aria-roledescription="{% if fa %}نمایش اسلاید{% else %}carousel{% endif %}">
+  <div class="container reel-inner">
+    <div class="reel-intro">
+      <span class="reel-identity">{% if fa %}امیررضا اسدی · دانشجوی دکتری · دانشگاه کالیفرنیا، ریورساید{% else %}Amirreza Asadi · PhD Candidate · UC Riverside{% endif %}</span>
+      <h1>{% if fa %}بیومکانیک محاسباتی{% else %}Computational biomechanics{% endif %}</h1>
+    </div>
+    <div class="reel-stage">
+      {% assign films = 'brain design atlas' | split: ' ' %}
+      {% for film in films %}
+      <video muted playsinline disablepictureinpicture preload="none" width="1920" height="1344"
+        data-film="/assets/films/{{ film }}.mp4" data-still="/assets/films/{{ film }}.jpg" aria-hidden="true"
+        {% if forloop.first %}poster="/assets/films/brain.jpg"{% else %}hidden{% endif %}></video>
+      {% endfor %}
+      <div class="reel-controls" dir="ltr" hidden>
+        <button type="button" data-shift="-1" aria-label="{% if fa %}ویدئوی قبلی{% else %}Previous film{% endif %}"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+        <button type="button" data-play aria-label="{% if fa %}پخش{% else %}Play{% endif %}"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4v16l14-8z"/></svg></button>
+        <button type="button" data-shift="1" aria-label="{% if fa %}ویدئوی بعدی{% else %}Next film{% endif %}"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        <span data-index>01 / 03</span>
+      </div>
+    </div>
+    <div class="reel-info">
+      <div class="film-summaries" aria-live="off">
+        <article>
+          <h2>{% if fa %}نقشه‌برداری از سفتی بافت مغز{% else %}Mapping brain stiffness{% endif %}</h2>
+          <p>{% if fa %}رنگ‌ها مدول برشی پیش‌بینی‌شده با <bdi>PI-UNet</bdi> را در تکرار ۵۰۰ نشان می‌دهند. چین‌های سطح برای نمایش افزوده شده‌اند.{% else %}Color reveals the shear modulus predicted by PI-UNet at iteration 500. The surface folds are illustrative.{% endif %}</p>
+          <a href="/piunet/index.html{% if fa %}?lang=fa{% endif %}">{% if fa %}کاوش در مدل سه‌بعدی ←{% else %}Explore the 3D viewer →{% endif %}</a>
+        </article>
+        <article hidden>
+          <h2>{% if fa %}طراحی آزمایش کشش{% else %}Designing a stretch test{% endif %}</h2>
+          <p>{% if fa %}با کشیدن این نمونهٔ تراکم‌ناپذیر، سطح مقطع آن کوچک می‌شود. بررسی کنید انتخاب نقاط اندازه‌گیری چه اثری بر دقت برآورد دارد.{% else %}As this incompressible sample stretches, it narrows. Try choosing where to measure and see how that changes parameter estimates.{% endif %}</p>
+          <a href="{{ local_root }}/publications/optimal-experimental-design/#interactive-demo">{% if fa %}اجرای شبیه‌سازی ←{% else %}Try the experiment →{% endif %}</a>
+        </article>
+        <article hidden>
+          <h2>{% if fa %}مقایسهٔ مدل‌های رفتاری{% else %}Where material models diverge{% endif %}</h2>
+          <p>{% if fa %}سه مدل با مدول برشی اولیهٔ یکسان، در کشش دومحوره انرژی‌های متفاوتی پیش‌بینی می‌کنند. این نمایش برای توضیح مفهوم سازگاری است.{% else %}Three models share an initial shear modulus. These illustrative energy surfaces show their predictions separating under biaxial stretch.{% endif %}</p>
+          <a href="{{ local_root }}/publications/constitutive-compatibility-atlas/">{% if fa %}مرور اطلس سازگاری ←{% else %}Explore the compatibility atlas →{% endif %}</a>
+        </article>
+      </div>
+      <div class="reel-links">
+        <a href="{{ archive | relative_url }}">{% if fa %}همهٔ یادداشت‌ها{% else %}Browse articles{% endif %}</a>
+        <a href="#tools">{% if fa %}ابزارهای تعاملی{% else %}Interactive tools{% endif %}</a>
+        <a href="#publications">{% if fa %}مقالات علمی{% else %}Publications{% endif %}</a>
+      </div>
+    </div>
+    <div class="reel-tabs" hidden>
+      <button type="button" aria-pressed="true"><span>01</span> <bdi>PI-UNet</bdi></button>
+      <button type="button" aria-pressed="false"><span>02</span> {% if fa %}طراحی آزمایش{% else %}Experiment design{% endif %}</button>
+      <button type="button" aria-pressed="false"><span>03</span> {% if fa %}اطلس{% else %}Model atlas{% endif %}</button>
+    </div>
+  </div>
+</header>
+<script src="/assets/js/research-reel.js?v={{ site.asset_version }}" defer></script>

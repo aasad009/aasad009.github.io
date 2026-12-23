@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/parameter-scaling-jacobian-conditioning/
+alternate_url: /fa/research/library/parameter-scaling-jacobian-conditioning/
 lang: en
 dir: ltr
 title: "Why parameter scaling changes stress–material Jacobian conditioning"

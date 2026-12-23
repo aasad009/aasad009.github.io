@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/questions/oed/
+alternate_url: /fa/research/library/questions/oed/
 lang: en
 dir: ltr
 title: "Hyperelastic optimal experimental design: research questions and answers"

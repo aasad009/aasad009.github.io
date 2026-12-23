@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/thermal-cycle-history-identifiability/
+alternate_url: /fa/research/library/thermal-cycle-history-identifiability/
 lang: en
 dir: ltr
 title: "How can temperature and cycling effects be separated in rubber stiffness measurements?"
