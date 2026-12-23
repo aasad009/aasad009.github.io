@@ -5,7 +5,11 @@
 <title>{{ meta_title }}</title>
 <meta name="description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}" />
 <meta name="author" content="{{ site.author.name }}" />
+{% if site.maintenance_urls contains page.url %}
+<meta name="robots" content="noindex, follow" />
+{% else %}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+{% endif %}
 <link rel="canonical" href="{{ page.url | absolute_url }}" />
 <link rel="alternate" hreflang="{{ current_lang }}" href="{{ page.url | absolute_url }}" />
 {% if page.alternate_url %}<link rel="alternate" hreflang="{% if current_lang == 'fa' %}en{% else %}fa{% endif %}" href="{{ page.alternate_url | absolute_url }}" />{% endif %}
