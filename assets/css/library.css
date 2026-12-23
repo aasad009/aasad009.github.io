@@ -221,6 +221,15 @@ html { scroll-padding-top: 82px; }
  .reel-tabs button {font-size:.78rem;padding-block:10px 12px;}
  .reel-tabs button span{display:none;}
 }
+@media(max-width:410px){
+ /* Keep the playback controls below the strain scale on narrow phones. */
+ .reel-stage { margin-bottom:16px; }
+ .reel-controls,.lang-fa .reel-controls { bottom:-14px; }
+ .film-summaries p { min-height:6.08em; }
+}
+@media(max-width:350px){
+ .lang-fa .film-summaries p { min-height:7.4em; }
+}
 @media(prefers-reduced-motion:reduce){.reel-tabs button[aria-pressed=true]::after{transition:none;}}
 
 .library-article :is(.topic-hero-inner,.topic-content) { min-width:0; overflow-wrap:anywhere; }

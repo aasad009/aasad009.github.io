@@ -17,6 +17,16 @@
       <video muted playsinline disablepictureinpicture preload="none" width="3200" height="2240"
         data-film="/assets/films/brain.mp4?v=mri-1" data-compact="/assets/films/brain-mobile.mp4?v=mri-1" data-still="/assets/films/brain.jpg?v=mri-1" aria-hidden="true"
         poster="/assets/films/brain.jpg?v=mri-1"></video>
+      {% elsif film == 'design' %}
+      {% comment %}
+        Synthetic DIC experiment using a two-material section of the same OpenNeuro reconstruction.
+        A plane-stress simulation drives the speckle motion. Two strain gauges are selected
+        by maximizing the information determinant with one gauge per material and a grip reaction.
+        The displayed values are local DIC measurements on synthetic images.
+      {% endcomment %}
+      <video muted playsinline disablepictureinpicture preload="none" width="3200" height="2240"
+        data-film="/assets/films/design.mp4?v=dic-1" data-compact="/assets/films/design-mobile.mp4?v=dic-1"
+        data-still="/assets/films/design.jpg?v=dic-1" aria-hidden="true" hidden></video>
       {% else %}
       <video muted playsinline disablepictureinpicture preload="none" width="1920" height="1344"
         data-film="/assets/films/{{ film }}.mp4" data-still="/assets/films/{{ film }}.jpg" aria-hidden="true" hidden></video>
@@ -37,9 +47,9 @@
           <a href="/piunet/index.html{% if fa %}?lang=fa{% endif %}">{% if fa %}کاوش در مدل سه‌بعدی ←{% else %}Explore the 3D viewer →{% endif %}</a>
         </article>
         <article hidden>
-          <h2>{% if fa %}طراحی آزمایش کشش{% else %}Designing a stretch test{% endif %}</h2>
-          <p>{% if fa %}با کشیدن این نمونهٔ تراکم‌ناپذیر، سطح مقطع آن کوچک می‌شود. بررسی کنید انتخاب نقاط اندازه‌گیری چه اثری بر دقت برآورد دارد.{% else %}As this incompressible sample stretches, it narrows. Try choosing where to measure and see how that changes parameter estimates.{% endif %}</p>
-          <a href="{{ local_root }}/publications/optimal-experimental-design/#interactive-demo">{% if fa %}اجرای شبیه‌سازی ←{% else %}Try the experiment →{% endif %}</a>
+          <h2>{% if fa %}کرنش را کجا اندازه بگیریم؟{% else %}Where should we measure strain?{% endif %}</h2>
+          <p>{% if fa %}در شبیه‌سازی کشش بافت مغز، سفتی یک ناحیه دو برابر دیگری است. با کشش ۱۰٪، همبستگی تصاویر دیجیتال (<bdi>DIC</bdi>) کرنش‌های موضعی ۶٫۴٪ و ۱۶٫۹٪ را نشان می‌دهد.{% else %}We simulated a 10% stretch in brain tissue with a 2:1 stiffness ratio. Digital image correlation (DIC) measured local strains of 6.4% and 16.9%.{% endif %}</p>
+          <a href="{{ local_root }}/publications/optimal-experimental-design/#interactive-demo">{% if fa %}انتخاب نقاط اندازه‌گیری ←{% else %}Choose measurement points →{% endif %}</a>
         </article>
         <article hidden>
           <h2>{% if fa %}مقایسهٔ مدل‌های رفتاری{% else %}Where material models diverge{% endif %}</h2>
