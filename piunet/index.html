@@ -1,3 +1,7 @@
+---
+layout: none
+alternate_url: /piunet/?lang=fa
+---
 <!doctype html>
 <html lang="en" dir="ltr">
 <head>
@@ -5,15 +9,31 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#081724">
 <title>PI-UNet · 3D material fields</title>
+<meta name="description" content="Explore the reference and PI-UNet predictions side by side. Rotate a 3D brain, inspect voxel slices and compare material fields across iterations.">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="en" href="{{ page.url | absolute_url }}">
+<link rel="alternate" hreflang="fa" href="{{ page.alternate_url | absolute_url }}">
+<link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}">
 <link rel="stylesheet" href="./viewer.css">
 <script>
 if(new URLSearchParams(location.search).get('lang')==='fa'){
+  document.querySelector('link[rel=canonical]').href=document.querySelector('link[hreflang=fa]').href;
+  document.querySelector('meta[name=description]').content='مدل سه‌بعدی مغز را بچرخانید، برش‌های وکسلی را ببینید و خواص ماده را در مراحل مختلف پیش‌بینی PI-UNet با مقادیر مرجع مقایسه کنید.';
   document.documentElement.lang='fa';
   document.documentElement.dir='rtl';
   document.title='PI-UNet · میدان‌های سه‌بعدی خواص ماده';
 }
 </script>
 <script type="module" src="./viewer.js"></script>
+<link rel="stylesheet" href="/assets/css/compact-reel.css?v={{ site.asset_version }}">
+<script defer src="/assets/js/research-reel.js?v={{ site.asset_version }}"></script>
+<style>
+.standalone-reel-intro > header{margin-bottom:0}
+.standalone-reel-intro > [dir=rtl]{justify-self:center;width:100%;max-width:440px}
+@media(min-width:861px){
+  .standalone-reel-intro > header{flex-direction:column;align-items:flex-start;gap:20px}
+}
+</style>
 </head>
 <body>
 <main>
@@ -27,6 +47,27 @@ if(new URLSearchParams(location.search).get('lang')==='fa'){
       <button id="reset" type="button" disabled><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg><span data-fa="بازنشانی">Reset</span></button>
     </div>
   </header>
+  <template id="standalone-reel-en">
+    {% assign fa = false %}
+    {% include compact-reel.html start=0 %}
+  </template>
+  <template id="standalone-reel-fa">
+    <div lang="fa" dir="rtl">
+      {% assign fa = true %}
+      {% include compact-reel.html start=0 %}
+    </div>
+  </template>
+  <script>
+    // An embedded viewer already has the host article's carousel.
+    if (window.self === window.top) {
+      const header = document.querySelector('main > header');
+      const reel = document.getElementById('standalone-reel-' + document.documentElement.lang);
+      const intro = document.createElement('div');
+      intro.className = 'standalone-reel-intro';
+      header.before(intro);
+      intro.append(header, reel.content.cloneNode(true));
+    }
+  </script>
   <p id="notice" role="status" data-fa="در حال بارگذاری داده‌ها…">Loading volumes…</p>
   <fieldset disabled id="viewer">
     <div class="toolbar">

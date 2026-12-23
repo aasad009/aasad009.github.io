@@ -1,0 +1,32 @@
+{% comment %}The URL key and topic are shared across translations, including new library entries.{% endcomment %}
+{% assign key = page.url %}
+{% if page.lang == 'fa' %}{% assign key = page.alternate_url | default: page.url %}{% endif %}
+{% assign topic = page.library_topic | default: site.data.library_entries[key].topic %}
+{% if topic == nil and key contains '/research/library/' %}
+  {% assign original = site.pages | where: 'url', key | first %}
+  {% assign topic = original.library_topic %}
+{% endif %}
+{% assign first_film = 0 %}
+{% if include.start != nil %}
+  {% assign first_film = include.start %}
+{% elsif page.interactive_demo == 'piunet_convergence' or key contains 'pi-unet' or key contains 'voxel-wise' %}
+  {% assign first_film = 0 %}
+{% elsif key contains 'experiment' or page.interactive_demo == 'oed_sampling' or topic == 'design' %}
+  {% assign first_film = 1 %}
+{% elsif key contains 'constitutive' or key contains 'hyperelastic' or key contains 'atlas' or topic == 'models' or topic == 'hyperelasticity' %}
+  {% assign first_film = 2 %}
+{% elsif topic == 'computation' %}
+  {% assign first_film = 1 %}
+{% endif %}
+{% assign prefix = '' %}{% if fa %}{% assign prefix = '/fa' %}{% endif %}
+<div class="reel mini-reel" data-nosnippet data-start="{{ first_film }}" role="region"
+     aria-label="{% if fa %}ویدئوهای پژوهشی{% else %}Research films{% endif %}"
+     aria-roledescription="{% if fa %}نمایش اسلاید{% else %}carousel{% endif %}">
+  {% include reel-stage.html mini=true start=first_film %}
+  <div class="film-summaries" aria-live="polite">
+    <a {% unless first_film == 0 %}hidden{% endunless %} href="{{ prefix }}/publications/pi-unet/#piunet-convergence-demo">{% if fa %}نقشهٔ سفتی مغز در نمای سه‌بعدی ←{% else %}Explore brain stiffness in 3D →{% endif %}</a>
+    <a {% unless first_film == 1 %}hidden{% endunless %} href="{{ prefix }}/publications/optimal-experimental-design/#interactive-demo">{% if fa %}انتخاب نقاط اندازه‌گیری کرنش ←{% else %}Choose where to measure strain →{% endif %}</a>
+    <a {% unless first_film == 2 %}hidden{% endunless %} href="{{ prefix }}/publications/constitutive-compatibility-atlas/#film-example">{% if fa %}مقایسهٔ سه مدل در کشش دومحوره ←{% else %}Compare biaxial predictions →{% endif %}</a>
+  </div>
+  {% include reel-tabs.html mini=true start=first_film %}
+</div>

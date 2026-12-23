@@ -152,6 +152,7 @@ def main():
         problems.append(f"Missing article counterpart for {url}")
     for url in sorted(pages & fa_pages & english.keys()):
         blocks = []
+        films = []
         for lang, prefix, direction in [("en", "", "ltr"), ("fa", "/fa", "rtl")]:
             address = prefix + url
             html = (root / address.lstrip("/") / "index.html").read_text(encoding="utf-8")
@@ -162,6 +163,20 @@ def main():
                     f'hreflang="{"en" if prefix else "fa"}" href="https://amirreza-asadi.com{other}"' not in html or
                     not re.search(r'class="language-switch"\s+href="' + re.escape(other) + '"', html)):
                 problems.append(f"{address}: check canonical, hreflang and language switch")
+            # Repeated promotional content must leave the article heading and snippet intact.
+            starts = re.findall(r'<div class="reel mini-reel" data-nosnippet data-start="([012])"', html)
+            clips = [attrs for attrs in re.findall(r"<video\b([^>]*)>", html, re.S) if 'data-film=' in attrs]
+            if len(starts) != 1 or len(re.findall(r"<h1\b", html)) != 1:
+                problems.append(f"{address}: expected one article H1 and one compact research slider")
+            films.append(starts)
+            if len(clips) != 3 or sum(' poster=' in attrs for attrs in clips) != 1:
+                problems.append(f"{address}: check three films and one initial poster")
+            for attrs in clips:
+                if 'preload="none"' not in attrs or re.search(r'\s(?:src=|autoplay\b)', attrs):
+                    problems.append(f"{address}: video should load only on demand")
+                for asset in re.findall(r'data-(?:film|compact|still)="([^"]+)"', attrs):
+                    if not (root / urlsplit(asset).path.lstrip('/')).is_file():
+                        problems.append(f"{address}: missing film asset {asset}")
             figures = re.findall(r'<figure class="diagram diagram-full".*?</figure>', html, re.S)
             if len(figures) != 1 or re.findall(r'<use href="([^"]+)"', figures[0]) != english[url][2]:
                 problems.append(f"{address}: missing full graphical abstract or different symbols")
@@ -169,6 +184,8 @@ def main():
             if not body or (lang == "fa" and len(re.findall("[آ-ی]", body)) < 70):
                 problems.append(f"{address}: check for missing translated body")
             blocks.append([len(re.findall(fr"<{tag}\b", body)) for tag in ("h2", "h3", "table", "tr", "pre")])
+        if films[0] != films[1]:
+            problems.append(f"{url}: initial film differs between languages")
         if blocks[0] != blocks[1]:
             problems.append(f"{url}: headings, tables, rows or code differ {blocks}")
     for prefix in ("", "/fa"):

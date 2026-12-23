@@ -4,10 +4,14 @@ layout: default
 {% assign is_fa = false %}{% if page.lang == 'fa' %}{% assign is_fa = true %}{% endif %}
 <main>
   <header class="paper-hero">
-    <div class="container">
+    <div class="container reel-heading">
+      <div class="reel-copy">
       <a class="breadcrumb" href="{% if is_fa %}{{ '/fa/#publications' | relative_url }}{% else %}{{ '/#publications' | relative_url }}{% endif %}">{% if is_fa %}← مقالات{% else %}← Publications{% endif %} <span>/</span> {{ page.short_title }}</a>
       <div class="journal-badge">{{ page.journal }} · {{ page.year }}</div>
       <h1 class="citation_title">{{ page.title }}</h1>
+      </div>
+      {% assign fa = is_fa %}{% include compact-reel.html %}
+      <div class="paper-meta">
       {% if is_fa and page.official_title %}<p class="official-title" lang="en" dir="ltr">{{ page.official_title }}</p>{% endif %}
       <p class="authors citation_author">{{ page.authors | join: ' · ' }}</p>
       <p class="citation-line">{{ page.journal }} ({{ page.year }}). DOI: {{ page.doi }}.</p>
@@ -16,8 +20,11 @@ layout: default
         <a class="button" href="#citation">{% if is_fa %}استناد به مقاله{% else %}Cite this paper{% endif %}</a>
         {% if page.code_url %}<a class="button" href="{{ page.code_url }}" target="_blank" rel="noopener noreferrer">{% if is_fa %}کد{% else %}Code{% endif %}</a>{% endif %}
       </div>
+      </div>
     </div>
   </header>
+
+  {% if page.url contains '/constitutive-compatibility-atlas/' %}{% include atlas-example.html %}{% endif %}
 
   {% if page.graphical_abstract %}
   <figure class="container visual-card publication-figure">
