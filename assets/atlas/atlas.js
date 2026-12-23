@@ -10,7 +10,7 @@ const root=document.querySelector('#hma'), $=id=>root.querySelector('#hm-'+id),
  link=(href,s)=>`<a href="${esc(href)}" rel="noopener" target="_blank">${s} ↗</a>`,
  ext=(name,s)=>`<a href="${path+name}" download>${s} ↓</a>`,
  options=(list,prompt)=>`${prompt?`<option value="">${prompt}</option>`:''}${list.map(([k,v])=>`<option value="${esc(k)}">${esc(v)}</option>`).join('')}`,
- modes=[L('3D anatomy','نمای سه‌بعدی'),L('Axial','محوری'),L('Coronal','تاجی'),L('Sagittal','سهمی')],
+ modes=[L('3D anatomy','نمای سه‌بعدی'),L('Axial','محوری'),L('Coronal','تاجی'),L('Sagittal','سهمی'),L('3 planes','سه صفحه')],
  regimes={static:L('Static','ایستا'),force_ramp:L('Force ramp','افزایش نیرو'),ramp_hold:L('Ramp and hold','افزایش و مکث'),dynamic:L('Dynamic','پویا'),harmonic:L('Harmonic','تناوبی'),context:L('Context','زمینه'),unspecified:L('Unspecified','نامشخص')};
 let structureView=null,d,papers,trans={},all,vol,render,system,xyz,mode=0,selected,sites,groups,filtered=[],curPage=0,tab='data',draw=false,ink=new Set(),pen=false,loadId=0;
 const T=s=>fa&&trans[s]?trans[s]:s,t=s=>esc(T(s)),unknown=L('Unknown','نامشخص'),
@@ -71,13 +71,14 @@ async function boot(){
  root.addEventListener('click',e=>{const b=e.target.closest('button[data-do]');if(b)act(b.dataset.do,b)});
  $('site').onchange=()=>focusSite($('site').value);
  $('popup').onclick=e=>{if(e.target===$('popup'))$('popup').close()};
- $('popup').onclose=()=>{if(location.hash.startsWith('#result='))history.replaceState(null,'',location.pathname+location.search)};
+ $('popup').onclose=()=>{if(location.hash.startsWith('#result='))history.replaceState(null,'',location.pathname+location.search+(tab==='explore'?'':'#'+tab))};
  setupPen(); library('explore',false);
  const hash=location.hash.slice(1);
  let r=hash.startsWith('result=')?byId(hash.slice(7)):null;
  const region=r?.test.system.toLowerCase()||(hash==='knee'?'knee':'brain');
  await load(region==='organoids'?'brain':region,r?.site);
  if(r)detail(r);
+ else if(hash==='planes'&&vol){mode=4;update()}
  else if(Object.keys(tabs).includes(hash))library(hash);
 }
 const volumes={};
@@ -95,7 +96,7 @@ async function volume(s){
 async function load(s,site){
  const ticket=++loadId;
  if(draw){if(ink.size&&!confirm(L('Discard this unsaved group?','گروه ذخیره‌نشده حذف شود؟')))return;endEdit()}
- render?.destroy();render=null;vol=null;system=s;
+ const preserve=mode===4;roi=null;root.querySelectorAll('.plane').forEach(c=>c.remove());render?.destroy();render=null;vol=null;system=s;
  $('status').textContent=L('Loading volume…','در حال بارگذاری حجم…');
  $('model').hidden=false;$('slice').hidden=true;$('control').innerHTML='';
  root.querySelectorAll('.pin').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do===s));
@@ -107,18 +108,20 @@ async function load(s,site){
    const data=await volume(s);if(ticket!==loadId)return;vol=data;
    $('status').textContent='';render=window.atlas3d($('model'),vol,[]);
  }catch(e){if(ticket!==loadId)return;$('status').textContent=L('Volume unavailable. Browse the records below.','حجم در دسترس نیست. نتایج را در پایین ببینید.')}
- mode=vol&&!render?1:0;
+ mode=vol&&!render?1:preserve&&vol?4:0;
  $('site').disabled=false;$('edit').disabled=!vol;
  focusSite(site||(s==='brain'?'Hippocampus':'Medial femoral cartilage'));
 }
 function group(site){return groups.find(g=>g.grid===system&&g.site===site)}
 function focusSite(site){
+ roi=null;
  if(!sites.includes(site))site=sites[0];if(draw&&!group(site)){if(ink.size&&!confirm(L('Discard this draft?','پیش‌نویس حذف شود؟'))){$('site').value=selected;return}endEdit()}selected=site;const g=group(site);
  xyz=g?[...g.anchor]:null;
  $('site').value=site;
  update();
 }
 function matches(){
+ if(roi)return all.filter(r=>r.maps.some(g=>g.grid===system&&g.labels.some(n=>roiLabels.includes(n))));
  if(!xyz||!vol)return all.filter(r=>r.site===selected);
  const label=gridLabel();
  return all.filter(r=>r.maps.some(g=>g.grid===system&&g.labels.includes(label)&&(!group(selected)||g.voxel_count>=group(selected).voxel_count))).sort((a,b)=>Number(b.site===selected)-Number(a.site===selected));
@@ -133,12 +136,18 @@ function update(){
  const g=group(selected);
  if(!xyz&&mode){mode=0;if(draw)endEdit()}
  $('cards').scrollTop=0;
- root.querySelectorAll('[data-m]').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.m===mode);b.disabled=!vol||(draw&&b.dataset.m==='0')});
- $('model').hidden=!!mode;$('slice').hidden=!mode;
+ root.querySelectorAll('[data-m]').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.m===mode);b.disabled=!vol||(draw&&['0','4'].includes(b.dataset.m))});
+ const multi=mode===4;
+ $('control').classList.remove('boxcontrols');
+ root.querySelectorAll('.plane').forEach(c=>c.remove());
+ $('model').parentNode.classList.toggle('multiview',multi);
+ $('model').hidden=!!mode&&!multi;$('slice').hidden=!mode||multi;
+ render?.setBox(null);
  if(!mode)render?.setLabels(g?.labels||[]);
  const grid=d.grids[system], title=system==='brain'?'MNI152':'BodyParts3D';
  $('grid').innerHTML=`<bdi>${title} · ${spacing(grid)}</bdi>`;
  $('scale').textContent=vol&&xyz?`i ${xyz[0]}    j ${xyz[1]}    k ${xyz[2]}`:'';
+ if(mode===4&&vol){multiView();return}
  if(mode&&vol){
   const a=axis(),max=vol.dims[a]-1;
   $('control').innerHTML=`<div class="sliding" dir="ltr">${btn('prevslice','−')}<input aria-label="Slice" type="range" id="hm-z" min="0" max="${max}" value="${xyz[a]}"><output id="hm-depth">${xyz[a]} / ${max}</output>${btn('nextslice','+')}</div>`;
@@ -161,10 +170,11 @@ function inspect(){
  const rows=matches(), g=group(selected);
  const label=vol&&xyz?vol.labels[gridLabel()]:null;
  const exact=rows.filter(r=>r.site===selected),broad=rows.length-exact.length;
- const gridSite=$('site');if(!selected){if(!gridSite.querySelector('[value=""]'))gridSite.insertAdjacentHTML('afterbegin',`<option value="">${L('Unmapped voxel','وکسل بدون داده')}</option>`);gridSite.value=''}else gridSite.querySelector('[value=""]')?.remove();
+ const gridSite=$('site');if(!selected){if(!gridSite.querySelector('[value=""]'))gridSite.insertAdjacentHTML('afterbegin',`<option value="">${L('Unmapped voxel','وکسل بدون داده')}</option>`);gridSite.querySelector('[value=""]').textContent=roi?L('3D selection','انتخاب سه‌بعدی'):L('Unmapped voxel','وکسل بدون داده');gridSite.value=''}else gridSite.querySelector('[value=""]')?.remove();
  
  $('location').innerHTML=`<div class="spot">${g?`<i></i> ${fmt(g.voxel_count)} ${L('reference voxels','وکسل مرجع')} · ${L('Regional match','تطبیق ناحیه‌ای')}`:selected?L('No spatial mask · name only','بدون ماسک مکانی · فقط نام'):t(label||L('Outside mapped tissue','خارج از بافت نگاشت‌شده'))}</div>
  <div class="total">${fmt(exact.length)} ${L('in region','در ناحیه')} · ${fmt(broad)} ${L('broader','گسترده‌تر')} ${rows.length?btn('matched',L('View all','نمایش همه')):''}</div>`;
+ if(roi)$('location').innerHTML=`<div class="spot"><i></i>${fmt(roiSize)} ${L('voxels · overlapping regions','وکسل · نواحی متقاطع')}</div><div class="total">${fmt(rows.length)} ${L('results','نتیجه')} · ${fmt(uniq(rows.map(r=>r.site)).length)} ${L('regions','ناحیه')} ${rows.length?btn('matched',L('View all','نمایش همه')):''}</div>`;
  const pairs=uniq(rows.map(r=>r.test.source+'|'+r.site));
  $('cards').innerHTML=pairs.map(key=>{
   const set=rows.filter(r=>key===r.test.source+'|'+r.site),r=set[0];
@@ -390,11 +400,13 @@ function act(a,b){
  switch(a){
   case 'brain':case 'knee':load(a);break;
   case 'mode':
-   if(!vol)return;if(!xyz)xyz=vol.dims.map(n=>n>>1);
+   if(!vol)return;roi=null;if(!xyz)xyz=vol.dims.map(n=>n>>1);
    mode=+b.dataset.m;if(!selected||!group(selected))pick();else update();break;
-  case 'reset':render?.reset();focusSite(group(selected)?selected:(system==='brain'?'Hippocampus':'Medial femoral cartilage'));break;
+  case 'reset':roi=null;render?.reset();focusSite(group(selected)?selected:(system==='brain'?'Hippocampus':'Medial femoral cartilage'));break;
   case 'prevslice':case 'nextslice':$('z').value=+$('z').value+(a==='prevslice'?-1:1);xyz[axis()]=+$('z').value;pickSlider();break;
-  case 'edit':editor();break;
+  case 'unbox':roi=null;pick();break;
+  case 'boxsave':{if(roi){const indices=[];regionVoxels(i=>indices.push(i));save(system+'-box.json',{...maskData(),indices,bounds:roi})}break}
+  case 'edit':if(mode===4){if(roi)regionVoxels(i=>ink.add(i));roi=null;mode=system==='brain'?1:2}editor();if(draw)$('count').textContent=fmt(ink.size);break;
   case 'mask':if(ink.size)save(system+'-group.json',maskData());else alert(L('Draw the footprint first.','ابتدا محدوده را رسم کنید.'));break;
   case 'clear':ink.clear();$('count').textContent='0';drawSlice();break;
   case 'gap':library('data');$('filter').value=b.dataset.site;$('reg').value=b.dataset.reg||'';list();break;
@@ -506,7 +518,13 @@ async function anatomy(){
    panel.innerHTML=`<h3 dir="ltr">${esc(n.name)}</h3><p dir="ltr">${esc(n.id)} · ${n.parents.map(p=>btn('node',esc(lookup.get(p).name),`data-node="${p}"`)).join(' / ')}</p>`+
    (n.mesh?`<canvas id="hm-surface" class="structure" tabindex="0" aria-label="${esc(n.name)}"></canvas><div>${link(n.mesh,'STL')} · ${L('Drag to rotate','برای چرخش بکشید')}</div>`:`<div class="overview"><img src="/assets/atlas/body.svg" alt=""><div><p>${L('Select a subgroup to drill down. A diamond marks a 3D surface.','زیرگروه را انتخاب کنید. علامت لوزی نشان‌دهندهٔ سطح سه‌بعدی است.')}</p>${['FMA24475','FMA7197','FMA52748'].filter(k=>lookup.has(k)).map(k=>btn('node','◇ '+esc(lookup.get(k).name),`data-node="${k}"`)).join('')}</div></div>`);
    const key=n.name.replace(/^(right|left) /i,'').toLowerCase();
-   const hits=papers.filter(v=>v.topic.toLowerCase()===key||v.title.toLowerCase().includes(key)).length;
+   const hits=papers.filter(v=>[v.topic,v.title,...v.tags].some(a=>a.toLowerCase().includes(key))).length;
+   const target=/^(brain|cerebrum|encephalon|hippocampus|thalamus|caudate|amygdala|putamen|pallidum)$/.test(key)?'brain':/^(knee|knee joint|tibiofemoral joint|medial meniscus|lateral meniscus)$/.test(key)?'knee':null;
+   const site=all.find(v=>v.site.toLowerCase()===key)?.site;
+   if(target||site){
+    panel.insertAdjacentHTML('beforeend',`<div class="related">${btn('openarea',L('View regional results','نتایج ناحیه')+' ↗')}</div>`);
+    panel.querySelector('[data-do="openarea"]').onclick=()=>{library('explore');load(target||all.find(r=>r.site===site).test.system.toLowerCase(),site||(target==='brain'?'Whole brain':'Tibiofemoral joint'))};
+   }else panel.insertAdjacentHTML('beforeend',`<div class="small">${L('No measurement mask linked to this structure.','برای این ساختار ماسک اندازه‌گیری ثبت نشده است.')}</div>`);
    if(hits){panel.insertAdjacentHTML('beforeend',`<div class="related">${btn('seealso',fmt(hits)+' '+L('candidate papers','مقالهٔ پیشنهادی')+' ↗')}</div>`);panel.querySelector('[data-do="seealso"]').onclick=()=>{library('papers');$('query').value=key;list()}}
    if(n.mesh)structureView=window.showStructure($('surface'),n.mesh);
   }
@@ -559,6 +577,87 @@ async function gait(){
   point(c.base.indexOf(Math.max(...c.base)));
  }
  box.querySelectorAll('[data-pose]').forEach(b=>b.onclick=()=>paint(+b.dataset.pose));paint(0);
+}
+
+let roi=null,roiLabels=[],roiSize=0;
+function regionVoxels(callback){
+ const [lo,hi]=roi,[nx,ny]=vol.dims;
+ for(let z=lo[2];z<=hi[2];z++)for(let y=lo[1];y<=hi[1];y++){
+    const start=nx*(y+ny*z);
+    for(let x=lo[0];x<=hi[0];x++)callback(start+x);
+ }
+}
+function multiView(){
+ const planeNames=modes.slice(1,4);
+ const panes=[];
+ $('control').classList.add('boxcontrols');
+ $('control').innerHTML=`<span>${L('Click to position. Drag a box, then refine it on another plane.','با کلیک مکان را انتخاب کنید. با کشیدن کادر بسازید و آن را در صفحهٔ دیگر تنظیم کنید.')}</span>${btn('unbox',L('Clear box','حذف کادر'))}${btn('boxsave',L('Save voxels ↓','دریافت وکسل‌ها ↓'))}`;
+ const parent=$('model').parentNode;
+ let moving=null;
+ function refresh(final){
+  const ids=roi?[]:group(selected)?.labels||[];
+  if(final){
+    if(roi){
+      const seen=new Uint8Array(256);roiSize=0;regionVoxels(i=>{seen[vol.mask[i]]=1;roiSize++});
+      roiLabels=Array.from(seen.keys()).filter(i=>i&&seen[i]);
+      selected='';$('site').value='';
+    }
+    inspect();$('cards').scrollTop=0;
+  }
+  render?.setBox(roi);
+  render?.setLabels(ids);
+  $('scale').textContent=roi?roi[1].map((x,k)=>x-roi[0][k]+1).join(' × '):xyz.join(' · ');
+  $('control').querySelectorAll('button').forEach(b=>b.disabled=!roi);
+  for(const {a,u,v,w,h,canvas,slider,out,coord} of panes){
+    slider.value=xyz[a];out.textContent=xyz[a];
+    const g=canvas.getContext('2d'),im=g.createImageData(w,h),buf=im.data;
+    for(let y=0,i=0;y<h;y++)for(let x=0;x<w;x++,i+=4){
+       const id=flat(coord(x,y)),l=vol.mask[id],s=vol.image[id];
+       const hot=ids.includes(l);buf[i]=hot?212+.16*s:.83*s;buf[i+1]=hot?100+.36*s:s;buf[i+2]=hot?44+.1*s:1.1*s;buf[i+3]=s||l?255:0;
+    }
+    const tmp=document.createElement('canvas');tmp.width=w;tmp.height=h;tmp.getContext('2d').putImageData(im,0,0);
+    g.clearRect(0,0,w*3,h*3);g.imageSmoothingEnabled=false;g.drawImage(tmp,0,0,w*3,h*3);
+    const x=(xyz[u]+.5)*3,y=(h-xyz[v]-.5)*3;
+    g.beginPath();g.strokeStyle='#83ececcd';g.moveTo(0,y);g.lineTo(w*3,y);g.moveTo(x,0);g.lineTo(x,h*3);g.stroke();
+    if(roi){
+      const [l,r]=roi,rect=[l[u]*3,(h-1-r[v])*3,(r[u]-l[u]+1)*3,(r[v]-l[v]+1)*3];
+      g.lineWidth=2;g.strokeStyle='#ffbc66';g.fillStyle='#ffb84844';
+      if(xyz[a]>=l[a]&&xyz[a]<=r[a])g.fillRect(...rect);else g.setLineDash([4,4]);
+      g.strokeRect(...rect);g.setLineDash([]);g.lineWidth=1;
+    }
+  }
+ }
+ function single(){
+  const l=gridLabel();selected=groups.filter(g=>g.grid===system&&g.labels.includes(l)).sort((a,b)=>a.voxel_count-b.voxel_count)[0]?.site||'';
+  $('site').value=selected;
+ }
+ for(let m=0;m<3;m++){
+  const a=2-m,u=a===0?1:0,v=a===2?1:2,w=vol.dims[u],h=vol.dims[v];
+  const element=document.createElement('div');element.className='plane';
+  element.innerHTML=`<label>${planeNames[m]}<input type="range" min="0" max="${vol.dims[a]-1}" value="${xyz[a]}"><output></output></label><div><canvas width="${w*3}" height="${h*3}" aria-label="${planeNames[m]}"></canvas></div>`;
+  parent.append(element);
+  const canvas=element.querySelector('canvas'),slider=element.querySelector('input'),out=element.querySelector('output');
+  const coord=(x,y)=>{const p=xyz.slice();p[u]=x;p[v]=h-1-y;return p};
+  const get=e=>{const r=canvas.getBoundingClientRect();return coord(Math.min(w-1,Math.max(0,Math.floor(w*(e.clientX-r.left)/r.width))),Math.min(h-1,Math.max(0,Math.floor(h*(e.clientY-r.top)/r.height))))};
+  slider.oninput=()=>{xyz[a]=+slider.value;if(!roi)single();refresh(!roi)};
+  canvas.onpointerdown=e=>{if(moving)return;canvas.setPointerCapture(e.pointerId);moving={start:get(e),id:e.pointerId,previous:roi}};
+  function dragBox(e,final){
+   if(!moving||e.pointerId!==moving.id)return;
+   const {start,previous}=moving,end=get(e);
+   if(start[u]===end[u]&&start[v]===end[v]&&final){
+    roi=null;xyz=end;single();
+   }else{
+    const lo=(previous?.[0]||start).slice(),hi=(previous?.[1]||start).slice();
+    for(const k of [u,v]){lo[k]=Math.min(start[k],end[k]);hi[k]=Math.max(start[k],end[k]);xyz[k]=Math.round((hi[k]+lo[k])/2)}
+    roi=[lo,hi];
+   }
+   if(final)moving=null;refresh(final);
+  }
+  canvas.onpointermove=e=>dragBox(e,false);canvas.onpointerup=e=>dragBox(e,true);
+  canvas.onpointercancel=()=>{roi=moving?.previous||null;moving=null;if(!roi)single();refresh(true)};
+  panes.push({a,u,v,w,h,canvas,slider,out,coord});
+ }
+ refresh(true);
 }
 boot().catch(e=>{$('work').textContent=L('Unable to open the viewer. The files below are available directly.','نمایشگر باز نشد. فایل‌ها را از زیر دریافت کنید.');root.querySelector('.hm-fallback').hidden=false;console.error(e)});
 })();

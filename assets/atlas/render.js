@@ -126,7 +126,7 @@ window.atlas3d=function(canvas,{dims,spacing,image,mask,system},labels=[]){
   }
   return {pos,norm,f,projected:tmp,light:hits,classes:new Uint8Array(classes)};
  }
- let base=extract(null);
+ let base=extract(null),selection=null;
  function raster(mesh,W,H,S){
   const z=fa(W*H),lum=fa(W*H);
   z.fill(-1e6);
@@ -212,6 +212,18 @@ window.atlas3d=function(canvas,{dims,spacing,image,mask,system},labels=[]){
    ctx.save();ctx.globalCompositeOperation='screen';ctx.globalAlpha=drag ? 0 : broad ? .36 : .74;if(!drag)ctx.filter='blur('+Math.max(2,W*.025)+'px)';
    ctx.drawImage(illum,0,0);ctx.restore();ctx.drawImage(illum,0,0);
   }
+  if(selection){
+   const points=[];
+   const ca=Math.cos(yaw),sa=Math.sin(yaw),cb=Math.cos(pitch),sb=Math.sin(pitch);
+   for(let i=0;i<8;i++){
+    const [x,y,h]=[0,1,2].map(k=>{const bit=(i>>k)&1;return (selection[bit][k]+bit-.5)*spacing[k]-camcenter[k]});
+    points.push([W/2+(ca*x+sa*y)*S,H/2-(cb*h-sb*(-sa*x+ca*y))*S]);
+   }
+   ctx.save();ctx.beginPath();
+   for(let i=0;i<8;i++)for(const k of [1,2,4])if(!(i&k)){ctx.moveTo(...points[i]);ctx.lineTo(...points[i+k])}
+   ctx.lineWidth=3;ctx.strokeStyle='#382831aa';ctx.stroke();
+   ctx.lineWidth=1.6;ctx.strokeStyle='#ffce82';ctx.stroke();ctx.restore();
+  }
  }
  const invalidate=()=>{if(!raf&&live)raf=requestAnimationFrame(render);};
  function setLabels(ids){
@@ -240,6 +252,6 @@ window.atlas3d=function(canvas,{dims,spacing,image,mask,system},labels=[]){
   selected=base=null;scratch.width=illum.width=0;ctx.clearRect(0,0,canvas.width,canvas.height);
  }
  setLabels(labels);resize();
- return {setLabels,reset,destroy};
+ return {setLabels,reset,destroy,setBox(v){selection=v;invalidate()}};
 };
 })();
