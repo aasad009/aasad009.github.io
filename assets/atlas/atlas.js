@@ -1,0 +1,564 @@
+(()=>{
+'use strict';
+const root=document.querySelector('#hma'), $=id=>root.querySelector('#hm-'+id),
+ fa=document.documentElement.lang==='fa', L=(en,ir)=>fa?ir:en,
+ path='/assets/atlas/v1/', get=async file=>{const r=await fetch(path+file);if(!r.ok)throw Error(file);return r},
+ json=async file=>(await get(file)).json(), uniq=a=>[...new Set(a)],
+ esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
+ fmt=x=>Number(x).toLocaleString(fa?'fa':'en',{maximumFractionDigits:6}),
+ btn=(act,s,more='')=>`<button type="button" data-do="${act}" ${more}>${s}</button>`,
+ link=(href,s)=>`<a href="${esc(href)}" rel="noopener" target="_blank">${s} ↗</a>`,
+ ext=(name,s)=>`<a href="${path+name}" download>${s} ↓</a>`,
+ options=(list,prompt)=>`${prompt?`<option value="">${prompt}</option>`:''}${list.map(([k,v])=>`<option value="${esc(k)}">${esc(v)}</option>`).join('')}`,
+ modes=[L('3D anatomy','نمای سه‌بعدی'),L('Axial','محوری'),L('Coronal','تاجی'),L('Sagittal','سهمی')],
+ regimes={static:L('Static','ایستا'),force_ramp:L('Force ramp','افزایش نیرو'),ramp_hold:L('Ramp and hold','افزایش و مکث'),dynamic:L('Dynamic','پویا'),harmonic:L('Harmonic','تناوبی'),context:L('Context','زمینه'),unspecified:L('Unspecified','نامشخص')};
+let structureView=null,d,papers,trans={},all,vol,render,system,xyz,mode=0,selected,sites,groups,filtered=[],curPage=0,tab='data',draw=false,ink=new Set(),pen=false,loadId=0;
+const T=s=>fa&&trans[s]?trans[s]:s,t=s=>esc(T(s)),unknown=L('Unknown','نامشخص'),
+ opt=(xs,p)=>options(uniq(xs).sort().map(x=>[x,T(x)]),p),
+ val=r=>`<bdi>${r.value} ${r.unit==='1'?'':t(r.unit)}</bdi>`,
+ spread=r=>r.spread?`${t(r.spread.kind)} <bdi>${r.spread.limits?.join(' – ')??r.spread.value}</bdi>`:L('Spread unknown','پراکندگی نامشخص'),
+ spacing=g=>`<bdi>${g.spacing[0]} mm</bdi>`,
+ axis=()=>3-mode, flat=([x,y,z])=>x+vol.dims[0]*(y+vol.dims[1]*z),
+ gridLabel=()=>vol.mask[flat(xyz)], byId=id=>all.find(r=>r.id===id),
+ panelTitle=L('Study records','داده‌های پژوهش‌ها'),
+ dataTitle=L('Published results','نتایج منتشرشده'),
+ indexTitle=L('Paper index','نمایهٔ مقالات');
+async function boot(){
+ [d,papers,trans]=await Promise.all([json('atlas.json'),json('papers.json'),fa?json('fa.json'):{}]);
+ groups=Object.values(d.groups);
+ all=d.observations.map(r=>{const test=d.tests[r.test],src=d.sources[test.source],subject=d.subjects[test.subject],maps=d.mappings.filter(m=>m.test===r.test&&m.voxel_group).map(m=>d.groups[m.voxel_group]);
+   return {...r,test,src,subject,maps,site:test.site,series:Object.values(d.series).find(s=>s.observations.includes(r.id))};});
+ const tabs={explore:L('Explorer','کاوشگر'),anatomy:L('Body atlas','آناتومی'),data:L('Results','نتایج'),coverage:L('Coverage','پوشش'),gait:L('Gait','گام'),estimate:L('Estimate','برآورد'),papers:indexTitle,downloads:L('Data & API','داده و API')};
+ $('nav').innerHTML=Object.entries(tabs).map(([k,s])=>btn(k,s)).join('');
+ $('work').removeAttribute('aria-live');
+ $('work').innerHTML=`
+ <div class="lab" id="hm-lab">
+  <div class="dark">
+   <div class="rail">
+    <div class="anatomy" dir="ltr">
+     <img alt="" src="/assets/atlas/body.svg">
+     ${['brain','knee'].map((s,i)=>btn(s,`<i></i><span>${i?L('Knee','زانو'):L('Brain','مغز')}</span>`,`class="pin ${s}"`)).join('')}
+    </div>
+    <small>${L('Anterior','نمای قدامی')}</small>
+   </div>
+   <div class="stage">
+    <div class="toolbar" dir="ltr">${modes.map((s,i)=>btn('mode',s,`data-m="${i}"`)).join('')}</div>
+    <div class="screen">
+     <canvas id="hm-model" aria-label="${L('Drag to rotate anatomy','برای چرخش مدل را بکشید')}"></canvas>
+     <canvas id="hm-slice" hidden aria-label="${L('Select a voxel','انتخاب وکسل')}"></canvas>
+     <div id="hm-status" role="status"></div>
+     <div id="hm-scale"></div>
+     ${btn('reset','↺',`class="reset" aria-label="${L('Reset view','بازنشانی نما')}"`)}
+    </div>
+    <div id="hm-control"></div>
+    <div class="gridline"><span id="hm-grid"></span>${btn('edit',L('Draw group','رسم گروه'),'id="hm-edit"')}</div>
+   </div>
+  </div>
+  <aside>
+   <div class="over">${L('Anatomical region','ناحیهٔ آناتومیک')}</div>
+   <select id="hm-site" aria-label="${L('Region','ناحیه')}"></select>
+   <div id="hm-location"></div><div id="hm-cards" tabindex="0"></div>
+  </aside>
+ </div>
+ <div id="hm-editor" hidden></div>
+ <div id="hm-bar"><div id="hm-totals">${btn('data',fmt(all.length)+' '+L('results','نتیجه'))}${btn('coverage',fmt(Object.keys(d.sources).length)+' '+L('studies','مطالعه'))}${btn('papers',fmt(papers.length)+' '+L('to screen','برای بررسی'))}</div><span>${L('Gold shows a reference region. Specimen locations are unregistered.','رنگ طلایی نشان‌دهندهٔ ناحیهٔ مرجع است. محل دقیق نمونه‌ها نامعلوم است.')}</span>${btn('method',L('Mapping guide','راهنمای نگاشت'))}</div>
+ <div class="shelf" id="hm-shelf">
+  <div id="hm-title"></div>
+  <div id="hm-tools"></div><div id="hm-results"></div>
+ </div>
+ <dialog id="hm-popup"><div id="hm-content"></div></dialog>`;
+ root.querySelector('.hm-fallback').hidden=true;
+ root.addEventListener('click',e=>{const b=e.target.closest('button[data-do]');if(b)act(b.dataset.do,b)});
+ $('site').onchange=()=>focusSite($('site').value);
+ $('popup').onclick=e=>{if(e.target===$('popup'))$('popup').close()};
+ $('popup').onclose=()=>{if(location.hash.startsWith('#result='))history.replaceState(null,'',location.pathname+location.search)};
+ setupPen(); library('explore',false);
+ const hash=location.hash.slice(1);
+ let r=hash.startsWith('result=')?byId(hash.slice(7)):null;
+ const region=r?.test.system.toLowerCase()||(hash==='knee'?'knee':'brain');
+ await load(region==='organoids'?'brain':region,r?.site);
+ if(r)detail(r);
+ else if(Object.keys(tabs).includes(hash))library(hash);
+}
+const volumes={};
+async function volume(s){
+ if(volumes[s])return volumes[s];
+ const g=d.grids[s];let bytes=new Uint8Array(await (await get(g.file)).arrayBuffer());
+ if(bytes[0]===31&&bytes[1]===139){
+   const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+   bytes=new Uint8Array(await new Response(stream).arrayBuffer());
+ }
+ const n=g.dims.reduce((a,b)=>a*b);
+ if(bytes.length!==2*n)throw Error('Volume length');
+ return volumes[s]={...g,system:s,image:bytes.subarray(0,n),mask:bytes.subarray(n)};
+}
+async function load(s,site){
+ const ticket=++loadId;
+ if(draw){if(ink.size&&!confirm(L('Discard this unsaved group?','گروه ذخیره‌نشده حذف شود؟')))return;endEdit()}
+ render?.destroy();render=null;vol=null;system=s;
+ $('status').textContent=L('Loading volume…','در حال بارگذاری حجم…');
+ $('model').hidden=false;$('slice').hidden=true;$('control').innerHTML='';
+ root.querySelectorAll('.pin').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do===s));
+ sites=uniq(all.filter(r=>r.test.system.toLowerCase()===s).map(r=>r.site));
+ const ordered=sites.sort((a,b)=>Number(!group(a))-Number(!group(b))||a.localeCompare(b));
+ $('site').innerHTML=options(ordered.map(k=>[k,T(k)+(!group(k)?' · '+L('name only','فقط نام'):'')]));
+ $('site').disabled=true;$('edit').disabled=true;
+ try{
+   const data=await volume(s);if(ticket!==loadId)return;vol=data;
+   $('status').textContent='';render=window.atlas3d($('model'),vol,[]);
+ }catch(e){if(ticket!==loadId)return;$('status').textContent=L('Volume unavailable. Browse the records below.','حجم در دسترس نیست. نتایج را در پایین ببینید.')}
+ mode=vol&&!render?1:0;
+ $('site').disabled=false;$('edit').disabled=!vol;
+ focusSite(site||(s==='brain'?'Hippocampus':'Medial femoral cartilage'));
+}
+function group(site){return groups.find(g=>g.grid===system&&g.site===site)}
+function focusSite(site){
+ if(!sites.includes(site))site=sites[0];if(draw&&!group(site)){if(ink.size&&!confirm(L('Discard this draft?','پیش‌نویس حذف شود؟'))){$('site').value=selected;return}endEdit()}selected=site;const g=group(site);
+ xyz=g?[...g.anchor]:null;
+ $('site').value=site;
+ update();
+}
+function matches(){
+ if(!xyz||!vol)return all.filter(r=>r.site===selected);
+ const label=gridLabel();
+ return all.filter(r=>r.maps.some(g=>g.grid===system&&g.labels.includes(label)&&(!group(selected)||g.voxel_count>=group(selected).voxel_count))).sort((a,b)=>Number(b.site===selected)-Number(a.site===selected));
+}
+function pick(){
+ const id=gridLabel(),gs=groups.filter(g=>g.grid===system&&g.labels.includes(id)).sort((a,b)=>a.voxel_count-b.voxel_count);
+ selected=gs[0]?.site??'';
+ $('site').value=selected;
+ update();
+}
+function update(){
+ const g=group(selected);
+ if(!xyz&&mode){mode=0;if(draw)endEdit()}
+ $('cards').scrollTop=0;
+ root.querySelectorAll('[data-m]').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.m===mode);b.disabled=!vol||(draw&&b.dataset.m==='0')});
+ $('model').hidden=!!mode;$('slice').hidden=!mode;
+ if(!mode)render?.setLabels(g?.labels||[]);
+ const grid=d.grids[system], title=system==='brain'?'MNI152':'BodyParts3D';
+ $('grid').innerHTML=`<bdi>${title} · ${spacing(grid)}</bdi>`;
+ $('scale').textContent=vol&&xyz?`i ${xyz[0]}    j ${xyz[1]}    k ${xyz[2]}`:'';
+ if(mode&&vol){
+  const a=axis(),max=vol.dims[a]-1;
+  $('control').innerHTML=`<div class="sliding" dir="ltr">${btn('prevslice','−')}<input aria-label="Slice" type="range" id="hm-z" min="0" max="${max}" value="${xyz[a]}"><output id="hm-depth">${xyz[a]} / ${max}</output>${btn('nextslice','+')}</div>`;
+  $('z').oninput=()=>{xyz[a]=+$('z').value;pickSlider()};
+  drawSlice();
+ }else $('control').innerHTML=`<span>⤢ &nbsp;${L('Drag to rotate','برای چرخش بکشید')}</span>${btn('mode',L('Inspect voxels','بررسی وکسل‌ها'),'data-m="'+(system==='brain'?1:2)+'"')}`;
+ inspect();
+}
+function pickSlider(){
+ const input=$('z'),a=axis();
+ $('depth').textContent=xyz[a]+' / '+input.max;
+ const id=gridLabel();
+ selected=groups.filter(g=>g.grid===system&&g.labels.includes(id)).sort((a,b)=>a.voxel_count-b.voxel_count)[0]?.site||'';
+ $('site').value=selected;
+ $('scale').textContent=`i ${xyz[0]}    j ${xyz[1]}    k ${xyz[2]}`;
+ drawSlice();inspect();
+}
+function inspect(){
+ if(tab==='data'&&$('coverage')?.value==='here'){curPage=0;list()}
+ const rows=matches(), g=group(selected);
+ const label=vol&&xyz?vol.labels[gridLabel()]:null;
+ const exact=rows.filter(r=>r.site===selected),broad=rows.length-exact.length;
+ const gridSite=$('site');if(!selected){if(!gridSite.querySelector('[value=""]'))gridSite.insertAdjacentHTML('afterbegin',`<option value="">${L('Unmapped voxel','وکسل بدون داده')}</option>`);gridSite.value=''}else gridSite.querySelector('[value=""]')?.remove();
+ 
+ $('location').innerHTML=`<div class="spot">${g?`<i></i> ${fmt(g.voxel_count)} ${L('reference voxels','وکسل مرجع')} · ${L('Regional match','تطبیق ناحیه‌ای')}`:selected?L('No spatial mask · name only','بدون ماسک مکانی · فقط نام'):t(label||L('Outside mapped tissue','خارج از بافت نگاشت‌شده'))}</div>
+ <div class="total">${fmt(exact.length)} ${L('in region','در ناحیه')} · ${fmt(broad)} ${L('broader','گسترده‌تر')} ${rows.length?btn('matched',L('View all','نمایش همه')):''}</div>`;
+ const pairs=uniq(rows.map(r=>r.test.source+'|'+r.site));
+ $('cards').innerHTML=pairs.map(key=>{
+  const set=rows.filter(r=>key===r.test.source+'|'+r.site),r=set[0];
+  return `<div class="entry"><div class="credit"><bdi>${esc(r.src.citation)}</bdi><span>${fmt(set.length)}</span></div>
+    <div class="area">${t(r.site)} · ${t(r.scale)}</div>
+    <div class="how">${t(r.metadata.spatial_support)} · ${resolution(r)}</div>
+    ${set.slice(0,2).map(v=>btn('detail',`<span>${t(v.quantity)}<small>${t(v.condition)} · ${t(v.subject.group)}</small></span><strong>${v.metadata.quality==='flagged'?'⚠ ':''}${val(v)} ›<small>${spread(v)}</small></strong>`,`class="quick" data-id="${v.id}"`)).join('')}
+    <div class="small">${t(r.evidence)} ${set.length>2?btn('more','+ '+fmt(set.length-2)+' '+L('more','بیشتر'),`data-id="${r.id}"`):''}</div>
+   </div>`
+ }).join('')||`<p>${L('No linked study at this voxel. A blank location has unknown behavior. Choose another voxel or region.','مطالعه‌ای به این وکسل متصل نیست. رفتار آن نامشخص است. وکسل یا ناحیهٔ دیگری را انتخاب کنید.')}</p>`;
+}
+function resolution(r){
+ const m=r.metadata;
+ const z=m.acquisition_isotropic_mm?.join(' / ');
+ const desc=z?z+' mm':m.tag_spacing_mm?'8 mm · 18–20 ms':m.probe_diameter_mm?'Ø 1 mm':m.punch_diameter_mm?'Ø 5 mm':m.punch_dimensions_mm?'5 × 1 mm':m.histology_window_um?'300 × 300 µm':'';
+ return desc?`<bdi>${desc}</bdi>`:L('Resolution unknown','تفکیک‌پذیری نامشخص');
+}
+
+function coords(){
+ const a=axis(),u=a===0?1:0,v=a===2?1:2;
+ const w=vol.dims[u],h=vol.dims[v];
+ return {a,u,v,w,h,point:(x,y)=>{const p=[...xyz];p[u]=x;p[v]=h-1-y;return p}};
+}
+function drawSlice(){
+ const {w,h,u,v,point}=coords(),c=$('slice'),k=4;
+ const buf=document.createElement('canvas');buf.width=w;buf.height=h;
+ const b=buf.getContext('2d'),im=b.createImageData(w,h),labels=group(selected)?.labels||[];
+ for(let y=0,i=0;y<h;y++)for(let x=0;x<w;x++,i+=4){
+  const idx=flat(point(x,y)),l=vol.mask[idx],a=vol.image[idx],hot=labels.includes(l);
+  im.data.set(ink.has(idx)?[255,108,127,255]:hot?[205+.21*a,102+.4*a,30+.1*a,255]:[.8*a,1.03*a,1.13*a,l||a?255:0],i)
+ }
+ b.putImageData(im,0,0);c.width=w*k;c.height=h*k;
+ const ctx=c.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.drawImage(buf,0,0,c.width,c.height);
+ const x=(xyz[u]+.5)*k,y=(h-xyz[v]-.5)*k;
+ ctx.beginPath();ctx.strokeStyle='#97fff0';ctx.lineWidth=1;
+ ctx.moveTo(0,y);ctx.lineTo(c.width,y);ctx.moveTo(x,0);ctx.lineTo(x,c.height);ctx.stroke();
+ ctx.strokeStyle='white';ctx.lineWidth=1.5;ctx.strokeRect(x-k/2,y-k/2,k,k);
+}
+function setupPen(){
+ const c=$('slice');
+ function mark(e){
+  if(!vol||!mode)return;
+  const r=c.getBoundingClientRect(),{w,h,point}=coords();
+  const x=Math.floor((e.clientX-r.left)/r.width*w),y=Math.floor((e.clientY-r.top)/r.height*h);
+  if(x<0||x>=w||y<0||y>=h)return;
+  if(!draw){xyz=point(x,y);pick();return}
+  let b=+$('radius').value;
+  for(let i=-b;i<=b;i++)for(let j=-b;j<=b;j++)if(i*i+j*j<=b*b&&x+i>=0&&x+i<w&&y+j>=0&&y+j<h){
+    const id=flat(point(x+i,y+j));if($('erase').checked)ink.delete(id);else ink.add(id)
+  }
+  $('count').textContent=fmt(ink.size);drawSlice();
+ }
+ c.onpointerdown=e=>{pen=true;c.setPointerCapture(e.pointerId);mark(e)};
+ c.onpointermove=e=>{if(pen&&draw)mark(e)};
+ c.onlostpointercapture=c.onpointerup=c.onpointercancel=()=>pen=false;
+}
+function endEdit(){
+ draw=false;ink.clear();$('editor').hidden=true;$('edit').textContent=L('Draw group','رسم گروه');
+}
+function editor(){
+ if(draw){if(!ink.size||confirm(L('Close the draft and clear the drawing?','طرح و انتخاب پاک شوند؟'))){endEdit();update()}return}
+ if(!vol)return;draw=true;if(!xyz)xyz=vol.dims.map(v=>v>>1);if(!mode)mode=system==='brain'?1:2;
+ $('edit').textContent=L('Close editor','بستن ویرایشگر');$('editor').hidden=false;
+ const field=(id,label,value='')=>`<label>${label}<input id="hm-${id}" required value="${esc(value)}"></label>`;
+ $('editor').innerHTML=`<div class="brush"><b>${L('Draw on a slice','روی برش رسم کنید')} · <span id="hm-count">0</span> ${L('voxels','وکسل')}</b>
+ <label>${L('Brush radius','شعاع قلم')} <input type="range" id="hm-radius" min="0" max="10" value="2"></label>
+ <label><input id="hm-erase" type="checkbox"> ${L('Erase','پاک‌کن')}</label>
+ ${btn('clear',L('Clear','پاک کردن'))}${btn('mask',L('Save group ↓','ذخیره گروه ↓'))}</div>
+ <details><summary>${L('Attach a static or dynamic test','افزودن آزمون ایستا یا پویا')}</summary>
+ <p>${L('Draw the sampling footprint in pink. Use only de-identified data. Your draft stays on this device and is excluded from published results.','محدودهٔ نمونه را با رنگ صورتی رسم کنید. فقط از داده‌های بی‌نام استفاده کنید. پیش‌نویس روی دستگاه شما می‌ماند و در نتایج منتشرشده وارد نمی‌شود.')}</p>
+ <form id="hm-form">${field('doi','DOI')}${field('loc',L('Source table or file','جدول یا فایل منبع'))}${field('area',L('Site','ناحیه'),selected)}${field('protocol',L('Protocol and conditions','پروتکل و شرایط'))}
+ <label>${L('Regime','نوع بارگذاری')}<select id="hm-regime">${options(['dynamic','static','harmonic','ramp_hold'].map(k=>[k,regimes[k]]))}</select></label>
+ ${field('notes',L('Scale, averaging, resolution and uncertainty','مقیاس، میانگین‌گیری، وضوح و عدم قطعیت'),unknown)}
+ ${field('axisq',L('Axis','محور'),'Time')+field('axisu',L('Axis unit','واحد محور'),'s')+field('inputq',L('Input','ورودی'),'Force')+field('inputu',L('Input unit','واحد ورودی'),'N')+field('responseq',L('Response','پاسخ'),'Displacement')+field('responseu',L('Response unit','واحد پاسخ'),'mm')}
+ <label class="full">${L('Paste numeric rows as axis, input, response. Use NA for missing measurements. Dynamic tests require increasing time.','هر سطر شامل محور، ورودی و پاسخ با ویرگول انگلیسی است. برای دادهٔ گمشده NA بنویسید. در آزمون پویا زمان صعودی است.')}<textarea id="hm-raw" rows="4" required dir="ltr"></textarea></label>
+ <button type="submit">${L('Download draft JSON','دریافت پیش‌نویس JSON')}</button><span role="status" id="hm-error"></span></form></details>`;
+ $('form').onsubmit=e=>{
+   e.preventDefault();$('error').textContent='';
+   const v=id=>$(id).value.trim();
+   const lines=v('raw').split(/\r?\n/).map(l=>l.split(/[,\t]/).map(x=>/^(NA|null|)$/i.test(x.trim())?null:Number(x)));
+   let ok=lines.length>0&&lines.every(l=>l.length===3&&l[0]!=null&&l.every(x=>x===null||Number.isFinite(x)))&&lines.some(l=>l[2]!=null);
+   if(v('regime')==='dynamic')ok=ok&&/^(time|t|elapsed time|زمان)$/i.test(v('axisq'))&&lines.length>=2&&lines.every((l,i)=>!i||l[0]>lines[i-1][0]);
+   if(!ok||!ink.size||!/^10\.\d{4,9}\/\S+$/.test(v('doi'))||[...$('form').querySelectorAll('input')].some(x=>!x.value.trim())){$('error').textContent=L('Check the voxel group, DOI, fields and numeric rows.','گروه وکسل، شناسهٔ DOI، فیلدها و اعداد را بررسی کنید.');return}
+   const series=Object.fromEntries(['axis','input','response'].map((k,j)=>[k,{quantity:v(k+'q'),unit:v(k+'u'),values:lines.map(row=>row[j])}]));
+   save('atlas-draft.json',{...maskData(),doi:v('doi'),site:v('area'),protocol:v('protocol'),regime:v('regime'),notes:v('notes'),locator:v('loc'),series})
+ };
+ update();
+ $('editor').scrollIntoView({block:'nearest'});
+}
+function maskData(){return {version:'1.0',status:'unreviewed',grid:vol.id,indices:[...ink].sort((a,b)=>a-b),mapping:'user_drawn',registration_error_mm:null}}
+function save(name,payload){
+ const a=document.createElement('a'),csv=name.endsWith('.csv');
+ const url=URL.createObjectURL(new Blob([csv?payload:JSON.stringify(payload,null,2)],{type:csv?'text/csv;charset=utf-8':'application/json'}));
+ a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
+}
+function chart(r){
+ const s=r.series;if(!s)return '';
+ const x=s.axis.values,y=s.response.values;
+ const project=(a,t)=>a.map(v=>t*(v-Math.min(...a))/(Math.max(...a)-Math.min(...a)||1));
+ const xs=project(x,276).map(v=>v+48),ys=project(y,88).map(v=>125-v);
+ return `<div class="plot"><b>${t(s.response.quantity)} (${t(s.response.unit)})</b>
+ <svg viewBox="0 0 372 169" dir="ltr" role="img" aria-label="${esc(y.join(', '))}"><path d="M25 22V139H350" fill="none" stroke="#789a9c"/>
+ <polyline points="${xs.map((v,i)=>v+','+ys[i]).join(' ')}" fill="none" stroke="#147b77" stroke-dasharray="4 3" stroke-width="2"/>
+ ${xs.map((v,i)=>`<circle cx="${v}" cy="${ys[i]}" r="5" fill="${s.observations[i]===r.id?'#b35636':'#137776'}"/><text x="${v}" y="${ys[i]-11}">${y[i]}</text><text x="${v}" y="157">${x[i]}</text>`).join('')}</svg>
+ ${t(s.axis.quantity)} (${t(s.axis.unit)}) · ${L('Reported summaries','خلاصه‌های گزارش‌شده')}
+ <div>${btn('curve',L('Series CSV ↓','دادهٔ سری CSV ↓'),`data-id="${r.id}"`)}</div></div>`
+}
+function detail(r){
+ const m=r.metadata,src=r.src,sub=r.subject,g=r.maps[0],n=sub.study_or_group_n;
+ const unit=({people:L('people','نفر'),limbs:L('limbs','اندام'),donor:L('donor','اهداکننده'),donors:L('donors','اهداکننده')})[sub.n_unit]||sub.n_unit;
+ const doi=encodeURI('https://doi.org/'+src.doi).replaceAll('#','%23');
+ const row=(a,b)=>`<dt>${a}</dt><dd>${b}</dd>`;
+ const mapped=g?`${t(g.site)} · ${fmt(g.voxel_count)} ${L('voxels','وکسل')} · <bdi>${d.grids[g.grid].id}</bdi>`:L('Named anatomy only','فقط نام ناحیه');
+ $('content').innerHTML=`<div class="modalhead"><bdi>${r.id}</bdi>${btn('close','×',`aria-label="${L('Close','بستن')}"`)}</div>
+ <h2>${t(r.site)}</h2><p>${t(r.quantity)} · ${t(r.evidence)}</p>
+ <div class="metric">${val(r)} <small>${spread(r)}</small></div>
+ <p>${t(r.condition)} · ${t(sub.group)}</p>
+ ${chart(r)}
+ <h3>${L('What this result represents','مفهوم این نتیجه')}</h3><dl>
+ ${row(L('Method','روش'),t(r.test.protocol))}
+ ${row(L('Study or group size','حجم مطالعه یا گروه'),n?fmt(n)+' '+t(unit):unknown)}
+ ${row(L('Scale','مقیاس'),t(r.scale))}
+ ${row(L('Spatial treatment','روش فضایی'),t(m.spatial_support))}
+ ${row(L('Statistic','آماره'),t(r.statistic))}
+ ${row(L('Homogenization','همگن‌سازی'),t(m.homogenization||unknown))}
+ ${row(L('Imaging or sample size','تفکیک تصویر یا ابعاد نمونه'),resolution(r))}
+ ${row(L('Measurement accuracy','دقت اندازه‌گیری'),t(m.accuracy||unknown))}
+ ${row(L('Search group','گروه جست‌وجو'),mapped)}
+ ${row(L('Registration error','خطای ثبت مکانی'),unknown)}
+ ${row(L('Individual history','سابقهٔ فرد'),unknown)}</dl>
+ <div class="note">${m.quality==='flagged'?'⚠ ':''}${t(r.limits)}</div>
+ <p>${t(src.context)}</p>
+ <div class="cite">${link(doi,esc(src.citation))} · ${t(r.locator)} ${src.resource?link(src.resource,L('Source','منبع')):''}</div>
+ ${src.rights?`<small>${esc(src.rights)}</small>`:''}
+ <details><summary>${L('Protocol metadata','فرادادهٔ پروتکل')}</summary><pre dir="ltr">${esc(JSON.stringify(m,null,2))}</pre></details>
+ <div class="actions">${btn('locate',g?L('Locate group','نمایش گروه'):L('Browse site','مرور ناحیه'),`data-id="${r.id}"`)}${btn('record',L('Record JSON ↓','رکورد JSON ↓'),`data-id="${r.id}"`)}</div>`;
+ $('popup').showModal();$('popup').scrollTop=0;history.replaceState(null,'','#result='+r.id);
+}
+
+const csv=rows=>'\ufeff'+rows.map(row=>row.map(x=>'"'+String(x??'').replaceAll('"','""')+'"').join(',')).join('\r\n');
+function library(which,scroll=true){
+ tab=which;curPage=0;
+ root.querySelectorAll('#hm-nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do===tab));
+ const p=tab==='papers',a=$('tools'),home=tab==='explore';
+ if(structureView){structureView.destroy();structureView=null}
+ $('lab').hidden=$('bar').hidden=!home;$('shelf').hidden=home;$('editor').hidden=!draw||!home;
+ document.body.classList.toggle('home',home);
+ if(scroll){$('nav').querySelector('[aria-pressed=true]').scrollIntoView({inline:'nearest',block:'nearest'});window.scrollTo(0,0);history.replaceState(null,'',home?location.pathname:'#'+tab)}
+ $('lang').href=$('lang').pathname+(home?'':'#'+tab);
+ if(home){$('tools').innerHTML='';$('results').innerHTML='';return;}
+ $('title').innerHTML=`<h2>${esc($('nav').querySelector('[aria-pressed=true]').textContent)}</h2>`;
+ $('tools').innerHTML='';$('results').innerHTML='';a.oninput=null;
+ if(tab==='coverage')return coverage();
+ if(tab==='gait')return gait();
+ if(tab==='estimate')return estimate();
+ if(tab==='anatomy')return anatomy();
+ if(tab==='downloads'){a.innerHTML='';guide()}
+ else{
+  const select=(id,label,opts)=>`<select id="hm-${id}" aria-label="${label}"><option value="">${label}</option>${opts}</select>`;
+  const first=p?papers.map(r=>r.topic):all.map(r=>r.site);
+  const caption=p?L('Automated title screening. Check eligibility, methods and reuse rights before extracting a measurement.','غربال‌گری خودکار عنوان‌ها. قبل از استخراج، روش، ارتباط و حقوق استفاده را بررسی کنید.'):L('Select a result to see its protocol, scale, uncertainty and source.','برای دیدن پروتکل، مقیاس، عدم قطعیت و منبع یک نتیجه را انتخاب کنید.');
+  const search=L('Search by tissue, author, DOI…','جست‌وجوی بافت، نویسنده یا DOI…');
+  a.innerHTML=`<p>${caption}</p><div class="filters">
+  <input id="hm-query" type="search" aria-label="${search}" placeholder="${p?L('Title, DOI, PMID…','عنوان، DOI، PMID…'):search}">
+  ${select('filter',L('All regions','همهٔ نواحی'),opt(first))}
+  ${p?select('tag',L('Title keywords','کلیدواژهٔ عنوان'),opt(papers.flatMap(r=>r.tags))):
+    select('reg',L('All loading types','همهٔ بارگذاری‌ها'),options(uniq(all.map(r=>r.test.regime)).map(r=>[r,regimes[r]||r])))+
+    select('kind',L('All methods','همهٔ روش‌ها'),opt(all.map(r=>r.evidence)))+
+    select('coverage',L('All records','همهٔ داده‌ها'),options([['here',L('At selection','در محل انتخاب')],['curves',L('Series only','فقط سری‌ها')],['unmapped',L('No mask','بدون ماسک')],['flagged',L('Flagged','هشدار')],['missing',L('Unknown spread','پراکندگی نامشخص')],['spread',L('Reported spread','پراکندگی گزارش‌شده')]]))}
+  ${btn('clearfilters',L('Reset','بازنشانی'))}</div>`;
+  a.oninput=()=>{curPage=0;list()};list();
+ }
+ 
+}
+function list(){
+ if(tab==='downloads')return;
+ const p=tab==='papers',q=$('query').value.trim().toLowerCase(),f=$('filter').value;
+ const scope=$('coverage')?.value||'';
+ const local=scope==='here'?new Set(matches()):null;
+ filtered=(p?papers:all).filter(r=>{
+  if(f&&f!==(p?r.topic:r.site))return false;
+  if(p){if($('tag').value&&!r.tags.includes($('tag').value))return false}
+  else{
+    if($('reg').value&&$('reg').value!==r.test.regime||$('kind').value&&$('kind').value!==r.evidence)return false;
+    if((local&&!local.has(r))||(scope==='curves'&&!r.series)||(scope==='unmapped'&&r.maps.length)||(scope==='flagged'&&r.metadata.quality!=='flagged')||(scope==='missing'&&r.spread)||(scope==='spread'&&!r.spread))return false;
+  }
+  const fields=p?[r.title,r.pmid,r.doi,r.topic,...r.tags]:[r.id,r.test.system,r.site,r.quantity,r.evidence,r.src.citation,r.src.doi,r.condition,r.subject.group,r.scale,r.test.protocol,r.unit,r.src.pmid];
+  return fields.map(x=>x+' '+T(x)).join(' ').toLowerCase().includes(q);
+ });
+ const total=filtered.length,limit=10,max=Math.max(1,Math.ceil(total/limit));
+ curPage=Math.min(curPage,max-1);
+ $('results').innerHTML=`<div class="meta"><b>${fmt(total)} ${p?L('candidates','پیشنهاد'):L('results','نتیجه')}</b>${btn('csv',L('Export CSV ↓','دریافت CSV ↓'))}</div>`+
+ filtered.slice(curPage*limit,curPage*limit+limit).map(r=>p?`<a target="_blank" rel="noopener" class="paper" href="https://pubmed.ncbi.nlm.nih.gov/${r.pmid}/">
+  <span>${t(r.topic)}<small>${r.year||'—'}</small></span><span lang="en" dir="ltr">${esc(r.title)}<small>PMID ${r.pmid} · ${esc(r.tags.map(T).join(' · ')||'PubMed')}</small></span><b>↗</b></a>`:
+  btn('detail',`<span><b>${t(r.site)}</b><small>${t(r.scale)} · ${r.maps.length?L('Regional','ناحیه‌ای'):L('Name only','فقط نام')}</small></span><span>${t(r.quantity)} ${r.series?'∿':''}<small>${t(r.condition)}</small></span><span><b>${r.metadata.quality==='flagged'?'⚠ ':''}${val(r)}</b><small>${spread(r)}</small></span><span><bdi>${esc(r.src.citation)}</bdi><small>${t(r.evidence)}</small></span><strong>›</strong>`,`class="result" data-id="${r.id}"`)
+ ).join('')+`<div class="pages">${btn('prev',L('Previous','قبلی'),curPage?'':'disabled')}<bdi>${fmt(curPage+1)} / ${fmt(max)}</bdi>${btn('next',L('Next','بعدی'),curPage+1===max?'disabled':'')}</div>`;
+}
+function guide(){
+ const release=L('Download the database','دریافت پایگاه داده');
+ $('results').innerHTML=`<div class="guide"><div>
+ <h2>${release}</h2>
+ <p>${L('Version 1.0 links publications, specimens or groups, protocols, observations, load–response series and spatial mappings. Static, dynamic and harmonic inputs have explicit units. No material law is required.','نسخهٔ ۱ شامل منابع، گروه‌ها و نمونه‌ها، پروتکل‌ها، مشاهدات، سری‌های بار و پاسخ و نگاشت مکانی است. ورودی‌های ایستا، پویا و تناوبی واحد مشخص دارند و نیازی به مدل رفتاری نیست.')}</p>
+ <div class="actions">${ext('mechanical-atlas-v1.zip',L('Full data & code · ZIP','داده و کد کامل · ZIP'))+ext('atlas.sqlite','SQLite')+ext('atlas.json','JSON')+ext('papers.json',indexTitle+' JSON')+ext('queries.json',L('Searches','جست‌وجوها'))}</div>
+ <h3>${L('Python access','دسترسی با پایتون')}</h3>
+ <p>${L('Query a voxel or interpolate within one published loading series. This cannot reconstruct dynamics or predict a specific individual.','یک وکسل را جست‌وجو یا یک سری بارگذاری منتشرشده را درون‌یابی کنید. این روش تاریخچهٔ پویا یا رفتار یک فرد را بازسازی نمی‌کند.')}</p>
+ <pre dir="ltr">from mechanics import Atlas
+a = Atlas.from_url("https://amirreza-asadi.com/assets/atlas/v1/")
+rows = a.voxel("knee", 52, 80, 91)
+print(a.predict("K14-T1-C1", 100, unit="N"))</pre>
+ <div class="actions">${ext('mechanics.py','mechanics.py')+link(path+'module.txt',L('API guide','راهنمای ماژول'))+ext('export.py','export.py')+ext('reference.py','reference.py')+link(path+'reference.txt',L('Reference tables','جدول‌های مرجع'))+link(path+'database.txt',L('Schema and drafts','ساختار داده و پیش‌نویس'))}</div></div>
+ <div><h2>${L('Reading the map','خواندن نقشه')}</h2>
+ <p>${L('The body diagram opens two independent reference volumes. A voxel queries every linked group containing its label. Gold shows the selected group. This is a regional association. No source specimen has been registered voxel by voxel.','طرح بدن به دو حجم مرجع مستقل متصل است. هر وکسل تمام گروه‌های مرتبط شامل برچسب خود را بازیابی می‌کند. رنگ طلایی گروه انتخابی را نشان می‌دهد. ارتباط ناحیه‌ای است و هیچ نمونه‌ای وکسل‌به‌وکسل ثبت نشده است.')}</p>
+ <p>${L('Brain parcels are bilateral search masks. The knee uses opposing bone surfaces and joint-space regions to locate cartilage and meniscus studies. Knee soft tissues are unsegmented. Grid spacing describes the reference only.','ناحیه‌های مغز ماسک‌های جست‌وجوی دوطرفه هستند. در زانو، سطوح استخوان و فضای مفصل برای یافتن مطالعات غضروف و مینیسک به کار می‌روند. بافت نرم زانو قطعه‌بندی نشده است. فاصلهٔ شبکه فقط متعلق به مرجع است.')}</p>
+ <h3>${L('What remains unknown','موارد نامشخص')}</h3>
+ <p>${L('Missing values stay null. A standard deviation, standard error or trial range describes a different kind of spread. Multiple rows can share donors, and multiple papers can reuse a cohort. No region has established certainty. BW is force divided by body weight.','مقادیر گمشده تهی می‌مانند. انحراف معیار، خطای استاندارد و دامنهٔ آزمون‌ها معانی متفاوتی دارند. چندین نتیجه ممکن است مربوط به یک اهداکننده یا گروه مشترک باشند. هیچ ناحیه‌ای قطعیت کامل ندارد. BW نسبت نیرو به وزن بدن است.')}</p>
+ <p>${L('The screening queue is a deduplicated PubMed title search for human or cadaver mechanics. Topics and keywords are automatic. The release contains published summaries. Raw waveforms and unreported histories are absent. Use for research only.','صف بررسی از جست‌وجوی عناوین پاب‌مد دربارهٔ مکانیک انسان و نمونه‌های جسدی پس از حذف موارد تکراری به دست آمده است. موضوع و کلیدواژه خودکارند. این نسخه خلاصه‌های منتشرشده را دارد. شکل‌موج خام یا سابقه‌های گزارش‌نشده در آن نیست. فقط برای پژوهش استفاده شود.')}</p></div></div>
+ <div class="notices"><p>MNI152 · © 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Melbourne Subcortex Atlas · Tian et al. (2020). ${link(path+'brain.txt',L('Notices','مجوزها'))} · ${ext('brain.json','JSON')} · ${ext('brain.gz','Volume')}</p>
+ <p>BodyParts3D, © The Database Center for Life Science · CC BY-SA 2.1 Japan. ${link(path+'knee.txt',L('Adaptation and license','تغییرات و مجوز'))} · ${ext('knee.json','JSON')} · ${ext('knee.gz','Volume')}</p>
+ <p>Ryu et al. (2018) · Table 1 · © Korean Knee Society · CC BY-NC 4.0. ${link('https://doi.org/10.5792/ksrr.17.014','DOI')} · ${L('Check original terms before reusing data.','پیش از استفاده مجدد، مجوز منبع اصلی را بررسی کنید.')}</p></div>`;
+}
+function act(a,b){
+ const r=byId(b.dataset.id);
+ switch(a){
+  case 'brain':case 'knee':load(a);break;
+  case 'mode':
+   if(!vol)return;if(!xyz)xyz=vol.dims.map(n=>n>>1);
+   mode=+b.dataset.m;if(!selected||!group(selected))pick();else update();break;
+  case 'reset':render?.reset();focusSite(group(selected)?selected:(system==='brain'?'Hippocampus':'Medial femoral cartilage'));break;
+  case 'prevslice':case 'nextslice':$('z').value=+$('z').value+(a==='prevslice'?-1:1);xyz[axis()]=+$('z').value;pickSlider();break;
+  case 'edit':editor();break;
+  case 'mask':if(ink.size)save(system+'-group.json',maskData());else alert(L('Draw the footprint first.','ابتدا محدوده را رسم کنید.'));break;
+  case 'clear':ink.clear();$('count').textContent='0';drawSlice();break;
+  case 'gap':library('data');$('filter').value=b.dataset.site;$('reg').value=b.dataset.reg||'';list();break;
+  case 'matched':library('data');$('coverage').value='here';list();break;
+  case 'detail':detail(r);break;
+  case 'close':$('popup').close();break;
+  case 'more':library('data');$('filter').value=r.site;$('query').value=r.src.doi;list();break;
+  case 'locate':$('popup').close();if(r.test.system==='Organoids'){library('data');$('filter').value=r.site;list();break}library('explore');if(system===r.test.system.toLowerCase())focusSite(r.site);else load(r.test.system.toLowerCase(),r.site);$('lab').scrollIntoView();break;
+  case 'explore':case 'anatomy':case 'estimate':case 'gait':case 'coverage':case 'data':case 'papers':case 'downloads':library(a);break;
+  case 'method':library('downloads');break;
+  case 'clearfilters':library(tab,false);break;
+  case 'prev':case 'next':curPage+=a==='prev'?-1:1;list();window.scrollTo(0,0);break;
+  case 'record':save(r.id+'.json',{...r,test_id:byId(r.id).series?.test||d.observations.find(v=>v.id===r.id).test});break;
+  case 'curve':{
+    const s=r.series;
+    save(r.id+'-series.csv',csv([['id','doi','input','input_unit','input_value','response','unit','value','statistic','spread_type','spread_value'],...s.observations.map(id=>{const v=byId(id);return [id,v.src.doi,s.axis.quantity,s.axis.unit,v.metadata.input_value,v.quantity,v.unit,v.value,v.statistic,v.spread?.kind,v.spread?.value]})]));break}
+  case 'csv':save('atlas-'+tab+'.csv',csv(tab==='papers'?[['PMID','DOI','Title','Year','Topic','Keywords','Review'],...filtered.map(x=>[x.pmid,x.doi,x.title,x.year,x.topic,x.tags.join('|'),'unscreened'])]:
+   [['ID','DOI','Locator','Site','Group','Scale','Protocol','Condition','Quantity','Value','Unit','Statistic','Spread','Spread_value','Limits','Mapping','Quality','Metadata'],...filtered.map(x=>[x.id,x.src.doi,x.locator,x.site,x.subject.group,x.scale,x.test.protocol,x.condition,x.quantity,x.value,x.unit,x.statistic,x.spread?.kind,x.spread?.value??x.spread?.limits?.join('–'),x.limits,x.maps.length?'anatomical_proxy':'name_only',x.metadata.quality,JSON.stringify(x.metadata)])]));break;
+ }
+}
+
+function coverage(){
+ const types=['static','force_ramp','ramp_hold','dynamic','harmonic','context','unspecified'];
+ const sets=uniq(all.map(r=>r.site)).map(site=>({site,records:all.filter(r=>r.site===site)}));
+ $('tools').innerHTML=`<p>${L('Cells count papers for each region and loading type in this release. Select a count to inspect its results. A dash means no extracted data. Counts do not establish certainty or independent replication.','هر خانه تعداد مقالات ثبت‌شده برای آن ناحیه و نوع بارگذاری را نشان می‌دهد. با انتخاب عدد نتایج را ببینید. خط تیره به معنای نبود داده در این نسخه است. تعداد مقاله نشان‌دهندهٔ قطعیت یا تکرار مستقل نیست.')}</p>`;
+ $('results').innerHTML=`<div class="boxscroll"><table class="matrix"><thead><tr><th>${L('Region','ناحیه')}</th>${types.map(k=>`<th>${regimes[k]}</th>`).join('')}<th>${L('Spread reported','دارای پراکندگی')}</th><th>${L('Flagged','هشدار')}</th></tr></thead><tbody>${sets.sort((a,b)=>b.records.length-a.records.length).map(({site,records:r})=>{
+   const n=r.filter(v=>v.spread).length, warn=r.filter(v=>v.metadata.quality==='flagged').length;
+   return `<tr><td>${btn('gap',t(site),`data-site="${esc(site)}"`)}<small>${t(r[0].test.system)} · ${r[0].maps.length?L('Regional','ناحیه‌ای'):L('Name only','فقط نام')}</small></td>
+   ${types.map(type=>{const m=uniq(r.filter(x=>x.test.regime===type).map(x=>x.test.source)).length;return `<td>${m?btn('gap',fmt(m),`class="level${Math.min(3,m)}" data-site="${esc(site)}" data-reg="${type}"`):'–'}</td>`}).join('')}
+   <td><bdi>${fmt(n)} / ${fmt(r.length)}</bdi><meter min="0" max="${r.length}" value="${n}"></meter></td><td>${warn?'⚠ '+fmt(warn):'–'}</td></tr>`
+ }).join('')}</tbody></table></div>`
+}
+function estimate(){
+ const choices=Object.entries(d.series).filter(([id,s])=>['force_ramp','static'].includes(d.tests[s.test].regime)&&['Anterior force','Strain'].includes(s.axis.quantity)&&s.observations.every(x=>byId(x).metadata.quality!=='flagged'));
+ $('tools').innerHTML=`<p>${L('Interpolate a reported group response between measured inputs. No extrapolation, time history or personal prediction.','درون‌یابی پاسخ گزارش‌شدهٔ گروه بین ورودی‌های ثبت‌شده. برون‌یابی، سابقهٔ زمانی و پیش‌بینی فردی انجام نمی‌شود.')}</p>`;
+ $('results').innerHTML=`<div class="calc"><label>${L('Published series','سری منتشرشده')}<select id="hm-series">${options(choices.map(([id,s])=>{const v=byId(s.observations[0]);return [id,[v.src.citation,T(v.quantity),T(v.subject.group),T(v.test.protocol)].join(' · ')]}))}</select></label><div id="hm-pred"></div></div>`;
+ $('series').onchange=()=>{
+  const id=$('series').value,s=d.series[id],x=s.axis.values,y=s.response.values,v=byId(s.observations[0]);
+  const lin=(z,i,j)=>y[i]+(z-x[i])*(y[j]-y[i])/(x[j]-x[i]);
+  const error=x.slice(1,-1).map((z,i)=>Math.abs(lin(z,i,i+2)-y[i+1]));
+  $('pred').innerHTML=`<div class="calcgrid"><div><h3>${t(v.site)}</h3><p>${t(v.test.protocol)} · ${t(v.subject.group)}</p>
+  <label>${t(s.axis.quantity)} <bdi id="hm-xv"></bdi><input type="range" aria-label="${t(s.axis.quantity)}" dir="ltr" id="hm-stim" min="${x[0]}" max="${x.at(-1)}" step="0.1" value="${x[0]===67?100:7.5}"></label>
+  <p>${t(s.response.quantity)}</p><div class="metric" id="hm-yv" aria-live="polite"></div><div class="small" id="hm-rule"></div></div>
+  <div id="hm-trace">${chart(v)}</div></div>
+  <div class="note">${L('Mean absolute interpolation error when each interior point was withheld','میانگین خطای مطلق درون‌یابی با حذف تک‌تک نقاط داخلی')} · <bdi>${(error.reduce((a,b)=>a+b,0)/error.length).toFixed(3)} ${v.unit} (n = ${error.length})</bdi>. ${L('Prediction interval unknown. Validation on new specimens is still needed.','بازهٔ پیش‌بینی نامعلوم است. اعتبارسنجی با نمونه‌های جدید لازم است.')}</div>
+  <p>${t(v.limits)}</p><div class="actions">${btn('detail',esc(v.src.citation)+' · '+t(v.locator),`data-id="${v.id}"`)}<code>${id}</code></div>`;
+  $('stim').oninput=()=>{
+    const z=+$('stim').value,j=Math.max(1,x.findIndex(t=>t>=z)),pred=lin(z,j-1,j);
+    $('xv').textContent=z+' '+s.axis.unit;
+    $('yv').textContent=Number(pred.toFixed(3))+' '+v.unit;
+    $('rule').textContent=x.includes(z)?L('Reported mean','میانگین گزارش‌شده'):L('Linear interpolation','درون‌یابی خطی');
+    const X=48+276*(z-x[0])/(x.at(-1)-x[0]),Y=125-88*(pred-Math.min(...y))/(Math.max(...y)-Math.min(...y)||1);
+    const svg=$('trace').querySelector('svg');svg.querySelector('g')?.remove();
+    svg.insertAdjacentHTML('beforeend',`<g stroke="#b05224" stroke-width="2"><path d="M${X} 139 V${Y}"/><circle cx="${X}" cy="${Y}" r="6" fill="#ffc068"/></g>`);
+  };$('stim').oninput();
+ };$('series').onchange();
+}
+
+let parts,cells;
+async function anatomy(){
+ $('results').textContent=L('Loading anatomical references…','در حال بارگذاری آناتومی…');
+ try{
+ parts??=await json('anatomy.json');
+ const lookup=new Map(parts.nodes.map(n=>[n.id,n]));
+ if(tab!=='anatomy')return;
+ $('tools').innerHTML=`<div class="switcher">${[['parts',L('Structures','ساختارها')],['cells',L('Tissues & cells','بافت‌ها و سلول‌ها')],['org',L('Organoids','ارگانوئیدها')]].map(([id,k])=>btn('refs',k,`id="hm-${id}"`)).join('')}</div>`;
+ const box=$('results');
+ function switcher(id){
+  if(structureView){structureView.destroy();structureView=null}
+  for(const k of ['parts','cells','org'])$(k).setAttribute('aria-pressed',k===id);
+  if(id==='org'){
+    box.innerHTML=`<p>${L('Engineered specimens have their own geometry and uncertainty. These results are separate from native tissues.','نمونه‌های مهندسی‌شده هندسه و عدم قطعیت مخصوص خود را دارند. این نتایج از بافت طبیعی جدا هستند.')}</p><div class="calcgrid">${all.filter(r=>r.test.system==='Organoids').map(r=>`<div class="calc"><small>${esc(r.src.citation)}</small><h3>${t(r.site)}</h3><p>${t(r.quantity)} · ${t(r.condition)}</p><div class="metric">${val(r)}</div><p>${spread(r)}</p>${btn('detail',L('Inspect result','مشاهدهٔ نتیجه'),`data-id="${r.id}"`)}</div>`).join('')}</div>`;return
+  }
+  const isCell=id==='cells',placeholder=isCell?L('Search 10,218 paths in English','جست‌وجوی انگلیسی در ۱۰٬۲۱۸ مسیر'):L('Search structure in English or by ID','جست‌وجوی نام انگلیسی یا شناسه');
+  box.innerHTML=`<p>${isCell?L('Human Reference Atlas · 38 tables. Each path ends in a cell label. These are anatomical associations without mechanical values or spatial registration.','اطلس مرجع انسان، ۳۸ جدول. هر مسیر به نوعی سلول می‌رسد. این ارتباطات آناتومیک فاقد مقدار مکانیکی و ثبت مکانی هستند.'):L('BodyParts3D · 1,523 structures and groups, 934 linked surfaces. Explore a single male reference anatomy. The surface files are separate from the measurement grids.','مرجع سه‌بعدی یک مرد با ۱٬۵۲۳ ساختار و گروه و ۹۳۴ سطح پیوندی. این سطوح از شبکهٔ اندازه‌گیری جدا هستند.')}</p>
+  <div class="directory"><div>
+  <input type="search" id="hm-search" placeholder="${placeholder}" aria-label="${placeholder}" dir="auto">
+  <div class="actions" id="hm-path"></div><div id="hm-tree" class="tree" lang="en" dir="ltr"></div></div><div id="hm-subject" class="subject"></div></div>
+  <div class="notices">${isCell?`HuBMAP Human Reference Atlas, Quardokus et al. (2026), CC BY 4.0 · ${link(path+'cells.txt',L('Table sources','منابع'))} · ${ext('cells.json.gz','JSON.GZ')}`:`BodyParts3D, Copyright© The Database Center for Life Science licensed by ${link(parts.license_url,'CC Attribution-Share Alike 2.1 Japan')} · ${link('https://doi.org/10.1093/nar/gkn613','Mitsuhashi et al.')} · ${link('https://doi.org/10.18908/lsdba.nbdc00837-000','DOI')} · ${link(path+'anatomy.txt',L('Sources','منابع'))} · ${ext('anatomy.json','JSON')}`}</div>`;
+  const search=$('search'),tree=$('tree'),panel=$('subject'),route=$('path');
+  const active=()=>panel.isConnected;
+  function cellList(){
+    const q=search.value.trim().toLowerCase(),rows=cells.paths.filter(p=>p[0]===$('topic').value&&p.join(' ').toLowerCase().includes(q)||q&&p.join(' ').toLowerCase().includes(q));
+    const show=i=>{const p=rows[i];panel.innerHTML=p?`<h3 dir="ltr">${esc(p.at(-1))}</h3><p dir="ltr">${p.map(esc).join('<br>↳ ')}</p>`:L('No matching path','مسیری پیدا نشد')};
+    let limit=90;
+    const display=()=>{tree.innerHTML=rows.slice(0,limit).map((r,i)=>btn('cell',`<span>${esc(r.at(-1))}<small style="display:block">${esc(r.slice(0,-1).join(' › '))}</small></span>`,`data-i="${i}"`)).join('')+(rows.length>limit?btn('plus',L('Show more','نمایش بیشتر')):'')};
+    tree.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.do==='plus'){limit+=90;display()}else show(+b.dataset.i)};
+    display();tree.scrollTop=0;show(0);
+  }
+  async function loadCells(){
+   if(!cells){
+    const buf=new Uint8Array(await (await get('cells.json.gz')).arrayBuffer());
+    cells=buf[0]===31?await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).json():JSON.parse(new TextDecoder().decode(buf));
+   }
+   if(!active())return;
+   route.innerHTML=`<select aria-label="Topic" dir="ltr" id="hm-topic">${opt(uniq(cells.paths.map(p=>p[0])))}</select>`;
+   $('topic').onchange=()=>{search.value='';cellList()};search.oninput=cellList;cellList();
+  }
+  if(isCell){loadCells().catch(()=>{panel.textContent=L('Download the linked file to read all paths.','فایل پیوندشده را دریافت کنید.')});return}
+  let current=lookup.get('FMA20394');
+  function display(){
+    const q=search.value.trim().toLowerCase(),items=parts.nodes.filter(n=>q?(n.name+' '+n.id).toLowerCase().includes(q):n.parents.includes(current.id));
+    route.innerHTML=btn('node',L('Root','ریشه'),'data-node="FMA20394"')+(q?' · '+fmt(items.length):current.parents.map(p=>btn('node','↑ '+esc(lookup.get(p).name),`data-node="${p}"`)).join(''));
+    tree.innerHTML=items.map(n=>btn('node',`<span>${esc(n.name)}</span><small>${esc(n.id)} ${n.mesh?'◇':'›'}</small>`,`data-node="${n.id}"`)).join('')||L('No matching structures','ساختاری یافت نشد');tree.scrollTop=0;
+  }
+  function open(n){
+   if(structureView){structureView.destroy();structureView=null}
+   if(!n.mesh){current=n;search.value='';display()}
+   panel.innerHTML=`<h3 dir="ltr">${esc(n.name)}</h3><p dir="ltr">${esc(n.id)} · ${n.parents.map(p=>btn('node',esc(lookup.get(p).name),`data-node="${p}"`)).join(' / ')}</p>`+
+   (n.mesh?`<canvas id="hm-surface" class="structure" tabindex="0" aria-label="${esc(n.name)}"></canvas><div>${link(n.mesh,'STL')} · ${L('Drag to rotate','برای چرخش بکشید')}</div>`:`<div class="overview"><img src="/assets/atlas/body.svg" alt=""><div><p>${L('Select a subgroup to drill down. A diamond marks a 3D surface.','زیرگروه را انتخاب کنید. علامت لوزی نشان‌دهندهٔ سطح سه‌بعدی است.')}</p>${['FMA24475','FMA7197','FMA52748'].filter(k=>lookup.has(k)).map(k=>btn('node','◇ '+esc(lookup.get(k).name),`data-node="${k}"`)).join('')}</div></div>`);
+   const key=n.name.replace(/^(right|left) /i,'').toLowerCase();
+   const hits=papers.filter(v=>v.topic.toLowerCase()===key||v.title.toLowerCase().includes(key)).length;
+   if(hits){panel.insertAdjacentHTML('beforeend',`<div class="related">${btn('seealso',fmt(hits)+' '+L('candidate papers','مقالهٔ پیشنهادی')+' ↗')}</div>`);panel.querySelector('[data-do="seealso"]').onclick=()=>{library('papers');$('query').value=key;list()}}
+   if(n.mesh)structureView=window.showStructure($('surface'),n.mesh);
+  }
+  search.oninput=display;
+  for(const el of [route,tree,panel])el.onclick=e=>{const b=e.target.closest('button[data-node]');if(b)open(lookup.get(b.dataset.node))};
+  open(current);
+ }
+ for(const k of ['parts','cells','org'])$(k).onclick=()=>switcher(k);switcher('parts');
+ }catch(err){$('results').textContent=L('Unable to load anatomy.','بارگذاری آناتومی ممکن نیست.');console.error(err)}
+}
+
+let sim;
+async function gait(){
+ $('tools').innerHTML=`<p>${L('Peak knee contact · 70 kg example. A spring foundation distributes each published implant force over an assumed contact geometry. The poses illustrate the load cases.','تماس زانو در اوج بار، مثال ۷۰ کیلوگرمی. یک بستر فنری نیروی پروتز را روی هندسهٔ فرضی تماس پخش می‌کند. تصاویر وضعیت بارگذاری را نشان می‌دهند.')}</p>`;
+ const box=$('results');box.textContent=L('Loading stress maps…','بارگذاری نقشه‌ها…');
+ try{sim??=await json('contact.json')}catch(e){box.textContent=L('Maps unavailable','نقشه در دسترس نیست');return}
+ if(tab!=='gait')return;
+ const labels=sim.labels;
+ box.innerHTML=`<div class="poses">${sim.cases.map((v,i)=>btn('pose',`<img alt="" src="/assets/atlas/${['walk','stair','ramp'][i]}.svg"><span>${t(v.activity)}<small dir="ltr">${v.bw} BW · ${Math.round(v.force_N)} N</small></span>`,`data-pose="${i}"`)).join('')}</div>
+ <div id="hm-maps"></div><div class="note">${L('Scenario ranges describe sensitivity to assumptions. They exclude uncertainty in force direction, model form and subject anatomy. These are static normal stress snapshots, without shear, motion or individual validation.','بازه‌ها حساسیت به فرض‌ها را نشان می‌دهند. عدم قطعیت جهت نیرو، نوع مدل و آناتومی فرد لحاظ نشده است. نقشه‌ها تنش عمودی ایستا را بدون برش، حرکت یا اعتبارسنجی فردی نشان می‌دهند.')}</div>
+ <div class="actions">${link(path+'contact.txt',L('Model and numerical checks','مدل و بررسی عددی'))+ext('contact.json','JSON')+ext('contact.py','Python')+link('https://doi.org/'+sim.doi,'Taylor et al. (2017)')}</div>
+ <p class="notices">${esc(sim.attribution)} · ${link(sim.licenseURL,'CC BY-SA 2.1 JP')}</p>`;
+ function paint(i){
+  box.querySelectorAll('[data-pose]').forEach(b=>b.setAttribute('aria-pressed',i===+b.dataset.pose));
+  const c=sim.cases[i];
+  $('maps').innerHTML=`<div class="maps">${[L('Normal stress','تنش عمودی'),L('Uncertainty span · P95 − P05','دامنه عدم قطعیت · P95 − P05')].map((name,k)=>`<div><div class="caption">${name} <small>MPa</small></div>
+   <canvas id="hm-map${k}" width="520" height="320" aria-label="${name}"></canvas>
+   <div class="legend" dir="ltr">0 <i></i> ${k?6:7} MPa</div></div>`).join('')}
+   <div id="hm-cursor" dir="ltr" role="status"></div></div>
+   <div class="stats"><span>${L('Baseline peak','اوج مبنا')}<bdi>${c.peak_MPa.toFixed(2)} MPa</bdi></span>
+   <span>${L('Peak across scenarios · P05–P95','اوج در سناریوها · P05–P95')}<bdi>${c.peak_p05_MPa.toFixed(2)} – ${c.peak_p95_MPa.toFixed(2)} MPa</bdi></span>
+   <span>${L('Contact area','مساحت تماس')}<bdi>${c.area_mm2} mm²</bdi></span>
+   ${btn('detail',L('Force source','منبع نیرو')+' ↗',`data-id="${c.id}"`)}</div>
+   <details><summary>${L('What drives the range?','عوامل مؤثر بر دامنه')}</summary><p>${L('Across 1,024 scenarios, the medial load share varies from 35 to 65%, radii from 0.6 to 1.4 times baseline, centers by ±2.5 and ±4 mm, and foundation stiffness from 3 to 7 MPa/mm. The ranges below vary one factor at a time.','در ۱۰۲۴ سناریو، سهم داخلی بار ۳۵ تا ۶۵ درصد، شعاع‌ها ۰٫۶ تا ۱٫۴ برابر، جابه‌جایی مرکز ۲٫۵ و ۴ میلی‌متر در دو جهت و سختی بستر ۳ تا ۷ مگاپاسکال بر میلی‌متر است. مقادیر زیر حاصل تغییر تک‌به‌تک عوامل هستند.')}</p>
+   <dl>${Object.entries(c.sensitivity_MPa).map(([key,v],j)=>`<dt>${[L('Load sharing','توزیع بار'),L('Curvature','انحنا'),L('Contact center','مرکز تماس'),L('Foundation stiffness','سختی بستر')][j]}</dt><dd><bdi>${v.join(' – ')} MPa</bdi></dd>`).join('')}</dl></details>`;
+  function point(id){$('cursor').textContent=!labels[id]?L('Outside modeled surfaces','خارج از سطح مدل'):`${labels[id]===7?L('Medial','داخلی'):L('Lateral','خارجی')} · (i ${id%180}, j ${Math.floor(id/180)}) · ${c.base[id].toFixed(2)} MPa · P05–P95  ${c.low[id].toFixed(2)} – ${c.high[id].toFixed(2)} MPa`}
+  const colors=[[23,57,82],[26,109,153],[35,186,175],[210,234,127],[255,174,70],[246,81,60]];
+  for(let k=0;k<2;k++){
+   const canvas=$('map'+k),ctx=canvas.getContext('2d');
+   for(let y=0;y<80;y++)for(let x=0;x<130;x++){
+    const id=(122-y)*180+22+x;
+    if(!labels[id])continue;
+    const f=Math.min(4.999,(k?(c.high[id]-c.low[id])/6:c.base[id]/7)*5),lo=Math.floor(f);
+    ctx.fillStyle='rgb('+colors[lo].map((u,c)=>Math.round(u+(colors[lo+1][c]-u)*(f-lo))).join(',')+')';
+    ctx.fillRect(4*x,4*y,4,4);
+   }
+   ctx.fillStyle='#cee2ea';ctx.font='15px sans-serif';ctx.textAlign='center';ctx.fillText(L('Anterior','قدامی'),260,20);ctx.fillText(L('Medial','داخلی'),139,311);ctx.fillText(L('Lateral','خارجی'),377,311);
+   canvas.onpointermove=canvas.onpointerdown=e=>{const r=canvas.getBoundingClientRect();point((122-Math.floor(80*(e.clientY-r.top)/r.height))*180+22+Math.floor(130*(e.clientX-r.left)/r.width))};
+  }
+  point(c.base.indexOf(Math.max(...c.base)));
+ }
+ box.querySelectorAll('[data-pose]').forEach(b=>b.onclick=()=>paint(+b.dataset.pose));paint(0);
+}
+boot().catch(e=>{$('work').textContent=L('Unable to open the viewer. The files below are available directly.','نمایشگر باز نشد. فایل‌ها را از زیر دریافت کنید.');root.querySelector('.hm-fallback').hidden=false;console.error(e)});
+})();

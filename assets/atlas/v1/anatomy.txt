@@ -1,0 +1,55 @@
+Reference anatomy • BodyParts3D 3.0
+
+BodyParts3D, Copyright© The Database Center for Life Science licensed by CC Attribution-Share Alike 2.1 Japan
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+
+This adaptation, anatomy.json, is distributed under the same Creative
+Commons Attribution-Share Alike 2.1 Japan license. Please retain the
+credit and license when redistributing the data. The license applies to
+this anatomical reference and does not change the terms of other data
+linked from the atlas.
+
+Coverage and interpretation
+
+This reference represents a single male anatomy from BodyParts3D,
+release 3.0 (archive dated 20110915). Its 1,523 names include both
+structures and groupings. It covers that release's full conventional
+part-of hierarchy. It does not exhaust human anatomy, anatomical
+variants, other partition schemes or tissue types.
+
+Each node retains its source ID and English name. The parents array
+lists the immediate groups that contain that part under the source's
+conventional classification. FMA20394 (human body) is the root.
+The 2,358 relationships form an acyclic graph. Of the 1,523 nodes,
+536 have multiple parents. Count distinct IDs when combining groups.
+Membership can overlap. Do not sum group volumes on that basis.
+Source identifiers prefixed BP or ending in nsn are retained verbatim.
+
+The mesh field links to an external STL surface for each of the 934
+terminal structures. Each filename was checked against the repository
+tree at the revision below. The 589 groups have null mesh fields.
+Their constituent surfaces are accessible by following children.
+A surface link does not establish that mechanical measurements exist,
+that a mesh is suitable for simulation or that its coordinates align
+with any local voxel volume. The reference contains no measured forces,
+material properties or patient-specific predictions.
+
+Adaptation and sources
+
+English names and the conventional inclusion table were joined by
+ID, converted to JSON and indexed from each part to its containers.
+Links point to Kevin Mattheus Moerman's STL conversion of the archive's
+95% polygon reduction OBJ files. The linked meshes are hosted externally.
+
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/parts_list_e.txt
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/conventional_part_of.txt
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/tree/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/stl
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D/blob/2c83c698788cff57f6317bddcf712e7acfbea7d8/assets/BodyParts3D_data/README_e.html
+
+Data archive
+https://doi.org/10.18908/lsdba.nbdc00837-000
+
+Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K.
+BodyParts3D: 3D structure database for anatomical concepts.
+Nucleic Acids Research. 2009, 37(Database issue), D782–D785.
+https://doi.org/10.1093/nar/gkn613
