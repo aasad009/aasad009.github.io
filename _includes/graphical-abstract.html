@@ -1,0 +1,21 @@
+{%- assign graphic = include.doc.library_diagram | default: site.data.library_diagrams[include.doc.url] -%}
+{%- if graphic.steps.size == 3 -%}
+  {%- assign label_index = 1 -%}
+  {%- assign conclusion = graphic.takeaway -%}
+  {%- if page.lang == "fa" -%}
+    {%- assign label_index = 2 -%}
+    {%- assign conclusion = graphic.takeaway_fa -%}
+  {%- endif -%}
+  <figure class="diagram{% if include.full %} diagram-full{% endif %}" aria-label="{% if page.lang == 'fa' %}چکیدهٔ تصویری{% else %}Graphical abstract{% endif %}">
+    {% if include.full %}<div class="diagram-top"><strong>Graphical abstract</strong><span>Conceptual illustration</span></div>{% endif %}
+    <div class="diagram-flow">
+      {% for step in graphic.steps %}
+      <div class="diagram-step">
+        <svg aria-hidden="true" viewBox="0 0 100 66"><use href="{{ '/assets/images/mechanics.svg' | relative_url }}#{{ step[0] | escape }}" width="100" height="66"/></svg>
+        <span>{{ step[label_index] | escape }}</span>
+      </div>
+      {% endfor %}
+    </div>
+    <figcaption>{{ conclusion | escape }}</figcaption>
+  </figure>
+{%- endif -%}

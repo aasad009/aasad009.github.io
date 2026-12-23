@@ -95,7 +95,7 @@
   "name":{{ page.title | jsonify }},
   "description":{{ page.description | jsonify }},
   "inLanguage":"fa",
-  "primaryImageOfPage":{{ page.graphical_abstract | absolute_url | jsonify }},
+  {% if page.graphical_abstract %}"primaryImageOfPage":{{ page.graphical_abstract | absolute_url | jsonify }},{% endif %}
   "author":{"@type":"Person","@id":"{{ person_id }}","name":"Amirreza Asadi","alternateName":"امیررضا اسدی"},
   "mainEntity":{
     "@type":"ScholarlyArticle",

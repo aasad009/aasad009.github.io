@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{% assign fa = false %}{% if page.lang == 'fa' %}{% assign fa = true %}{% endif %}
+<main class="archive" data-archive>
+  <header class="archive-head container">
+    <span class="kicker">{% if fa %}کتابخانهٔ بیومکانیک محاسباتی{% else %}Computational mechanics library{% endif %}</span>
+    <h1>{{ page.title | escape }}</h1>
+    <p>{% if fa %}این یادداشت‌های آموزشی را به فارسی یا انگلیسی جست‌وجو کنید. خلاصه‌ها فارسی‌اند و متن کامل به انگلیسی است.{% else %}Search technical guides, worked examples and research Q&amp;A. These are educational resources. For the underlying evidence, see the <a href="#studies">original studies</a>.{% endif %}</p>
+    <a class="shortcut" href="{% if fa %}/fa/{% else %}/{% endif %}#tools">{% if fa %}ابزارهای تعاملی ←{% else %}Interactive tools →{% endif %}</a>
+    <form class="finder" role="search" method="get" hidden>
+      <label for="library-search">{% if fa %}جست‌وجو در کتابخانه{% else %}Search the library{% endif %}</label>
+      <div class="search-line">
+        <input type="search" id="library-search" name="q" dir="auto" placeholder="{% if fa %}مثلاً کشش، الاستوگرافی یا PI-UNet{% else %}Try strain, Mooney–Rivlin or PI-UNet{% endif %}">
+        <button type="reset">{% if fa %}پاک کردن{% else %}Reset{% endif %}</button>
+      </div>
+      <div class="filters" role="group" aria-label="{% if fa %}موضوع{% else %}Topic{% endif %}">
+        <button type="button" data-filter="" aria-pressed="true">{% if fa %}همه{% else %}All topics{% endif %}</button>
+        {% for subject in site.data.library_topics %}
+        <button type="button" data-filter="{{ subject.id }}" aria-pressed="false">{{ subject[page.lang] }}</button>
+        {% endfor %}
+      </div>
+    </form>
+    <noscript>{% if fa %}برای جست‌وجو از قابلیت یافتن در صفحهٔ مرورگر استفاده کنید.{% else %}Use Find in Page to search the complete list below.{% endif %}</noscript>
+  </header>
+  <section class="container archive-body" aria-labelledby="list-heading">
+    <div class="list-heading">
+      <h2 id="list-heading">{% if fa %}به‌ترتیب تازه‌ترین‌ها{% else %}Newest first{% endif %}</h2>
+      <output aria-live="polite" aria-atomic="true"></output>
+    </div>
+    <div class="entry-list">{% include library-feed.html %}</div>
+    <p class="no-results" hidden>{% if fa %}مطلبی پیدا نشد. عبارت دیگری بنویسید یا موضوع را تغییر دهید.{% else %}No matches. Try a shorter search or choose another topic.{% endif %}</p>
+  </section>
+  <div class="container archive-sources" id="studies">{{ content }}</div>
+</main>

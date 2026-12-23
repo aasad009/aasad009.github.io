@@ -1,0 +1,18 @@
+- id: design
+  en: Experimental design
+  fa: طراحی آزمایش
+- id: hyperelasticity
+  en: Hyperelasticity
+  fa: هایپرالاستیسیته
+- id: imaging
+  en: Inverse elastography
+  fa: الاستوگرافی معکوس
+- id: ai
+  en: Physics-informed AI
+  fa: هوش مصنوعی فیزیک‌مبنا
+- id: models
+  en: Constitutive modeling
+  fa: مدل‌سازی رفتار مواد
+- id: computation
+  en: Computational tools
+  fa: ابزارهای محاسباتی

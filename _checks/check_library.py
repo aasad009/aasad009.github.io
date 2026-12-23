@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Check both article feeds against a rendered Jekyll site, without dependencies."""
+
+import argparse
+import re
+import xml.etree.ElementTree as ET
+from datetime import date
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+
+ARCHIVE = "/research/library/"
+HOME_LIMIT = 5
+TOPICS = {"design", "hyperelasticity", "imaging", "ai", "models", "computation"}
+PLACEHOLDER = re.compile(
+    r"\b(?:TBD|TODO|placeholder|coming soon|translation pending|lorem ipsum)\b"
+    r"|به[‌ ]زودی|در حال ترجمه|ترجمه نشده|{{|{%", re.I
+)
+
+
+class Cards(HTMLParser):
+    """Read only library articles. Ignore links in navigation and related tools."""
+
+    def __init__(self):
+        super().__init__()
+        self.items = []
+        self.card = None
+        self.heading = self.title = self.paragraph = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "article" and "data-library-item" in attrs:
+            self.card = dict(attrs, title="", summary="", href="", steps=[], caption="", icons=[])
+            self.items.append(self.card)
+            self.heading = self.title = self.paragraph = False
+            self.diagram = self.step = self.caption = False
+        if self.card is None:
+            return
+        if tag in ("h2", "h3"):
+            self.heading = True
+        if tag == "a" and self.heading:
+            self.card["href"] = attrs.get("href") or ""
+            self.title = True
+        if tag == "p":
+            self.paragraph = True
+        if tag == "figure" and "diagram" in attrs.get("class", "").split():
+            self.diagram = True
+        if self.diagram:
+            if tag == "use":
+                self.card["icons"].append(attrs.get("href", ""))
+            if tag == "span":
+                self.step = True
+                self.card["steps"].append("")
+            if tag == "figcaption":
+                self.caption = True
+
+    def handle_data(self, data):
+        if self.card is not None:
+            if self.title:
+                self.card["title"] += data
+            if self.paragraph:
+                self.card["summary"] += data
+            if self.step:
+                self.card["steps"][-1] += data
+            if self.caption:
+                self.card["caption"] += data
+
+    def handle_endtag(self, tag):
+        if tag == "article":
+            self.card = None
+        elif tag in ("h2", "h3"):
+            self.heading = self.title = False
+        elif tag == "a":
+            self.title = False
+        elif tag == "p":
+            self.paragraph = False
+        elif tag == "figure":
+            self.diagram = False
+        elif tag == "figcaption":
+            self.caption = False
+        elif tag == "span":
+            self.step = False
+
+
+def read_cards(root, page, problems):
+    sprite = "/assets/images/mechanics.svg"
+    svg = ET.parse(root / sprite.lstrip("/"))
+    symbols = {sprite + "#" + symbol.attrib["id"] for symbol in svg.findall(".//{*}symbol")}
+    parser = Cards()
+    path = root / page.lstrip("/") / "index.html"
+    if not path.is_file():
+        problems.append(f"Missing rendered page: {path}")
+        return {}
+    parser.feed(path.read_text(encoding="utf-8"))
+    parser.close()
+    rows = {}
+    previous = date.max
+    for i, card in enumerate(parser.items, 1):
+        href = card["href"].strip()
+        link = urlsplit(urljoin("https://amirreza-asadi.com" + page, href))
+        key = link.path
+        label = f"{page} card {i} ({href or 'missing title link'})"
+        if (not href or link.hostname != "amirreza-asadi.com" or link.scheme != "https"
+                or not key.startswith(ARCHIVE) or key == ARCHIVE or link.query or link.fragment):
+            problems.append(f"{label}: expected a direct article URL in {ARCHIVE}")
+        if key in rows:
+            problems.append(f"{label}: duplicate URL")
+        topic = card.get("data-topic")
+        if topic not in TOPICS:
+            problems.append(f"{label}: invalid data-topic {topic!r}")
+        stamp = card.get("data-added") or ""
+        try:
+            added = date.fromisoformat(stamp)
+            if added.isoformat() != stamp:
+                raise ValueError
+        except ValueError:
+            problems.append(f"{label}: expected YYYY-MM-DD in data-added, got {stamp!r}")
+        else:
+            if added > previous:
+                problems.append(f"{label}: {added} appears after the older date {previous}")
+            previous = added
+        letters = r"[ؠ-يپچژکگی]" if page.startswith("/fa/") else r"[A-Za-z]"
+        if len(card["steps"]) != 3 or len(card["icons"]) != 3 or set(card["icons"]) - symbols:
+            problems.append(f"{label}: expected three labeled steps with valid diagram symbols")
+        for j, step in enumerate(card["steps"], 1):
+            if not re.search(letters, step) or PLACEHOLDER.search(step):
+                problems.append(f"{label}: check translation of step {j}: {step!r}")
+        for field in ("title", "summary", "caption"):
+            value = " ".join(card[field].split())
+            if PLACEHOLDER.search(value) or not re.search(letters, value):
+                problems.append(f"{label}: missing or untranslated {field}: {value[:70]!r}")
+        rows[key] = (stamp, topic, card["icons"])
+    return rows
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("site", type=Path, help="Path to the built site, typically _site")
+    root = ap.parse_args().site
+    resources = root / ARCHIVE.lstrip("/")
+    pages = {"/" + f.parent.relative_to(root).as_posix() + "/"
+             for f in resources.rglob("index.html") if f.parent != resources}
+    if not pages:
+        ap.error(f"No rendered article directories under {resources}")
+    problems = []
+    english = read_cards(root, ARCHIVE, problems)
+    for url in sorted(pages & english.keys()):
+        article = (root / url.lstrip("/") / "index.html").read_text(encoding="utf-8")
+        figures = re.findall(r'<figure class="diagram diagram-full".*?</figure>', article, re.S)
+        if len(figures) != 1 or re.findall(r'<use href="([^"]+)"', figures[0]) != english[url][2]:
+            problems.append(f"{url}: missing full graphical abstract or different symbols")
+    for prefix in ("", "/fa"):
+        archive = prefix + ARCHIVE
+        listing = read_cards(root, archive, problems) if prefix else english
+        home = read_cards(root, prefix + "/", problems)
+        for url in sorted(pages - listing.keys()):
+            problems.append(f"{archive}: missing {url}")
+        for url in sorted(listing.keys() - pages):
+            problems.append(f"{archive}: no rendered page for {url}")
+        for url, metadata in listing.items():
+            if url in english and metadata != english[url]:
+                problems.append(f"{archive}: date, topic or diagram differs from English for {url}")
+        expected = list(english)[:HOME_LIMIT]
+        if list(home) != expected:
+            problems.append(f"{prefix}/: expected newest URLs {expected}, found {list(home)}")
+        for url, metadata in home.items():
+            if metadata != listing.get(url):
+                problems.append(f"{prefix}/: date, topic or diagram differs from archive for {url}")
+    if problems:
+        raise SystemExit("Library checks failed:\n  " + "\n  ".join(problems))
+    print(f"Both languages passed: {len(pages)} articles, {len(expected)} latest per homepage.")
+
+
+if __name__ == "__main__":
+    main()
