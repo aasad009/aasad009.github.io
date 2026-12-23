@@ -153,3 +153,10 @@
 - [How drainage length changes calibration of hydrated mechanical digital twins](https://amirreza-asadi.com/research/library/drainage-length-poroelastic-digital-twins/)
 - [Fixed-design bootstrap for hyperelastic parameter uncertainty](https://amirreza-asadi.com/research/library/fixed-design-bootstrap-hyperelastic-calibration/)
 - [Can shallow spherical indentation distinguish modulus from probe radius?](https://amirreza-asadi.com/research/library/spherical-indentation-radius-identifiability/)
+
+## December 23 coordinated resources
+- [Can every pair of hyperelastic tests fit while all three cannot?](https://amirreza-asadi.com/research/library/joint-infeasibility-three-hyperelastic-tests/)
+- [Interface-excluded errors versus full-region errors in elastography](https://amirreza-asadi.com/research/library/interface-excluded-material-map-validation/)
+- [Does the same bulk modulus imply the same finite-volume hyperelastic response?](https://amirreza-asadi.com/research/library/bulk-modulus-volumetric-energy-choice/)
+- [Can out-of-plane motion bias optical stretch measurements in tensile tests?](https://amirreza-asadi.com/research/library/out-of-plane-optical-stretch-bias/)
+- [Can a net reaction force determine incompressible pressure? A runnable verification](https://amirreza-asadi.com/research/library/pressure-offset-face-reaction-benchmark/)

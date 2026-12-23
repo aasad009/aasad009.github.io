@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "base": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "producer_prs": [
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
+  ],
+  "deferred_draft": {
+    "pr": 180,
+    "reason": "Producer reports divergence between pinned source and live landing page; preserve demo and rendered sections; do not overwrite or bypass draft."
+  },
+  "live_before": {
+    "sitemap_unique_urls": 139,
+    "library_descendants": 123,
+    "missing_navigation": 0,
+    "newly_verified": 5,
+    "primary_doi_links_verified": 5,
+    "atlas_citation_revision_live": true,
+    "method": "TinyFish public extraction ttl 0, links/head metadata, not raw XML or HTTP headers"
+  },
+  "new_resources": [
+    {
+      "path": "research/library/joint-infeasibility-three-hyperelastic-tests/index.md",
+      "title": "Can every pair of hyperelastic tests fit while all three cannot?",
+      "url": "https://amirreza-asadi.com/research/library/joint-infeasibility-three-hyperelastic-tests/",
+      "doi": "10.64898/2026.10.12.758616",
+      "pr": 181,
+      "status": "source validated; deployment/indexing pending"
+    },
+    {
+      "path": "research/library/interface-excluded-material-map-validation/index.md",
+      "title": "Interface-excluded errors versus full-region errors in elastography",
+      "url": "https://amirreza-asadi.com/research/library/interface-excluded-material-map-validation/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "pr": 183,
+      "status": "source validated; deployment/indexing pending"
+    },
+    {
+      "path": "research/library/bulk-modulus-volumetric-energy-choice/index.md",
+      "title": "Does the same bulk modulus imply the same finite-volume hyperelastic response?",
+      "url": "https://amirreza-asadi.com/research/library/bulk-modulus-volumetric-energy-choice/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "pr": 184,
+      "status": "source validated; deployment/indexing pending"
+    },
+    {
+      "path": "research/library/out-of-plane-optical-stretch-bias/index.md",
+      "title": "Can out-of-plane motion bias optical stretch measurements in tensile tests?",
+      "url": "https://amirreza-asadi.com/research/library/out-of-plane-optical-stretch-bias/",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "pr": 185,
+      "status": "source validated; deployment/indexing pending"
+    },
+    {
+      "path": "research/library/pressure-offset-face-reaction-benchmark/index.md",
+      "title": "Can a net reaction force determine incompressible pressure? A runnable verification",
+      "url": "https://amirreza-asadi.com/research/library/pressure-offset-face-reaction-benchmark/",
+      "doi": "10.1007/s10439-026-04321-4",
+      "pr": 186,
+      "status": "source validated; deployment/indexing pending"
+    }
+  ],
+  "primary": {
+    "oed": "PubMed 40614648, PMC13128257; published",
+    "piunet": "PubMed 42542989; published ahead of print, PMCID/NIHMS not verified",
+    "atlas": "PubMed 42999324 and Sciety; public preprint, Oct 14, 2026"
+  },
+  "indexing": "PR182 records unresolved Google reauthentication; no new requests or current indexing measurements",
+  "decision": "Five distinct producer resources and audit ledger; no extra overlapping page; retain question bank; draft correction deferred",
+  "project_launch": "No new project; homepage indexing not measured",
+  "limitations": "Source-level front matter, primary DOI, JSON, navigation and related link checks; producer computations reviewed but Node CLI/Jekyll not independently executed; no neutral retrieval or impressions measured this run."
+}

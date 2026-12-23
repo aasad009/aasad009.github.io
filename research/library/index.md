@@ -159,6 +159,12 @@ Educational summaries, not peer-reviewed publications. The site author coauthore
 - [Fixed-design bootstrap for hyperelastic parameter uncertainty](/research/library/fixed-design-bootstrap-hyperelastic-calibration/)
 - [Can shallow spherical indentation distinguish modulus from probe radius?](/research/library/spherical-indentation-radius-identifiability/)
 
+- [Can every pair of hyperelastic tests fit while all three cannot?](/research/library/joint-infeasibility-three-hyperelastic-tests/)
+- [Interface-excluded errors versus full-region errors in elastography](/research/library/interface-excluded-material-map-validation/)
+- [Does the same bulk modulus imply the same finite-volume hyperelastic response?](/research/library/bulk-modulus-volumetric-energy-choice/)
+- [Can out-of-plane motion bias optical stretch measurements in tensile tests?](/research/library/out-of-plane-optical-stretch-bias/)
+- [Can a net reaction force determine incompressible pressure? A runnable verification](/research/library/pressure-offset-face-reaction-benchmark/)
+
 ## Research question collections
 
 - [Hyperelastic experimental design Q&A](/research/library/questions/oed/)

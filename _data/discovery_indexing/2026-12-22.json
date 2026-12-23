@@ -1,0 +1,236 @@
+{
+  "audit_date": "2026-12-22",
+  "main_at_audit": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "prior_audit_pr": {
+    "number": 173,
+    "merged": true,
+    "merged_at": "2026-12-22T16:07:14Z",
+    "merge_commit": "c9f5c655f6279764a1ef207f972b20855a408273"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "open_pr_titles_observed": [
+    "Atlas: diagnose jointly incompatible hyperelastic test triplets",
+    "OED: clarify rectangular Jacobian metrics on primary publication page"
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_extracted_urls": 139,
+    "prior_extracted_urls": 134,
+    "duplicates_in_extraction": 0,
+    "library_descendants": 123,
+    "library_descendants_without_library_link": 0,
+    "robots": "Public extraction permits crawling and references sitemap",
+    "method": "TinyFish public fetch_content with freshness tolerance, programmatically deduplicated extracted sitemap URLs, compared with library links and verified rendered head metadata. Not raw XML or HTTP headers.",
+    "primary_landing_pages": [
+      {
+        "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "direct_doi_link": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "author_observed": "Amirreza Asadi",
+        "public_fetch_success": true,
+        "indexed_status": "unknown current",
+        "priority": "highest; reconcile historical requests first"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/pi-unet/",
+        "paper": "PI-UNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "direct_doi_link": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "author_observed": "Amirreza Asadi",
+        "public_fetch_success": true,
+        "indexed_status": "historically confirmed 2026-12-02; not rechecked",
+        "priority": "highest; reconcile historical requests first"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "direct_doi_link": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "author_observed": "Amirreza Asadi",
+        "public_fetch_success": true,
+        "indexed_status": "unknown current",
+        "priority": "highest; reconcile historical requests first"
+      }
+    ],
+    "secondary_sitemap_urls": [
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "author_observed": "Amirreza Asadi",
+        "public_fetch_success": true,
+        "indexed_status": "unknown",
+        "priority": "secondary; carry forward prior queue entries"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "author_observed": "Amirreza Asadi",
+        "public_fetch_success": true,
+        "indexed_status": "unknown",
+        "priority": "secondary; carry forward prior queue entries"
+      }
+    ],
+    "public_search": {
+      "observed": [
+        "https://amirreza-asadi.com/research/library/",
+        "https://amirreza-asadi.com/publications/pi-unet/",
+        "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/",
+        "https://amirreza-asadi.com/"
+      ],
+      "qualification": "Search service retrieval; results crawled earlier, not Google Search Console or Scholar evidence."
+    }
+  },
+  "publication_status": {
+    "OED": {
+      "status": "published journal article",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+    },
+    "PI-UNet": {
+      "status": "published online ahead of print in retrieved PubMed record",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/"
+    },
+    "Atlas": {
+      "status": "bioRxiv preprint; no later journal publication verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+    }
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Not attempted; normal reauthorization not evidenced",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "run_id": "65c6d7a9-ee2e-420a-9d9d-b199aad40ed2",
+      "message": "Verify it's you. To help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console."
+    },
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "Normal user reauthentication; reconcile requests and inspect priority publication pages, review sitemap status before any request."
+  },
+  "pending_queue_delta": {
+    "validated_live_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/drainage-length-poroelastic-digital-twins/",
+        "paper": "PI-UNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-22",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "adjacent supporting material",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/fixed-design-bootstrap-hyperelastic-calibration/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-22",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/replicate-lack-of-fit-hyperelastic-calibration/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-22",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/rotation-consistency-physics-informed-inverse-elasticity/",
+        "paper": "PI-UNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-22",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/spherical-indentation-radius-identifiability/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-22",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      }
+    ],
+    "active_total": null,
+    "carry_forward": "Preserve historical requests and presentation entries. No assertion that new candidates are unindexed or previously unrequested."
+  },
+  "limitations": [
+    "Technical audit only; no scientific claim review, new literature assessment or benchmark execution.",
+    "Raw XML and HTTP headers not independently verified; total pending requests unreconciled.",
+    "No Google interactions, independent deployment, sitemap submission or schedule changes."
+  ]
+}
