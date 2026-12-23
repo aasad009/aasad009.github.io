@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-23",
+  "role": "Atlas",
+  "base_sha": "9c346b52834fb6e89df3a4d2d413d43efb1249df",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_pr": {
+    "number": 181,
+    "merged": true,
+    "merge_commit": "440104f9fc21dcc3db91d8fd2af1b9c5f6da8a35",
+    "url": "https://amirreza-asadi.com/research/library/joint-infeasibility-three-hyperelastic-tests/",
+    "verification": "TinyFish rendered page, self canonical, index/follow, visible primary DOI, live sitemap and inbound library link verified",
+    "requested": "not checked",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_count": 144,
+    "previous_count": 139
+  },
+  "decision": "Prioritize source provenance on existing primary page rather than another tutorial. Live Q&A, sitemap and prior ledger reviewed; question bank located, opening excerpt retrieved (Atlas-specific range not fetched). Open PR search returned OED #188 and #180; no Atlas PR pending.",
+  "resource": {
+    "path": "_publications/constitutive-compatibility-atlas.md",
+    "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "change": "Direct links to external experimental data sources named in preprint; clarify external provenance and unpinned input revisions; add explicit preprint note to BibTeX.",
+    "draft": "validated source checks",
+    "merged": "pending",
+    "deployed": "existing page live, revision not deployed",
+    "sitemap": "existing URL",
+    "requested": "not requested by producer",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint posted October 14 2026, PubMed 42999324",
+    "evidence": [
+      "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    ],
+    "scope": "Public search-indexed data availability and bibliography excerpts checked; no new paper-specific method claims; no confidential manuscript used.",
+    "external_data": [
+      "https://github.com/llamm-de/thermalCANN/tree/main/data/Treloar",
+      "https://github.com/dhnp90/HyperSmart/tree/main/src/material_repository"
+    ],
+    "external_link_check": "Both directory titles returned by TinyFish; exact revision or files not verified."
+  },
+  "scout": {
+    "url": "https://arxiv.org/abs/2612.21848",
+    "date": "2026-12-14",
+    "scope": "DiffHYPER preprint, abstract only, region-specific multiaxial inverse FE; not claimed to validate Atlas or cited on page; no journal ranking claim."
+  },
+  "scholarly": {
+    "archive": "https://api.datacite.org/dois/10.5281/zenodo.22818725",
+    "state": "findable",
+    "remaining_missing": [
+      "description",
+      "subjects",
+      "creator ORCIDs",
+      "preprint relationship"
+    ],
+    "code_readme": "https://github.com/aasad009/constitutive-compatibility-atlas/blob/main/README.md",
+    "readme_observation": "README contains one description line and no primary DOI or archive link.",
+    "readme_proposed_text": "Code and data associated with Asadi, A. and Laksari, K. (2026), Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization (bioRxiv preprint, not peer reviewed), https://doi.org/10.64898/2026.10.12.758616. Version-specific archived code and data: https://doi.org/10.5281/zenodo.22818725. The working repository may change; use the archive for version-specific citation.",
+    "shared_template_observation": "Rendered metadata extractor shows only one citation_author; repeated tags may be collapsed. Shared publication layout says published DOI even for preprint; coordinator may replace generic English wording with original DOI, preserving translations.",
+    "handoff": "Scholarly coordinator: authorized owner metadata correction and code README improvement; no external writes by this run. PI-UNet coordinator: verify both raw citation_author tags, shared template wording and full build."
+  },
+  "validation": {
+    "scope": "Preserved original front matter, author list, direct DOI, permalink, layout and prior bibliography; verified upstream directory titles and explicit status. Full site build pending.",
+    "checks_passed": 10
+  }
+}
