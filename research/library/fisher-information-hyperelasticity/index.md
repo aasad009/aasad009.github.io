@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/fisher-information-hyperelasticity/
+alternate_url: /fa/research/library/fisher-information-hyperelasticity/
 lang: en
 dir: ltr
 title: "Fisher information and optimal loading for hyperelastic parameter estimation"

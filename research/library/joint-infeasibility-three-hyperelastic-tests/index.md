@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/joint-infeasibility-three-hyperelastic-tests/
+alternate_url: /fa/research/library/joint-infeasibility-three-hyperelastic-tests/
 lang: en
 dir: ltr
 title: "Can every pair of hyperelastic tests fit while all three cannot?"

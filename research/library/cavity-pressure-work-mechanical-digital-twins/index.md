@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/cavity-pressure-work-mechanical-digital-twins/
+alternate_url: /fa/research/library/cavity-pressure-work-mechanical-digital-twins/
 lang: en
 dir: ltr
 title: "Verifying follower pressure loads and cavity work in mechanical digital twins"

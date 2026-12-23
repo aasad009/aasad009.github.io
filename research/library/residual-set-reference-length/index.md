@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/residual-set-reference-length/
+alternate_url: /fa/research/library/residual-set-reference-length/
 lang: en
 dir: ltr
 title: "How does residual set change the reference length in hyperelastic calibration?"

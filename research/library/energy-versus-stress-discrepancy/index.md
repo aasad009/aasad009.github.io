@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/energy-versus-stress-discrepancy/
+alternate_url: /fa/research/library/energy-versus-stress-discrepancy/
 lang: en
 dir: ltr
 title: "Does matching hyperelastic strain energy imply matching stress?"
@@ -32,7 +33,7 @@ The maximum absolute energy difference is 0.125 kJ/m³, attained at γ = 1/√2.
 
 ## Which implication is valid?
 
-For two differentiable energies with a common zero and exactly known shear, ΔW(γ) = integral from 0 to γ of Δτ(s) ds. If |Δτ(s)| ≤ ε throughout the interval, then |ΔW(γ)| ≤ εγ. For a variable bound b(s), the corresponding bound is the integral of b(s). This is a one-way implication. A small energy difference alone supplies no pointwise derivative bound without additional smoothness or other restrictions. Nor does equality of a single endpoint work measurement establish equality of forces along the loading path.
+For two differentiable energies with a common zero and exactly known shear, ΔW(γ) = integral from 0 to γ of Δτ(s) ds. If &#124;Δτ(s)&#124; ≤ ε throughout the interval, then &#124;ΔW(γ)&#124; ≤ εγ. For a variable bound b(s), the corresponding bound is the integral of b(s). This is a one-way implication. A small energy difference alone supplies no pointwise derivative bound without additional smoothness or other restrictions. Nor does equality of a single endpoint work measurement establish equality of forces along the loading path.
 
 ## Reproduce the calculation
 

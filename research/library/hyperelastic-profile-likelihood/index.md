@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/hyperelastic-profile-likelihood/
+alternate_url: /fa/research/library/hyperelastic-profile-likelihood/
 lang: en
 dir: ltr
 title: "Profile likelihood for hyperelastic parameter identification"

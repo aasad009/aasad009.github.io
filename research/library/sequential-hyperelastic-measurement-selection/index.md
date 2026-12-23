@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/sequential-hyperelastic-measurement-selection/
+alternate_url: /fa/research/library/sequential-hyperelastic-measurement-selection/
 lang: en
 dir: ltr
 title: "Choosing the next measurement in hyperelastic material calibration"

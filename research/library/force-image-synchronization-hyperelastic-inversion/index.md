@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/force-image-synchronization-hyperelastic-inversion/
+alternate_url: /fa/research/library/force-image-synchronization-hyperelastic-inversion/
 lang: en
 dir: ltr
 title: "Are the force and image measurements from the same loading state?"

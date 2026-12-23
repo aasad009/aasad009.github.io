@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/bulk-modulus-identifiability/
+alternate_url: /fa/research/library/bulk-modulus-identifiability/
 lang: en
 dir: ltr
 title: "Can nearly incompressible hyperelastic experiments identify bulk modulus?"

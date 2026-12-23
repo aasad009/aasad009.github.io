@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/drainage-length-poroelastic-digital-twins/
+alternate_url: /fa/research/library/drainage-length-poroelastic-digital-twins/
 lang: en
 dir: ltr
 title: "How drainage length changes calibration of hydrated mechanical digital twins"

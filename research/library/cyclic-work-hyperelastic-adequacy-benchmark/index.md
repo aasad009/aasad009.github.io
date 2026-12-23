@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/cyclic-work-hyperelastic-adequacy-benchmark/
+alternate_url: /fa/research/library/cyclic-work-hyperelastic-adequacy-benchmark/
 lang: en
 dir: ltr
 title: "Cyclic work as a bounded-error test of hyperelastic model adequacy"
@@ -21,11 +22,11 @@ If both branches correspond to one fixed-state hyperelastic response, the true m
 
 ## How large a loop exceeds the measurement-error allowance?
 
-Assume absolute nominal-stress error bounds ε_L and ε_U on every loading and unloading sample, respectively, and exact matched stretch coordinates. A necessary null condition is |gᵢ| ≤ ε_L + ε_U at every point. Since the trapezoidal weights are nonnegative and sum to λ_max − λ_min,
+Assume absolute nominal-stress error bounds ε_L and ε_U on every loading and unloading sample, respectively, and exact matched stretch coordinates. A necessary null condition is &#124;gᵢ&#124; ≤ ε_L + ε_U at every point. Since the trapezoidal weights are nonnegative and sum to λ_max − λ_min,
 
 |W_h| ≤ B = (ε_L + ε_U)(λ_max − λ_min).
 
-The same B bounds the difference between measured and true discrete work. Thus |W_h| > B rules out the single-valued nominal-stress null under the stated assumptions. The pointwise gap test may reject even when signed work cancels; it is at least as sensitive under these particular uniform box-error assumptions. Neither passing test proves a hyperelastic strain energy exists, and neither establishes a viscoelastic or damage mechanism by itself.
+The same B bounds the difference between measured and true discrete work. Thus &#124;W_h&#124; > B rules out the single-valued nominal-stress null under the stated assumptions. The pointwise gap test may reject even when signed work cancels; it is at least as sensitive under these particular uniform box-error assumptions. Neither passing test proves a hyperelastic strain energy exists, and neither establishes a viscoelastic or damage mechanism by itself.
 
 ## Manufactured example
 

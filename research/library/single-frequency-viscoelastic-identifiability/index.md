@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/single-frequency-viscoelastic-identifiability/
+alternate_url: /fa/research/library/single-frequency-viscoelastic-identifiability/
 lang: en
 dir: ltr
 title: "Can a single oscillation frequency identify a viscoelastic relaxation time?"

@@ -98,11 +98,12 @@ def read_cards(root, page, problems):
     for i, card in enumerate(parser.items, 1):
         href = card["href"].strip()
         link = urlsplit(urljoin("https://amirreza-asadi.com" + page, href))
-        key = link.path
+        fa = page.startswith("/fa/")
+        key = link.path[3:] if fa and link.path.startswith("/fa/") else link.path
         label = f"{page} card {i} ({href or 'missing title link'})"
         if (not href or link.hostname != "amirreza-asadi.com" or link.scheme != "https"
-                or not key.startswith(ARCHIVE) or key == ARCHIVE or link.query or link.fragment):
-            problems.append(f"{label}: expected a direct article URL in {ARCHIVE}")
+                or link.path != ("/fa" if fa else "") + key or not key.startswith(ARCHIVE) or key == ARCHIVE or link.query or link.fragment):
+            problems.append(f"{label}: expected a direct article URL in the current language")
         if key in rows:
             problems.append(f"{label}: duplicate URL")
         topic = card.get("data-topic")
@@ -144,11 +145,32 @@ def main():
         ap.error(f"No rendered article directories under {resources}")
     problems = []
     english = read_cards(root, ARCHIVE, problems)
-    for url in sorted(pages & english.keys()):
-        article = (root / url.lstrip("/") / "index.html").read_text(encoding="utf-8")
-        figures = re.findall(r'<figure class="diagram diagram-full".*?</figure>', article, re.S)
-        if len(figures) != 1 or re.findall(r'<use href="([^"]+)"', figures[0]) != english[url][2]:
-            problems.append(f"{url}: missing full graphical abstract or different symbols")
+    translated = root / "fa" / ARCHIVE.lstrip("/")
+    fa_pages = {"/" + f.parent.relative_to(root / "fa").as_posix() + "/"
+                for f in translated.rglob("index.html") if f.parent != translated}
+    for url in sorted(pages ^ fa_pages):
+        problems.append(f"Missing article counterpart for {url}")
+    for url in sorted(pages & fa_pages & english.keys()):
+        blocks = []
+        for lang, prefix, direction in [("en", "", "ltr"), ("fa", "/fa", "rtl")]:
+            address = prefix + url
+            html = (root / address.lstrip("/") / "index.html").read_text(encoding="utf-8")
+            other = url if prefix else "/fa" + url
+            if f'<html lang="{lang}" dir="{direction}">' not in html:
+                problems.append(f"{address}: wrong language or direction")
+            if (f'rel="canonical" href="https://amirreza-asadi.com{address}"' not in html or
+                    f'hreflang="{"en" if prefix else "fa"}" href="https://amirreza-asadi.com{other}"' not in html or
+                    not re.search(r'class="language-switch"\s+href="' + re.escape(other) + '"', html)):
+                problems.append(f"{address}: check canonical, hreflang and language switch")
+            figures = re.findall(r'<figure class="diagram diagram-full".*?</figure>', html, re.S)
+            if len(figures) != 1 or re.findall(r'<use href="([^"]+)"', figures[0]) != english[url][2]:
+                problems.append(f"{address}: missing full graphical abstract or different symbols")
+            body = html.partition('</figure>')[2].partition('</article>')[0]
+            if not body or (lang == "fa" and len(re.findall("[آ-ی]", body)) < 70):
+                problems.append(f"{address}: check for missing translated body")
+            blocks.append([len(re.findall(fr"<{tag}\b", body)) for tag in ("h2", "h3", "table", "tr", "pre")])
+        if blocks[0] != blocks[1]:
+            problems.append(f"{url}: headings, tables, rows or code differ {blocks}")
     for prefix in ("", "/fa"):
         archive = prefix + ARCHIVE
         listing = read_cards(root, archive, problems) if prefix else english
@@ -168,7 +190,7 @@ def main():
                 problems.append(f"{prefix}/: date, topic or diagram differs from archive for {url}")
     if problems:
         raise SystemExit("Library checks failed:\n  " + "\n  ".join(problems))
-    print(f"Both languages passed: {len(pages)} articles, {len(expected)} latest per homepage.")
+    print(f"Both languages passed: {len(pages)} article pairs, {len(expected)} latest per homepage.")
 
 
 if __name__ == "__main__":

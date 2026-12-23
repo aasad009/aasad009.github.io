@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/equilibrium-stability-mechanical-digital-twins/
+alternate_url: /fa/research/library/equilibrium-stability-mechanical-digital-twins/
 lang: en
 dir: ltr
 title: "Why equilibrium alone does not validate a mechanical digital twin"

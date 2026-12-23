@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/joint-displacement-material-inverse-elasticity/
+alternate_url: /fa/research/library/joint-displacement-material-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Joint displacement and material estimation versus fixed-kinematics inverse elasticity"
@@ -15,7 +16,7 @@ Dense displacement observations are valuable in inverse elastography because the
 
 For quasi-static elasticity, write the mechanical state as u, material coefficients as θ, observations as d, and an observation operator as H. Let R(u,θ) denote the force-balance residual including the appropriate boundary conditions. A generic all-at-once penalty objective is
 
-**J(u,θ) = ||H u − d||²_W + λ ||R(u,θ)||²_V + regularization.**
+**J(u,θ) = &#124;&#124;H u − d&#124;&#124;²_W + λ &#124;&#124;R(u,θ)&#124;&#124;²_V + regularization.**
 
 Here W and V are positive weighting operators, and λ controls the mechanical penalty. Reaction measurements can enter as separate observation terms with their own uncertainties. In finite-strain mechanics the residual must be computed in a consistent configuration; a mixed formulation may also require a pressure field.
 

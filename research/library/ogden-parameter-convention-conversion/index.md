@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/ogden-parameter-convention-conversion/
+alternate_url: /fa/research/library/ogden-parameter-convention-conversion/
 lang: en
 dir: ltr
 title: "How to convert Ogden parameters between Abaqus and the classical convention"

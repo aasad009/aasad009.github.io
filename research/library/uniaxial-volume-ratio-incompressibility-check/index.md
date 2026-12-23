@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/uniaxial-volume-ratio-incompressibility-check/
+alternate_url: /fa/research/library/uniaxial-volume-ratio-incompressibility-check/
 lang: en
 dir: ltr
 title: "How can transverse stretch measurements test the incompressibility assumption?"

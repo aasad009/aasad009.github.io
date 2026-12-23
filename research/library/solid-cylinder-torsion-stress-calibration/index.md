@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/solid-cylinder-torsion-stress-calibration/
+alternate_url: /fa/research/library/solid-cylinder-torsion-stress-calibration/
 lang: en
 dir: ltr
 title: "When does solid-cylinder torsion measure the local hyperelastic shear law?"

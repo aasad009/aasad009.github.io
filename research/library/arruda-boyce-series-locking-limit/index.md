@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/arruda-boyce-series-locking-limit/
+alternate_url: /fa/research/library/arruda-boyce-series-locking-limit/
 lang: en
 dir: ltr
 title: "Does the five-term Arruda–Boyce model preserve chain locking?"

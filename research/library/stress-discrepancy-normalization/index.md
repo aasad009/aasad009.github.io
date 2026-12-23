@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/stress-discrepancy-normalization/
+alternate_url: /fa/research/library/stress-discrepancy-normalization/
 lang: en
 dir: ltr
 title: "Stress discrepancy near zero: choosing a tolerance scale for hyperelastic calibration"
@@ -13,13 +14,13 @@ This educational guide accompanies the site author's research. Its numerical exa
 
 ## Why a relative error can be misleading
 
-Consider a measured stress component y and a prediction p, both in kPa. The residual e = p − y has stress units. The purely relative residual |e|/|y| is undefined at y = 0 and may be enormous for a small absolute measurement error near zero. This is a particular concern for small strains, unloaded reference states and stress components that vanish by symmetry.
+Consider a measured stress component y and a prediction p, both in kPa. The residual e = p − y has stress units. The purely relative residual &#124;e&#124;/&#124;y&#124; is undefined at y = 0 and may be enormous for a small absolute measurement error near zero. This is a particular concern for small strains, unloaded reference states and stress components that vanish by symmetry.
 
 One alternative is to specify an absolute uncertainty allowance a > 0 and a dimensionless proportional allowance b ≥ 0. The mixed bounded-error criterion
 
 |p − y| ≤ a + b|y|
 
-accepts a prediction when its deviation is no larger than the declared allowance. Its normalized score is |p − y|/(a + b|y|), with scores at or below 1 accepted. This is an observation-centered illustrative criterion; it is not the exact atlas metric. A positive a prevents the denominator from vanishing.
+accepts a prediction when its deviation is no larger than the declared allowance. Its normalized score is &#124;p − y&#124;/(a + b&#124;y&#124;), with scores at or below 1 accepted. This is an observation-centered illustrative criterion; it is not the exact atlas metric. A positive a prevents the denominator from vanishing.
 
 ## Worked example
 
@@ -33,11 +34,11 @@ Suppose a calibrated stress observation system has a hypothetical absolute allow
 
 All three observations pass the hypothetical mixed criterion. The large percentage at 0.1 kPa reflects division by a small value, not necessarily an experimentally significant mismatch. A prediction of 0.5 kPa at y = 0 would instead have score 2.5 and fail.
 
-The allowances must come from instrument characterization, repeat measurements or other defensible uncertainty estimates. They are not tuning constants to increase until a preferred constitutive law passes. The sum a + b|y| is appropriate as a conservative bound when both contributions are bounded separately; it is not automatically the standard deviation of independent random errors.
+The allowances must come from instrument characterization, repeat measurements or other defensible uncertainty estimates. They are not tuning constants to increase until a preferred constitutive law passes. The sum a + b&#124;y&#124; is appropriate as a conservative bound when both contributions are bounded separately; it is not automatically the standard deviation of independent random errors.
 
 ## From residuals to family adequacy
 
-For measured components i with positive allowances s_i, one possible bounded-error family score is the infimum over admissible parameters of the maximum component score |p_i(θ) − y_i|/s_i. With a continuous observation map on compact parameter support, the minimum is attained. A family passes if that minimum is at most 1. A pointwise bound differs from an RMS error: an RMS can dilute a large mismatch at a single loading state.
+For measured components i with positive allowances s_i, one possible bounded-error family score is the infimum over admissible parameters of the maximum component score &#124;p_i(θ) − y_i&#124;/s_i. With a continuous observation map on compact parameter support, the minimum is attained. A family passes if that minimum is at most 1. A pointwise bound differs from an RMS error: an RMS can dilute a large mismatch at a single loading state.
 
 For example, a normalized residual vector (0.1, 0.1, 1.2) has an RMS of approximately 0.698 but a maximum of 1.2. Under the stated componentwise bound it fails. The choice between these criteria depends on whether the uncertainty specification is a joint deterministic envelope or a statistical model. Neither criterion in isolation establishes a confidence level or proves that the law is physically correct.
 

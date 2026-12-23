@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/bayesian-evidence-versus-constitutive-compatibility/
+alternate_url: /fa/research/library/bayesian-evidence-versus-constitutive-compatibility/
 lang: en
 dir: ltr
 title: "Bayesian model evidence versus bounded-error hyperelastic compatibility"

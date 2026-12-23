@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/preloaded-reference-hyperelastic-imaging/
+alternate_url: /fa/research/library/preloaded-reference-hyperelastic-imaging/
 lang: en
 dir: ltr
 title: "When the baseline image is already loaded: reference configurations in hyperelastic inversion"

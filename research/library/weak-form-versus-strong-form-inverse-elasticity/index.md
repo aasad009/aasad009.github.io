@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/weak-form-versus-strong-form-inverse-elasticity/
+alternate_url: /fa/research/library/weak-form-versus-strong-form-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Weak-form versus strong-form equilibrium losses in physics-informed inverse elasticity"

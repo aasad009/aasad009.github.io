@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/derived-tangent-stress-information/
+alternate_url: /fa/research/library/derived-tangent-stress-information/
 lang: en
 dir: ltr
 title: "Does fitting stress and its derived tangent double-count information?"

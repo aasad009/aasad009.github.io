@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/out-of-plane-optical-stretch-bias/
+alternate_url: /fa/research/library/out-of-plane-optical-stretch-bias/
 lang: en
 dir: ltr
 title: "Can out-of-plane motion bias optical stretch measurements in tensile tests?"
@@ -41,7 +42,7 @@ In a multiparameter calibration, each stress residual is affected according to t
 
 1. Calibrate pixel scale and lens distortion at the specimen plane. Use an unchanged camera setup, focus and zoom during the test.
 2. Translate a rigid patterned target over the expected depth range without deforming it. Repeat the complete stretch-extraction procedure and record apparent stretch versus depth; a translation test at one depth alone cannot characterize scale drift.
-3. Set a maximum acceptable stretch error based on the intended parameter accuracy. In the simple pinhole case the exact relative stretch error is |Z₀/Z − 1|. At Z₀ = 300 mm, an allowed relative stretch error of 0.5% limits motion toward the camera to about 1.49 mm and away to about 1.51 mm.
+3. Set a maximum acceptable stretch error based on the intended parameter accuracy. In the simple pinhole case the exact relative stretch error is &#124;Z₀/Z − 1&#124;. At Z₀ = 300 mm, an allowed relative stretch error of 0.5% limits motion toward the camera to about 1.49 mm and away to about 1.51 mm.
 4. If out-of-plane motion is appreciable, measure it with calibrated stereo imaging or a separately validated depth measurement. Where the simplified assumptions hold, correct λ = λ_image Z/Z₀. A suitable telecentric optical setup may reduce depth-dependent magnification over its validated working range, but does not by itself resolve arbitrary rotations or three-dimensional deformation.
 5. With corrected local stretch, force and reference area, refit the constitutive model and validate on independent loading states. Propagate shared depth or calibration uncertainties jointly; do not assume they are independent random noise on every frame.
 

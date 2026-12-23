@@ -7,7 +7,7 @@
     {%- assign conclusion = graphic.takeaway_fa -%}
   {%- endif -%}
   <figure class="diagram{% if include.full %} diagram-full{% endif %}" aria-label="{% if page.lang == 'fa' %}چکیدهٔ تصویری{% else %}Graphical abstract{% endif %}">
-    {% if include.full %}<div class="diagram-top"><strong>Graphical abstract</strong><span>Conceptual illustration</span></div>{% endif %}
+    {% if include.full %}<div class="diagram-top">{% if page.lang == 'fa' %}<strong>چکیدهٔ تصویری</strong><span>نمایش مفهومی</span>{% else %}<strong>Graphical abstract</strong><span>Conceptual illustration</span>{% endif %}</div>{% endif %}
     <div class="diagram-flow">
       {% for step in graphic.steps %}
       <div class="diagram-step">

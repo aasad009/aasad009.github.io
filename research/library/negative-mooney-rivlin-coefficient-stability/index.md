@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/negative-mooney-rivlin-coefficient-stability/
+alternate_url: /fa/research/library/negative-mooney-rivlin-coefficient-stability/
 lang: en
 dir: ltr
 title: "Can a negative Mooney–Rivlin coefficient produce an unreliable compression response?"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/ogden-robust-experimental-design/
+alternate_url: /fa/research/library/ogden-robust-experimental-design/
 lang: en
 dir: ltr
 title: "Robust experimental design when the Ogden exponent is uncertain"

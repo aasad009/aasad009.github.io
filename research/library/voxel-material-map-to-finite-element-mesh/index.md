@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/voxel-material-map-to-finite-element-mesh/
+alternate_url: /fa/research/library/voxel-material-map-to-finite-element-mesh/
 lang: en
 dir: ltr
 title: "Transferring voxel-wise material maps to a finite-element digital twin"

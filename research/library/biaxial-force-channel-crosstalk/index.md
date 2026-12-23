@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/biaxial-force-channel-crosstalk/
+alternate_url: /fa/research/library/biaxial-force-channel-crosstalk/
 lang: en
 dir: ltr
 title: "Can force-channel cross-talk bias biaxial hyperelastic calibration?"

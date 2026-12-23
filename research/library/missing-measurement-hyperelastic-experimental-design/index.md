@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/missing-measurement-hyperelastic-experimental-design/
+alternate_url: /fa/research/library/missing-measurement-hyperelastic-experimental-design/
 lang: en
 dir: ltr
 title: "Designing hyperelastic tests that survive a missing measurement"

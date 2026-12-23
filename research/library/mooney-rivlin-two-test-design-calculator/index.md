@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/mooney-rivlin-two-test-design-calculator/
+alternate_url: /fa/research/library/mooney-rivlin-two-test-design-calculator/
 lang: en
 dir: ltr
 title: "Mooney–Rivlin two-test design calculator"

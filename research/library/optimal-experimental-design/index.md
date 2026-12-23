@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/optimal-experimental-design/
+alternate_url: /fa/research/library/optimal-experimental-design/
 lang: en
 dir: ltr
 title: "Optimal experimental design and hyperelastic parameter identifiability"

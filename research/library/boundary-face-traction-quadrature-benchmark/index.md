@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/boundary-face-traction-quadrature-benchmark/
+alternate_url: /fa/research/library/boundary-face-traction-quadrature-benchmark/
 lang: en
 dir: ltr
 title: "Boundary face traction quadrature on nonuniform meshes: a runnable verification"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/force-zero-offset-hyperelastic-calibration/
+alternate_url: /fa/research/library/force-zero-offset-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Designing hyperelastic tests when the force zero is uncertain"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/joint-stress-projection-separation-benchmark/
+alternate_url: /fa/research/library/joint-stress-projection-separation-benchmark/
 lang: en
 dir: ltr
 title: "Joint stress projection separation: a runnable hyperelastic compatibility benchmark"
@@ -35,7 +36,7 @@ At a normalized error of 0.15 kPa per observation, the contrast intervals touch.
 
 ## General calculation and execution
 
-For a linear observation map y = Aθ + e with θ restricted to a coefficient box, project with a real weight vector w. The extrema of wᵀAθ are obtained by selecting the appropriate endpoint of each coefficient interval according to the sign of its coefficient in wᵀA. Independent box-bounded errors |eᵢ| ≤ εᵢ enlarge that scalar interval by Σ |wᵢ| εᵢ at each end. A strictly positive gap between two such projected intervals is a sufficient certificate of disjoint joint observation sets. This implementation evaluates a supplied projection; it does not search for all separating directions.
+For a linear observation map y = Aθ + e with θ restricted to a coefficient box, project with a real weight vector w. The extrema of wᵀAθ are obtained by selecting the appropriate endpoint of each coefficient interval according to the sign of its coefficient in wᵀA. Independent box-bounded errors &#124;eᵢ&#124; ≤ εᵢ enlarge that scalar interval by Σ &#124;wᵢ&#124; εᵢ at each end. A strictly positive gap between two such projected intervals is a sufficient certificate of disjoint joint observation sets. This implementation evaluates a supplied projection; it does not search for all separating directions.
 
 Download [projection-separation.js](projection-separation.js) and run with Node.js, without third-party dependencies:
 

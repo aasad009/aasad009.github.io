@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/nested-hyperelastic-models/
+alternate_url: /fa/research/library/nested-hyperelastic-models/
 lang: en
 dir: ltr
 title: "Nested hyperelastic models: when parameter bounds change compatibility"

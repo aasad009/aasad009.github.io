@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/linear-vs-nonlinear-ai-elastography/
+alternate_url: /fa/research/library/linear-vs-nonlinear-ai-elastography/
 lang: en
 dir: ltr
 title: "Linear versus nonlinear physics-informed elastography"

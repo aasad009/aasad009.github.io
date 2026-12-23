@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/gent-locking-domain/
+alternate_url: /fa/research/library/gent-locking-domain/
 lang: en
 dir: ltr
 title: "Gent hyperelasticity: locking limits under uniaxial, biaxial and shear loading"
@@ -31,7 +32,7 @@ As Jₘ tends to infinity, W tends to μA/2; for finite Jₘ, an experiment with
 | Equibiaxial, traction-free thickness | (λ, λ, λ^−2) | 2λ² + λ^−4 − 3 |
 | Simple shear | F = I + k e₁ ⊗ e₂ | k² |
 
-Here λ > 0 and k is engineering shear. For simple shear the domain is exactly |k| < √Jₘ, and the shear Cauchy stress is μk/(1 − k²/Jₘ). The same kinematic admissibility condition applies to local states regardless of how their boundary forces are measured.
+Here λ > 0 and k is engineering shear. For simple shear the domain is exactly &#124;k&#124; < √Jₘ, and the shear Cauchy stress is μk/(1 − k²/Jₘ). The same kinematic admissibility condition applies to local states regardless of how their boundary forces are measured.
 
 For a deliberately illustrative value Jₘ = 3, compare uniaxial and equibiaxial stretch at identical λ. The table gives the first-invariant increment and the stress amplification relative to Neo-Hookean at fixed μ.
 

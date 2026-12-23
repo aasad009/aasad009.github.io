@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/regularization-resolution-inverse-elasticity/
+alternate_url: /fa/research/library/regularization-resolution-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Regularization bias and spatial resolution in inverse elasticity"
@@ -21,7 +22,7 @@ Let x be a vector of dimensionless, scaled material perturbations relative to a 
 
 Consider minimizing
 
-Q(x) = ||Jx − y||² + β||x||²,
+Q(x) = &#124;&#124;Jx − y&#124;&#124;² + β&#124;&#124;x&#124;&#124;²,
 
 where β is nonnegative. For positive β, the unconstrained solution is x̂ = (JᵀJ + βI)⁻¹Jᵀy. The associated resolution matrix is R = (JᵀJ + βI)⁻¹JᵀJ. In the linear model E[x̂] = Rx; the difference (R − I)x is regularization bias.
 
@@ -44,7 +45,7 @@ At β = 0.1, the weak-mode noise SD is eleven times smaller than without regular
 
 1. Define the constitutive parameter scales, material discretization, measured observables, load and boundary constraints, and noise covariance before computing sensitivities. Whiten correlated observations if their covariance is known; apply the regularizer in the stated material coordinates.
 2. Estimate Jacobian actions by converged finite differences, an adjoint, or a verified differentiable forward solver. Inspect weak singular directions or representative localized material perturbations. A small singular value does not necessarily correspond to a small anatomical feature.
-3. For a quadratic penalty ||Lx||², evaluate the local resolution action using JᵀJ + βLᵀL instead of JᵀJ + βI when the system is invertible. The simple singular-value formulas above do not generally carry over to arbitrary L. Avoid explicitly forming a large dense inverse.
+3. For a quadratic penalty &#124;&#124;Lx&#124;&#124;², evaluate the local resolution action using JᵀJ + βLᵀL instead of JᵀJ + βI when the system is invertible. The simple singular-value formulas above do not generally carry over to arbitrary L. Avoid explicitly forming a large dense inverse.
 4. Use synthetic or calibrated phantom inclusions of different sizes, contrasts and locations; repeat noisy inversions; report amplitude recovery and geometric error separately from repeatability and data residuals. Where possible, test prediction under an unused loading condition. For nonlinear or constrained estimators, perturb-and-refit experiments can reveal behavior missed by a local linearization.
 
 The 2025 study [Identifying heterogeneous elastic parameters from full-field measurements with reduced bases](https://doi.org/10.1016/j.ijmecsci.2025.110682) provides a separate example of controlling material-field dimensionality while accounting for displacement uncertainty. A 2026 study, [PINN-based identification of spatially varying elastic moduli from experimental full-field displacement data](https://doi.org/10.1016/j.cma.2026.118874), compares finite-element model updating and physics-informed identification in linear elasticity. Neither establishes the resolution of PI-UNet or validates the numerical values above.

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/model-discrimination/
+alternate_url: /fa/research/library/model-discrimination/
 lang: en
 dir: ltr
 title: "Discriminating hyperelastic laws through additional loading"

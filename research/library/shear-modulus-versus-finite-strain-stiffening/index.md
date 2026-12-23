@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/shear-modulus-versus-finite-strain-stiffening/
+alternate_url: /fa/research/library/shear-modulus-versus-finite-strain-stiffening/
 lang: en
 dir: ltr
 title: "Why equal initial shear moduli do not imply equal finite-strain responses"

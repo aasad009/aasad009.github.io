@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/variable-cross-section-hyperelastic-calibration/
+alternate_url: /fa/research/library/variable-cross-section-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Can a nonuniform tensile gauge create apparent hyperelastic softening?"

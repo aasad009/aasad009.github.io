@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/piecewise-hyperelastic-energy-consistency/
+alternate_url: /fa/research/library/piecewise-hyperelastic-energy-consistency/
 lang: en
 dir: ltr
 title: "Energy consistency in piecewise hyperelastic calibration"

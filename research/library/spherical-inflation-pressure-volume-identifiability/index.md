@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/spherical-inflation-pressure-volume-identifiability/
+alternate_url: /fa/research/library/spherical-inflation-pressure-volume-identifiability/
 lang: en
 dir: ltr
 title: "Can pressure–volume measurements identify two hyperelastic membrane parameters?"

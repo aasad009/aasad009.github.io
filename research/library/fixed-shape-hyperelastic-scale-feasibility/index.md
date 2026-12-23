@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/fixed-shape-hyperelastic-scale-feasibility/
+alternate_url: /fa/research/library/fixed-shape-hyperelastic-scale-feasibility/
 lang: en
 dir: ltr
 title: "Testing hyperelastic stiffness-scale feasibility without a nonlinear optimizer"
@@ -27,7 +28,7 @@ The reciprocal x = 1/s is positive and has units of inverse kPa. Dividing by s y
 
 fᵢ − εhᵢ ≤ yᵢ x ≤ fᵢ + εhᵢ.
 
-For each nonzero yᵢ, divide the two endpoints by yᵢ and sort them into increasing order (essential for negative stress). Intersect these closed intervals with [1/s_max, 1/s_min] for the declared bounds 0 < s_min ≤ s_max. For yᵢ = 0, retain the whole interval only if |fᵢ| ≤ εhᵢ; otherwise reject the fixed shape.
+For each nonzero yᵢ, divide the two endpoints by yᵢ and sort them into increasing order (essential for negative stress). Intersect these closed intervals with [1/s_max, 1/s_min] for the declared bounds 0 < s_min ≤ s_max. For yᵢ = 0, retain the whole interval only if &#124;fᵢ&#124; ≤ εhᵢ; otherwise reject the fixed shape.
 
 If the final reciprocal interval is [L, U] with L ≤ U, the exact feasible modulus interval is [1/U, 1/L]. If L > U, no allowed modulus works for this particular shape under the stated inequalities. When hᵢ = 0 the inequality convention used here requires exact equality; a numerical implementation of a normalized ratio must handle that case explicitly instead of dividing by zero.
 

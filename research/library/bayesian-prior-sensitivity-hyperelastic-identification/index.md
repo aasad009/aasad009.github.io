@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/bayesian-prior-sensitivity-hyperelastic-identification/
+alternate_url: /fa/research/library/bayesian-prior-sensitivity-hyperelastic-identification/
 lang: en
 dir: ltr
 title: "Prior sensitivity in Bayesian hyperelastic parameter identification"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/centered-stress-divergence-checkerboard-benchmark/
+alternate_url: /fa/research/library/centered-stress-divergence-checkerboard-benchmark/
 lang: en
 dir: ltr
 title: "Centered stress-divergence stencil: a checkerboard verification benchmark"

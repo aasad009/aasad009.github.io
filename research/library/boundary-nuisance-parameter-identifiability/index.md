@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/boundary-nuisance-parameter-identifiability/
+alternate_url: /fa/research/library/boundary-nuisance-parameter-identifiability/
 lang: en
 dir: ltr
 title: "Boundary-condition uncertainty and nuisance parameters in inverse elasticity"

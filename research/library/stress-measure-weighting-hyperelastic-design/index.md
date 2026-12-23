@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/stress-measure-weighting-hyperelastic-design/
+alternate_url: /fa/research/library/stress-measure-weighting-hyperelastic-design/
 lang: en
 dir: ltr
 title: "Does choosing nominal or Cauchy stress change a hyperelastic fit?"
