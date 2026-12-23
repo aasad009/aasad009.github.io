@@ -40,3 +40,20 @@ exclude:
   # Use the current publications collection with the interactive demonstrations.
   - publications/optimal-experimental-design/index.html
   - publications/pi-unet/index.html
+
+
+# GitHub Pages also renders these project notes as HTML. Keep direct links
+# working while keeping the notes out of search and the public sitemap.
+maintenance_urls:
+  - /ACADEMIC-DISCOVERY.html
+  - /DEMO_REVIEW.html
+  - /DEPLOYMENT_AND_VERIFICATION.html
+  - /EDITORIAL_AND_SCIENTIFIC_REVIEW.html
+  - /LAYOUT_FIX_NOTES.html
+  - /LITERATURE_AND_SCIENTIFIC_AUDIT.html
+  - /NSF_PROPOSAL_STRUCTURE_AUDIT.html
+  - /PUBLICATION_TO_PROPOSAL_MAPPING.html
+  - /RAINFOREST_LANDING_UPDATE.html
+  - /SCOPE_CORRECTION.html
+  - /SOMA_VIDEO_INFERENCE_INTEGRATION.html
+  - /research-directions/DEMO_REVIEW.html
