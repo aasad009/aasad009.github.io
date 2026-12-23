@@ -1,0 +1,908 @@
+{
+  "/research/library/optimal-experimental-design/": {
+    "fa": "طراحی بهینهٔ آزمایش برای شناسایی پارامترهای هایپرالاستیک",
+    "intro_fa": "با انتخاب نوع و میزان بارگذاری می‌توان اثر پارامترهای مختلف را در پاسخ ماده بهتر از هم تشخیص داد.",
+    "topic": "design",
+    "added": "2026-11-30",
+    "order": 1
+  },
+  "/research/library/mooney-rivlin-identifiability/": {
+    "fa": "چه زمانی می‌توان ضرایب مونی–ریولین را از هم تفکیک کرد؟",
+    "intro_fa": "بررسی می‌کنیم که کدام اندازه‌گیری‌ها برای تعیین جداگانهٔ دو ضریب مدل اطلاعات کافی دارند.",
+    "topic": "hyperelasticity",
+    "added": "2026-11-30",
+    "order": 2
+  },
+  "/research/library/constitutive-model-selection/": {
+    "fa": "چگونه مدل هایپرالاستیک مناسب را انتخاب کنیم؟",
+    "intro_fa": "برای سنجش کفایت مدل، پیش‌بینی آن را در دامنهٔ تغییر شکل مورد نظر با داده‌های آزمایش مقایسه می‌کنیم.",
+    "topic": "models",
+    "added": "2026-11-30",
+    "order": 3
+  },
+  "/research/library/model-discrimination/": {
+    "fa": "تمایز میان مدل‌های هایپرالاستیک با یک بارگذاری دیگر",
+    "intro_fa": "اگر چند مدل با داده‌های موجود سازگار باشند، می‌توان بارگذاری بعدی را بر اساس تفاوت پیش‌بینی‌هایشان انتخاب کرد.",
+    "topic": "models",
+    "added": "2026-11-30",
+    "order": 4
+  },
+  "/research/library/nonlinear-inverse-elastography/": {
+    "fa": "الاستوگرافی معکوس غیرخطی با استفاده از قوانین فیزیک",
+    "intro_fa": "از میدان تغییر شکل و معادلات تعادل برای برآورد خواص موضعی بافت استفاده می‌کنیم.",
+    "topic": "imaging",
+    "added": "2026-11-30",
+    "order": 5
+  },
+  "/research/library/stress-constrained-unet/": {
+    "fa": "قید تنش در شبکه‌های U-Net برای حل مسائل معکوس مکانیک",
+    "intro_fa": "بررسی می‌کنیم که چگونه تعادل تنش و نیروهای مرزی را در آموزش شبکه لحاظ کنیم.",
+    "topic": "ai",
+    "added": "2026-11-30",
+    "order": 6
+  },
+  "/research/library/noise-aware-inversion/": {
+    "fa": "اثر نویز بر حل مسائل معکوس هایپرالاستیسیته",
+    "intro_fa": "خطای اندازه‌گیری می‌تواند بر برآورد پارامترهای ماده اثر بگذارد و تفسیر تفاوت مدل و داده را تغییر دهد.",
+    "topic": "computation",
+    "added": "2026-11-30",
+    "order": 7
+  },
+  "/research/library/biomechanical-imaging-benchmarks/": {
+    "fa": "معیارهای ارزیابی تصویربرداری بیومکانیکی غیرخطی در سطح وکسل",
+    "intro_fa": "برای سنجش دقت بازسازی، نقشهٔ خواص مکانیکی را در هر وکسل با مقادیر مرجع مقایسه می‌کنیم.",
+    "topic": "imaging",
+    "added": "2026-11-30",
+    "order": 8
+  },
+  "/research/library/stretch-measurement-uncertainty/": {
+    "fa": "تأثیر خطای اندازه‌گیری نسبت کشش بر مدل هایپرالاستیک",
+    "intro_fa": "بررسی می‌کنیم که عدم‌قطعیت در نسبت کشش چگونه به برآورد پارامترهای ماده منتقل می‌شود.",
+    "topic": "design",
+    "added": "2026-12-03",
+    "order": 9
+  },
+  "/research/library/nested-hyperelastic-models/": {
+    "fa": "اثر کران پارامترها بر سازگاری مدل‌های تودرتو",
+    "intro_fa": "محدود کردن دامنهٔ پارامترها می‌تواند تعیین کند که مدل گسترده‌تر هنوز پاسخ مدل ساده‌تر را بازتولید می‌کند یا نه.",
+    "topic": "models",
+    "added": "2026-12-03",
+    "order": 10
+  },
+  "/research/library/gent-locking-domain/": {
+    "fa": "حد قفل‌شدگی مدل جنت در کشش و برش",
+    "intro_fa": "حد تغییر شکل مجاز مدل جنت را در کشش تک‌محوره، کشش دومحوره و برش مقایسه می‌کنیم.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-03",
+    "order": 11
+  },
+  "/research/library/mooney-rivlin-two-test-design-calculator/": {
+    "fa": "ماشین‌حساب طراحی دو آزمون برای مدل مونی–ریولین",
+    "intro_fa": "با تغییر حد کشش و میزان نویز تنش، ترکیب‌های مختلف دو آزمون را مقایسه کنید.",
+    "topic": "design",
+    "added": "2026-12-03",
+    "order": 12
+  },
+  "/research/library/missing-measurement-hyperelastic-experimental-design/": {
+    "fa": "طراحی آزمایش با احتمال از دست رفتن یک اندازه‌گیری",
+    "intro_fa": "بررسی می‌کنیم که با حذف هر یک از داده‌ها، کدام طرح آزمایش هنوز امکان شناسایی پارامترها را فراهم می‌کند.",
+    "topic": "design",
+    "added": "2026-12-12",
+    "order": 13
+  },
+  "/research/library/single-frequency-viscoelastic-identifiability/": {
+    "fa": "آیا یک فرکانس برای تعیین زمان آسایش کافی است؟",
+    "intro_fa": "مثال مدول مختلط نشان می‌دهد چرا اندازه‌گیری مدول ذخیره و مدول اتلاف در یک فرکانس لزوماً به پاسخ یکتا نمی‌انجامد.",
+    "topic": "design",
+    "added": "2026-12-12",
+    "order": 14
+  },
+  "/research/library/equilibrium-traction-loss-gradient-balancing/": {
+    "fa": "چگونه قید تعادل و نیروی سطحی را در آموزش شبکه وزن‌دهی کنیم؟",
+    "intro_fa": "با مقایسهٔ گرادیان‌های دو بخش تابع هزینه می‌توان سهم هر قید را در به‌روزرسانی شبکه سنجید.",
+    "topic": "ai",
+    "added": "2026-12-12",
+    "order": 15
+  },
+  "/research/library/lateral-constraint-soft-material-compression/": {
+    "fa": "اثر قید جانبی بر سختی اندازه‌گیری‌شده در آزمون فشار",
+    "intro_fa": "محدودیت انبساط جانبی نمونه می‌تواند سختی ظاهری مادهٔ نرم را تغییر دهد.",
+    "topic": "design",
+    "added": "2026-12-12",
+    "order": 16
+  },
+  "/research/library/mesh-convergence-inverse-elasticity/": {
+    "fa": "همگرایی پارامترهای برآوردشده با ریزتر شدن مش",
+    "intro_fa": "برای ارزیابی همگرایی در الاستیسیتهٔ معکوس، مقدار پارامترهای به‌دست‌آمده را در چند مش با اندازه‌های مختلف مقایسه می‌کنیم.",
+    "topic": "computation",
+    "added": "2026-12-12",
+    "order": 17
+  },
+  "/research/library/physics-informed-ai-solid-mechanics/": {
+    "fa": "هوش مصنوعی فیزیک‌مبنا برای مسائل معکوس مکانیک جامدات",
+    "intro_fa": "معادلات مکانیک و داده‌های آزمایش چگونه در کنار هم به شناسایی خواص مجهول ماده کمک می‌کنند؟",
+    "topic": "ai",
+    "added": "2026-11-30",
+    "order": 18
+  },
+  "/research/library/physics-informed-loss-identifiability/": {
+    "fa": "چرا خطای کم شبکه، شناسایی پارامترها را تضمین نمی‌کند؟",
+    "intro_fa": "ترکیب‌های متفاوتی از پارامترهای ماده ممکن است هم‌زمان با داده‌ها و قیود فیزیکی سازگار باشند.",
+    "topic": "ai",
+    "added": "2026-11-30",
+    "order": 19
+  },
+  "/research/library/linear-vs-nonlinear-ai-elastography/": {
+    "fa": "مقایسهٔ مدل‌های خطی و غیرخطی در الاستوگرافی فیزیک‌مبنا",
+    "intro_fa": "دامنهٔ تغییر شکل و نوع داده‌های تصویربرداری بر انتخاب مدل مکانیکی برای بازسازی خواص بافت اثر می‌گذارند.",
+    "topic": "imaging",
+    "added": "2026-11-30",
+    "order": 20
+  },
+  "/research/library/ultrasound-plane-motion-elastography/": {
+    "fa": "آیا با سونوگرافی دوبعدی می‌توان خواص سه‌بعدی بافت را برآورد کرد؟",
+    "intro_fa": "بررسی می‌کنیم که اندازه‌گیری جابه‌جایی در یک صفحه چه اطلاعاتی از حرکت خارج از صفحه را از دست می‌دهد.",
+    "topic": "imaging",
+    "added": "2026-11-30",
+    "order": 21
+  },
+  "/research/library/fisher-information-hyperelasticity/": {
+    "fa": "انتخاب بارگذاری بهینه با ماتریس اطلاعات فیشر",
+    "intro_fa": "با مقایسهٔ حساسیت پاسخ به پارامترها و نویز اندازه‌گیری می‌توان بارگذاری‌های مناسب برای شناسایی ماده را انتخاب کرد.",
+    "topic": "design",
+    "added": "2026-11-30",
+    "order": 22
+  },
+  "/research/library/ogden-robust-experimental-design/": {
+    "fa": "طراحی آزمایش وقتی توان مدل آگدن نامعلوم است",
+    "intro_fa": "عملکرد طرح‌های بارگذاری را در بازه‌ای از مقادیر ممکن برای توان مدل آگدن می‌سنجیم.",
+    "topic": "design",
+    "added": "2026-12-04",
+    "order": 23
+  },
+  "/research/library/stress-discrepancy-normalization/": {
+    "fa": "چگونه خطای مجاز را برای تنش‌های نزدیک صفر تعیین کنیم؟",
+    "intro_fa": "وقتی تنش به صفر نزدیک می‌شود، انتخاب مقیاس مناسب برای سنجش اختلاف پاسخ مدل و آزمایش اهمیت می‌یابد.",
+    "topic": "models",
+    "added": "2026-12-04",
+    "order": 24
+  },
+  "/research/library/weak-form-versus-strong-form-inverse-elasticity/": {
+    "fa": "صورت ضعیف و قوی تعادل در تابع هزینهٔ شبکه",
+    "intro_fa": "اعمال نقطه‌ای معادلات تعادل را با اعمال آن‌ها به‌صورت انتگرالی در حل مسئلهٔ معکوس مقایسه می‌کنیم.",
+    "topic": "ai",
+    "added": "2026-12-04",
+    "order": 25
+  },
+  "/research/library/digital-twin-predictive-uncertainty/": {
+    "fa": "انتقال عدم‌قطعیت پارامترها به پیش‌بینی‌های دوقلوی دیجیتال",
+    "intro_fa": "بررسی می‌کنیم که تغییر پارامترهای هایپرالاستیک در محدودهٔ عدم‌قطعیت آن‌ها چگونه پیش‌بینی مکانیکی را تغییر می‌دهد.",
+    "topic": "computation",
+    "added": "2026-12-04",
+    "order": 26
+  },
+  "/research/library/hyperelastic-profile-likelihood/": {
+    "fa": "شناسایی پارامترهای هایپرالاستیک با پروفایل درست‌نمایی",
+    "intro_fa": "با ثابت نگه داشتن یک پارامتر و برازش دوبارهٔ بقیه، دامنهٔ مقادیر سازگار با داده‌ها را برای آن پارامتر بررسی می‌کنیم.",
+    "topic": "computation",
+    "added": "2026-12-04",
+    "order": 27
+  },
+  "/research/library/piecewise-hyperelastic-energy-consistency/": {
+    "fa": "سازگاری انرژی در مدل‌های هایپرالاستیک چندبخشی",
+    "intro_fa": "در محل اتصال دو بازهٔ تغییر شکل، پیوستگی انرژی ذخیره‌شده و سازگاری تنش و سختی مماسی را بررسی می‌کنیم.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-04",
+    "order": 28
+  },
+  "/research/library/force-zero-offset-hyperelastic-calibration/": {
+    "fa": "طراحی آزمون وقتی مبدأ نیروسنج دقیق نیست",
+    "intro_fa": "بررسی می‌کنیم که چگونه می‌توان اثر خطای صفر نیروسنج را از اثر پارامترهای ماده تفکیک کرد.",
+    "topic": "design",
+    "added": "2026-12-05",
+    "order": 29
+  },
+  "/research/library/pressure-free-stress-fingerprints/": {
+    "fa": "مقایسهٔ مدل‌های تراکم‌ناپذیر با حذف فشار از تنش",
+    "intro_fa": "از دو اختلاف مستقل میان تنش‌های اصلی برای بازسازی بخش انحرافی تنش و مقایسهٔ مدل‌ها استفاده می‌کنیم.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-05",
+    "order": 30
+  },
+  "/research/library/registration-displacement-to-deformation-gradient/": {
+    "fa": "محاسبهٔ گرادیان تغییر شکل از جابه‌جایی‌های حاصل از ثبت تصاویر",
+    "intro_fa": "برای محاسبهٔ گرادیان تغییر شکل، جابه‌جایی‌های حاصل از هم‌ترازی تصاویر را به مختصات فیزیکی تبدیل می‌کنیم.",
+    "topic": "imaging",
+    "added": "2026-12-05",
+    "order": 31
+  },
+  "/research/library/shear-modulus-versus-finite-strain-stiffening/": {
+    "fa": "مدول برشی اولیهٔ یکسان، پاسخ متفاوت در کرنش‌های بزرگ",
+    "intro_fa": "مقایسهٔ مدل‌های نئوهوکین و یئو نشان می‌دهد که تفاوت پاسخ برشی آن‌ها در چه دامنه‌ای از کرنش آشکار می‌شود.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-05",
+    "order": 32
+  },
+  "/research/library/reference-area-stiffness-identifiability/": {
+    "fa": "اگر سطح مقطع نمونه نامعلوم باشد، آیا آزمون کشش بیشتر کافی است؟",
+    "intro_fa": "مثال مونی–ریولین نشان می‌دهد چرا افزایش تعداد اندازه‌گیری‌های نیرو لزوماً ابهام ناشی از سطح مقطع اولیه را برطرف نمی‌کند.",
+    "topic": "design",
+    "added": "2026-12-05",
+    "order": 33
+  },
+  "/research/library/finite-strain-traction-benchmark/": {
+    "fa": "راستی‌آزمایی نیروی مرزی در تغییر شکل‌های بزرگ",
+    "intro_fa": "در دو مثال، محاسبهٔ نیروی برآیند را با استفاده از تنش، بردار عمود بر سطح و مساحت متناظر در پیکربندی مرجع و جاری بررسی می‌کنیم.",
+    "topic": "computation",
+    "added": "2026-12-05",
+    "order": 34
+  },
+  "/research/library/cost-constrained-hyperelastic-test-allocation/": {
+    "fa": "توزیع اندازه‌گیری‌ها میان آزمون‌هایی با هزینه‌های متفاوت",
+    "intro_fa": "با بودجهٔ مشخص، ارزش اطلاعاتی اندازه‌گیری‌های بیشتر را در برابر هزینهٔ هر نوع آزمون می‌سنجیم.",
+    "topic": "design",
+    "added": "2026-12-06",
+    "order": 35
+  },
+  "/research/library/empty-compatibility-set-shear-tests/": {
+    "fa": "وقتی هیچ‌یک از مدل‌ها با داده‌های برش سازگار نیست",
+    "intro_fa": "از اشتراک بازه‌های مجاز مدول برشی برای تشخیص ناسازگاری مدل‌ها و تمایز آن از شکست الگوریتم برازش استفاده می‌کنیم.",
+    "topic": "models",
+    "added": "2026-12-06",
+    "order": 36
+  },
+  "/research/library/adaptive-residual-sampling-inverse-elasticity/": {
+    "fa": "نمونه‌برداری تطبیقی بر اساس باقیماندهٔ معادلات تعادل",
+    "intro_fa": "بررسی می‌کنیم که چگونه می‌توان نزدیک مرز مواد نمونه‌های بیشتری گرفت و همچنان وزن حجمی هر ناحیه را در تابع هزینه حفظ کرد.",
+    "topic": "ai",
+    "added": "2026-12-06",
+    "order": 37
+  },
+  "/research/library/voxel-material-map-to-finite-element-mesh/": {
+    "fa": "انتقال نقشهٔ خواص ماده از وکسل‌های تصویر به مش اجزای محدود",
+    "intro_fa": "یک مثال برشی دولایه نشان می‌دهد که میانگین‌گیری از ضرایب هنگام انتقال داده‌ها چگونه بر پیش‌بینی مکانیکی اثر می‌گذارد.",
+    "topic": "imaging",
+    "added": "2026-12-06",
+    "order": 38
+  },
+  "/research/library/regularization-resolution-inverse-elasticity/": {
+    "fa": "اثر منظم‌سازی بر تفکیک مکانی در الاستیسیتهٔ معکوس",
+    "intro_fa": "منظم‌سازی می‌تواند هم نویز اندازه‌گیری و هم تفاوت واقعی سختی میان نواحی بافت را کاهش دهد.",
+    "topic": "imaging",
+    "added": "2026-12-06",
+    "order": 39
+  },
+  "/research/library/bulk-hyperelastic-calibration-lattice-impact/": {
+    "fa": "آیا آزمایش مادهٔ توپر برای پیش‌بینی ضربه به سازهٔ مشبک کافی است؟",
+    "intro_fa": "نقش هندسه، نرخ کرنش و آزمون مستقل سازه را در تعمیم مدل پلیمر توپر به سازهٔ مشبک بررسی می‌کنیم.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-06",
+    "order": 40
+  },
+  "/research/library/unequal-biaxial-stretch-identifiability/": {
+    "fa": "آیا یک آزمون کشش دومحورهٔ نامساوی برای تعیین دو ضریب مونی–ریولین کافی است؟",
+    "intro_fa": "حساسیت تنش در هر دو راستا نشان می‌دهد که اندازه‌گیری نیروها چه زمانی دو قید مستقل بر ضرایب مدل فراهم می‌کند.",
+    "topic": "design",
+    "added": "2026-12-07",
+    "order": 41
+  },
+  "/research/library/robust-separating-deformation/": {
+    "fa": "کدام بارگذاری می‌تواند مدل‌های هایپرالاستیک را با اطمینان از هم متمایز کند؟",
+    "intro_fa": "بازه‌های پیش‌بینی دو مدل را با در نظر گرفتن نویز اندازه‌گیری مقایسه می‌کنیم تا ببینیم آیا هم‌پوشانی دارند.",
+    "topic": "models",
+    "added": "2026-12-07",
+    "order": 42
+  },
+  "/research/library/preloaded-reference-hyperelastic-imaging/": {
+    "fa": "وقتی نمونه در تصویر مرجع از قبل تحت بار است",
+    "intro_fa": "تفاوت تغییر شکل میان دو تصویر را با تغییر شکل نسبت به حالت بدون بار در یک مثال بررسی می‌کنیم.",
+    "topic": "imaging",
+    "added": "2026-12-07",
+    "order": 43
+  },
+  "/research/library/bulk-modulus-identifiability/": {
+    "fa": "اندازه‌گیری مدول حجمی در مواد تقریباً تراکم‌ناپذیر",
+    "intro_fa": "دقت اندازه‌گیری فشار و تغییر حجم تعیین می‌کند که مدول حجمی را با چه عدم‌قطعیتی می‌توان برآورد کرد.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-07",
+    "order": 44
+  },
+  "/research/library/hold-time-hyperelastic-calibration/": {
+    "fa": "زمان نگه‌داشتن نمونه در کشش ثابت چه اثری بر برآورد سختی دارد؟",
+    "intro_fa": "با تکرار مرحلهٔ نگه‌داری در نسبت کشش ثابت می‌توان تغییرات وابسته به زمان تنش را از نویز اندازه‌گیری تفکیک کرد.",
+    "topic": "design",
+    "added": "2026-12-07",
+    "order": 45
+  },
+  "/research/library/bounded-error-parameter-feasibility/": {
+    "fa": "بازهٔ مجاز ضرایب مونی–ریولین و نئوهوکین با خطای اندازه‌گیری محدود",
+    "intro_fa": "از نامساوی‌های خطی برای یافتن همهٔ ضرایب سازگار با بازه‌های تنش در آزمون‌های برش و کشش تک‌محوره استفاده می‌کنیم.",
+    "topic": "models",
+    "added": "2026-12-07",
+    "order": 46
+  },
+  "/research/library/spherical-inflation-pressure-volume-identifiability/": {
+    "fa": "شناسایی دو پارامتر غشا با اندازه‌گیری فشار و حجم",
+    "intro_fa": "مثال انبساط یک غشای کروی نشان می‌دهد در چه شرایطی دو اندازه‌گیری فشار در دو حجم متفاوت برای تعیین ضرایب مونی–ریولین کافی است.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-08",
+    "order": 47
+  },
+  "/research/library/pca-constitutive-compatibility/": {
+    "fa": "آیا تحلیل مؤلفه‌های اصلی برای تأیید سازگاری مدل کافی است؟",
+    "intro_fa": "حذف یک مؤلفه با واریانس کم ممکن است اختلافی را پنهان کند که در سنجش سازگاری مدل با آزمایش تعیین‌کننده است.",
+    "topic": "models",
+    "added": "2026-12-08",
+    "order": 48
+  },
+  "/research/library/differentiable-fem-versus-stress-residual-inversion/": {
+    "fa": "اجزای محدود مشتق‌پذیر یا برازش مستقیم باقیماندهٔ تنش؟",
+    "intro_fa": "گرادیان حاصل از حل الحاقی اجزای محدود را با گرادیان برازش مستقیم بر پایهٔ تغییر شکل اندازه‌گیری‌شده مقایسه می‌کنیم.",
+    "topic": "computation",
+    "added": "2026-12-08",
+    "order": 49
+  },
+  "/research/library/fixture-compliance-soft-material-digital-twin/": {
+    "fa": "تفکیک انعطاف‌پذیری فک‌های دستگاه از سختی نمونه در دوقلوی دیجیتال",
+    "intro_fa": "اختلاف حرکت عملگر و تغییر طول واقعی نمونه می‌تواند منشأ خطا در برآورد سختی مادهٔ نرم باشد.",
+    "topic": "computation",
+    "added": "2026-12-08",
+    "order": 50
+  },
+  "/research/library/correlated-measurement-noise-inverse-elasticity/": {
+    "fa": "نقش هم‌بستگی خطاهای اندازه‌گیری در الاستیسیتهٔ معکوس",
+    "intro_fa": "با بررسی کوواریانس نویز می‌سنجیم که میدان جابه‌جایی چه مقدار اطلاعات مستقل برای شناسایی پارامترها فراهم می‌کند.",
+    "topic": "computation",
+    "added": "2026-12-08",
+    "order": 51
+  },
+  "/research/library/mullins-preconditioning-identifiability/": {
+    "fa": "اثر چرخه‌های پیش‌بارگذاری بر شناسایی پارامترهای هایپرالاستیک",
+    "intro_fa": "با مقایسهٔ تنش در نسبت‌های کشش یکسان طی چرخه‌های مختلف می‌توان اثر نرم‌شدگی ناشی از سابقهٔ بارگذاری را بررسی کرد.",
+    "topic": "design",
+    "added": "2026-12-08",
+    "order": 52
+  },
+  "/research/library/simple-shear-normal-force-identifiability/": {
+    "fa": "آیا اندازه‌گیری نیروهای برشی و نرمال برای تعیین دو ضریب مونی–ریولین کافی است؟",
+    "intro_fa": "در برش ساده، دقت اندازه‌گیری نیروی عمود بر سطح و شرایط مرزی بر امکان تفکیک دو ضریب اثر می‌گذارند.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-09",
+    "order": 53
+  },
+  "/research/library/bayesian-evidence-versus-constitutive-compatibility/": {
+    "fa": "مقایسهٔ شواهد بیزی با سازگاری مدل در محدودهٔ خطای مجاز",
+    "intro_fa": "یک مثال برش ساده نشان می‌دهد که چرا دو مدل سازگار با یک اندازه‌گیری می‌توانند شواهد بیزی متفاوتی داشته باشند.",
+    "topic": "models",
+    "added": "2026-12-09",
+    "order": 54
+  },
+  "/research/library/force-image-synchronization-hyperelastic-inversion/": {
+    "fa": "آیا نیروی ثبت‌شده و تصویر به یک لحظه از بارگذاری مربوط‌اند؟",
+    "intro_fa": "اثر اختلاف زمانی بین ثبت تصویر و اندازه‌گیری نیروی مرزی را بر برآورد خواص ماده بررسی می‌کنیم.",
+    "topic": "imaging",
+    "added": "2026-12-09",
+    "order": 55
+  },
+  "/research/library/ogden-exponent-sign-identifiability/": {
+    "fa": "آیا کشش صفحه‌ای علامت توان مدل آگدن را مشخص می‌کند؟",
+    "intro_fa": "بررسی می‌کنیم که در صورت ابهام در تنش محوری، اندازه‌گیری نیروی واکنش عرضی یا تنش تک‌محوره چه اطلاعاتی می‌افزاید.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-09",
+    "order": 56
+  },
+  "/research/library/stress-measure-weighting-hyperelastic-design/": {
+    "fa": "انتخاب تنش اسمی یا تنش کوشی چه اثری بر برازش مدل دارد؟",
+    "intro_fa": "هنگام تبدیل تنش، نحوهٔ تبدیل عدم‌قطعیت داده‌ها و وزن‌دهی به خطاها می‌تواند نتیجهٔ برازش را تغییر دهد.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-09",
+    "order": 57
+  },
+  "/research/library/prediction-target-hyperelastic-design/": {
+    "fa": "طراحی آزمایش برای پیش‌بینی دقیق‌تر یک تنش مشخص",
+    "intro_fa": "طرح بهینه برای برآورد هم‌زمان ضرایب ماده را با طرحی مقایسه می‌کنیم که عدم‌قطعیت پیش‌بینی تنش هدف را کمینه می‌کند.",
+    "topic": "design",
+    "added": "2026-12-09",
+    "order": 58
+  },
+  "/research/library/parameter-scaling-jacobian-conditioning/": {
+    "fa": "اثر مقیاس پارامترها بر عدد شرط ژاکوبین تنش–ماده",
+    "intro_fa": "در مثال مونی–ریولین می‌بینیم که تغییر مقیاس پارامترها چگونه بر رتبه‌بندی طرح‌های آزمایش اثر می‌گذارد.",
+    "topic": "computation",
+    "added": "2026-12-10",
+    "order": 59
+  },
+  "/research/library/pairwise-constitutive-compatibility/": {
+    "fa": "چرا سازگاری دوتایی مدل‌ها خاصیت تعدی ندارد؟",
+    "intro_fa": "در مثال برش ساده، دو پاسخ می‌توانند با پاسخ سوم در محدودهٔ خطای مجاز سازگار باشند اما اختلافشان با هم از حد مجاز فراتر رود.",
+    "topic": "models",
+    "added": "2026-12-10",
+    "order": 60
+  },
+  "/research/library/held-out-loading-validation-inverse-elasticity/": {
+    "fa": "اعتبارسنجی مدل معکوس با نمونه‌ها و بارگذاری‌های خارج از آموزش",
+    "intro_fa": "با جداسازی داده‌ها بر اساس نمونه و بارگذاری، توان مدل را در پیش‌بینی شرایط تازه و بازیابی پارامترها جداگانه می‌سنجیم.",
+    "topic": "ai",
+    "added": "2026-12-10",
+    "order": 61
+  },
+  "/research/library/reaction-moments-mechanical-digital-twin/": {
+    "fa": "ارزیابی دوقلوی دیجیتال مواد ناهمگن با گشتاور واکنش",
+    "intro_fa": "اندازه‌گیری گشتاور می‌تواند خطا در توزیع مکانی سختی را حتی وقتی نیروی برآیند درست پیش‌بینی شده است آشکار کند.",
+    "topic": "computation",
+    "added": "2026-12-10",
+    "order": 62
+  },
+  "/research/library/observation-operator-mismatch-inverse-elasticity/": {
+    "fa": "اثر تفاوت میان جابه‌جایی شبیه‌سازی‌شده و آنچه دستگاه ثبت می‌کند",
+    "intro_fa": "با یک مثال میانگین‌گیری فضایی نشان می‌دهیم که چگونه می‌توان پیش‌بینی اجزای محدود را با تفکیک مکانی اندازه‌گیری هماهنگ کرد.",
+    "topic": "imaging",
+    "added": "2026-12-10",
+    "order": 63
+  },
+  "/research/library/residual-set-reference-length/": {
+    "fa": "تغییر شکل ماندگار چگونه طول مرجع نمونه را تغییر می‌دهد؟",
+    "intro_fa": "اندازه‌گیری طول نمونه پس از باربرداری به تفکیک تغییر طول مرجع از افت واقعی سختی کمک می‌کند.",
+    "topic": "design",
+    "added": "2026-12-10",
+    "order": 64
+  },
+  "/research/library/finite-grid-constitutive-discrepancy/": {
+    "fa": "آیا مقایسهٔ مدل‌ها در چند حالت تغییر شکل کافی است؟",
+    "intro_fa": "برای سنجش توافق دو مدل هایپرالاستیک، باید اختلاف احتمالی آن‌ها را بین نقاط نمونه‌برداری هم برآورد کرد.",
+    "topic": "models",
+    "added": "2026-12-11",
+    "order": 65
+  },
+  "/research/library/incremental-displacement-composition-elastography/": {
+    "fa": "ترکیب میدان‌های جابه‌جایی در الاستوگرافی با کرنش محدود",
+    "intro_fa": "برای محاسبهٔ جابه‌جایی کل، باید در هر تصویر موقعیت تازهٔ همان نقاط بافت را دنبال کرد.",
+    "topic": "imaging",
+    "added": "2026-12-11",
+    "order": 66
+  },
+  "/research/library/equibiaxial-tension-uniaxial-compression-equivalence/": {
+    "fa": "کشش دومحورهٔ برابر چه زمانی معادل فشار تک‌محوره است؟",
+    "intro_fa": "نسبت‌های کشش اصلی نشان می‌دهند این دو آزمون چه زمانی پاسخ یکسانی از مادهٔ همسانگرد تراکم‌ناپذیر می‌سنجند.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-11",
+    "order": 67
+  },
+  "/research/library/paired-specimen-loading-mode-comparison/": {
+    "fa": "آیا بهتر است چند نوع بارگذاری را روی یک نمونهٔ بافت نرم انجام دهیم؟",
+    "intro_fa": "کنترل سابقهٔ بارگذاری کمک می‌کند اثر نوع آزمایش را از تفاوت‌های زیستی نمونه‌ها جدا کنیم.",
+    "topic": "design",
+    "added": "2026-12-11",
+    "order": 68
+  },
+  "/research/library/centered-stress-divergence-checkerboard-benchmark/": {
+    "fa": "آزمون شطرنجی برای محاسبهٔ واگرایی تنش",
+    "intro_fa": "الگوی شطرنجی تنش نشان می‌دهد تفاضل مرکزی چگونه ممکن است نوسان‌های نقطه‌به‌نقطه را نادیده بگیرد.",
+    "topic": "computation",
+    "added": "2026-12-11",
+    "order": 69
+  },
+  "/research/library/sequential-hyperelastic-measurement-selection/": {
+    "fa": "در شناسایی پارامترهای هایپرالاستیک، اندازه‌گیری بعدی را چگونه انتخاب کنیم؟",
+    "intro_fa": "ارزش هر اندازه‌گیری تازه به اطلاعاتی بستگی دارد که از آزمون‌های قبلی به دست آورده‌ایم.",
+    "topic": "design",
+    "added": "2026-12-13",
+    "order": 70
+  },
+  "/research/library/missing-displacement-mask-strain-reconstruction/": {
+    "fa": "پیش از محاسبهٔ کرنش با داده‌های جابه‌جایی ناقص چه کنیم؟",
+    "intro_fa": "علامت‌گذاری وکسل‌های فاقد داده مانع از آن می‌شود که جابه‌جایی نامعلوم را به‌اشتباه صفر فرض کنیم.",
+    "topic": "imaging",
+    "added": "2026-12-13",
+    "order": 71
+  },
+  "/research/library/negative-mooney-rivlin-coefficient-stability/": {
+    "fa": "اثر ضریب منفی مونی–ریولین بر رفتار فشاری",
+    "intro_fa": "حتی با مدول اولیهٔ مثبت و برازش خوب در کشش، باید پایداری پاسخ مدل را در فشارهای بزرگ آزمود.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-13",
+    "order": 72
+  },
+  "/research/library/tensile-bending-alignment-hyperelastic-calibration/": {
+    "fa": "اثر خمش ناخواسته در آزمون کشش",
+    "intro_fa": "مقایسهٔ کرنش دو سطح مقابل نمونه می‌تواند وجود خمش را پیش از برازش مدل آشکار کند.",
+    "topic": "design",
+    "added": "2026-12-13",
+    "order": 73
+  },
+  "/research/library/cyclic-work-hyperelastic-adequacy-benchmark/": {
+    "fa": "آزمون اعتبار مدل هایپرالاستیک با محاسبهٔ کار در یک چرخه",
+    "intro_fa": "با مقایسهٔ کار خالص چرخه و کران خطای اندازه‌گیری می‌توان سازگاری داده‌ها را با رفتار هایپرالاستیک سنجید.",
+    "topic": "models",
+    "added": "2026-12-13",
+    "order": 74
+  },
+  "/research/library/finite-difference-stress-material-jacobian/": {
+    "fa": "کنترل دقت ژاکوبین تنش–ماده پیش از طراحی آزمایش",
+    "intro_fa": "تغییر گام تفاضل محدود نشان می‌دهد حساسیت‌های کوچک تا چه حد از خطای عددی قابل تشخیص‌اند.",
+    "topic": "computation",
+    "added": "2026-12-14",
+    "order": 75
+  },
+  "/research/library/tangent-stiffness-bounded-stress-noise/": {
+    "fa": "برآورد سختی مماسی از داده‌های تنش نویزی",
+    "intro_fa": "برای انتخاب گام تغییر شکل باید هم اثر نویز تنش و هم خطای تقریب شیب منحنی را در نظر گرفت.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-14",
+    "order": 76
+  },
+  "/research/library/interface-traction-balance-inverse-elasticity/": {
+    "fa": "بررسی تعادل نیرو در مرز دو ماده در الاستیسیتهٔ معکوس فیزیک‌مبنا",
+    "intro_fa": "در یک نمونهٔ دولایه، بررسی تعادل درون هر لایه ممکن است ناپیوستگی بردار تنش روی مرز مشترک را آشکار نکند.",
+    "topic": "ai",
+    "added": "2026-12-14",
+    "order": 77
+  },
+  "/research/library/geometric-scaling-mechanical-digital-twins/": {
+    "fa": "اثر مقیاس هندسی بر نیرو و جابه‌جایی در دوقلوهای دیجیتال",
+    "intro_fa": "تغییر ابعاد یک سازه می‌تواند با وجود ثابت ماندن خواص ماده، سختی سازه و نیروی لازم برای تغییر شکل را عوض کند.",
+    "topic": "computation",
+    "added": "2026-12-14",
+    "order": 78
+  },
+  "/research/library/boundary-nuisance-parameter-identifiability/": {
+    "fa": "وقتی شرایط مرزی در مسئلهٔ معکوس نامطمئن‌اند",
+    "intro_fa": "فرض دقیق بودن شرایط مرزی می‌تواند اطمینان ما به برآورد خواص ماده را بیش از اندازه افزایش دهد.",
+    "topic": "models",
+    "added": "2026-12-14",
+    "order": 79
+  },
+  "/research/library/thermal-cycle-history-identifiability/": {
+    "fa": "چگونه اثر دما و تکرار بارگذاری را بر سختی لاستیک جدا کنیم؟",
+    "intro_fa": "تغییر مستقل دما و تعداد چرخه‌ها به تشخیص علت افت سختی لاستیک کمک می‌کند.",
+    "topic": "design",
+    "added": "2026-12-14",
+    "order": 80
+  },
+  "/research/library/censored-stress-hyperelastic-experimental-design/": {
+    "fa": "اثر اشباع حسگر بر طراحی آزمون هایپرالاستیک",
+    "intro_fa": "اگر تنش از دامنهٔ ثبت دستگاه فراتر رود، حتی یک حالت بارگذاری حساس به پارامترهای ماده هم ممکن است اطلاعات کمی بدهد.",
+    "topic": "design",
+    "added": "2026-12-15",
+    "order": 81
+  },
+  "/research/library/stitched-volume-strain-validation/": {
+    "fa": "خطای کرنش در محل اتصال تصاویر سه‌بعدی",
+    "intro_fa": "برای ارزیابی کیفیت اتصال تصاویر باید دقت جابه‌جایی و کرنش را در دو سوی درز هم سنجید.",
+    "topic": "imaging",
+    "added": "2026-12-15",
+    "order": 82
+  },
+  "/research/library/invariant-diagonal-blind-coefficient/": {
+    "fa": "چرا برش ساده و برش صفحه‌ای یک ضریب مدل را آشکار نمی‌کنند؟",
+    "intro_fa": "اگر حساسیت تنش به یک ضریب در تمام مسیر بارگذاری صفر باشد، افزایش تعداد اندازه‌گیری‌ها به تعیین آن کمکی نمی‌کند.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-15",
+    "order": 83
+  },
+  "/research/library/biaxial-force-channel-crosstalk/": {
+    "fa": "اثر تداخل سیگنال‌های نیرو در آزمون دومحوره",
+    "intro_fa": "حتی تداخل اندک میان دو کانال اندازه‌گیری نیرو می‌تواند برآورد پارامترهای ماده را منحرف کند.",
+    "topic": "design",
+    "added": "2026-12-15",
+    "order": 84
+  },
+  "/research/library/block-correlated-hyperelastic-design-benchmark/": {
+    "fa": "طراحی آزمایش با در نظر گرفتن رانش مشترک ابزار اندازه‌گیری",
+    "intro_fa": "یک مثال عددی نشان می‌دهد هم‌بستگی خطاهای هر نوبت آزمایش چگونه بر اطلاعات حاصل از اندازه‌گیری‌ها اثر می‌گذارد.",
+    "topic": "design",
+    "added": "2026-12-15",
+    "order": 85
+  },
+  "/research/library/reproducing-published-hyperelastic-experimental-design/": {
+    "fa": "بازتولید محاسبات طراحی بهینهٔ آزمایش‌های هایپرالاستیک",
+    "intro_fa": "این راهنما مسیر بررسی فرض‌ها و بازتولید محاسبات مقالهٔ طراحی بهینهٔ آزمایش را توضیح می‌دهد.",
+    "topic": "computation",
+    "added": "2026-12-16",
+    "order": 86
+  },
+  "/research/library/constitutive-atlas-sampling-frequencies/": {
+    "fa": "چرا فراوانی برچسب‌ها در اطلس، احتمال رفتار ماده نیست؟",
+    "intro_fa": "تعداد حالت‌های سازگار به نحوهٔ نمونه‌برداری بستگی دارد و به‌تنهایی فراوانی آن رفتار را در مواد واقعی نشان نمی‌دهد.",
+    "topic": "models",
+    "added": "2026-12-16",
+    "order": 87
+  },
+  "/research/library/joint-displacement-material-inverse-elasticity/": {
+    "fa": "برآورد هم‌زمان جابه‌جایی و خواص ماده در الاستیسیتهٔ معکوس",
+    "intro_fa": "وقتی داده‌ها نویزی‌اند، آزاد گذاشتن میدان جابه‌جایی در حل معکوس می‌تواند ابهام‌های تازه‌ای در تخمین خواص ماده ایجاد کند.",
+    "topic": "imaging",
+    "added": "2026-12-16",
+    "order": 88
+  },
+  "/research/library/cavity-pressure-work-mechanical-digital-twins/": {
+    "fa": "کنترل بار فشاری پیرو و کار فشار در حفرهٔ بسته",
+    "intro_fa": "با تغییر هندسهٔ حفره، فشار می‌تواند حتی با برآیند نیروی صفر کار مکانیکی انجام دهد.",
+    "topic": "computation",
+    "added": "2026-12-16",
+    "order": 89
+  },
+  "/research/library/bayesian-prior-sensitivity-hyperelastic-identification/": {
+    "fa": "اثر توزیع پیشین بر تخمین بیزی پارامترهای هایپرالاستیک",
+    "intro_fa": "مقایسهٔ درست‌نمایی و توزیع پسین روشن می‌کند دقت ظاهری تخمین تا چه حد از فرض‌های اولیه ناشی می‌شود.",
+    "topic": "models",
+    "added": "2026-12-16",
+    "order": 90
+  },
+  "/research/library/contact-onset-compression-calibration/": {
+    "fa": "آیا شروع تماس می‌تواند با سخت‌شدن ماده در فشار اشتباه شود؟",
+    "intro_fa": "ثبت لحظهٔ برقراری تماس به تشخیص علت تغییر شیب منحنی نیرو–جابه‌جایی کمک می‌کند.",
+    "topic": "design",
+    "added": "2026-12-16",
+    "order": 91
+  },
+  "/research/library/residual-degrees-of-freedom-hyperelastic-calibration/": {
+    "fa": "چرا رتبهٔ کامل ژاکوبین وجود درجهٔ آزادی برای باقی‌مانده را تضمین نمی‌کند؟",
+    "intro_fa": "مدل دوپارامتری مونی–ریولین نشان می‌دهد داده‌های کافی برای تعیین پارامترها لزوماً برای تخمین نویز کافی نیستند.",
+    "topic": "models",
+    "added": "2026-12-18",
+    "order": 92
+  },
+  "/research/library/fixed-shape-hyperelastic-scale-feasibility/": {
+    "fa": "آزمون سازگاری مقیاس سختی بدون بهینه‌سازی غیرخطی",
+    "intro_fa": "وقتی شکل منحنی پاسخ ثابت است، می‌توان محدودهٔ ضرایب سختی سازگار با کران خطا را به‌صورت تحلیلی یافت.",
+    "topic": "models",
+    "added": "2026-12-18",
+    "order": 93
+  },
+  "/research/library/ogden-parameter-convention-conversion/": {
+    "fa": "تبدیل ضرایب مدل آگدن بین قرارداد کلاسیک و آباکوس",
+    "intro_fa": "تفاوت قراردادها توضیح می‌دهد که چرا حتی ضرایبی با علامت متفاوت می‌توانند یک رفتار مکانیکی را توصیف کنند.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-18",
+    "order": 94
+  },
+  "/research/library/force-resolution-hyperelastic-design/": {
+    "fa": "برای تعیین پارامترهای ماده چه تفکیک‌پذیری نیرویی لازم است؟",
+    "intro_fa": "مقایسهٔ تغییرات نیروی پیش‌بینی‌شده با حد تفکیک حسگر نشان می‌دهد کدام تفاوت‌های پارامتری در عمل قابل تشخیص‌اند.",
+    "topic": "design",
+    "added": "2026-12-18",
+    "order": 95
+  },
+  "/research/library/boundary-face-traction-quadrature-benchmark/": {
+    "fa": "انتگرال‌گیری عددی از بردار تنش روی مرز شبکهٔ غیریکنواخت",
+    "intro_fa": "یک مثال اجرایی نشان می‌دهد چرا برای محاسبهٔ نیروی برآیند باید مساحت هر بخش از سطح را در نظر گرفت.",
+    "topic": "computation",
+    "added": "2026-12-18",
+    "order": 96
+  },
+  "/research/library/nested-ensemble-uncertainty-inverse-elasticity/": {
+    "fa": "تفکیک عدم‌قطعیت اندازه‌گیری از تغییرپذیری آموزش شبکه",
+    "intro_fa": "با تکرار آموزش روی چند مجموعهٔ داده می‌توان سهم نویز جابه‌جایی و تغییرپذیری بهینه‌سازی را جداگانه سنجید.",
+    "topic": "ai",
+    "added": "2026-12-18",
+    "order": 97
+  },
+  "/research/library/equilibrium-stability-mechanical-digital-twins/": {
+    "fa": "چرا تعادل برای اعتبارسنجی دوقلوی دیجیتال کافی نیست؟",
+    "intro_fa": "پس از بررسی تعادل نیروها، باید پایداری پاسخ سازه را تحت شرایط واقعی بارگذاری هم آزمود.",
+    "topic": "computation",
+    "added": "2026-12-18",
+    "order": 98
+  },
+  "/research/library/robust-loss-outliers-hyperelastic-inversion/": {
+    "fa": "اثر داده‌های پرت و توابع زیان مقاوم بر شناسایی خواص ماده",
+    "intro_fa": "توابع زیان مقاوم اثر برخی خطاهای تنش را کاهش می‌دهند، اما لزوماً سوگیری ناشی از نقاط پرنفوذ را از بین نمی‌برند.",
+    "topic": "models",
+    "added": "2026-12-18",
+    "order": 99
+  },
+  "/research/library/variable-cross-section-hyperelastic-calibration/": {
+    "fa": "آیا تغییر سطح مقطع نمونه می‌تواند در آزمون کشش باعث نرم‌شدن ظاهری شود؟",
+    "intro_fa": "وقتی سطح مقطع یکنواخت نیست، نیروی محوری و کشش کل نمونه ممکن است رفتار موضعی ماده را درست نشان ندهند.",
+    "topic": "design",
+    "added": "2026-12-18",
+    "order": 100
+  },
+  "/research/library/fiber-direction-biaxial-identifiability/": {
+    "fa": "آیا از تنش‌های عمودی در آزمون دومحوره می‌توان جهت الیاف را تعیین کرد؟",
+    "intro_fa": "حتی اگر بتوان سختی را از داده‌های آزمایش تخمین زد، ممکن است چند جهت مختلف برای الیاف با همان داده‌ها سازگار باشند.",
+    "topic": "design",
+    "added": "2026-12-19",
+    "order": 101
+  },
+  "/research/library/image-similarity-strain-identifiability/": {
+    "fa": "آیا انطباق خوب تصاویر نشانهٔ دقت کرنش است؟",
+    "intro_fa": "دو تصویر می‌توانند پس از تطبیق بسیار شبیه باشند، در حالی که بعضی از گرادیان‌های جابه‌جایی هنوز نامشخص‌اند.",
+    "topic": "imaging",
+    "added": "2026-12-19",
+    "order": 102
+  },
+  "/research/library/arruda-boyce-series-locking-limit/": {
+    "fa": "آیا تقریب پنج‌جمله‌ای آرودا–بویس قفل‌شدگی زنجیره‌ها را بازنمایی می‌کند؟",
+    "intro_fa": "نزدیک حد کشش زنجیره، رفتار تقریب چندجمله‌ای را با پاسخ مدل مولکولی اصلی مقایسه کنید.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-19",
+    "order": 103
+  },
+  "/research/library/uniaxial-volume-ratio-incompressibility-check/": {
+    "fa": "آزمون فرض تراکم‌ناپذیری با اندازه‌گیری کشش عرضی",
+    "intro_fa": "اندازه‌گیری مستقل ابعاد عرضی نمونه در آزمون کشش امکان بررسی تغییر حجم را فراهم می‌کند.",
+    "topic": "design",
+    "added": "2026-12-19",
+    "order": 104
+  },
+  "/research/library/joint-stress-projection-separation-benchmark/": {
+    "fa": "تشخیص تفاوت مدل‌ها با بررسی هم‌زمان دو اندازه‌گیری تنش",
+    "intro_fa": "در این مثال عددی، دو مدل با هر اندازه‌گیری به‌تنهایی سازگارند، اما نمی‌توانند یک جفت مقدار تنش یکسان را بازتولید کنند.",
+    "topic": "computation",
+    "added": "2026-12-19",
+    "order": 105
+  },
+  "/research/library/measurement-order-linear-drift-hyperelastic-calibration/": {
+    "fa": "آیا ترتیب اندازه‌گیری‌ها می‌تواند اثر رانش خطی نیروسنج را کاهش دهد؟",
+    "intro_fa": "با جابه‌جا کردن ترتیب بارگذاری‌ها می‌توان اثر تغییر تدریجی خط مبنای نیرو را بر تخمین پارامترها بررسی کرد.",
+    "topic": "design",
+    "added": "2026-12-20",
+    "order": 106
+  },
+  "/research/library/energy-versus-stress-discrepancy/": {
+    "fa": "آیا برابری انرژی کرنشی به معنی برابری تنش است؟",
+    "intro_fa": "دو مدل ممکن است در پایان آزمایش کار مکانیکی یکسانی پیش‌بینی کنند، ولی در طول مسیر نیروهای متفاوتی به دست دهند.",
+    "topic": "models",
+    "added": "2026-12-20",
+    "order": 107
+  },
+  "/research/library/hard-equilibrium-versus-constitutive-consistency/": {
+    "fa": "اعمال دقیق تعادل و سازگاری با مدل رفتاری ماده",
+    "intro_fa": "یک میدان تنش در تعادل کامل هم ممکن است با تغییر شکل اندازه‌گیری‌شده و مدل فرضی ماده سازگار نباشد.",
+    "topic": "ai",
+    "added": "2026-12-20",
+    "order": 108
+  },
+  "/research/library/inertia-quasistatic-mechanical-digital-twins/": {
+    "fa": "چه زمانی اینرسی بر دقت دوقلوی دیجیتال شبه‌استاتیکی اثر می‌گذارد؟",
+    "intro_fa": "بررسی شتاب و نیروهای عکس‌العمل کمک می‌کند اثر اینرسی را از خطای برآورد خواص ماده جدا کنیم.",
+    "topic": "computation",
+    "added": "2026-12-20",
+    "order": 109
+  },
+  "/research/library/active-parameter-bounds-hyperelastic-calibration/": {
+    "fa": "اثر رسیدن پارامتر به کران مجاز بر فاصلهٔ اطمینان",
+    "intro_fa": "وقتی برآورد یک ضریب روی کران پایین قرار می‌گیرد، روش‌های معمول محاسبهٔ فاصلهٔ اطمینان ممکن است معتبر نباشند.",
+    "topic": "models",
+    "added": "2026-12-20",
+    "order": 110
+  },
+  "/research/library/solid-cylinder-torsion-stress-calibration/": {
+    "fa": "چگونه از پیچش استوانهٔ توپر به رفتار برشی موضعی ماده برسیم؟",
+    "intro_fa": "گشتاور حاصل توزیع تنش روی کل مقطع است و تبدیل آن به تنش موضعی در برش‌های بزرگ به بررسی بیشتری نیاز دارد.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-20",
+    "order": 111
+  },
+  "/research/library/derived-tangent-stress-information/": {
+    "fa": "آیا برازش هم‌زمان تنش و شیب منحنی، اطلاعات را دوبار می‌شمارد؟",
+    "intro_fa": "شیبی که از همان داده‌های تنش به دست می‌آید با آن‌ها هم‌بستگی دارد و اندازه‌گیری مستقلی محسوب نمی‌شود.",
+    "topic": "design",
+    "added": "2026-12-21",
+    "order": 112
+  },
+  "/research/library/disconnected-hyperelastic-prediction-sets/": {
+    "fa": "چگونه پوش پیش‌بینی مدل‌ها داده‌های ناسازگار را پنهان می‌کند؟",
+    "intro_fa": "ممکن است تنشی بین کمینه و بیشینهٔ پیش‌بینی‌ها قرار بگیرد، اما هیچ‌یک از مدل‌های مجاز آن را پیش‌بینی نکند.",
+    "topic": "models",
+    "added": "2026-12-21",
+    "order": 113
+  },
+  "/research/library/plane-stress-hyperelastic-thickness-stretch/": {
+    "fa": "حذف نسبت کشش در راستای ضخامت در مدل تنش صفحه‌ای",
+    "intro_fa": "در مادهٔ تراکم‌پذیر، شرط صفر بودن تنش عمود بر صفحه می‌تواند با تغییر ضخامت و حجم همراه باشد.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-21",
+    "order": 114
+  },
+  "/research/library/bulge-pole-curvature-stress-calibration/": {
+    "fa": "خطای فرض کلاهک کروی در آزمون برآمدگی غشا",
+    "intro_fa": "فشار و ارتفاع رأس غشا به‌تنهایی انحنای موضعی آن را برای محاسبهٔ تنش تعیین نمی‌کنند.",
+    "topic": "design",
+    "added": "2026-12-21",
+    "order": 115
+  },
+  "/research/library/replicate-lack-of-fit-hyperelastic-calibration/": {
+    "fa": "تفکیک نویز از خطای مدل با تکرار اندازه‌گیری تنش",
+    "intro_fa": "برای آزمودن کفایت مدل باید میان تعداد حالت‌های بارگذاری و تکرارهای مستقل هر حالت تعادل برقرار کرد.",
+    "topic": "models",
+    "added": "2026-12-22",
+    "order": 116
+  },
+  "/research/library/rotation-consistency-physics-informed-inverse-elasticity/": {
+    "fa": "آزمون سازگاری شبکهٔ معکوس با چرخش دستگاه مختصات",
+    "intro_fa": "با چرخاندن داده‌های ورودی می‌توان بررسی کرد که آیا شبکه خواص ماده را مستقل از جهت محورها بازیابی می‌کند.",
+    "topic": "ai",
+    "added": "2026-12-22",
+    "order": 117
+  },
+  "/research/library/drainage-length-poroelastic-digital-twins/": {
+    "fa": "اثر طول مسیر زهکشی بر کالیبراسیون دوقلوی دیجیتال مواد آب‌دار",
+    "intro_fa": "حتی در زمان‌های یکسان، میزان خروج سیال می‌تواند با تغییر ابعاد نمونه و شرایط مرزی تفاوت کند.",
+    "topic": "computation",
+    "added": "2026-12-22",
+    "order": 118
+  },
+  "/research/library/fixed-design-bootstrap-hyperelastic-calibration/": {
+    "fa": "برآورد عدم‌قطعیت پارامترها با بوت‌استرپ در طرح آزمایش ثابت",
+    "intro_fa": "در بازنمونه‌گیری باید حالت‌های بارگذاری از پیش تعیین‌شده را حفظ کرد تا اطلاعات طرح آزمایش از دست نرود.",
+    "topic": "design",
+    "added": "2026-12-22",
+    "order": 119
+  },
+  "/research/library/spherical-indentation-radius-identifiability/": {
+    "fa": "آیا فروروی کم‌عمق می‌تواند اثر مدول ماده و شعاع فروروندهٔ کروی را جدا کند؟",
+    "intro_fa": "در تماس ایدئال کم‌عمق، حتی یک منحنی دقیق نیرو–عمق هم برای تعیین مستقل مدول و شعاع مجهول کافی نیست.",
+    "topic": "design",
+    "added": "2026-12-22",
+    "order": 120
+  },
+  "/research/library/joint-infeasibility-three-hyperelastic-tests/": {
+    "fa": "آیا سه آزمایش می‌توانند دو به دو سازگار باشند، اما در مجموع ناسازگار؟",
+    "intro_fa": "در یک مثال مونی–ریولین، برای هر جفت آزمایش پارامترهای مناسبی پیدا می‌شود، ولی هیچ مجموعه‌ای با هر سه سازگار نیست.",
+    "topic": "models",
+    "added": "2026-12-23",
+    "order": 3,
+    "headline": "Can three tests disagree when every pair agrees?",
+    "summary": "See why a single set of material parameters can fail even when every pair of tests fits."
+  },
+  "/research/library/interface-excluded-material-map-validation/": {
+    "fa": "حذف مرزها چه مقدار از خطای بازسازی را در الاستوگرافی پنهان می‌کند؟",
+    "intro_fa": "خطای کل ناحیه را با خطای بخش داخلی آن پس از کنار گذاشتن وکسل‌های نزدیک مرز مقایسه کنید.",
+    "topic": "imaging",
+    "added": "2026-12-23",
+    "order": 1,
+    "headline": "How much error can a boundary hide?",
+    "summary": "Compare a reconstruction across the full region and its interior after excluding the edges."
+  },
+  "/research/library/bulk-modulus-volumetric-energy-choice/": {
+    "fa": "چرا دو مدل با مدول حجمی یکسان فشارهای متفاوتی پیش‌بینی می‌کنند؟",
+    "intro_fa": "مقایسهٔ دو تابع انرژی حجمی نشان می‌دهد که پاسخ آن‌ها با افزایش تغییر حجم چگونه از هم فاصله می‌گیرد.",
+    "topic": "hyperelasticity",
+    "added": "2026-12-23",
+    "order": 2,
+    "headline": "Same bulk modulus, different pressures",
+    "summary": "Compare two models that agree near the reference volume but diverge at larger volume changes."
+  },
+  "/research/library/out-of-plane-optical-stretch-bias/": {
+    "fa": "اثر حرکت خارج از صفحه بر اندازه‌گیری نوری کشش",
+    "intro_fa": "در آزمون کشش، تغییر فاصلهٔ نمونه تا دوربین می‌تواند حتی با ردیابی دقیق نشانگرها برآورد کشش را منحرف کند.",
+    "topic": "design",
+    "added": "2026-12-23",
+    "order": 4,
+    "headline": "When a camera misreads stretch",
+    "summary": "See how motion toward a camera can bias optical measurements during a tensile test."
+  },
+  "/research/library/pressure-offset-face-reaction-benchmark/": {
+    "fa": "آیا از برآیند نیروها می‌توان فشار در مادهٔ تراکم‌ناپذیر را تعیین کرد؟",
+    "intro_fa": "در مدل یک مکعب، با افزایش فشار، نیروهای وارد بر وجه‌ها تغییر می‌کنند اما برآیند آن‌ها صفر می‌ماند.",
+    "topic": "computation",
+    "added": "2026-12-23",
+    "order": 5,
+    "headline": "Can a force balance determine pressure?",
+    "summary": "In a simulated cube, the forces on individual faces change with pressure while the net force stays zero."
+  },
+  "/research/library/questions/oed/": {
+    "fa": "پرسش‌وپاسخ دربارهٔ طراحی آزمایش‌های هایپرالاستیک",
+    "intro_fa": "چگونه نوع بارگذاری و نقاط اندازه‌گیری را برای تعیین دقیق‌تر پارامترهای ماده انتخاب کنیم؟",
+    "topic": "design",
+    "added": "2026-11-30",
+    "order": 126
+  },
+  "/research/library/questions/piunet/": {
+    "fa": "پرسش‌وپاسخ دربارهٔ هوش مصنوعی فیزیک‌مبنا و الاستوگرافی معکوس غیرخطی",
+    "intro_fa": "چگونه می‌توان از داده‌های تغییر شکل و قیود مکانیکی برای بازسازی نقشهٔ خواص بافت استفاده کرد؟",
+    "topic": "ai",
+    "added": "2026-11-30",
+    "order": 127
+  },
+  "/research/library/questions/atlas/": {
+    "fa": "پرسش‌وپاسخ دربارهٔ سازگاری و انتخاب مدل‌های رفتاری",
+    "intro_fa": "چه زمانی داده‌های آزمایش برای تشخیص تفاوت میان چند مدل رفتاری کافی‌اند؟",
+    "topic": "models",
+    "added": "2026-11-30",
+    "order": 128
+  }
+}

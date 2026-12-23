@@ -8,7 +8,22 @@
   {% assign language_url = page.alternate_url | default: '/fa/' %}
   {% assign language_name = 'فارسی' %}
   {% assign language_hreflang = 'fa' %}
-  {% assign language_label = 'مشاهده این صفحه به زبان فارسی' %}
+  {% assign language_label = 'مشاهدهٔ این صفحه به زبان فارسی' %}
+  {% unless page.alternate_url %}
+    {% assign language_label = 'صفحهٔ اصلی فارسی' %}
+    {% assign library_prefix = page.url | slice: 0, 18 %}
+    {% if library_prefix == '/research/library/' %}
+      {% assign summary_id = page.url | remove_first: '/research/library/' | slugify %}
+      {% assign language_url = '/fa/research/library/#entry-' | append: summary_id %}
+      {% assign language_label = 'خلاصهٔ فارسی این مطلب در کتابخانه' %}
+    {% elsif page.url == '/research/presentations/sb3c-2025-optimal-experiment/' %}
+      {% assign language_url = '/fa/#sb3c-2025' %}
+      {% assign language_label = 'معرفی فارسی این ارائه' %}
+    {% elsif page.url == '/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/' %}
+      {% assign language_url = '/fa/#poster-2026' %}
+      {% assign language_label = 'معرفی فارسی این پوستر' %}
+    {% endif %}
+  {% endunless %}
 {% endif %}
 <nav class="nav" aria-label="{% if is_fa %}پیمایش اصلی{% else %}Primary navigation{% endif %}">
   <div class="container nav-inner">
@@ -18,11 +33,17 @@
     </a>
 
     <div class="nav-actions">
-      <div class="nav-links">
-        {% if is_fa %}{% assign nav_items = site.data.navigation_fa %}{% else %}{% assign nav_items = site.data.navigation_en %}{% endif %}
-        {% for item in nav_items %}<a href="{{ item.url | relative_url }}">{{ item.label }}</a>{% endfor %}
-      </div>
-
+      {% if is_fa %}{% assign nav_items = site.data.navigation_fa %}{% else %}{% assign nav_items = site.data.navigation_en %}{% endif %}
+      {% capture nav_content %}
+        {% for item in nav_items %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>{% endfor %}
+      {% endcapture %}
+      <div class="nav-links">{{ nav_content }}</div>
+      <details class="compact-menu">
+        <summary aria-label="{% if is_fa %}فهرست{% else %}Menu{% endif %}">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </summary>
+        <div>{{ nav_content }}</div>
+      </details>
       <a
         class="language-switch"
         href="{{ language_url | relative_url }}"

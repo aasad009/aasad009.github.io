@@ -14,6 +14,8 @@
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.asset_version }}" />
   {% if page.layout == 'publication' or page.interactive_demo == 'oed_sampling' or page.interactive_demo == 'piunet_convergence' %}<link rel="stylesheet" href="{{ '/assets/css/publication.css' | relative_url }}?v={{ site.asset_version }}" />{% endif %}
   {% if page.lang == 'fa' %}<link rel="stylesheet" href="{{ '/assets/css/persian.css' | relative_url }}?v={{ site.asset_version }}" />{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/library.css' | relative_url }}?v={{ site.asset_version }}" />
+  <script defer src="{{ '/assets/js/library.js' | relative_url }}?v={{ site.asset_version }}"></script>
   {% include structured-data.html %}
 </head>
 <body class="page-{{ page.layout | default: 'default' }} lang-{{ page.lang | default: 'en' }}">

@@ -1,0 +1,125 @@
+{% assign fa = false %}
+{% if page.lang == 'fa' %}{% assign fa = true %}{% endif %}
+{% comment %}Normalize mixed YAML dates and strings before sorting, preserving ties by URL.{% endcomment %}
+{% capture paper_keys %}{% for record in site.publications %}{{ record.publication_date | date: '%Y-%m-%d' | default: record.year }}|{{ record.url }};{% endfor %}{% endcapture %}
+{% assign ordered_keys = paper_keys | split: ';' | sort | reverse %}
+{% assign months_fa = 'ژانویه فوریه مارس آوریل مه ژوئن ژوئیه اوت سپتامبر اکتبر نوامبر دسامبر' | split: ' ' %}
+<section id="publications">
+  <div class="container">
+    <div class="section-heading">
+      <h2>{% if fa %}مقالات و پیش‌چاپ‌های منتخب{% else %}Selected publications and preprints{% endif %}</h2>
+    </div>
+    <div class="publication-list">
+      {% for key in ordered_keys %}
+        {% assign canonical_url = key | split: '|' | last %}
+        {% assign paper = site.publications | where: 'url', canonical_url | first %}
+        {% unless paper %}{% continue %}{% endunless %}
+        {% assign entry = paper %}
+        {% if fa and paper.alternate_url %}
+          {% assign translation = site.pages | where: 'url', paper.alternate_url | first %}
+          {% if translation and translation.doi == paper.doi %}{% assign entry = translation %}{% endif %}
+        {% endif %}
+        {% if paper.slug == 'constitutive-compatibility-atlas' %}{% assign atlas_url = entry.url %}{% endif %}
+        {% if paper.slug == 'pi-unet' %}{% assign piunet_url = entry.url %}{% endif %}
+        {% assign image_path = entry.graphical_abstract | default: paper.graphical_abstract %}
+        <article class="publication{% unless image_path %} publication--text{% endunless %}">
+          {% if image_path %}
+            <a class="publication-thumb" href="{{ entry.url | relative_url }}" aria-label="{{ entry.title | escape }}">
+              <img src="{{ image_path | relative_url }}" alt="{{ entry.graphical_abstract_alt | default: entry.title | escape }}" width="1664" height="936" loading="lazy" decoding="async" />
+            </a>
+          {% endif %}
+          <div class="publication-body">
+            <div class="publication-meta">
+              <time class="pub-year" datetime="{{ key | split: '|' | first }}">
+                {% if fa %}
+                  {% if paper.publication_date %}{% assign month = paper.publication_date | date: '%m' | minus: 1 %}{{ months_fa[month] }} {% endif %}
+                  {{ paper.year | replace: '0','۰' | replace: '1','۱' | replace: '2','۲' | replace: '3','۳' | replace: '4','۴' | replace: '5','۵' | replace: '6','۶' | replace: '7','۷' | replace: '8','۸' | replace: '9','۹' }}
+                {% else %}
+                  {{ paper.publication_date | date: '%B %Y' | default: paper.year }}
+                {% endif %}
+              </time>
+              <span class="pub-journal">{{ entry.journal | escape }}</span>
+            </div>
+            <h3><a lang="{{ entry.lang }}" dir="{{ entry.dir | default: 'ltr' }}" href="{{ entry.url | relative_url }}">{{ entry.title | escape }}</a></h3>
+            <p class="publication-authors">{% if entry.lang == 'fa' %}{{ entry.authors | join: ' و ' | escape }}{% else %}<bdi dir="ltr">{{ paper.authors | join: ' and ' | escape }}</bdi>{% endif %}</p>
+            <div class="publication-actions">
+              <a class="pill primary-link" href="{{ entry.url | relative_url }}">{% if entry.lang == 'fa' %}خلاصهٔ فارسی{% elsif fa %}صفحهٔ پژوهش (انگلیسی){% elsif paper.journal contains 'preprint' %}Preprint details{% else %}Paper details{% endif %}</a>
+              {% if paper.doi %}<a class="pill" href="https://doi.org/{{ paper.doi | escape }}" dir="ltr">DOI</a>{% endif %}
+              {% if entry.interactive_demo == 'oed_sampling' or entry.interactive_demo == 'piunet_convergence' %}
+                <a class="pill" href="{{ entry.url | relative_url }}{% if entry.interactive_demo == 'oed_sampling' %}#interactive-demo{% else %}#piunet-convergence-demo{% endif %}">{% if fa %}نمایش تعاملی{% else %}Interactive demo{% endif %}</a>
+              {% endif %}
+              {% if paper.code_url %}<a class="pill" href="{{ paper.code_url | escape }}">{% if fa %}کد پژوهش{% else %}Code{% endif %}</a>{% endif %}
+              {% if paper.slug == 'constitutive-compatibility-atlas' %}
+                <a class="pill" href="https://doi.org/10.5281/zenodo.22818725">{% if fa %}آرشیو کد و داده‌ها{% else %}Archived code and data{% endif %}</a>
+              {% endif %}
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="container">
+    <div class="section-heading"><h2>{% if fa %}تازه‌ها{% else %}News{% endif %}</h2></div>
+    <div class="news-list">
+      <div class="news-item">
+        <time class="news-date" datetime="2026-10-14">{% if fa %}۱۴ اکتبر ۲۰۲۶{% else %}Oct 14, 2026{% endif %}</time>
+        <div>{% if fa %}پیش‌چاپ <a href="{{ atlas_url | relative_url }}">اطلس سازگاری مدل‌های هایپرالاستیک</a> در <bdi>bioRxiv</bdi> منتشر شد. این اثر هنوز داوری علمی نشده است.{% else %}We posted the <a href="{{ atlas_url | relative_url }}">Constitutive Compatibility Atlas</a> on bioRxiv. This preprint has not yet been peer reviewed.{% endif %}</div>
+      </div>
+      <div class="news-item">
+        <time class="news-date" datetime="2026-08-02">{% if fa %}۲ اوت ۲۰۲۶{% else %}Aug 2, 2026{% endif %}</time>
+        <div>{% if fa %}مقالهٔ ما دربارهٔ <a href="{{ piunet_url | relative_url }}">بازسازی خواص مکانیکی بافت با <bdi>PI-UNet</bdi></a> در مجلهٔ <bdi lang="en">Annals of Biomedical Engineering</bdi> به‌صورت آنلاین منتشر شد.{% else %}<em>Annals of Biomedical Engineering</em> published our <a href="{{ piunet_url | relative_url }}">PI-UNet paper</a> online.{% endif %}</div>
+      </div>
+      <div class="news-item">
+        <time class="news-date" datetime="2026-05-12">{% if fa %}۱۲ مه ۲۰۲۶{% else %}May 12, 2026{% endif %}</time>
+        <div>{% if fa %}در نخستین همایش پژوهشی انجمن دانشجویان تحصیلات تکمیلی علوم مواد و مهندسی مکانیک در دانشگاه کالیفرنیا، ریورساید، <a href="#honors">جایزهٔ ارائهٔ برتر پوستر</a> را دریافت کردم.{% else %}I received the <a href="#honors">Outstanding Poster Presentation Award</a> at UC Riverside’s first annual MSME graduate research symposium.{% endif %}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="honors">
+  <div class="container">
+    <div class="section-heading"><h2>{% if fa %}افتخارات{% else %}Honors{% endif %}</h2></div>
+    <article class="award-card">
+      <div class="award-image">
+        <img src="{{ '/award-poster-2026.jpg' | relative_url }}" alt="{% if fa %}امیررضا اسدی با جایزهٔ ارائهٔ برتر پوستر در دانشگاه کالیفرنیا، ریورساید{% else %}Amirreza Asadi holding the Outstanding Poster Presentation Award at UC Riverside{% endif %}" width="1600" height="1200" loading="lazy" decoding="async" />
+      </div>
+      <div class="award-content">
+        {% if fa %}
+          <div class="award-badge">دانشگاه کالیفرنیا، ریورساید · ۲۰۲۶</div>
+          <h3>جایزهٔ ارائهٔ برتر پوستر</h3>
+          <p>در این پوستر نشان دادیم چگونه می‌توان با طراحی بارگذاری و استفاده از شبکه‌های عصبی فیزیک‌مبنا، خواص مکانیکی غیرخطی بافت نرم را در هر وکسل برآورد کرد.</p>
+          <p class="award-organization">همایش سالانهٔ پژوهشی انجمن دانشجویان تحصیلات تکمیلی علوم مواد و مهندسی مکانیک</p>
+        {% else %}
+          <div class="award-badge">UC Riverside · 2026</div>
+          <h3>Outstanding Poster Presentation Award</h3>
+          <p>Our poster showed how loading design and physics-informed neural networks can estimate nonlinear soft-tissue properties at each voxel.</p>
+          <p class="award-organization">Annual Research Symposium · Materials Science &amp; Mechanical Engineering Graduate Student Association</p>
+        {% endif %}
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="presentations">
+  <div class="container">
+    <div class="section-heading"><h2>{% if fa %}ارائه‌های علمی{% else %}Presentations{% endif %}</h2></div>
+    <div class="news-list">
+      <div id="poster-2026" class="news-item">
+        <time class="news-date" datetime="2026-05-12">{% if fa %}۱۲ مه ۲۰۲۶{% else %}May 12, 2026{% endif %}</time>
+        <div>{% if fa %}پوستر دانشگاه کالیفرنیا، ریورساید{% else %}UC Riverside poster{% endif %} ·
+          <a href="{{ '/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/' | relative_url }}" hreflang="en">{% if fa %}شناسایی وکسل‌به‌وکسل خواص هایپرالاستیک بافت‌ها در تصویربرداری پزشکی (انگلیسی){% else %}Volumetric Voxel-Wise Multiparameter Hyperelastic Characterization of Biological Tissues in Medical Imaging{% endif %}</a>
+        </div>
+      </div>
+      <div id="sb3c-2025" class="news-item">
+        <time class="news-date" datetime="2025-06-24">{% if fa %}۲۴ ژوئن ۲۰۲۵{% else %}Jun 24, 2025{% endif %}</time>
+        <div>{% if fa %}ارائهٔ شفاهی در <bdi>ASME SB3C</bdi>{% else %}ASME SB3C oral presentation{% endif %} ·
+          <a href="{{ '/research/presentations/sb3c-2025-optimal-experiment/' | relative_url }}" hreflang="en">{% if fa %}شناسایی دقیق پارامترهای مواد هایپرالاستیک با طراحی بهینهٔ آزمایش (انگلیسی){% else %}Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment{% endif %}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

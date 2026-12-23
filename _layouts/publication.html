@@ -50,5 +50,5 @@ layout: default
   {% endif %}
 
   {% if page.related_url %}<section><div class="container"><a class="related" href="{{ page.related_url | relative_url }}"><small>{{ page.related_label }}</small><strong>{{ page.related_title }} →</strong></a></div></section>{% elsif page.related_slug %}{% assign related = site.publications | where: 'slug', page.related_slug | first %}{% if related %}<section><div class="container"><a class="related" href="{{ related.url | relative_url }}"><small>{{ page.related_label }}</small><strong>{{ related.title }} →</strong></a></div></section>{% endif %}{% endif %}
-<section><div class="container"><p><a href="/research/library/">Related technical reference guides and primary literature</a></p></div></section>
+<section><div class="container"><p>{% if is_fa %}<a href="/fa/research/library/">یادداشت‌های فنی و منابع پژوهش</a>{% else %}<a href="/research/library/">Related technical reference guides and primary literature</a>{% endif %}</p></div></section>
 </main>
