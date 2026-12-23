@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-22",
+  "role": "discovery_tools",
+  "base_sha": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "prior": {
+    "pr": 169,
+    "merged": true,
+    "merge_sha": "d2c5bd87ee680ed2a5cd04facb1da36585903981",
+    "url": "https://amirreza-asadi.com/research/library/stretch-measurement-uncertainty/",
+    "live": "TinyFish returned revised shared reference content; sitemap title 139 URLs"
+  },
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "screening": {
+    "sitemap_count": 139,
+    "question_bank": "_data/paper_question_bank.json initial entries; main library index and open PR titles checked",
+    "choice": "New distinct observation nullspace benchmark; unlike existing stress-difference guide, addresses absolute pressure from face-resolved versus net reaction under exact incompressibility."
+  },
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published online August 2 2026; PubMed 42542989",
+      "sections": "Library publisher PDF Methods: FE grid preprocessing and stress-based physics-informed UNet; limitations; no reproduction of nearly incompressible implementation."
+    },
+    {
+      "doi": "10.1007/s00466-026-02850-2",
+      "status": "Published September 6 2026; Computational Mechanics 78 2415–2439",
+      "scope": "partial boundary displacement and reaction observations, contextual only",
+      "journal_metrics": "SCImago 2025 Q1 Computational Mechanics; annual output not verified"
+    }
+  ],
+  "resource": {
+    "title": "Can a net reaction force determine incompressible pressure? A runnable verification",
+    "url": "https://amirreza-asadi.com/research/library/pressure-offset-face-reaction-benchmark/",
+    "priority": "primary PI-UNet",
+    "status": "staged",
+    "handoff": "Coordinator add library navigation and sitemap, run Node CLI and verify live canonical and links; auditor queue only after deployment"
+  },
+  "validation": {
+    "runtime": "V8 exact function source serialized",
+    "checks": 17,
+    "result": {
+      "pressure": 8,
+      "netBefore": [
+        0,
+        0,
+        0
+      ],
+      "netAfter": [
+        0,
+        0,
+        0
+      ],
+      "faceBefore": 1.25,
+      "faceAfter": 0.61,
+      "netEstimate": {
+        "identifiable": false,
+        "information": 0
+      },
+      "faceEstimate": {
+        "identifiable": true,
+        "information": 16,
+        "pressure": 8,
+        "sd": 0.25
+      }
+    },
+    "limitations": "Node CLI and site build not executed; synthetic exact-incompressibility example, not a published result."
+  },
+  "discovery": {
+    "new_pages": 1,
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "no",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  }
+}

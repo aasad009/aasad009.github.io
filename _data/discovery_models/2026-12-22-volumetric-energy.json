@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "resource": {
+    "title": "Does the same bulk modulus imply the same finite-volume hyperelastic response?",
+    "path": "research/library/bulk-modulus-volumetric-energy-choice/index.md",
+    "url": "https://amirreza-asadi.com/research/library/bulk-modulus-volumetric-energy-choice/",
+    "priority": "primary PI-UNet",
+    "type": "standalone educational guide",
+    "status": "staged; not deployed",
+    "gap": "Live sitemap reported 139 URLs; library index and question bank excerpts reviewed; bulk modulus identifiability and plane-stress implementation exist, but no standalone finite-volume energy comparison found. Open PR titles checked.",
+    "navigation_handoff": {
+      "library": "research/library/index.md",
+      "link_text": "Does the same bulk modulus imply the same finite-volume hyperelastic response?",
+      "sitemap": "coordinator add and verify",
+      "llms": "coordinator review"
+    },
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    }
+  },
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published journal article; PubMed 42542989 reports online 2026-08-02",
+      "checked": "Published Library PDF Methods: Synthetic Data Generation, Benchmark Examples, Limitations and Future Directions; read relevant extracted passages, no copied manuscript text."
+    },
+    {
+      "doi": "10.1007/s00707-025-04310-z",
+      "checked": "Publisher full-text equation 2.10a-b; independent primary paper."
+    },
+    {
+      "doi": "10.1007/s00707-025-04235-7",
+      "checked": "Publisher full-text Section 4.2, 2025 original article, Acta Mechanica 236, 1899–1934."
+    }
+  ],
+  "validation": {
+    "points": 13,
+    "max_pressure_finite_difference_error_kPa": 1.3059064940534881e-8,
+    "max_difference_identity_error_kPa": 5.384581669432009e-15,
+    "front_matter": "matches role template",
+    "links": "internal targets observed in live sitemap",
+    "solver_execution": false
+  },
+  "previous_resource": {
+    "pr": 167,
+    "merged": true,
+    "merge_commit": "d2c5bd87ee680ed2a5cd04facb1da36585903981",
+    "url": "https://amirreza-asadi.com/research/library/plane-stress-hyperelastic-thickness-stretch/",
+    "sitemap_verified": true,
+    "live_sitemap_reported_count": 139,
+    "checked": "2026-12-22",
+    "actual_indexing": "unmeasured",
+    "note": "TinyFish returned live sitemap including previous URL; direct web open inaccessible. Canonical not independently confirmed in displayed excerpt."
+  },
+  "new_scholarly_deposits": 0
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-22",
+  "role": "SB3C / practical OED",
+  "base_sha": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous": {
+    "pr": 168,
+    "merged": true,
+    "merge_sha": "d2c5bd87ee680ed2a5cd04facb1da36585903981",
+    "url": "https://amirreza-asadi.com/research/library/bulge-pole-curvature-stress-calibration/",
+    "live": true,
+    "sitemap": true,
+    "canonical_verified": true,
+    "robots": "index, follow",
+    "indexed": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "sitemap": true,
+    "canonical_verified": true,
+    "abstract": "Current exact-ID search returned unrelated results; original unrecovered; restricted archive not retried",
+    "scholar": "association unverified"
+  },
+  "screening": {
+    "sitemap_count": 139,
+    "question_bank": "OED-002–010 assumptions, observations, design, validation and noise",
+    "open_prs": "five titles inspected; no optical projection guide",
+    "gap": "Fixed-scale 2D optical magnification from depth motion; existing stretch uncertainty covers generic random/shared reference errors and fixture guide covers mechanical compliance. Unlike ultrasound plane loss this concerns perspective projection of visible markers."
+  },
+  "resource": {
+    "title": "Can out-of-plane motion bias optical stretch measurements in tensile tests?",
+    "path": "research/library/out-of-plane-optical-stretch-bias/index.md",
+    "url": "https://amirreza-asadi.com/research/library/out-of-plane-optical-stretch-bias/",
+    "status": "staged for coordinator",
+    "priority": "primary OED",
+    "navigation": "pending",
+    "sitemap": "pending",
+    "indexing": "not requested; unmeasured"
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "evidence": "Library OED_ASADI.pdf Sections 2.1–2.2 / Table 2 excerpt and institutional published record"
+    },
+    {
+      "doi": "10.1016/j.optlaseng.2008.05.005",
+      "evidence": "Bibliographic record and published abstract describing theoretical and experimental comparison"
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2026.107520",
+      "evidence": "PubMed 42378771, published Sept 2026, vol 181; abstract confirms rigid-body and uniaxial validation"
+    }
+  ],
+  "calculation": {
+    "lambda": 1.1,
+    "z0_mm": 300,
+    "z_mm": 285,
+    "mu_kPa": 10,
+    "lambda_image": 1.1578947368421053,
+    "P_kPa": 2.7355371900826464,
+    "mu_fit_kPa": 6.639218791237796,
+    "bias_percent": -33.607812087622044,
+    "rigid_apparent_extension": 0.05263157894736836
+  },
+  "validation": "JS numerical assertions on modulus bias and depth tolerance passed; front matter follows existing layout; internal links present in sitemap; no journal quartile or annual output claims; full build pending.",
+  "handoff": "Coordinator owns central navigation, sitemap, merge and deployment. Auditor alone requests indexing. No shared files modified."
+}

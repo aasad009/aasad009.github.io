@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-22",
+  "role": "Atlas",
+  "base_sha": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "prior_pr": {
+    "number": 172,
+    "merged": true,
+    "merge_commit": "c9f5c655f6279764a1ef207f972b20855a408273",
+    "live_url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "verification": "TinyFish rendered new reproducibility section, DOI, both ORCID links, canonical and index/follow, sitemap-listed. Extracted citation_author still one; raw repeated tags unverified."
+  },
+  "sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "tinyfish_reported_count": 139,
+    "previous_count": 134
+  },
+  "decision": "New intent: inclusion-minimal conflicting observation subsets, even when each pair fits. Screened live sitemap, Atlas Q&A, existing two-test feasibility and pairwise response-compatibility guides. _data question-bank code search returned no results; public Q&A used for intent screening.",
+  "resource": {
+    "path": "research/library/joint-infeasibility-three-hyperelastic-tests/index.md",
+    "url": "https://amirreza-asadi.com/research/library/joint-infeasibility-three-hyperelastic-tests/",
+    "title": "Can every pair of hyperelastic tests fit while all three cannot?",
+    "draft": "validated",
+    "merged": "pending",
+    "deployed": "unverified",
+    "sitemap": "pending coordinator",
+    "requested": "not requested",
+    "indexed": "unknown",
+    "measured": "unknown",
+    "priority": "Atlas primary manuscript supporting resource"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint Oct 14 2026; current PubMed and Sciety",
+    "evidence": [
+      "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "https://sciety.org/articles/activity/10.64898/2026.10.12.758616",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    ],
+    "scope": "Prior checked methods evidence reused; public indexed data availability and metadata excerpts checked; direct PMC challenge, stopped. No new paper-specific methodological claims."
+  },
+  "independent": {
+    "url": "https://arxiv.org/abs/2609.13001",
+    "scope": "abstract only; preprint; distinct calibration setting, not validation of example"
+  },
+  "archive": {
+    "doi": "10.5281/zenodo.22818725",
+    "metadata": "https://api.datacite.org/dois/10.5281/zenodo.22818725",
+    "status": "findable; missing descriptions, subjects, author identifiers and preprint relation persist; no metadata write"
+  },
+  "validation": {
+    "checks_passed": 12,
+    "scope": "Analytic pairwise witnesses, scaled bounds, joint gap and exact minimum epsilon, front matter and DOI. Full build pending."
+  },
+  "handoff": "PI-UNet coordinator: add internal navigation and sitemap entry, run full build and verify deployment. Auditor: queue only after deployment. Scholarly lead: existing Zenodo correction remains pending."
+}
