@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite this educational software when using the benchmark and cite the original paper for its research findings."
+title: "Pressure-offset face reaction benchmark"
+type: software
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: https://github.com/aasad009/aasad009.github.io
+references:
+  - type: article
+    title: "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    journal: Annals of Biomedical Engineering
+    doi: 10.1007/s10439-026-04321-4
