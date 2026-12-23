@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-23",
+  "role": "OED",
+  "base_sha": "9c346b52834fb6e89df3a4d2d413d43efb1249df",
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "pending": {
+    "pr": 180,
+    "draft": true,
+    "merged": false,
+    "head_sha": "2d9d64dafdf7eba2dcfd847303ab6cf68688f753",
+    "blocker": "Main source and rendered live landing page still differ. Live title and publication date differ; additional What the stress–material Jacobian measures section contains unqualified determinant wording. Reconcile actual deployment source before merging; correct that section too: rectangular J has no ordinary determinant; paper uses sqrt(det(JᵀJ)) and sqrt(cond(JᵀJ)); Fisher information JᵀR⁻¹J. Preserve all live sections, demo and metadata."
+  },
+  "sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_urls": 144,
+    "prior": 139,
+    "method": "TinyFish fetch_content ttl=0; count from extracted sitemap title, not raw XML"
+  },
+  "coordinated_deployment": {
+    "pr": 187,
+    "url": "https://amirreza-asadi.com/research/library/out-of-plane-optical-stretch-bias/",
+    "canonical": true,
+    "robots": "index, follow",
+    "doi_link": true,
+    "sitemap": true,
+    "method": "TinyFish public fetch"
+  },
+  "overlap": "Screened sitemap, rendered OED question bank, _data/paper_question_bank.json first 65 lines and _data/discovery_benchmark.json first 55 lines, missing measurement, held-out loading, replicate lack-of-fit and model selection guides. New intent is postfit leverage and deleted residual diagnostic; not dropout planning or independent validation.",
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published journal article, 2025, vol 170, 107104",
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "source": "Library OED_ASADI.pdf pages 3–4 §2.2 equations 3,5–7; https://pubmed.ncbi.nlm.nih.gov/40614648/"
+  },
+  "independent": {
+    "doi": "10.3390/ma19071329",
+    "published": "2026-03-27",
+    "source": "https://www.mdpi.com/1996-1944/19/7/1329",
+    "locator": "Section 2.3 and ref 47",
+    "citation_verified": true,
+    "scope": "Independent authors cite OED on linear-in-parameters stress–material Jacobian. No claim that citation is new or that their paper validated leverage example. Total citations not measured.",
+    "openalex": "https://openalex.org/W7141034331",
+    "quartile_and_annual_volume": "not verified"
+  },
+  "scout": "TinyFish academic search also found 10.1177/09544062261416320; not cited because only search snippet checked.",
+  "resource": {
+    "path": "research/library/leverage-deleted-residual-hyperelastic-calibration/index.md",
+    "url": "https://amirreza-asadi.com/research/library/leverage-deleted-residual-hyperelastic-calibration/",
+    "title": "Can a high-leverage stress measurement hide its own calibration error?",
+    "draft": "validated",
+    "merged": "pending",
+    "deployed": "unverified",
+    "sitemap": "pending coordinator",
+    "requested": "not requested",
+    "indexed": "unknown",
+    "measured": "unknown",
+    "priority": "primary OED supporting resource"
+  },
+  "validation": {
+    "numeric": "V8 direct 2x2 least-squares, leverage and deletion refit agree to 1.3e-11 on deleted residual",
+    "leverage": 0.988280323615931,
+    "ordinary_residual": 0.011719676384217337,
+    "deleted_residual": 1.0000000000007532,
+    "python": "example not executed",
+    "front_matter": "matches research-topic pattern; path and title checked",
+    "links": "internal targets observed on live sitemap, DOI and NIST verified",
+    "full_site_build": "pending"
+  },
+  "handoff": "PI-UNet coordinator add navigation, sitemap and registry as appropriate, validate build and verify live; audit team queue only after deployment. Scholarly lead record confirmed existing independent citation without double counting. No new deposit or indexing request."
+}
