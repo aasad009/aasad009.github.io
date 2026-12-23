@@ -8,9 +8,19 @@
     <div class="reel-stage">
       {% assign films = 'brain design atlas' | split: ' ' %}
       {% for film in films %}
+      {% if film == 'brain' %}
+      {% comment %}
+        The illustration uses paired cortical surfaces from Wen, Landy and Rokers,
+        OpenNeuro ds004443 v1.0.0 (CC0). https://doi.org/10.18112/openneuro.ds004443.v1.0.0
+        The two colors identify the tissue types. The original prediction volume is in the viewer.
+      {% endcomment %}
+      <video muted playsinline disablepictureinpicture preload="none" width="3200" height="2240"
+        data-film="/assets/films/brain.mp4?v=mri-1" data-compact="/assets/films/brain-mobile.mp4?v=mri-1" data-still="/assets/films/brain.jpg?v=mri-1" aria-hidden="true"
+        poster="/assets/films/brain.jpg?v=mri-1"></video>
+      {% else %}
       <video muted playsinline disablepictureinpicture preload="none" width="1920" height="1344"
-        data-film="/assets/films/{{ film }}.mp4" data-still="/assets/films/{{ film }}.jpg" aria-hidden="true"
-        {% if forloop.first %}poster="/assets/films/brain.jpg"{% else %}hidden{% endif %}></video>
+        data-film="/assets/films/{{ film }}.mp4" data-still="/assets/films/{{ film }}.jpg" aria-hidden="true" hidden></video>
+      {% endif %}
       {% endfor %}
       <div class="reel-controls" dir="ltr" hidden>
         <button type="button" data-shift="-1" aria-label="{% if fa %}ویدئوی قبلی{% else %}Previous film{% endif %}"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
@@ -23,7 +33,7 @@
       <div class="film-summaries" aria-live="off">
         <article>
           <h2>{% if fa %}نقشه‌برداری از سفتی بافت مغز{% else %}Mapping brain stiffness{% endif %}</h2>
-          <p>{% if fa %}رنگ‌ها مدول برشی پیش‌بینی‌شده با <bdi>PI-UNet</bdi> را در تکرار ۵۰۰ نشان می‌دهند. چین‌های سطح برای نمایش افزوده شده‌اند.{% else %}Color reveals the shear modulus predicted by PI-UNet at iteration 500. The surface folds are illustrative.{% endif %}</p>
+          <p>{% if fa %}مدل <bdi>PI-UNet</bdi> سفتی بافت را در نقاط مختلف مغز پیش‌بینی می‌کند. در این تصویرسازی بر پایهٔ ام‌آر‌آی، شاخه‌های مادهٔ سفید زیر قشر آبی‌رنگ مغز دیده می‌شوند.{% else %}PI-UNet predicts how stiffness varies across the brain. This MRI-based illustration reveals the branching white matter beneath the blue cortex.{% endif %}</p>
           <a href="/piunet/index.html{% if fa %}?lang=fa{% endif %}">{% if fa %}کاوش در مدل سه‌بعدی ←{% else %}Explore the 3D viewer →{% endif %}</a>
         </article>
         <article hidden>
@@ -50,4 +60,4 @@
     </div>
   </div>
 </header>
-<script src="/assets/js/research-reel.js?v={{ site.asset_version }}" defer></script>
+<script src="/assets/js/research-reel.js?v={{ site.asset_version }}-mri-1" defer></script>
