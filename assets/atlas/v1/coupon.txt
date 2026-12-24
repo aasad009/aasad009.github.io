@@ -1,0 +1,58 @@
+Synthetic tensile coupon • reference for the video example
+
+The silent 2.5 s WebM clip contains 60 frames at 24 fps, 1080 × 600 pixels,
+with a fixed orthographic view. This is an original, numerically generated
+test of in-plane tracking. It contains no human anatomy or camera footage.
+The rectangular sheet has 1,480 material speckles with reference diameters
+about 2.0 to 3.0 pixels at the analysis resolution. The renderer samples
+the moving boundaries and material markings analytically with 4 × 4
+supersampling at full video resolution. The speckles follow the deformation.
+
+Known motion
+
+At the 360 × 200 analysis resolution, coordinates are measured from the
+upper left corner, with x right and y down. The initial sheet occupies
+x in [36, 324] and y in [52, 148]. Multiply these lengths by three in
+the source movie. For zero-based frame n from 0 to 59 the extension is
+
+    e(n) = 0.02 * max(0, min(1, (n - 5) / 48))
+    x(n) = 36 + (x0 - 36) * (1 + e(n))
+    y(n) = 100 + (y0 - 100) * (1 - 0.30 * e(n))
+
+The first and last parts of the movie hold the reference and final
+configurations. Compare the 6% and 93% samples, approximately 0.15 s
+and 2.325 s. The prescribed infinitesimal normal strains are +0.020
+and -0.006 with zero shear. Right-edge travel is 5.76 analysis pixels.
+Top and bottom move inwards by just 0.288 pixels each. Recovering this
+transverse strain from integer mask sizes alone is unreliable.
+
+For two intermediate frames i and j use the relative stretches
+(1 + e(j))/(1 + e(i)) and (1 - 0.30 e(j))/(1 - 0.30 e(i)).
+Subtract one from each to obtain engineering strain.
+
+Conditional stress reference
+
+With an illustrative homogeneous, isotropic plane-stress interpretation,
+Young's modulus 1000 MPa and Poisson ratio 0.30, the final axial stress
+is 20 MPa. The transverse and shear stresses vanish. If modulus spans
+900 to 1100 MPa at the same prescribed strain and Poisson ratio, the
+maximum in-plane principal stress spans 18 to 22 MPa. These values
+follow from the assumed law and parameters. The clip contains no
+independent force, stiffness, thickness or physical scale measurement.
+An independently specified forward simulation with a clamped edge
+can differ from this homogeneous strain field.
+
+Tracking check
+
+A reference run used FFmpeg to decode zero-based frames 3 and 55,
+scale each to 360 × 200 by bilinear resampling, and export RGBA bytes.
+AtlasMasks.detect selected a single region in each of the four sample
+frames. AtlasDIC.infer used the first frame's mask. With the example
+properties above, 340 of 340 candidate points passed the local checks.
+The median axial and transverse strains were about +2.00% and -0.68%.
+The median estimated maximum principal stress was about 19.74 MPa.
+Area and nearest-neighbor resize checks produced about 19.78 and
+19.97 MPa, respectively. Browser decoding and filtering can differ.
+Even perfect field tracking would not establish material parameters.
+Real experiments require independent checks of the camera geometry,
+illumination, surface tracking, constitutive law and loading.

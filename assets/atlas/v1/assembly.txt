@@ -1,0 +1,102 @@
+Human Mechanical Atlas v1
+Guided compression of two to four profiles
+
+This reduced model treats a stack of flat elastic bodies already in
+contact. A rigid guide passes a common positive compressive resultant
+through each body and each intervening normal spring. Each separator has
+one axial travel coordinate and no friction law. Each body has its own
+2D plane-stress field. There is no common 3D mesh, shared-coordinate
+registration, contact search, sliding, impact, gap opening or prediction
+of local contact pressure. Do not infer that two segmented objects touch
+or transmit a particular force from their appearance in an image.
+
+A free body can rotate and redistribute loads. This idealization instead
+holds each back patch fixed in both directions in its local frame. The
+guide can provide reactions against transverse motion and moments there.
+A uniform normal force acts on the opposite patch. Only the work-weighted
+mean advance of this loaded patch enters the series constraint. The model
+does not enforce a pointwise rigid tie or solve changing contact areas.
+The resulting von Mises maps are conditional, static model estimates.
+Review mesh convergence, deformation magnitude, material selection and
+the transmitted load before use. No safety or clinical validation.
+
+Interface
+
+Load solid.js and assembly.js. AtlasAssembly.prepare(c) returns normalized
+body inputs after checking each mesh and set of boundary conditions. Use
+AtlasSolid.prepare(p) on these inputs to display the cells. In travel
+control they carry a unit trial force. AtlasAssembly.solve(c) returns
+the common force and the physical fields. No other library is required.
+In Node, require('./assembly.js') exposes prepare and solve.
+
+Supply bodies as an array of 2–4 independent solid.js parameter objects.
+Each uses its own reviewed mask, scale, modulus, Poisson ratio, thickness
+and optional ranges. The assembly overrides the individual supports,
+loads, directions and control settings. For axis x, clamp the left side
+and press the right side to the left. For axis y, clamp the bottom and
+press the top downward. Explicit support_xy and load_xy overrides are
+cleared. See solid.txt for side patches and limitations.
+
+Specify contact_stiffness_N_mm as the positive stiffness in N/mm of EACH
+of the n−1 interfaces. It is held fixed. Supply mode force with a positive
+force_N and optional force_range_N bracketing that value, or mode
+displacement with a positive displacement_mm for the whole stack.
+No parameter is inferred from the number, type or size of objects.
+
+Numerics
+
+For a loaded patch, let w be the vector of work-conjugate nodal weights,
+aligned with the compression direction and distributed by segment length.
+The local spring compliance C_i equals wᵀu_i / F in mm/N, with u_i the
+linear elastic solution for the applied resultant F. This includes the
+response of the entire profile. With spring stiffness k and n bodies,
+C = sum(C_i) + (n−1)/k. Total travel is F C. Prescribed travel D therefore
+gives F = D/C. Every profile's field scales linearly with F. Each body's
+displacement map is relative to its own fixed back patch.
+
+fields is the array of body results in input order. Each entry includes
+work_displacement_mm, the patch advance relative to its fixed support.
+body_compliance_mm_N and body_travel_mm are arrays in the same order.
+interface_travel_mm is the closure F/k of one interface. Multiply by n−1
+for all closures. total_travel_mm includes both bodies and interfaces.
+force_N is the common compression. peak_MPa is the largest cell stress
+over all bodies.
+
+The deterministic envelope treats the stated E and thickness intervals
+as independently variable. A body's compliance scales as 1/(E thickness).
+Under prescribed travel, the largest force occurs when all bodies are
+stiffest and thickest. A body's own largest stress instead uses its lowest
+thickness, highest modulus and the smallest compliances of all other
+bodies. The opposite corner minimizes its stress. In force control each
+body's stress scales as force divided by its own thickness. The reported
+peak_range_MPa uses the maximum of the lower bounds and the maximum of
+the upper bounds across bodies. Its lower endpoint can be conservative.
+These ranges omit geometry, load direction, contact stiffness and model
+uncertainty. They are not statistical coverage intervals.
+
+Two-body numerical check
+
+Run the following in Node from this directory. Each rectangular body is
+30 mm long, 10 mm high and 2 mm thick, with zero Poisson contraction.
+The applied force is 20 N. Each body advances 0.06 mm and the interface
+closes by 0.02 mm. Prescribing the sum recovers the force.
+
+    const assert = require('node:assert/strict')
+    const series = require('./assembly.js')
+    const p = require('./plate_request.json').case.parameters
+    const c = {bodies:[p,p],axis:'x',mode:'force',force_N:20,
+      force_range_N:[15,30],contact_stiffness_N_mm:1000}
+    const close = (v,r)=>assert(Math.abs(v-r)<1e-8)
+    const a = series.solve(c)
+    close(a.peak_MPa,1)
+    close(a.interface_travel_mm,.02)
+    close(a.total_travel_mm,.14)
+    close(a.peak_range_MPa[0],.5)
+    close(a.peak_range_MPa[1],3)
+    const b = series.solve({...c,mode:'displacement',displacement_mm:.14})
+    close(b.force_N,20)
+    close(b.force_range_N[0],8.75)
+    close(b.force_range_N[1],36.2962962962963)
+    for (const f of b.fields) close(f.reaction_N,20)
+    assert.throws(()=>series.solve({...c,contact_stiffness_N_mm:0}))
+    assert.throws(()=>series.solve({...c,bodies:[p]}))

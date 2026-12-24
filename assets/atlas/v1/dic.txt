@@ -1,0 +1,111 @@
+Human Mechanical Atlas v1
+Two-frame digital image correlation
+
+Load dic.js in a browser and call AtlasDIC.infer({a,b,w,h,mask,E_MPa,
+E_range_MPa:[low,high],nu}). The Node export is require('./dic.js').infer.
+Use equal-sized 8-bit RGBA buffers a (reference) and b (target), width w,
+height h and one flat w*h reference mask. A nonzero mask value includes a
+pixel. Set E_MPa to a positive Young’s modulus and nu between −1 and 0.5.
+An omitted modulus range is fixed to the entered value.
+
+Interpretation
+
+Use an initially unstressed, textured, approximately planar surface under a
+stationary camera with stable lighting, near-normal viewing and square
+pixels. Both frames must share the same magnification. The method estimates
+apparent motion of surface texture. Camera zoom, perspective changes,
+curvature, moving reflections, motion blur, repeated patterns, changing
+occlusion, out-of-plane motion and compression artifacts can mimic strain.
+A camera calibration and independent controls are needed for quantitative
+experiments. The model cannot recover hidden deformation or absolute stress
+in an already loaded reference state.
+
+No traction, external load or force-equilibrium solution enters this branch.
+It assumes small in-plane strain and homogeneous, isotropic, linear plane
+stress. It estimates a stress change conditional on those assumptions and
+on the entered material law. It cannot identify that law from video alone.
+The principal stress here differs from the von Mises map in solid.js.
+Do not subtract these scalar fields as a residual or use either to diagnose
+injury or make safety decisions.
+
+Result
+
+points contains accepted sample centers only. Total counts reference windows
+eligible by mask and image margins. valid is the number retained. step is the
+sample pitch in image pixels. Each center x,y and translation u,v is in pixels,
+with x positive right and y positive down. exx and eyy are dimensionless
+normal strains and exy is tensor shear, half the engineering shear. For the
+larger signed in-plane principal stress, principal_MPa equals
+
+  E [(exx + eyy)/(2(1 − nu)) + hypot((exx − eyy)/2, exy)/(1 + nu)].
+
+This value may be negative in biaxial compression. low_MPa and high_MPa
+order the values for the two supplied moduli. They cover only that modulus
+variation at fixed strain and Poisson ratio. Measurement, constitutive and
+registration errors can dominate. quality is a unitless matching diagnostic
+on [0,1], with higher values indicating more consistent matches. It is not
+a probability or a stress uncertainty. No accepted points means that the
+measurement was rejected. It does not imply zero stress.
+
+Estimation
+
+A 17×17 pixel subset advances by 8 pixels inside the reference mask. At
+least 98.5% of the patch must be masked in. A zero-mean normalized cross
+correlation search spans ±12 pixels per axis. The estimator rejects a peak
+on that search boundary, weak intensity variation, directionally ambiguous
+texture and near ties with distant candidate peaks. Iterative translation
+refinement uses bilinear interpolation, fixed reference gradients and a
+brightness and contrast fit. Forward and reverse motions must agree within
+0.52 pixels, and each refined normalized correlation must exceed 0.76.
+
+A quality-weighted affine fit to neighboring translations within two grid
+steps estimates the displacement gradient. There must be at least nine
+suitably distributed matches. Outlier residuals above 0.32 pixels are
+removed, with at least 75% required to remain. The center residual must be
+at most 0.24 pixels and the retained RMS at most 0.18 pixels. Local fields
+with absolute linearized spin above 0.075 or absolute in-plane principal
+strain above 0.08 are discarded. Too many such violations or fewer than
+20% usable windows (minimum six) reject the result. These are example
+gates, not material limits. Isolated strain concentrations below the
+subset or strain fitting scale are smoothed. Gaps can indicate failed
+matching. Do not interpolate them as known observations.
+
+Numerical checks
+
+The following synthetic Node test generates a speckle field, a rigid
+translation and a prescribed 2% longitudinal extension with −0.6% transverse
+strain. The nominal modulus is 500 MPa at Poisson ratio 0.3, corresponding
+to 10 MPa principal tension. An example run retained 390 of 420 translation
+points with 4 and −3 pixel mean shifts. All 420 extension points passed,
+giving mean strains 0.02002 and −0.006018 and mean stress 10.010 MPa.
+Texture-free, decorrelated, excessively translated and rotated pairs were
+rejected. These are synthetic software checks only.
+
+    const assert=require('node:assert/strict'),{infer}=require('./dic.js')
+    const w=256,h=128,s=w*h,mask=Array(s).fill(1);
+    const image=(f)=>{const result=new Uint8ClampedArray(s*4);for(let i=0;i<s;i++){const v=f(i%w,Math.floor(i/w));result.set([v,v,v,255],4*i)}return result};
+    let seed=343;
+    const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/2**32);
+    const z=Array.from(mask,()=>rand()>.76?1:0)
+    const speckle=(x,y)=>z[((y+h)%h)*w+(x+w)%w]
+    const texture=(x,y)=>{let v=0;for(const i of [-1,0,1])for(const j of [-1,0,1])v+=speckle(x+i,y+j)*(i?1:2)*(j?1:2);return 51+12*v}
+    function sample(x,y){
+     const i=Math.floor(x),j=Math.floor(y),p=x-i,q=y-j;
+     return (1-p)*(1-q)*texture(i,j)+p*(1-q)*texture(i+1,j)+(1-p)*q*texture(i,j+1)+p*q*texture(i+1,j+1)
+    }
+    const a=image(texture),run=(b,A=a)=>infer({a:A,b,w,h,mask,E_MPa:500,E_range_MPa:[400,700],nu:.3})
+    const t=run(image((x,y)=>sample(x-4,y+3)));
+    const avg=(r,k)=>r.points.reduce((s,p)=>s+p[k],0)/r.valid;
+    const med=(r,k)=>r.points.map(p=>p[k]).sort((a,b)=>a-b)[r.valid>>1];
+    console.log('rigid',t.valid,t.total,avg(t,'u'),avg(t,'v'),avg(t,'exx'),avg(t,'eyy'))
+    const g=run(image((x,y)=>sample((x-35)/1.02+35,(y-64)/.994+64)))
+    console.log('stretch',g.valid,g.total,avg(g,'exx'),avg(g,'eyy'),avg(g,'principal_MPa'),med(g,'principal_MPa'))
+    assert(t.valid>300&&Math.abs(avg(t,'u')-4)<1e-5&&Math.abs(avg(t,'v')+3)<1e-5)
+    assert(Math.abs(avg(t,'exx'))<1e-5&&Math.abs(avg(t,'eyy'))<1e-5)
+    assert(g.valid>300&&Math.abs(avg(g,'exx')-.02)<.0003&&Math.abs(avg(g,'eyy')+.006)<.0003)
+    assert(Math.abs(avg(g,'principal_MPa')-10)<.2)
+    const flat=image(()=>70)
+    assert.equal(run(flat,flat).valid,0,'low texture')
+    assert.equal(run(image((x,y)=>sample((x-128)*Math.cos(.12)+(y-64)*Math.sin(.12)+128,(y-64)*Math.cos(.12)-(x-128)*Math.sin(.12)+64))).valid,0,'rotation')
+    assert.equal(run(image((x,y)=>sample(x+18,y))).valid,0,'excess displacement')
+    assert.equal(run(image(()=>255*rand())).valid,0,'random')

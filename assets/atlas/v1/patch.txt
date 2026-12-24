@@ -1,0 +1,83 @@
+Speckle-patch transformer • Synthetic axial strain experiment
+
+Load patch.js alone or import it in Node. AtlasPatch.radius is 27.
+AtlasPatch.predict(a,b,w,h,x,y) takes two full 8-bit RGBA buffers with the
+same width and height, and a reference pixel center. The estimator reads
+the surrounding 55 × 55 pixel windows and returns a dimensionless estimate
+of horizontal strain averaged over the patch. For example, 0.02 denotes
+2% strain. Nonfinite values indicate rejected patches and must be skipped.
+Both windows should contain one continuously visible, speckled, planar
+material well inside the boundary. No external service is used.
+
+Mechanism
+
+At seven vertical offsets, two 11 × 11 reference windows separated by
+28 pixels are matched in the second image. This front end uses normalized
+cross correlation, integer offsets up to ±8 px horizontally and ±3 px
+vertically and parabolic horizontal subpixel fitting. It is implemented
+independently of dic.js. Each pair becomes a token with nine features,
+including relative horizontal motion, fractional peak offsets, match quality,
+mean offset and normalized row position. A linear embedding, one residual
+self-attention block of width 16 and a shared feed-forward readout of
+width 24 predict the extension in pixels. The mean of seven outputs is
+divided by the 28 px gauge length. All 1,681 learned parameters are in
+patch.js. This is a hybrid estimator with image matching and learned
+regression. It does not infer an arbitrary deformation tensor or stress.
+
+Evaluation
+
+The generator makes speckled images with randomized blur-scale texture,
+brightness drift, additive noise, rigid translation and small affine
+deformation. Horizontal strains span −4.5% to 4.5%. The 3,584 training
+patches and 512 separate evaluation patches come from this same generator.
+Seed 86185, 30 epochs, AdamW, CPU PyTorch 2.16.0 and NumPy 2.3.5 were used.
+
+Held-out mean absolute axial strain error was 0.001563, or 0.1563 percentage
+point. The median was 0.001223 and the 95th percentile was 0.004165.
+The simple mean of matched extensions divided by gauge length scored
+0.001562. There is no demonstrated accuracy advantage from the transformer.
+This comparison uses every synthetic sample before browser rejection gates.
+
+The separate synthetic coupon.webm benchmark compares frames 3 and 55,
+decoded with FFmpeg bilinear resizing to 360 × 200. Centers were x = 65
+through 297 and y = 81 through 121 in steps of 8. All 180 patches passed
+the browser gates. Node produced a mean of 2.0249% for a true 2% extension,
+with mean absolute error 0.1444 percentage point. The same 180 centers on
+frame 3 compared with itself produced mean absolute error 0.0585 percentage
+point. The patches overlap and do not form independent experiments. Video
+decoder, resampling and coordinate choices can change the results.
+
+Limits
+
+The model was trained on synthetic local affine fields, without anatomical
+images, clinical measurements, physical experiments or finite-element data.
+Wave motion, magnification changes, rotations, object boundaries, occlusions,
+sliding, smooth surfaces and texture variations can cause large errors.
+Neighboring outputs share pixels. The estimate cannot resolve features
+finer than the gauge and window scales. A finite value is not a confidence
+guarantee. This experimental benchmark has no clinical or safety validation.
+
+Reproduction
+
+With PyTorch, NumPy and FFmpeg available, run python train_patch.py in a
+working copy containing patch.js and coupon.webm. It rebuilds the embedded
+weights, overwrites patch.js in that copy, and prints the test and coupon
+metrics. Tiny differences between builds and machines are possible. The
+following direct JavaScript check requires Node and FFmpeg.
+
+    const {predict}=require('./patch.js')
+    const {execFileSync}=require('node:child_process')
+    const frame=n=>execFileSync('ffmpeg',['-v','error','-i','coupon.webm',
+      '-vf','select=eq(n\\,'+n+'),scale=360:200:flags=bilinear',
+      '-frames:v','1','-f','rawvideo','-pix_fmt','rgba','-'])
+    const a=frame(3),b=frame(55),est=[]
+    for(let y=81;y<=121;y+=8)for(let x=65;x<=297;x+=8){
+      const v=predict(a,b,360,200,x,y)
+      if(Number.isFinite(v))est.push(v)
+    }
+    const mean=a=>a.reduce((s,v)=>s+v,0)/a.length
+    console.log(est.length,mean(est),mean(est.map(v=>Math.abs(v-.02))))
+
+Original patch model, source and training code released under CC0 1.0
+to the extent permitted by law. External packages and datasets retain
+their respective terms. https://creativecommons.org/publicdomain/zero/1.0/

@@ -1,0 +1,36 @@
+{
+  "action": "solve",
+  "case": {
+    "version": "1.0",
+    "kind": "plane_stress",
+    "parameters": {
+      "nx": 12,
+      "ny": 4,
+      "mask": [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+      "dx_mm": 2.5,
+      "thickness_mm": 2,
+      "thickness_range_mm": [
+        1,
+        3
+      ],
+      "E_MPa": 500,
+      "E_range_MPa": [
+        400,
+        700
+      ],
+      "nu": 0,
+      "mode": "force",
+      "angle_deg": 0,
+      "force_N": 20,
+      "force_range_N": [
+        15,
+        30
+      ],
+      "support": "left",
+      "load": "right",
+      "metadata": {
+        "source": "Synthetic uniform axial patch test. Dimensions are illustrative."
+      }
+    }
+  }
+}

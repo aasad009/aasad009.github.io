@@ -83,5 +83,5 @@ function build(intent,parameters,anchor){
   constraints:['prescribed base motion','one axial translation','periodic steady state','post-separation and sliding motion excluded'],
   uncertainty:{type:'assumed inputs with no fitted probability model',interval:null},samples:rows.length};
 }
-global.AtlasCases={acts,attachmentDefaults,normalize,parse,build};
+global.AtlasCases={acts,attachmentDefaults,normalize,parse,build,route:q=>{const a=detect(q);return a?.length===1?a[0]:'unknown'}};
 })(typeof window==='object'?window:globalThis);

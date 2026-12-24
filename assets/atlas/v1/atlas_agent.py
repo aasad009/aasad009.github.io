@@ -1,6 +1,7 @@
 """Offline Human Mechanical Atlas tools. See agent.txt for examples."""
 import argparse
 import json
+import math
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -87,17 +88,81 @@ def lookup(site, quantity=None, limit=20, offset=0):
     return dict(_page(hits,offset,limit), scope=a["scope"])
 
 
+def _plane(case, spec):
+    """Validate reviewed mask data. Metadata is never used to select code, paths or loads."""
+    import solid
+    p = case["parameters"]
+    _require(case["version"] == "1.0", "Expected version 1.0")
+    _fields(p, spec["required"], spec["parameters"])
+    _require(type(p.get("metadata",{})) is dict, "Expected metadata object")
+    for name, rule in spec["parameters"].items():
+        if name not in p:
+            continue
+        value = p[name]
+        if value is None and rule.get("nullable"):
+            continue
+        if "enum" in rule:
+            _require(value in rule["enum"], f"Invalid {name}")
+        if "min" in rule:
+            values = [value]
+            if rule.get("pair"):
+                _require(type(value) is list and len(value)==2, f"Expected pair for {name}")
+                values = value
+            _require(all(type(x) in (int,float) and math.isfinite(x)
+                         and rule["min"]<=x<=rule["max"] for x in values), f"Out of bounds: {name}")
+    active = "force_N" if p["mode"] == "force" else "displacement_mm"
+    _require(p.get(active) is not None and p[active]>0, f"Positive {active} required")
+    if p.get("force_range_N") is not None:
+        lo,hi = p["force_range_N"]
+        _require(p.get("force_N") is not None and lo<=p["force_N"]<=hi,
+                 "force_range_N must bracket force_N")
+    params = {k:v for k,v in p.items() if v is not None}
+    solid.validate(params)
+    cells = sum(params["mask"])
+    geometry = dict(grid=[p["nx"],p["ny"]], spacing_mm=p["dx_mm"], thickness_mm=p["thickness_mm"],
+                    active_cells=cells, triangles=2*cells, projected_area_mm2=cells*p["dx_mm"]**2)
+    return dict(case=dict(case,parameters=params), defaults_applied={}, geometry=geometry,
+                units={k:v["unit"] for k,v in spec["parameters"].items() if "unit" in v},
+                **{k:spec[k] for k in ["environment","assumptions","uncertainty","limits"]})
+
+
+def _series(case,spec):
+    """Validate a compression chain and report the independent component grids."""
+    import assembly
+    _require(case["version"]=="1.0", "Expected version 1.0")
+    p=case["parameters"]
+    _fields(p,spec["required"],spec["parameters"])
+    config=assembly.prepare(p)
+    plane=_read("capabilities.json")["kinds"]["plane_stress"]
+    bodies=[]
+    for raw in config["bodies"]:
+        _fields(raw, [], plane["parameters"])
+        q=assembly._body(raw,config["axis"],1.,[1.,1.])
+        checked=_plane(dict(version="1.0",kind="plane_stress",parameters=q),plane)
+        bodies.append(checked["geometry"])
+    return dict(case=dict(case,parameters=config), defaults_applied={},
+                geometry=dict(axis=config["axis"],bodies=bodies,interfaces=len(bodies)-1),
+                units={k:v["unit"] for k,v in spec["parameters"].items() if "unit" in v},
+                **{k:spec[k] for k in ["environment","assumptions","uncertainty","limits"]})
+
+
 def build(case, use_defaults=False):
     """Validate operational inputs and explicitly list all filled parameters."""
     _require(type(case) is dict and type(use_defaults) is bool, "Expected case object and boolean use_defaults")
     kind = case.get("kind")
-    _require(kind in ("attachment","knee_contact"), "Choose attachment or knee_contact", "unsupported_case")
+    _require(kind in ("attachment","knee_contact","plane_stress","series_contact"), "Choose attachment, knee_contact, plane_stress or series_contact", "unsupported_case")
     spec = _read("capabilities.json")["kinds"][kind]
     _fields(case, spec["case_fields"])
     p = case["parameters"]
     _require(type(p) is dict, "Expected parameters object")
     defs = spec["parameters"]
     _fields(p, [], defs)
+    if kind == "series_contact":
+        _require(not use_defaults, "Defaults are only available for attachments")
+        return _series(case,spec)
+    if kind == "plane_stress":
+        _require(not use_defaults, "Defaults are only available for attachments")
+        return _plane(case, spec)
     filled = {}
     if kind == "attachment":
         anchor = case["anchor"]
@@ -127,13 +192,22 @@ def build(case, use_defaults=False):
 def solve(case, *, out=None):
     """Run a complete case. Only the caller can supply the separate output directory."""
     checked = build(case)
-    if out is None:
+    if case["kind"]=="series_contact":
+        import assembly
+        result = assembly.solve(checked["case"]["parameters"],out=out)
+    elif case["kind"]=="plane_stress":
+        import solid
+        result = solid.solve(checked["case"]["parameters"], out=out)
+    elif out is None:
         with TemporaryDirectory(prefix="atlas-agent-") as tmp:
             result = runner.run_case(checked["case"],Path(tmp)/"results")
     else:
         result = runner.run_case(checked["case"],Path(out))
     checked["simulation"] = result
     checked["files"] = [] if out is None else _read("capabilities.json")["kinds"][case["kind"]]["files"]
+    if out is not None and case["kind"]=="series_contact":
+        names=_read("capabilities.json")["kinds"]["plane_stress"]["files"]
+        checked["files"]=["assembly.json"]+[f"body_{i}/{name}" for i in range(1,len(result["fields"])+1) for name in names]
     return checked
 
 
@@ -170,7 +244,7 @@ def request(payload, *, out=None):
     except FileExistsError:
         return _error("output_exists","Choose a fresh output directory. Existing files are preserved.")
     except ImportError:
-        return _error("missing_dependency","Check the local bundle and install NumPy for knee_contact.")
+        return _error("missing_dependency","Check the bundle. Install NumPy for knee_contact, NumPy and SciPy for plane_stress and series_contact.")
     except OSError:
         return _error("io_error","Check local bundle files and the output directory parent.")
     except (ValueError, TypeError, ArithmeticError, RecursionError) as e:
