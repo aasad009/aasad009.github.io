@@ -1,0 +1,111 @@
+Frame-to-frame motion and projected surface deformation
+
+Load flow.js in a page or worker. Node can use require("./flow.js").
+Use one tracker per video stream. Supply consecutive RGBA frames with
+constant dimensions, in time order. Use the actual sampled timestamps.
+Create another tracker after a seek, cut, size change or dropped interval.
+
+    const tracker = AtlasFlow.create(width, height, 8)
+    const result = tracker.push(imageData.data, timeInSeconds)
+    for (const p of result.points) {
+      drawVector(p.x - p.u, p.y - p.v, p.x, p.y)
+      if (p.principal !== null) displayStretch(p.x, p.y, p.principal)
+    }
+
+Here drawVector and displayStretch stand for your rendering functions.
+The first push sets the reference and returns dt = 0 and no points.
+Every subsequent push replaces that reference. No frames leave this module.
+
+Coordinates and confidence
+
+The grid spans nx columns and ny rows, spaced by step pixels from the
+integer origin (left, top). These five values are available on both the
+tracker and its result. Pixel centers start at the top left. Positive x
+points right and positive y points down. Positions (x,y) correspond to
+the current frame. Forward displacements (u,v) in pixels connect a match
+in the preceding frame to this position. Multiply coordinates and vectors
+by display size divided by analysis size along each axis to overlay them.
+
+total counts grid sites. valid counts accepted matches, and strain_valid
+counts points with an accepted deformation estimate. Missing matches are
+omitted. Missing estimates on a match are null. Never replace them with
+zero. The dimensionless q score uses texture, normalized correlation and
+agreement of the two tracking directions. Accepted scores range from
+0.18 to 1. A high score does not rule out an ambiguous match and has no
+probabilistic interpretation.
+
+dt is the elapsed time in seconds. speed is the length of the motion
+vector divided by dt, in pixels per second. acceleration is the magnitude
+of the velocity change divided by the difference of interval midpoints,
+in pixels per second squared. It samples the earlier velocity field at the
+matched previous position using bilinear interpolation. It requires at
+least three frames and adequate neighboring coverage. Differentiation can
+amplify jitter, particularly near occlusions and moving edges.
+
+camera_u and camera_v are componentwise medians of the matched vectors,
+in pixels per interval. They are null with fewer than six matches. This
+dominant translation approximates camera motion only if a stationary
+background supplies most matches. A moving crowd, pan with strong
+parallax, zoom or rotation can defeat that assumption. All per-point
+motion values retain camera motion. Subtract the median vector before
+computing a relative speed if that interpretation suits the scene.
+
+Method and deformation definitions
+
+The tracker builds three grayscale scales. It locates previous patches
+from a regular grid in the current image by coarse-to-fine normalized
+correlation. A subpixel Lucas–Kanade refinement uses 9 by 9 patches in
+both directions. Weak two-dimensional texture, poor correlation, clipping
+and inconsistent matches reduce coverage. Keep inter-frame displacements
+small, preferably below ten analysis pixels. A 320-pixel long dimension
+and step of eight are good starting values. Tiny or fast-moving features
+may require higher frame rates.
+
+An iteratively reweighted local affine fit uses up to five by five grid
+points and requires at least six well-distributed neighbors. It rejects
+large residuals and suppresses derivative estimates at discontinuities.
+The displacement gradient B is measured against current coordinates.
+F = inverse(I - B) maps the preceding image to the current one. The
+left stretch V = sqrt(F Fᵀ) separates stretch from rigid rotation.
+The reported dimensionless strain is V - I in the current image axes.
+
+  exx and eyy     normal components
+  exy             tensor shear component
+  principal       larger eigenvalue, signed
+  minor           smaller eigenvalue, signed
+  shear           principal minus minor, maximum engineering shear
+  divergence      exx plus eyy, a stretch trace rather than a rate
+  rotation        polar rotation angle in radians, clockwise positive
+
+A value of 0.01 denotes one percent incremental stretch. These estimates
+describe projected texture changes since the preceding frame. They are
+not cumulative strains. The derivative filter omits extreme deformation
+and ill-conditioned fits, including principal magnitudes above 0.33.
+Motion across different objects or body parts can blend within the local
+fit. Nothing in this tracker recognizes anatomy or separates identities.
+A moving silhouette, clothing, shadows, reflections, perspective, focus
+and motion in depth can all produce apparent strain. A video alone cannot
+establish internal tissue strain, stress, material, force, failure or
+injury. No mechanical properties or physical scale are assumed here.
+
+Synthetic checks
+
+Node checks used 320 by 180 grayscale random texture, a five-point
+smoothing kernel, bilinear resampling, grid spacing eight and 0.05 s
+intervals. These figures are medians over available points.
+
+  Unchanged texture       All 819 points had zero speed.
+  Uniform blank frames    No points were accepted.
+  Unrelated random frames No points were accepted in this sample.
+  Translation (3, -2)     Recovered (3, -2) pixels, 72.11 pixels/s.
+  Shift (2.45, -1.60)     Recovered (2.439, -1.611) pixels.
+  Two moving halves       Left (4, 1), right (-3, -2), recovered exactly
+                          away from the central boundary.
+  Stretch 1.025, 0.99     exx = 0.02497, eyy = -0.00999.
+  Rotation 0.04 rad       Recovered 0.03996 rad, median exx under 0.00002.
+  Successive shifts       (2, -1) then (3, -1) gave 400 pixels/s².
+
+Thirty alternating translated frames took a median 13.5 ms per push in
+one Node run. This excludes video decoding and rendering. Performance and
+accuracy depend on hardware, image content and sampling. The synthetic
+checks do not validate real-world biomechanical inference.
