@@ -1,0 +1,168 @@
+{
+  "audit_date": "2026-12-23",
+  "base_commit": "e5a688e55b0a2251e851ad6f026946cd168916d6",
+  "previous_pr": {
+    "number": 178,
+    "merged": true,
+    "merge_sha": "c9f5c655f6279764a1ef207f972b20855a408273"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "scope": "PI-UNet deposit readiness and neutral scholarly retrieval; ledger only, no new scientific claims.",
+  "primary_records": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2025,
+      "status": "Published",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "full_text_record": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13128257/",
+      "version": "NIHMS2148083; metadata reconfirmed via search; direct PubMed request encountered browser challenge",
+      "next_action": "No duplicate deposit."
+    },
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2026,
+      "status": "Published journal article; subscription version, exclusive license",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "publisher": "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+      "version": "Publisher version is not a deposit candidate. A potential final accepted revision was located in author records; clean accepted manuscript and rights remain to be confirmed.",
+      "full_text_access": "No matching eScholarship record in the ten TinyFish DOI-scoped results; not evidence of definitive absence.",
+      "next_action": "Confirm clean accepted file, coauthor authorization, existing NIHMS/UCPMS deposits, publisher agreement and UC waiver/embargo status before any release."
+    },
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2026,
+      "status": "Preprint; October 14 version, no later publication verified",
+      "database": "PMC",
+      "record": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "version": "bioRxiv, CC BY 4.0 as reported by indexed primary record",
+      "full_text_access": "Prior public record; direct fetch encountered CAPTCHA; no retries.",
+      "next_action": "Retain preprint status."
+    }
+  ],
+  "deposit_readiness": {
+    "status": "prepared_metadata_only_not_deposited",
+    "primary_doi": "https://doi.org/10.1007/s10439-026-04321-4",
+    "journal": "Annals of Biomedical Engineering",
+    "accepted_date": "2026-07-24",
+    "publication_date": "2026-08-02 (prior ledger; live landing page metadata confirms)",
+    "resource_type": "journal article / author accepted manuscript",
+    "policy_sources": [
+      "https://osc.universityofcalifornia.edu/for-authors/open-access-policy/policy-faq/",
+      "https://escholarship.org/ucoapolicies",
+      "https://www.springernature.com/la/open-science/policies/journal-policies"
+    ],
+    "policy_summary": "UC policy may permit repository release without standard embargo if applicable and unwaived. Springer general subscription rules distinguish immediate personally maintained website AAM sharing from 12-month institutional repository embargo; actual signed agreement, UC rights and journal-specific terms must be checked. Do not assign CC license or release date until confirmed.",
+    "conditional_default_embargo_end": "2027-08-02 only if 12-month publisher default applies to first publication date",
+    "access_registry": {
+      "ucpms": {
+        "url": "https://oapolicy.universityofcalifornia.edu",
+        "status": "not authenticated or inspected in this run"
+      },
+      "escholarship": {
+        "url": "https://escholarship.org/ucoapolicies",
+        "status": "public policies verified; deposit account unverified"
+      },
+      "nihms": {
+        "status": "authorized existing deposit check outstanding"
+      }
+    },
+    "next_action": "Use confirmed accepted manuscript only; check NIHMS and UCPMS first to avoid duplication. No account creation, deposit or access changes."
+  },
+  "retrieval": [
+    {
+      "platform": "TinyFish research_paper",
+      "query": "three dimensional voxel-wise hyperelastic parameter inversion from volumetric displacement and boundary force measurements",
+      "target": "10.1007/s10439-026-04321-4",
+      "position": 1,
+      "urls": [
+        "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+        "https://www.nature.com/articles/s41467-026-76509-0",
+        "https://arxiv.org/abs/2601.09660",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9554734/",
+        "https://link.springer.com/article/10.1007/s10237-026-02090-6",
+        "https://link.springer.com/article/10.1007/S11340-020-00607-3",
+        "https://ijadseh.com/index.php/ijadseh/article/view/48",
+        "https://dl.acm.org/doi/abs/10.1145/2010324.1964968",
+        "https://deepblue.lib.umich.edu/items/e9a7ec22-9ce1-4398-adbe-25665bed1fd4",
+        "https://search.proquest.com/openview/e65fdd93c72cc007242234d3d57c051e/1?pq-origsite=gscholar&cbl=2026366&diss=y"
+      ]
+    },
+    {
+      "platform": "TinyFish research_paper",
+      "query": "marine plankton seasonal nutrient cycling ocean chlorophyll",
+      "type": "negative_control",
+      "primary_hits": 0,
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/0079661195000151",
+        "https://www.int-res.com/journals/meps/articles/meps152051",
+        "https://bg.copernicus.org/articles/9/217/2012/",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.4319/lo.1996.41.6.1281",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2022JG006798",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1002/2015GB005276",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lno.10338",
+        "https://scholarlypublishingcollective.org/msup/aehm/article-abstract/4/2/139/170044",
+        "https://link.springer.com/article/10.1007/BF00014586",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/96GB02561"
+      ]
+    },
+    {
+      "platform": "TinyFish web",
+      "query": "\"10.1007/s10439-026-04321-4\" site:escholarship.org",
+      "primary_hits": 0,
+      "urls": [
+        "https://escholarship.org/content/qt8fk7s2qs/qt8fk7s2qs.pdf",
+        "https://escholarship.org/content/qt75t8s344/qt75t8s344.pdf",
+        "https://escholarship.org/content/qt7w1090gf/qt7w1090gf.pdf",
+        "https://escholarship.org/uc/item/25n4r6qh",
+        "https://escholarship.org/content/qt2zq1f1z6/qt2zq1f1z6.pdf",
+        "https://escholarship.org/uc/item/0431q1ws",
+        "https://escholarship.org/uc/item/3dp2k43s",
+        "https://escholarship.org/content/qt47f5x8rn/qt47f5x8rn_noSplash_c78499735a38d5acdd2ce9af026a8ebc.pdf?t=r9ytpm",
+        "https://escholarship.org/uc/item/3q43g91f",
+        "https://escholarship.org/uc/item/6v98k6gg"
+      ]
+    }
+  ],
+  "interpretation": "Different query from earlier runs; no rank trend. Independent AI retrieval unmeasured. OED and Atlas not neutrally retested.",
+  "rendered_page": {
+    "url": "https://amirreza-asadi.com/publications/pi-unet/",
+    "status": "TinyFish returned live content and matching canonical; index,follow directive; DOI and journal metadata observed. Extractor returned only one citation_author; may flatten repeated tags. Raw tag verification needed before changing.",
+    "indexing": "unverified"
+  },
+  "literature_lead": {
+    "url": "https://arxiv.org/abs/2601.09660",
+    "title": "Constitutive parameter inference using physics-based data-driven modeling in full volume datasets of intact and torn rotator cuff tendons",
+    "status": "preprint lead, abstract checked; full text and later publication not verified",
+    "next_action": "Compare measurement assumptions and full-volume inverse inference before citing; no new page or quartile claim."
+  },
+  "secondary_records": "No fresh verification this bounded run; retain prior verified status and unresolved Scholar mappings.",
+  "publication_state": {
+    "ledger": "staged",
+    "public_pages_changed": 0,
+    "deployment": "not performed",
+    "indexing_requests": 0,
+    "indexed": "unmeasured",
+    "deposits": 0
+  },
+  "validation": "JSON round-trip and URL syntax checked; no site changes or build."
+}
