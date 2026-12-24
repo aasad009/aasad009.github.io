@@ -407,7 +407,7 @@ function act(a,b){
    mode=+b.dataset.m;if(!selected||!group(selected))pick();else update();break;
   case 'reset':roi=null;render?.reset();focusSite(group(selected)?selected:(system==='brain'?'Hippocampus':'Medial femoral cartilage'));break;
   case 'prevslice':case 'nextslice':$('z').value=+$('z').value+(a==='prevslice'?-1:1);xyz[axis()]=+$('z').value;pickSlider();break;
-  case 'mountselection':requestedAnchor=null;library('device');break;
+  case 'mountselection':requestedAnchor={id:xyz?'local':'FMA9663'};library('device');break;
   case 'unbox':roi=null;pick();break;
   case 'boxsave':{if(roi){const indices=[];regionVoxels(i=>indices.push(i));save(system+'-box.json',{...maskData(),indices,bounds:roi})}break}
   case 'edit':if(mode===4){if(roi)regionVoxels(i=>ink.add(i));roi=null;mode=system==='brain'?1:2}editor();if(draw)$('count').textContent=fmt(ink.size);break;
@@ -672,6 +672,7 @@ function device(){
  const pos={FMA9663:[72,43],FMA24922:[79,50],FMA24979:[61,81],FMA24967:[61,61],FMA9576:[50,24],FMA24974:[61,72]};
  const anchor=xyz&&vol&&{grid:system,ijk:xyz.slice(),version:vol.id,site:selected||null,bounds:roi,indices:ink.size?[...ink]:undefined};
  if(anchor)anchors.unshift(['local',L('Explorer selection','انتخاب کاوشگر')+' · '+system+' '+(roi?fmt(roiSize):xyz.join(','))]);
+ if(requestedAnchor?.id==='local'&&!anchor)requestedAnchor=null;
  if(requestedAnchor&&!anchors.some(x=>x[0]===requestedAnchor.id))anchors.push([requestedAnchor.id,requestedAnchor.name]);
  const fields=[
  ['mass_kg',L('Mass','جرم'),'kg',.25],
@@ -694,7 +695,8 @@ function device(){
  <div class="actions">${btn('restore',L('Reset example','بازنشانی مثال'))}${btn('skin',L('Skin evidence','داده‌های پوست'))}</div>
  </div><div><div id="hm-analysis"></div><div class="actions">${btn('devicesave',L('Scenario JSON ↓','سناریو JSON ↓'))}${btn('devicecsv',L('Trace CSV ↓','دادهٔ CSV ↓'))}${ext('attachment.py','Python')+ext('device.js','JavaScript')+link(path+'attachment.txt',L('Equations','معادلات'))}</div>
  <div class="note">${L('The anchor records location only. Set effective contact stiffness for the entire pad. All defaults are illustrative. Slip and opening are one-way checks. The model does not update motion after loss of contact or predict skin damage.','محل اتصال فقط برای ثبت موقعیت است. سفتی مؤثر کل پد را وارد کنید. همهٔ مقادیر اولیه فرضی‌اند. لغزش و جدایش یک‌طرفه بررسی می‌شوند. حرکت پس از جدایش و آسیب پوست پیش‌بینی نمی‌شود.')}</div></div></div>`;
- const loc=$('anchor');loc.value=requestedAnchor?.id||(anchor?'local':'FMA9663');
+ const loc=$('anchor');loc.value=requestedAnchor?.id||'FMA9663';
+ loc.onchange=()=>{requestedAnchor={id:loc.value,name:loc.selectedOptions[0].textContent}};
  let output;
  function solve(){
    output=null;
@@ -704,7 +706,7 @@ function device(){
    catch(e){$('analysis').innerHTML=`<div class="note">${L('Check all fields. Mass, stiffness, area and frequency must be positive. Avoid undamped resonance.','همهٔ مقادیر را بررسی کنید. جرم، سفتی، مساحت و بسامد باید مثبت باشند. از تشدید بدون میرایی اجتناب کنید.')}</div>`;return}
    deviceSpec=params;
    output={version:'1.0',kind:'illustrative_one_way_attachment',anchor:loc.value==='local'?anchor:{id:loc.value},params,rows};
-   const p=pos[loc.value],max=k=>Math.max(...rows.map(x=>Math.abs(x[k]))),min=k=>Math.min(...rows.map(x=>x[k]));
+   const p=pos[loc.value]||(loc.value==='local'?(system==='brain'?[50,6]:[61,72]):null),max=k=>Math.max(...rows.map(x=>Math.abs(x[k]))),min=k=>Math.min(...rows.map(x=>x[k]));
    const state=rows.some(x=>x.state==='open')?L('Contact opens','جدایش تماس'):rows.some(x=>x.state==='slip')?L('Friction limit exceeded','عبور از حد اصطکاک'):L('Sticking possible','امکان عدم لغزش');
    const ceiling=Math.max(.01,max('friction_capacity_N'),params.shear_N),path=rows.map((r,i)=>[i+16,143-113*r.friction_capacity_N/ceiling].join(',')).join(' ');
    const y=143-113*params.shear_N/ceiling;
