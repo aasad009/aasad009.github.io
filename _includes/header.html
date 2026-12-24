@@ -35,7 +35,10 @@
     <div class="nav-actions">
       {% if is_fa %}{% assign nav_items = site.data.navigation_fa %}{% else %}{% assign nav_items = site.data.navigation_en %}{% endif %}
       {% capture nav_content %}
-        {% for item in nav_items %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>{% endfor %}
+        {% for item in nav_items %}
+          {% if home and item.url contains '/mechanical-atlas/' %}{% continue %}{% endif %}
+          <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label | escape }}</a>
+        {% endfor %}
       {% endcapture %}
       <div class="nav-links">{{ nav_content }}</div>
       <details class="compact-menu">
