@@ -1,21 +1,28 @@
 // Assemble the reviewed settings and mask separately from trusted local solver code.
 window.AtlasSurfacePython = async function(settings,mask,path='/assets/atlas/v1/') {
-  const {w,h,E_MPa:E,E_range_MPa:range,nu,patch,benchmark}=settings;
+  const {w,h,E_MPa:E,E_range_MPa:range,nu,patch,benchmark,beam=false}=settings;
   if (![w,h].every(n=>Number.isInteger(n)&&n>=19&&n<=1200) || w*h>400000 ||
-      ![nu,E].every(Number.isFinite)||nu<=-1||nu>=.5||E<=0||
+      typeof beam!=='boolean'|| !Number.isFinite(E)||E<=0||
+      (!beam&&(!Number.isFinite(nu)||nu<=-1||nu>=.5))||
       !Array.isArray(range)||range.length!==2||!range.every(Number.isFinite)||
       range[0]<=0||range[0]>E||range[1]<E||
-      typeof patch!=='boolean'||typeof benchmark!=='boolean') throw Error('Invalid surface settings');
-  if (!(mask instanceof Uint8Array)||mask.length!==w*h||!mask.some(Boolean)) throw Error('Select a reference mask');
-  const meta={w,h,E_MPa:E,E_range_MPa:[...range],nu,patch,benchmark};
+      typeof patch!=='boolean'||typeof benchmark!=='boolean'||(beam&&(patch||benchmark))) throw Error('Invalid surface settings');
+  if (!beam&&(!(mask instanceof Uint8Array)||mask.length!==w*h||!mask.some(Boolean))) throw Error('Select a reference mask');
+  // The beam model sees the whole frame. Preserve aspect ratio when increasing resolution.
+  const scale=beam?Math.max(1,320/w,120/h):1;
+  const meta={w:Math.round(w*scale),h:Math.round(h*scale),E_MPa:E,E_range_MPa:[...range],patch,benchmark};
+  if(beam) {
+    if(meta.w*meta.h>400000)throw Error('Unexpected beam aspect ratio');
+    meta.beam=true;
+  } else meta.nu=nu;
   const encoded = bytes => {
     let binary='';
     for(let i=0;i<bytes.length;i+=8192) binary+=String.fromCharCode(...bytes.subarray(i,i+8192));
     return btoa(binary).match(/.{1,96}/g).join('\n');
   };
-  const packed=new Uint8Array(Math.ceil(mask.length/8));
-  mask.forEach((v,i)=>{if(v)packed[i>>3]|=1<<(i%8)});
-  const files=['dic.js','transformer.js','patch.js','movie.js'];
+  const packed=beam?null:new Uint8Array(Math.ceil(mask.length/8));
+  if(!beam) mask.forEach((v,i)=>{if(v)packed[i>>3]|=1<<(i%8)});
+  const files=beam?['beam_weights.js','beam.js','movie.js']:['dic.js','transformer.js','patch.js','movie.js'];
   const scripts=await Promise.all(files.map(async name=>{
     const res=await fetch(path.replace(/\/?$/,'/')+name,{mode:'same-origin',redirect:'error'});
     if(!res.ok) throw Error('Cannot load '+name);
@@ -27,7 +34,7 @@ window.AtlasSurfacePython = async function(settings,mask,path='/assets/atlas/v1/
 const fs=require('node:fs');
 const {settings,indices,times}=JSON.parse(fs.readFileSync('params.json','utf8'));
 const pixels=settings.w*settings.h;
-const mask=new Uint8Array(fs.readFileSync('mask.bin'));
+const mask=settings.beam?null:new Uint8Array(fs.readFileSync('mask.bin'));
 const bytes=fs.readFileSync(0);
 if(bytes.length!==indices.length*pixels*4) throw Error('Unexpected frame count');
 const frames=indices.map((_,j)=>({time:times[j],data:{data:bytes.subarray(j*pixels*4,(j+1)*pixels*4)}}));
@@ -36,8 +43,8 @@ process.stdout.write(JSON.stringify(results));
 `;
   return `#!/usr/bin/env python3
 """Offline surface inference. Python 3.10+, Node.js 18+, FFmpeg and FFprobe.
-Run with a local video matching the exported first-frame mask.
-Example: python surface.py coupon.webm > fields.json
+${beam?'Use an initially straight bright left-clamped cantilever in a dark 8:3 frame.':'Run with a local video matching the exported first-frame mask.'}
+Example: python surface.py ${beam?'beam':'coupon'}.webm > fields.json
 Only trust exports generated from a reviewed local atlas installation.
 """
 
@@ -51,7 +58,7 @@ from tempfile import TemporaryDirectory
 
 SETTINGS = json.loads('${JSON.stringify(meta)}')
 LIMITATIONS = (
-    "Surface estimate only. Assumes a fixed camera, a flat textured specimen and a valid reference mask. "
+    "${beam?'Illustrative axial bending stress proxy for a fixed camera and the specified cantilever geometry only.':'Surface estimate only. Assumes a fixed camera, a flat textured specimen and a valid reference mask.'} "
     "The modulus range excludes tracking and model uncertainty. Synthetic transformer results "
     "are experimental. No internal stress, clinical or safety interpretation."
 )
@@ -83,26 +90,23 @@ def solve(path_to_video):
         timeout=180)
     if len(pixels)!=count*w*h*4:
         raise ValueError("Decoder returned unexpected frame count")
-    packed=base64.b64decode(MASK)
-    mask=bytes((packed[i//8]>>(i%8)) & 1 for i in range(w*h))
     params=dict(settings=SETTINGS, indices=indices, times=stamps)
     with TemporaryDirectory(prefix="atlas-surface-") as temp:
         root=Path(temp)
         (root/"params.json").write_text(json.dumps(params,allow_nan=False),encoding="utf8")
-        (root/"mask.bin").write_bytes(mask)
+        if MASK is not None:
+            packed=base64.b64decode(MASK)
+            (root/"mask.bin").write_bytes(bytes((packed[i//8]>>(i%8)) & 1 for i in range(w*h)))
         (root/"worker.cjs").write_bytes(base64.b64decode(WORKER))
         env={k:v for k,v in os.environ.items() if k.upper() not in ("NODE_OPTIONS","NODE_PATH")}
         frames=json.loads(subprocess.check_output(
             ["node","worker.cjs"],cwd=root,input=pixels,env=env,timeout=240))
     return dict(settings=SETTINGS, frames=frames, limitations=LIMITATIONS,
-                quantity="axial stress proxy" if SETTINGS["patch"] else "maximum in-plane principal stress")
+                quantity="${beam?'axial bending stress proxy':patch?'axial stress proxy':'maximum in-plane principal stress'}")
 
 
-# Reference bit mask, then bundled dic.js, transformer.js, patch.js, movie.js
-# and the Node adapter. Synthetic model weights and code are CC0 1.0.
-MASK = b"""
-${encoded(packed)}
-"""
+# Embedded ${files.join(', ')} and the Node adapter.
+MASK = ${beam?'None':'b"""\n'+encoded(packed)+'\n"""'}
 WORKER = b"""
 ${encoded(new TextEncoder().encode(worker))}
 """

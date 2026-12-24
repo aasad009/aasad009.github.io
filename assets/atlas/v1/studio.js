@@ -45,8 +45,8 @@ function studio({host,file,files=[],connected=false,query='',preset='',draft,all
 python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="_blank">${L('Formulation and checks ↗','روش و آزمون‌ها ↗')}</a></details>
  </div></div><div class="vpanel">
  <div class="over">${L('Prepared case · Initial state','مسئله آماده · حالت اولیه')}</div>
- <h3 id="vs-pose">${L('Model at t = 0','مدل در t = 0')}</h3><div id="vs-method" hidden>${select('methodsel',L('Video analysis','تحلیل ویدیو'),[['dic',L('Track surface strain · DIC','کرنش سطحی · DIC')],['patch',L('Patch transformer · experimental','ترنسفورمر موضعی · آزمایشی')],['fe',L('Forward static simulation','حل ایستای مستقیم')]])}
- <small id="vs-help"></small><a href="${path}dic.txt" target="_blank">DIC ↗</a> <a href="${path}model.txt" target="_blank">${L('Transformer tests','آزمون مدل')} ↗</a></div><div id="vs-summary"></div>
+ <h3 id="vs-pose">${L('Model at t = 0','مدل در t = 0')}</h3><div id="vs-method" hidden>${select('methodsel',L('Video analysis','تحلیل ویدیو'),[['dic',L('Track surface strain · DIC','کرنش سطحی · DIC')],['patch',L('Patch transformer · experimental','ترنسفورمر موضعی · آزمایشی')],['beam',L('Beam transformer · experimental','ترنسفورمر تیر · آزمایشی')],['fe',L('Forward static simulation','حل ایستای مستقیم')]])}
+ <small id="vs-help"></small><div id="vs-beamlinks" hidden><a href="${path}beam_estimate.mp4" target="_blank">${L('Watch comparison','ویدیوی مقایسه')} ↗</a> · <a href="${path}beam.txt" target="_blank">${L('Beam benchmark','آزمون تیر')} ↗</a></div><a href="${path}dic.txt" target="_blank">DIC ↗</a> <a href="${path}model.txt" target="_blank">${L('Transformer tests','آزمون مدل')} ↗</a></div><div id="vs-summary"></div>
  <div id="vs-counts"></div>
  <p id="vs-advice"></p>
  <small id="vs-notice">${L('Calculate uses the displayed assumptions for a static snapshot. Verify scale, thickness and load.','محاسبه برای یک لحظهٔ ایستا از فرض‌های نمایش داده شده استفاده می‌کند. مقیاس، ضخامت و بار را بررسی کنید.')}</small>
@@ -170,20 +170,22 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
  const movie=AtlasMovie.create($('movie'),L);
  let scan=0;
  function backToSetup(){movie.stop();scan++;expose('movie',false);expose('static',true)}
+ const beamMode=()=>!!video&&$('methodsel').value==='beam';
  const inverse=()=>!!video&&$('methodsel').value!=='fe';
  $('methodsel').onchange=()=>{backToSetup();reset();draw()};
  async function runMovie(){
   const ref=frames[0],region=ref.objects[ref.chosen];
   if(!region)throw Error(L('Choose an object in the first frame.','جسم را در فریم نخست انتخاب کنید.'));
-  const mask=region.mask,w=ref.data.width,h=ref.data.height,patch=$('methodsel').value==='patch';
+  const mask=region.mask,w=ref.data.width,h=ref.data.height,beam=beamMode(),patch=$('methodsel').value==='patch';
   if(patch&&!scope.AtlasPatch)throw Error('Patch model unavailable.');
-  const settings={w,h,E_MPa:input('e'),nu:input('nu'),E_range_MPa:[input('lo'),input('hi')],patch,benchmark:preset==='video'||patch,method:patch?'Patch transformer axial stress proxy E × strain. DIC texture and motion filter.':'2D DIC and plane stress. Maximum signed principal stress.',reference_time_s:0,original_size_px:[ref.width,ref.height],width_mm_assumed:input('w'),limitations:'Single-view surface estimate. No inferred prestress. Range varies E only. Unobserved pixels omitted.'};
+  const settings={w,h,E_MPa:input('e'),nu:input('nu'),E_range_MPa:[input('lo'),input('hi')],patch,beam,benchmark:!beam&&(preset==='video'||patch),method:beam?'Paired raw-frame transformer with Euler-Bernoulli field reconstruction. Axial stress proxy E × strain, positive in tension.':patch?'Patch transformer axial stress proxy E × strain. DIC texture and motion filter.':'2D DIC and plane stress. Maximum signed principal stress.',reference_time_s:0,original_size_px:[ref.width,ref.height],width_mm_assumed:input('w'),limitations:'Single-view surface estimate. No inferred prestress. Range varies E only. Unobserved pixels omitted.'};
+  if(beam)settings.limitations='Assumed initially unstressed, uniform left-clamped beam and fixed 8:3 framing. Two end loading modes. Range varies E only. Field values are interpolated. The selected outline is not used.';
   const id=++scan,n=13,rows=[];
   $('solve').disabled=true;
   try{
    for(let i=0;i<n;i++){
     if(scan!==id||!active)return;
-    msg(L('Tracking surface motion ','ردیابی سطح ')+(i+1)+' / '+n);await sleep();
+    msg((beam?L('Estimating bending ','تخمین خمش '):L('Tracking surface motion ','ردیابی سطح '))+(i+1)+' / '+n);await sleep();
     const target=i?await seek(Math.max(0,video.duration-.03)*i/(n-1)):ref;
     if(scan!==id||!active)return;
     rows.push(AtlasMovie.evaluate(ref,target,mask,settings))
@@ -193,6 +195,11 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
    const r=rows.at(-1);
    $('counts').textContent=L('Final sample · ','نمونه پایانی · ')+r.valid+' / '+r.total+L(' accepted patches',' نقطهٔ معتبر')+(r.valid?' · εxx '+(100*r.median_strain).toFixed(3)+'% · '+r.median_MPa.toFixed(3)+' MPa':'');
    $('pose').textContent=L('Video estimate · 13 frames','برآورد ویدیو · ۱۳ فریم');
+   if(beam){
+    const peak=Math.max(...rows.flatMap(f=>f.points.map(p=>Math.abs(p.axial_MPa))));
+    $('counts').textContent=rows.filter(f=>f.valid).length+' / '+rows.length+L(' frames · Peak |σxx| at cell centers ',' فریم · بیشینه قدر مطلق تنش ')+peak.toFixed(3)+' MPa'
+   }
+   msg(beam?L('Select any cell to inspect the local estimate.','برای بررسی برآورد موضعی یک سلول را انتخاب کنید.'):L('Select a surface patch to inspect the estimate.','برای بررسی برآورد یک ناحیه را انتخاب کنید.'));
    movie.show(rows,settings,()=>{backToSetup();draw()});$('movie').scrollIntoView({block:'nearest'})
   }finally{if(active)$('solve').disabled=false}
  }
@@ -236,9 +243,9 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   msg(L('Finding objects…','در حال یافتن اشیا…'));
   if(source&&source.size>256*1024**2)throw Error('Choose a clip under 256 MB.');
   if(source)url=URL.createObjectURL(source);
-  if(source?.type.startsWith('video/')||(!source&&preset==='video')){
+  if(source?.type.startsWith('video/')||(!source&&['video','beam'].includes(preset))){
    video=document.createElement('video');video.muted=true;video.playsInline=true;video.preload='auto';
-   const loaded=onload(video,'loadeddata');video.src=url||path+'coupon.webm';await loaded;
+   const loaded=onload(video,'loadeddata');video.src=url||path+(preset==='beam'?'beam.webm':'coupon.webm');await loaded;
    const duration=video.duration;if(!Number.isFinite(duration)||duration<=0)throw Error('This video cannot be sampled.');
    $('time').max=Math.max(0,duration-.02);
    for(let pct of [0,.35,.64,.93]){if(id!==token)return;frames.push(await seek(pct*duration))}
@@ -257,7 +264,8 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   for(let i=0;i<frames.length;i++)guess(frames[i],i?frames[i-1].objects[frames[i-1].chosen]:null);
   if(url&&!video){URL.revokeObjectURL(url);url=null}
   expose('method',!!video);
-  if(video&&preset==='video'&&!source){set('e',1000);set('lo',800);set('hi',1200)}
+  if(video&&(preset==='beam'||/\b(?:bending beam|cantilever|beam transformer)\b/i.test(qval())))set('methodsel','beam');
+  if(video&&['video','beam'].includes(preset)&&!source){set('e',1000);set('lo',800);set('hi',1200)}
   activeFrame(0);if(draft){applyProposal(draft);draft=null}
  }
 
@@ -303,6 +311,12 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   if(video){
    $('help').textContent=inverse()?L('From the first frame to the last, 13 samples. Use fixed camera, flat specimen and visible texture. The preview mesh is for forward analysis. Video estimates use surface patches.','۱۳ نمونه از فریم نخست تا پایان. دوربین ثابت و نمونهٔ صاف و بافت‌دار لازم است. شبکه برای تحلیل مستقیم است.'):L('Static load case on the selected frame.','بار ایستا روی فریم انتخاب شده.');
    if(inverse())$('summary').textContent=L('Reference frame 0 · Plane stress · No applied force inferred','فریم مرجع صفر · تنش صفحه‌ای · نیروی اعمالی نامشخص')+'\nE '+input('e')+' ['+input('lo')+'–'+input('hi')+'] MPa · ν '+input('nu');
+  }
+  expose('beamlinks',beamMode());
+  if(beamMode()){
+   $('help').textContent=L('Match the demo framing. Bright beam on black, fixed camera, 8:3 video. Start straight at mid-height, from 10% to 90% of the width. The model uses the entire frame.','قاب ویدیو مانند نمونه باشد. تیر روشن روی زمینهٔ سیاه، نسبت ۸ به ۳، دوربین ثابت، طول تیر از ۱۰ تا ۹۰ درصد عرض تصویر در خط میانی.');
+   $('summary').textContent=L('Clamped left · End force and moment · 13 frames','تیر یکسرگیردار · نیرو و گشتاور انتهایی · ۱۳ فریم')+'\nE '+input('e')+' ['+input('lo')+'–'+input('hi')+'] MPa';
+   $('notice').textContent=L('Synthetic benchmark only. The network estimates bending strain. Stress assumes a uniform linear elastic beam. Camera movement invalidates the estimate.','فقط برای آزمون مصنوعی. مدل کرنش خمشی را برآورد می‌کند. تیر الاستیک خطی و همگن فرض می‌شود. حرکت دوربین نتیجه را نامعتبر می‌کند.');
   }
   $('solve').disabled=!activeObj;
  }
@@ -353,7 +367,7 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   for(let k of ['solid','mask','stress','span'])$(k).setAttribute('aria-pressed',k==='solid'?three:k===view);
   expose('img',!three);expose('render',three);expose('orbit',three);
   $('legend').innerHTML=result&&['stress','span'].includes(view)?`0 <i></i> ${Math.max(...plotValues()).toPrecision(4)} MPa · ${view==='span'?'max − min':'von Mises'}`:`<b>■</b> ${L('Fixed','ثابت')} &nbsp; <em>➜</em> ${L('Load','بار')}`;
-  if(inverse())$('legend').textContent=L('t = 0 · Reference surface · Image tracking','سطح مرجع · ردیابی تصویری');
+  if(inverse())$('legend').textContent=beamMode()?L('Full frame · Beam transformer','ترنسفورمر تیر · تصویر کامل'):L('t = 0 · Reference surface · Image tracking','سطح مرجع · ردیابی تصویری');
   $('readout').textContent=three?L('Drag to orbit · Scroll to zoom · Click to inspect','برای چرخش بکشید و برای بررسی کلیک کنید'):L('Select the profile to inspect a point','برای بررسی نقطه روی جسم بزنید');
   let prep;
   $('counts').textContent='';
@@ -363,7 +377,7 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
     if(multi){comboRender(three);for(let id of ['obj','request','case','py'])$(id).disabled=false;return}
     if(unsupported(qval())&&!inverse())throw Error(L('This request exceeds the static model. Revise the description to a supported load case.','این درخواست از مدل ایستا فراتر است. توضیح را اصلاح کنید.'));
     params=values();prep=AtlasSolid.prepare(params);
-    $('counts').textContent=inverse()?L('13 frames · Unknown initial stress · Relative surface estimates','۱۳ فریم · تنش آغازین نامعلوم'):prep.triangles+' '+L('triangles','مثلث')+' · '+prep.nodes+' '+L('nodes','گره')+' · '+L('1 material','۱ ماده')+' · '+prep.support_cells.length+' '+L('fixed','مقید')+' / '+prep.load_cells.length+' '+L('loaded cells','سلول بارگذاری');
+    $('counts').textContent=beamMode()?L('2 strain coefficients · 64 × 8 display grid','۲ ضریب کرنش · شبکه نمایشی ۶۴ در ۸'):inverse()?L('13 frames · Unknown initial stress · Relative surface estimates','۱۳ فریم · تنش آغازین نامعلوم'):prep.triangles+' '+L('triangles','مثلث')+' · '+prep.nodes+' '+L('nodes','گره')+' · '+L('1 material','۱ ماده')+' · '+prep.support_cells.length+' '+L('fixed','مقید')+' / '+prep.load_cells.length+' '+L('loaded cells','سلول بارگذاری');
     for(let id of ['obj','request','case','py'])$(id).disabled=false;
    }catch(e){
     $('solve').disabled=true;expose('img',true);expose('render',false);paintImage();error(e);return
@@ -575,7 +589,7 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   if(inverse()){
    const r=frames[0],a=r.objects[r.chosen];if(!a)throw Error('Select a reference outline first.');
    const patch=$('methodsel').value==='patch';
-   download('surface.py',await AtlasSurfacePython({w:r.data.width,h:r.data.height,E_MPa:input('e'),E_range_MPa:[input('lo'),input('hi')],nu:input('nu'),patch,benchmark:preset==='video'||patch},a.mask,path),'text/x-python');
+   download('surface.py',await AtlasSurfacePython({w:r.data.width,h:r.data.height,E_MPa:input('e'),E_range_MPa:[input('lo'),input('hi')],nu:input('nu'),patch,beam:beamMode(),benchmark:!beamMode()&&(preset==='video'||patch)},a.mask,path),'text/x-python');
   }else download('atlas_solid.py',multi?await AtlasAssemblyPython(config(),path):await AtlasSolidPython(values(),path),'text/x-python');
  }
  click('py',exportPython);

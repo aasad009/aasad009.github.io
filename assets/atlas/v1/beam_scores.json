@@ -1,0 +1,43 @@
+{
+  "parameters": 9972,
+  "training_movies": 1600,
+  "seed": 712311,
+  "units": "Dimensionless strain across 16 top-edge locations, uniform weighting over frames and locations",
+  "validation": {
+    "frame_pairs": 1280,
+    "top_edge_mae": 0.0001248794433195144,
+    "p95_abs": 0.0003893405955750495,
+    "rmse": 0.00018287579587195069,
+    "worst": 0.0013926094397902489,
+    "baseline_mae": 3.943209765338991e-05,
+    "zero_mae": 0.002413942012935877
+  },
+  "independent_test": {
+    "frame_pairs": 1600,
+    "top_edge_mae": 0.00013024607324041426,
+    "p95_abs": 0.00040908297523856163,
+    "rmse": 0.00019373312534298748,
+    "worst": 0.0016523911617696285,
+    "baseline_mae": 3.6964213327649606e-05,
+    "zero_mae": 0.0024298755452036858
+  },
+  "test_with_1px_vertical_camera_motion": {
+    "frame_pairs": 1600,
+    "top_edge_mae": 0.015954691916704178,
+    "p95_abs": 0.03709287941455841,
+    "rmse": 0.019572867080569267,
+    "worst": 0.04451639950275421,
+    "baseline_mae": 0.009007542033276677,
+    "zero_mae": 0.0024298755452036858
+  },
+  "webm": {
+    "frame_pairs": 60,
+    "top_edge_mae": 5.93027361901477e-05,
+    "p95_abs": 0.0001692575606284663,
+    "rmse": 8.180271106539294e-05,
+    "worst": 0.00027886859606951475,
+    "baseline_mae": 3.6057088150894327e-06,
+    "zero_mae": 0.004037642385810614,
+    "max_js_difference_on_same_pixels": 2.157711557516928e-08
+  }
+}
