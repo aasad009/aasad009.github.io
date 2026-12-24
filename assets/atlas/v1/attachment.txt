@@ -1,0 +1,84 @@
+One-axis object attachment | Python 3, standard library
+
+Run this example beside attachment.py. The inputs are illustrative.
+The location is a reference marker, unrelated to parameter selection.
+
+from attachment import Attachment, contact_screen
+from math import pi, sin
+import csv
+
+item = Attachment(mass_kg=2, stiffness_N_m=800, damping_Ns_m=12,
+                  area_mm2=2500, offset_mm=30, tilt_deg=0,
+                  anchor={"id":"FMA24475"})
+t = [i/1000 for i in range(2001)]
+periodic = item.harmonic(3, 2, t)
+print(item.force_range_N(3, 2))
+history = item.tabulated(t, [3*sin(4*pi*s) for s in t])
+rows = contact_screen(history, preload_N=2, shear_N=5, mu=.4,
+                      skin_stiffness_N_m=15000, area_mm2=2500)
+with open("object_history.csv", "w", newline="") as file:
+    w = csv.DictWriter(file, fieldnames=list(rows[0]))
+    w.writeheader()
+    w.writerows(rows)
+
+A browser selection can instead use
+anchor={"grid":"knee","ijk":[52,80,76]}
+Use zero-based x,y,z index order for knee or brain. The module checks
+v1 grid bounds or reference ID format only. Confirm an anatomical ID in
+anatomy.json or inspect a voxel with mechanics.Atlas().voxel(grid,x,y,z).
+The anchor remains on item.anchor. No stiffness or patient data are
+inferred. Model results stay separate from published observations.
+
+Model and signs
+
+Positive is along the attachment axis. tilt_deg measures the angle from
+downward gravity. direction_deg optionally projects supplied base acceleration
+along that axis using its cosine. Both angles default to zero. Supply
+kinematic base acceleration in m/s² without gravity. For object displacement
+relative to its moving base u, the parallel spring and damper give
+
+m u'' + c u' + k u = m(g cos(tilt) − a),   g = 9.80665 m/s²
+force on body F = k u + c u'
+signed nominal pressure_MPa = F / area_mm2
+signed moment_Nm = F × perpendicular offset_mm / 1000
+
+A negative F reverses the transmitted load. A pressure interpretation requires
+a normal axis and uniform area. No spatial stress distribution is calculated.
+The offset reports a moment only. Neither rotation nor body motion is solved.
+
+harmonic(amplitude_m_s2, frequency_hz, times_s, direction_deg=0) uses
+a = A sin(ωt) with projected amplitude A and ω = 2πf, f > 0. Set B=k−mω²,
+C=cω. The periodic solution is mg cos(tilt)/k − mA(B sin(ωt)−C cos(ωt))/
+(B²+C²). It omits free vibration. Forced undamped resonance is rejected.
+force_range_N returns the exact signed extrema over one period.
+
+tabulated(times_s, acceleration_m_s2) requires increasing times and pairs
+of samples. It starts at gravity equilibrium with zero relative velocity.
+Optional keyword arguments initial_extension_m and initial_velocity_m_s
+override this state. Classical RK4 integrates linearly interpolated input
+using substeps ≤ 0.05/max(sqrt(k/m),c/m) seconds. max_step_s can reduce
+this limit. Provide sufficiently dense samples for the motion of interest.
+The two examples differ because the tabulated run includes startup.
+
+Optional contact check
+
+contact_screen(rows, preload_N, shear_N, mu, skin_stiffness_N_m, area_mm2)
+assumes positive force presses into the skin. preload_N adds clamping force
+beyond gravity. shear_N is constant or a signed demand for every sample.
+The function copies each row and adds compression_N = max(0, preload_N+F),
+indentation_mm = 1000 × compression_N / skin_stiffness_N_m, pressure_kPa =
+1000 × compression_N / area_mm2, and friction_capacity_N = mu × compression_N.
+The original pressure_MPa remains signed and excludes extra clamp force.
+States are open at zero compression, slip when absolute shear exceeds capacity,
+and stick possible otherwise. This one-way screen leaves the object trajectory
+unchanged even during separation or slip. It cannot resolve subsequent motion,
+tissue damage, tolerance, comfort or safety. The spring constants are effective
+system inputs and do not establish local tissue properties.
+
+Verification
+
+Run python attachment.py. Tests cover invalid parameters, bounds and times,
+gravity equilibrium, transverse excitation, contact transitions and units.
+With matching initial states at 2 Hz and 3 m/s², the example's analytic
+force range is 9.9813–29.2453 N. The 1 ms tabulated run agrees within
+0.00015 N over two seconds. These are numerical checks only.

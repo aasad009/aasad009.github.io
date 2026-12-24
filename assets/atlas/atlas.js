@@ -28,7 +28,7 @@ async function boot(){
  groups=Object.values(d.groups);
  all=d.observations.map(r=>{const test=d.tests[r.test],src=d.sources[test.source],subject=d.subjects[test.subject],maps=d.mappings.filter(m=>m.test===r.test&&m.voxel_group).map(m=>d.groups[m.voxel_group]);
    return {...r,test,src,subject,maps,site:test.site,series:Object.values(d.series).find(s=>s.observations.includes(r.id))};});
- const tabs={explore:L('Explorer','کاوشگر'),anatomy:L('Body atlas','آناتومی'),data:L('Results','نتایج'),coverage:L('Coverage','پوشش'),gait:L('Gait','گام'),estimate:L('Estimate','برآورد'),papers:indexTitle,downloads:L('Data & API','داده و API')};
+ const tabs={explore:L('Explorer','کاوشگر'),anatomy:L('Body atlas','آناتومی'),data:L('Results','نتایج'),coverage:L('Coverage','پوشش'),gait:L('Gait','گام'),device:L('Attach','اتصال'),estimate:L('Estimate','برآورد'),papers:indexTitle,downloads:L('Data & API','داده و API')};
  $('nav').innerHTML=Object.entries(tabs).map(([k,s])=>btn(k,s)).join('');
  $('work').removeAttribute('aria-live');
  $('work').innerHTML=`
@@ -51,7 +51,7 @@ async function boot(){
      ${btn('reset','↺',`class="reset" aria-label="${L('Reset view','بازنشانی نما')}"`)}
     </div>
     <div id="hm-control"></div>
-    <div class="gridline"><span id="hm-grid"></span>${btn('edit',L('Draw group','رسم گروه'),'id="hm-edit"')}</div>
+    <div class="gridline"><span id="hm-grid"></span>${btn('mountselection',L('Attach object','اتصال شیء'))}${btn('edit',L('Draw group','رسم گروه'),'id="hm-edit"')}</div>
    </div>
   </div>
   <aside>
@@ -76,7 +76,7 @@ async function boot(){
  const hash=location.hash.slice(1);
  let r=hash.startsWith('result=')?byId(hash.slice(7)):null;
  const region=r?.test.system.toLowerCase()||(hash==='knee'?'knee':'brain');
- await load(region==='organoids'?'brain':region,r?.site);
+ await load(!['knee','brain'].includes(region)?'brain':region,r?.site);
  if(r)detail(r);
  else if(hash==='planes'&&vol){mode=4;update()}
  else if(Object.keys(tabs).includes(hash))library(hash);
@@ -328,6 +328,7 @@ function library(which,scroll=true){
  $('title').innerHTML=`<h2>${esc($('nav').querySelector('[aria-pressed=true]').textContent)}</h2>`;
  $('tools').innerHTML='';$('results').innerHTML='';a.oninput=null;
  if(tab==='coverage')return coverage();
+ if(tab==='device')return device();
  if(tab==='gait')return gait();
  if(tab==='estimate')return estimate();
  if(tab==='anatomy')return anatomy();
@@ -378,6 +379,8 @@ function guide(){
  <h2>${release}</h2>
  <p>${L('Version 1.0 links publications, specimens or groups, protocols, observations, load–response series and spatial mappings. Static, dynamic and harmonic inputs have explicit units. No material law is required.','نسخهٔ ۱ شامل منابع، گروه‌ها و نمونه‌ها، پروتکل‌ها، مشاهدات، سری‌های بار و پاسخ و نگاشت مکانی است. ورودی‌های ایستا، پویا و تناوبی واحد مشخص دارند و نیازی به مدل رفتاری نیست.')}</p>
  <div class="actions">${ext('mechanical-atlas-v1.zip',L('Full data & code · ZIP','داده و کد کامل · ZIP'))+ext('atlas.sqlite','SQLite')+ext('atlas.json','JSON')+ext('papers.json',indexTitle+' JSON')+ext('queries.json',L('Searches','جست‌وجوها'))}</div>
+ <h3>${L('Language bindings','کتابخانه‌های برنامه‌نویسی')}</h3>
+ <div class="actions">${ext('atlas.mjs','JavaScript')+ext('atlas.d.mts','TypeScript')+link(path+'javascript.txt',L('JS guide','راهنما'))+ext('atlas_read.R','R')+ext('atlas_read.m','MATLAB')+link(path+'bindings.txt',L('R / MATLAB guide','راهنمای R و متلب'))}</div>
  <h3>${L('Python access','دسترسی با پایتون')}</h3>
  <p>${L('Query a voxel or interpolate within one published loading series. This cannot reconstruct dynamics or predict a specific individual.','یک وکسل را جست‌وجو یا یک سری بارگذاری منتشرشده را درون‌یابی کنید. این روش تاریخچهٔ پویا یا رفتار یک فرد را بازسازی نمی‌کند.')}</p>
  <pre dir="ltr">from mechanics import Atlas
@@ -404,6 +407,7 @@ function act(a,b){
    mode=+b.dataset.m;if(!selected||!group(selected))pick();else update();break;
   case 'reset':roi=null;render?.reset();focusSite(group(selected)?selected:(system==='brain'?'Hippocampus':'Medial femoral cartilage'));break;
   case 'prevslice':case 'nextslice':$('z').value=+$('z').value+(a==='prevslice'?-1:1);xyz[axis()]=+$('z').value;pickSlider();break;
+  case 'mountselection':requestedAnchor=null;library('device');break;
   case 'unbox':roi=null;pick();break;
   case 'boxsave':{if(roi){const indices=[];regionVoxels(i=>indices.push(i));save(system+'-box.json',{...maskData(),indices,bounds:roi})}break}
   case 'edit':if(mode===4){if(roi)regionVoxels(i=>ink.add(i));roi=null;mode=system==='brain'?1:2}editor();if(draw)$('count').textContent=fmt(ink.size);break;
@@ -414,8 +418,8 @@ function act(a,b){
   case 'detail':detail(r);break;
   case 'close':$('popup').close();break;
   case 'more':library('data');$('filter').value=r.site;$('query').value=r.src.doi;list();break;
-  case 'locate':$('popup').close();if(r.test.system==='Organoids'){library('data');$('filter').value=r.site;list();break}library('explore');if(system===r.test.system.toLowerCase())focusSite(r.site);else load(r.test.system.toLowerCase(),r.site);$('lab').scrollIntoView();break;
-  case 'explore':case 'anatomy':case 'estimate':case 'gait':case 'coverage':case 'data':case 'papers':case 'downloads':library(a);break;
+  case 'locate':$('popup').close();if(!['Brain','Knee'].includes(r.test.system)){library('data');$('filter').value=r.site;list();break}library('explore');if(system===r.test.system.toLowerCase())focusSite(r.site);else load(r.test.system.toLowerCase(),r.site);$('lab').scrollIntoView();break;
+  case 'explore':case 'anatomy':case 'estimate':case 'device':case 'gait':case 'coverage':case 'data':case 'papers':case 'downloads':library(a);break;
   case 'method':library('downloads');break;
   case 'clearfilters':library(tab,false);break;
   case 'prev':case 'next':curPage+=a==='prev'?-1:1;list();window.scrollTo(0,0);break;
@@ -523,8 +527,10 @@ async function anatomy(){
    const site=all.find(v=>v.site.toLowerCase()===key)?.site;
    if(target||site){
     panel.insertAdjacentHTML('beforeend',`<div class="related">${btn('openarea',L('View regional results','نتایج ناحیه')+' ↗')}</div>`);
-    panel.querySelector('[data-do="openarea"]').onclick=()=>{library('explore');load(target||all.find(r=>r.site===site).test.system.toLowerCase(),site||(target==='brain'?'Whole brain':'Tibiofemoral joint'))};
+    panel.querySelector('[data-do="openarea"]').onclick=()=>{if(key==='skin'){library('data');$('query').value='skin';list();return}library('explore');load(target||all.find(r=>r.site===site).test.system.toLowerCase(),site||(target==='brain'?'Whole brain':'Tibiofemoral joint'))};
    }else panel.insertAdjacentHTML('beforeend',`<div class="small">${L('No measurement mask linked to this structure.','برای این ساختار ماسک اندازه‌گیری ثبت نشده است.')}</div>`);
+   panel.insertAdjacentHTML('beforeend',`<div class="related">${btn('mount',L('Attach an object here','اتصال شیء در این محل'))}</div>`);
+   panel.querySelector('[data-do="mount"]').onclick=()=>{requestedAnchor=n;library('device')};
    if(hits){panel.insertAdjacentHTML('beforeend',`<div class="related">${btn('seealso',fmt(hits)+' '+L('candidate papers','مقالهٔ پیشنهادی')+' ↗')}</div>`);panel.querySelector('[data-do="seealso"]').onclick=()=>{library('papers');$('query').value=key;list()}}
    if(n.mesh)structureView=window.showStructure($('surface'),n.mesh);
   }
@@ -658,6 +664,62 @@ function multiView(){
   panes.push({a,u,v,w,h,canvas,slider,out,coord});
  }
  refresh(true);
+}
+
+let requestedAnchor=null,deviceSpec=null;
+function device(){
+ const anchors=[['FMA9663',L('Forearm','ساعد')],['FMA24922',L('Wrist','مچ دست')],['FMA24979',L('Lower leg','ساق پا')],['FMA24967',L('Thigh','ران')],['FMA9576',L('Thorax','قفسهٔ سینه')],['FMA24974',L('Knee','زانو')],['FMA7163',L('Skin','پوست')]];
+ const pos={FMA9663:[72,43],FMA24922:[79,50],FMA24979:[61,81],FMA24967:[61,61],FMA9576:[50,24],FMA24974:[61,72]};
+ const anchor=xyz&&vol&&{grid:system,ijk:xyz.slice(),version:vol.id,site:selected||null,bounds:roi,indices:ink.size?[...ink]:undefined};
+ if(anchor)anchors.unshift(['local',L('Explorer selection','انتخاب کاوشگر')+' · '+system+' '+(roi?fmt(roiSize):xyz.join(','))]);
+ if(requestedAnchor&&!anchors.some(x=>x[0]===requestedAnchor.id))anchors.push([requestedAnchor.id,requestedAnchor.name]);
+ const fields=[
+ ['mass_kg',L('Mass','جرم'),'kg',.25],
+ ['stiffness_N_m',L('Mount stiffness','سفتی اتصال'),'N/m',1200],
+ ['damping_Ns_m',L('Damping','میرایی'),'N·s/m',6],
+ ['offset_mm',L('Lever arm','بازوی گشتاور'),'mm',25],
+ ['tilt_deg',L('Tilt from gravity','زاویه با گرانش'),'°',90],
+ ['frequency_hz',L('Drive frequency','بسامد تحریک'),'Hz',2],
+ ['amplitude_m_s2',L('Acceleration','شتاب'),'m/s²',3],
+ ['area_mm2',L('Pad area','مساحت پد'),'mm²',900],
+ ['skin_stiffness_N_m',L('Skin contact stiffness','سفتی تماس پوست'),'N/m',6000],
+ ['preload_N',L('Normal preload','پیش‌بار عمودی'),'N',5],
+ ['shear_N',L('Tangential demand','نیروی مماسی'),'N',2],
+ ['mu',L('Friction coefficient','ضریب اصطکاک'),'μ',.4]];
+ const settings=deviceSpec||Object.fromEntries(fields.map(([k,,,v])=>[k,v]));
+ $('tools').innerHTML=`<p>${L('Mount an object on a reference site or your selected voxels. Change the assumptions to test an elastic mount under sinusoidal motion.','یک شیء را به ناحیهٔ مرجع یا وکسل‌های انتخابی متصل کنید. فرض‌ها را برای آزمودن اتصال کشسان با حرکت سینوسی تغییر دهید.')}</p>`;
+ $('results').innerHTML=`<div class="instrument"><div id="hm-parameters">
+ <label>${L('Mounting location','محل اتصال')}<select id="hm-anchor">${options(anchors)}</select></label>
+ <div class="params">${fields.map(([k,title,u])=>`<label>${title} <bdi>${u}</bdi><input type="number" id="hm-${k}" step="any" min="0" dir="ltr" required value="${settings[k]}"></label>`).join('')}</div>
+ <div class="actions">${btn('restore',L('Reset example','بازنشانی مثال'))}${btn('skin',L('Skin evidence','داده‌های پوست'))}</div>
+ </div><div><div id="hm-analysis"></div><div class="actions">${btn('devicesave',L('Scenario JSON ↓','سناریو JSON ↓'))}${btn('devicecsv',L('Trace CSV ↓','دادهٔ CSV ↓'))}${ext('attachment.py','Python')+ext('device.js','JavaScript')+link(path+'attachment.txt',L('Equations','معادلات'))}</div>
+ <div class="note">${L('The anchor records location only. Set effective contact stiffness for the entire pad. All defaults are illustrative. Slip and opening are one-way checks. The model does not update motion after loss of contact or predict skin damage.','محل اتصال فقط برای ثبت موقعیت است. سفتی مؤثر کل پد را وارد کنید. همهٔ مقادیر اولیه فرضی‌اند. لغزش و جدایش یک‌طرفه بررسی می‌شوند. حرکت پس از جدایش و آسیب پوست پیش‌بینی نمی‌شود.')}</div></div></div>`;
+ const loc=$('anchor');loc.value=requestedAnchor?.id||(anchor?'local':'FMA9663');
+ let output;
+ function solve(){
+   output=null;
+   const params=Object.fromEntries(fields.map(([k])=>[k,$(k).valueAsNumber]));
+   let rows;
+   try{rows=window.AtlasDevice.analyze(params)}
+   catch(e){$('analysis').innerHTML=`<div class="note">${L('Check all fields. Mass, stiffness, area and frequency must be positive. Avoid undamped resonance.','همهٔ مقادیر را بررسی کنید. جرم، سفتی، مساحت و بسامد باید مثبت باشند. از تشدید بدون میرایی اجتناب کنید.')}</div>`;return}
+   deviceSpec=params;
+   output={version:'1.0',kind:'illustrative_one_way_attachment',anchor:loc.value==='local'?anchor:{id:loc.value},params,rows};
+   const p=pos[loc.value],max=k=>Math.max(...rows.map(x=>Math.abs(x[k]))),min=k=>Math.min(...rows.map(x=>x[k]));
+   const state=rows.some(x=>x.state==='open')?L('Contact opens','جدایش تماس'):rows.some(x=>x.state==='slip')?L('Friction limit exceeded','عبور از حد اصطکاک'):L('Sticking possible','امکان عدم لغزش');
+   const ceiling=Math.max(.01,max('friction_capacity_N'),params.shear_N),path=rows.map((r,i)=>[i+16,143-113*r.friction_capacity_N/ceiling].join(',')).join(' ');
+   const y=143-113*params.shear_N/ceiling;
+   $('analysis').innerHTML=`<div class="deviceview"><div class="devicebody"><img src="/assets/atlas/body.svg" alt="">${p?`<i style="left:${p[0]}%;top:${p[1]}%"></i>`:''}</div>
+    <div><small>${esc(loc.selectedOptions[0].textContent)}</small><h3>${state}</h3>
+    <div class="legendtext">${L('Friction capacity','ظرفیت اصطکاک')} <span>${L('Shear demand','نیروی مماسی')}</span></div>
+    <svg viewBox="0 0 410 176" dir="ltr"><g font-size="12" fill="#a1c8d2"><text x="16" y="18">${fmt(ceiling)} N</text><text x="16" y="164">0 s</text><text text-anchor="end" x="376" y="164">${fmt(2/params.frequency_hz)} s</text></g><path d="M16 25 V143 H376" stroke="#588092" fill="none"/><polyline points="${path}" fill="none" stroke="#75efd8" stroke-width="2.4"/><path d="M16 ${y} H376" stroke="#ffbc66" stroke-width="2.2" stroke-dasharray="6 3"/></svg></div></div>
+    <div class="stats">${[[L('Peak mean pressure','اوج فشار میانگین'),max('pressure_kPa'),'kPa'],[L('Peak indentation','اوج فرورفتگی'),max('indentation_mm'),'mm'],[L('Peak absolute mount load','بیشینهٔ قدرمطلق بار'),max('force_N'),'N'],[L('Peak absolute moment','بیشینهٔ قدرمطلق گشتاور'),max('moment_Nm'),'N·m'],[L('Minimum compression','کمترین فشار عمودی'),min('compression_N'),'N'],[L('Minimum friction reserve','کمترین حاشیهٔ اصطکاک'),min('friction_capacity_N')-params.shear_N,'N']].map(([title,a,u])=>`<span>${title}<bdi>${+a.toPrecision(4)} ${u}</bdi></span>`).join('')}</div>`;
+ }
+ $('parameters').oninput=solve;
+ $('results').querySelector('[data-do=restore]').onclick=()=>{deviceSpec=null;device()};
+ $('results').querySelector('[data-do=skin]').onclick=()=>{library('data');$('query').value='skin';list()};
+ $('results').querySelector('[data-do=devicesave]').onclick=()=>{if(output)save('attachment.json',output)};
+ $('results').querySelector('[data-do=devicecsv]').onclick=()=>{if(output)save('attachment.csv',csv([Object.keys(output.rows[0]),...output.rows.map(x=>Object.values(x))]))};
+ solve();
 }
 boot().catch(e=>{$('work').textContent=L('Unable to open the viewer. The files below are available directly.','نمایشگر باز نشد. فایل‌ها را از زیر دریافت کنید.');root.querySelector('.hm-fallback').hidden=false;console.error(e)});
 })();

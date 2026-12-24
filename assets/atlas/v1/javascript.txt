@@ -1,0 +1,72 @@
+Human Mechanical Atlas v1 | Node.js 18+ and modern browsers
+
+Keep atlas.mjs beside atlas.json, knee.gz, brain.gz and contact.json. Keep
+the corresponding attribution and usage notices with these files. No package
+installation or build step is needed. For Node, save the example as demo.mjs
+and run node demo.mjs. In a browser, serve these files over HTTP(S) and use
+a script with type="module". Use a server that serves .mjs as JavaScript.
+Cross-origin access requires the remote server's permission.
+
+import { loadAtlas } from './atlas.mjs'
+const a = await loadAtlas()
+console.log(a.version, a.date, a.scope)
+console.log(a.query({system:'Brain', site:'White matter'}))
+const v = await a.voxel('knee',52,80,91)
+console.log(v.anatomy, v.reference_mm, v.association, v.tests)
+console.table(a.groups('brain'))
+const g = a.group('brain-11-2')
+const indices = await a.indices(g.id)
+console.log(g.site, indices.length, g.observations[0]?.study)
+console.log(a.seriesIds({source:'K14', eligibleOnly:true}))
+const s = a.series('K14-T1-C1')
+console.log(s.axis, s.response, s.eligible, s.exclusions)
+console.log(a.predict(s.id,100,{unit:'N'}))
+console.log(a.simulate(s.id,[67,89,100,134],{unit:'N'}))
+const trial = await a.gait('K17-001')
+console.log(trial.note, trial.source.study, trial.peak_MPa)
+console.log(trial.pressure(52,80))
+
+Opening and selecting
+
+Default and named loadAtlas exports both call Atlas.open(). The default
+directory is that of atlas.mjs. An explicit argument can be a directory,
+atlas.json URL or local Node path. Relative local Node paths resolve from
+the working directory. Browser paths resolve from the module URL. Metadata
+loads first. Volumes and the three-case data load only on first use. Use
+trusted data locations. Browser volume decoding requires DecompressionStream.
+
+query accepts exact filters combined by AND. Use source, site, scale, protocol,
+system, test, quantity, regime, subject, unit or id. group returns the named
+reference region with its anatomy-based study links. indices returns its exact
+reference mask as flat zero-based indices x + nx*(y + ny*z). Membership does
+not register measurements to a specimen or assign material values to voxels.
+
+Prediction limits
+
+The example gives 2.118 mm for 100 N by interpolating the group summary
+from Kiapour et al., DOI 10.1177/0363546513509961. Use the exact published
+unit. On strain axes, 6 means 6 percent. Inputs outside the measured range,
+unsupported series or incorrect units raise RangeError. Simulated inputs
+are independent queries with no time or loading history. Series include
+the original observations, study context, eligibility and exclusions.
+Every prediction has unknown prediction uncertainty. Group SD is not a
+prediction interval. Read module.txt for withheld-point interpolation errors.
+These estimates are unsuitable for clinical or individual predictions.
+
+Peak-load maps
+
+K17-001 is level walking, K17-005 stair descent, K17-006 ramp descent.
+Each case combines an aggregate implanted-knee load and an illustrative
+contact model. No patient-specific stress or gait time history was measured
+by this model. See contact.txt before using the scenarios. base, low and high
+are flattened MPa arrays at i=x+dims[0]*y. The pointwise 5th and 95th
+percentiles quantify sensitivity to the chosen scenarios. They need not
+balance the load and are distinct from percentiles of complete-map peaks.
+pressure(x,y) returns null outside the modeled domain and throws outside
+the grid. A modeled zero is a genuine zero at the reported precision.
+
+TypeScript
+
+For NodeNext or bundler resolution, place a copy of atlas.d.ts named
+atlas.d.mts alongside atlas.mjs. Import from './atlas.mjs' as above.
+Use an ES2022 target and include DOM or Node URL typings.
