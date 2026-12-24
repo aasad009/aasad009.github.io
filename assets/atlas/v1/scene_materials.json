@@ -1,0 +1,51 @@
+[
+  {
+    "id": "stone",
+    "name": "Stone (limestone)",
+    "density_kg_m3": 2643,
+    "source": "TxDOT, Bridge Detailing Guide (April 2022), Table 3-4, p. 3-8 · 165 lb/ft³",
+    "url": "https://ftp.txdot.gov/pub/txdot-info/brg/design/bridge-detailing-guide.pdf#page=41"
+  },
+  {
+    "id": "concrete",
+    "name": "Moderately reinforced concrete",
+    "density_kg_m3": 2403,
+    "source": "TxDOT, Bridge Detailing Guide (April 2022), Table 3-4, p. 3-8 · 150 lb/ft³",
+    "url": "https://ftp.txdot.gov/pub/txdot-info/brg/design/bridge-detailing-guide.pdf#page=41"
+  },
+  {
+    "id": "timber",
+    "name": "Fir timber",
+    "density_kg_m3": 513,
+    "source": "California DIR, Title 8, Subchapter 4, Appendix B, Plate B-3 · 32 lb/ft³",
+    "url": "https://www.dir.ca.gov/Title8/sub4_B.html"
+  },
+  {
+    "id": "steel",
+    "name": "Rolled steel",
+    "density_kg_m3": 7849,
+    "source": "TxDOT, Bridge Detailing Guide (April 2022), Table 3-4, p. 3-8 · 490 lb/ft³",
+    "url": "https://ftp.txdot.gov/pub/txdot-info/brg/design/bridge-detailing-guide.pdf#page=41"
+  },
+  {
+    "id": "brick",
+    "name": "Common brick",
+    "density_kg_m3": 1922,
+    "source": "California DIR, Title 8, Subchapter 4, Appendix B, Plate B-3 · 120 lb/ft³",
+    "url": "https://www.dir.ca.gov/Title8/sub4_B.html"
+  },
+  {
+    "id": "sandstone",
+    "name": "Sandstone",
+    "density_kg_m3": 2355,
+    "source": "TxDOT, Bridge Detailing Guide (April 2022), Table 3-4, p. 3-8 · 147 lb/ft³",
+    "url": "https://ftp.txdot.gov/pub/txdot-info/brg/design/bridge-detailing-guide.pdf#page=41"
+  },
+  {
+    "id": "water",
+    "name": "Water at 4 °C (fluid reference only)",
+    "density_kg_m3": 1000,
+    "source": "TxDOT, Bridge Detailing Guide (April 2022), Table 3-4, p. 3-8 · 62.428 lb/ft³",
+    "url": "https://ftp.txdot.gov/pub/txdot-info/brg/design/bridge-detailing-guide.pdf#page=41"
+  }
+]

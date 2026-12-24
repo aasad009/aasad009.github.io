@@ -145,18 +145,28 @@ root.AtlasInitial=async function(canvas,reviewedCase,assetBase='/assets/atlas/v1
   }
  }
  function orbit(dx,dy){yaw+=dx;pitch=Math.min(1.35,Math.max(.09,pitch+dy));draw()}
- canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);canvas.style.cursor='grabbing'};
+ let locked=false;canvas.onpointerdown=e=>{locked=true;drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);canvas.style.cursor='grabbing'};
  canvas.onpointermove=e=>{if(!drag)return;orbit((e.clientX-drag[0])*.012,(e.clientY-drag[1])*.009);drag=[e.clientX,e.clientY]};
  canvas.onpointerup=canvas.onpointercancel=canvas.onlostpointercapture=()=>{drag=null;canvas.style.cursor='grab'};
- canvas.ondblclick=reset;
+ canvas.ondblclick=()=>{locked=true;reset()};
  canvas.onkeydown=e=>{
-  const k=e.key;
+  locked=true;const k=e.key;
   if(k==='Home')reset();
   else if(k==='+'||k==='-'||k==='='){zoom=Math.max(.6,Math.min(1.65,zoom*(k==='-'?.9:1.1)));draw()}
   else if(['ArrowLeft','ArrowRight','ArrowDown','ArrowUp'].includes(k))orbit(k==='ArrowLeft'?-.15:k==='ArrowRight'?.15:0,k==='ArrowDown'?.1:k==='ArrowUp'?-.1:0);
   else return;
   e.preventDefault()
  };
- reset()
+ reset();
+ if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+  const start=performance.now(),endYaw=yaw,endPitch=pitch;
+  function sweep(now){
+   if(locked||pending.get(canvas)!==id||!canvas.isConnected||!canvas.offsetWidth)return;
+   const f=Math.max(0,1-(now-start)/1750);
+   yaw=endYaw-.88*f*f;pitch=endPitch+.22*f;draw();
+   if(f>0)requestAnimationFrame(sweep)
+  }
+  requestAnimationFrame(sweep)
+ }
 }
 })(globalThis);

@@ -116,6 +116,43 @@ illustrative silhouette only. There is no validated biomechanical response,
 injury assessment or safety recommendation. Obtain permission before
 sharing an image of a person.
 
+Several solid regions in one photograph
+
+For a scene, send exactly one JPEG in frames and add "scenery":true to
+the same POST body. The prompt can be empty. Leave assembly off. This
+draft describes separate visible profiles. It does not model interactions
+or track a single object over time. The bridge uses scenery_prompt.txt.
+An example response for a simple masonry pier is
+
+{
+  "task": "scenery",
+  "regions": [{
+    "object": "Left pier",
+    "outline": [[0.1,0.4],[0.2,0.4],[0.2,0.8],[0.1,0.8]],
+    "material": "brick",
+    "reason": "Staggered rows suggest brick. The base meets the pavement. The facing may conceal another material."
+  }],
+  "assumptions": ["The image does not establish the foundation details."]
+}
+
+The model can return zero to twelve candidate profiles. It is asked to
+omit non-solids and poorly supported or obscured targets. Each outline is
+a simple polygon with 3 to 64 ordered [x,y] pairs normalized by image width
+and height from the upper left. The server checks the keys, labels, point
+ranges and polygon geometry. Inspect the image for overlaps, missed holes,
+occlusions, false edges and support conditions. These checks cannot verify
+the proposed objects, materials or support against the actual scene.
+
+Allowed material IDs are stone, concrete, timber, steel, brick, sandstone
+and unknown. Read the reason for each choice. The density analogues in
+scene_materials.json come from the TxDOT Bridge Detailing Guide, Table
+3-4, and California DIR Appendix B, Plate B-3. See scene_materials.txt
+for the source links and assumptions. Select a suitable material from
+independent evidence before interpreting results. No measurement, load,
+strength, scale or physical property is returned as a case parameter.
+Review the independent base restraints and other idealizations in
+gravity.txt before using the profiles in a self-weight scenario.
+
 Official API references
 
 https://developers.openai.com/api/docs/guides/images-vision
