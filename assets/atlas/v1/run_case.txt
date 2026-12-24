@@ -1,0 +1,80 @@
+Rebuild a mechanical case locally
+
+Unpack the v1 bundle. Save one of the examples below as case.json beside
+run_case.py. From that directory with Python 3.10 or later, run
+
+python run_case.py case.json --out newdir
+
+Use a new directory each time. A knee run requires NumPy, contact.py,
+knee.gz, knee.json, atlas.json and attachment.py. Attachment runs use only
+the Python standard library, attachment.py and anatomy.json for ID lookup.
+The runner reads local data and makes no network requests.
+
+Knee example
+
+{"version":"1.0","kind":"knee_contact","parameters":{"mass_kg":70,"activity":"K17-001"}}
+
+Choose K17-001 for level walking, K17-005 for descending stairs or K17-006
+for descending a ramp. mass_kg scales a published mean peak measured in
+body weights from knee implants. Only a static normal load is applied.
+The geometry is always the projected left tibial reference, regardless
+of any descriptive metadata supplied with the request.
+
+Open knee.vtk in a VTK viewer and color cells by pressure_MPa. The 4,534
+independent spring cells have 18,136 explicit corner points in a flat
+z=0 plane. Each row in cells.csv maps to a polygon, with its center in
+mm, uppermost reference voxel i,j,top_k and top_z_mm, assigned gap,
+foundation stiffness, compression, pressure, pointwise 5th and 95th
+percentiles and baseline force in N. top_z_mm is for anatomical lookup.
+It does not drive the assumed contact geometry. Sum normal_N to verify
+equilibrium. Do not sum percentile maps to infer total load.
+
+scenarios.csv contains all 1,024 settings and their peak pressures.
+results.json reports assigned and recovered forces, support, approach,
+assumed radii, bounded parameter ranges and peak sensitivity.
+The surface model has fixed spring bases and separately load-controlled
+compartments. Its k values are effective stiffness in MPa/mm. Read
+contact.txt for equations and assumptions. With the example above expect
+1,880.9 N and approximately 5.60 MPa peak pressure.
+
+Attachment example
+
+{"version":"1.0","kind":"attachment","anchor":{"id":"FMA9663"},"parameters":{"mass_kg":0.25,"stiffness_N_m":1200,"damping_Ns_m":6,"area_mm2":900,"offset_mm":25,"tilt_deg":90,"amplitude_m_s2":3,"frequency_hz":2,"preload_N":5,"shear_N":2,"mu":0.4,"skin_stiffness_N_m":6000}}
+
+Here mass_kg refers to the object. Use an ID from anatomy.json or an
+anchor such as {"grid":"knee","ijk":[52,80,76]} in zero-based x,y,z
+order. The anchor records location only. A lumped object has one axis
+and no spatial mesh. trace.csv contains 361 samples over two periods.
+The signed pressure_MPa excludes clamp force. pressure_kPa is compressive
+with clamping. results.json uses analytic extrema between samples. The
+example gives about 6.42 kPa maximum nominal compressive pressure.
+sensitivity.csv varies each nonzero input separately by ±20%, including
+angle. Invalid variations are flagged. These choices have no statistical
+calibration. Read attachment.txt for units, conventions and limitations.
+
+Programmatic use
+
+import json
+from pathlib import Path
+from run_case import build_case, run_case
+case = build_case(json.loads(Path("case.json").read_text()))
+result = run_case(case, "another_new_directory")
+
+Only recognized case kinds and exact parameter sets are accepted. All
+example parameters are required. Numeric inputs must be finite and in
+[0, 1e9]. Mass is capped at 1000 kg and tilt at 180 degrees. Mass, area,
+frequency and both stiffnesses must be at least 1e-9 in the indicated
+units. These are software limits, not physiological bounds. The CLI
+rejects files over 2 MB and duplicate keys. It also accepts the older
+illustrative_one_way_attachment with params. The solver drops metadata,
+supplied results and optional selection details beyond the anchor point.
+No strings are evaluated. case.json in the output is the canonical input
+for replay. Both models are illustrative and neither predicts injury.
+
+Reference geometry and licensing
+
+BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+Keep this attribution, the same license and results.json with exported
+anatomical geometry and derived maps. See knee.txt for source geometry
+and adaptation details and https://doi.org/10.18908/lsdba.nbdc00837-000.

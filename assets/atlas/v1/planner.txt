@@ -1,0 +1,63 @@
+Atlas tool planner • English and Persian
+
+The original source, synthetic prompt templates and generated model weights
+in planner.js, train_planner.py, planner.bin and planner.json are dedicated
+to the public domain under CC0 1.0 to the extent permitted by law.
+https://creativecommons.org/publicdomain/zero/1.0/
+This dedication covers the planner only. The atlas datasets, publications
+and training dependencies retain their own terms.
+
+Local inference
+
+Serve the files together on the same local HTTP origin, including localhost.
+Load planner.js as a script. The following reads both local model files once.
+
+    const plan = await window.loadPlanner('/assets/atlas/v1/');
+    const result = plan('Estimate knee pressure while descending stairs');
+
+Adjust the folder path, keeping the trailing slash. Inference needs only
+JavaScript after that first read. No cloud model, CDN, GPU or API key is
+required. Opening a file:// URL may prevent browsers from fetching local
+assets. The planner itself never transmits the prompt.
+
+Model
+
+A small conditional sequence model encodes a set of word and character-trigram
+embeddings. The sum is divided by the square root of feature count, then
+passed through tanh. This initializes a 32-state GRU. Starting with <start>,
+it predicts one token at a time with greedy decoding, ending with <end>.
+The allowed command sequences are listed in planner.json. Only complete
+sequences with a joint probability of at least 0.95 are accepted.
+planner.bin stores 59,821 little-endian float32 values. The weight entries
+in planner.json give zero-based float offsets followed by row-major shapes.
+
+Selectors and tokens
+
+    walk       knee walk solve
+    stairs     knee stairs solve
+    ramp       knee ramp solve
+    attach     device attach solve
+    lookup     evidence lookup
+    unknown    unknown stop
+
+The return object contains intent, tokens and confidence. Confidence is the
+product of the decoder probabilities including the end marker. Rejections
+produce unknown with score zero. A decoded unknown can have a high score.
+This score is uncalibrated and says nothing about biomechanical uncertainty.
+A caller must validate the action and its numerical inputs independently.
+The model cannot generate numerical estimates or validate units. Its input
+features discard numbers and word order. It can confidently misread negation,
+unfamiliar activities, multiple requests and unsupported languages. Always
+display and check the selected task. Never execute an unknown command.
+
+Reproduction
+
+In a working copy run python train_planner.py with PyTorch and NumPy. This
+replaces planner.bin and planner.json. The source includes the generator,
+seed and training procedure. Training used CPU PyTorch 2.16.0 and 3,766
+synthetic prompt pairs, including repetitions. No personal or atlas records
+were used to train this model. Node.js 18+ enables the optional JS check.
+The supplied run matched all 13 separate example prompts in Python and
+JavaScript. Scores matched to within 0.00001. These examples share vocabulary
+with training and serve as smoke tests only. They do not establish accuracy on
+unseen use cases or clinical reliability.

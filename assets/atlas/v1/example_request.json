@@ -1,0 +1,11 @@
+{
+  "action": "solve",
+  "case": {
+    "version": "1.0",
+    "kind": "knee_contact",
+    "parameters": {
+      "mass_kg": 82,
+      "activity": "K17-005"
+    }
+  }
+}
