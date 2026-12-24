@@ -1,0 +1,53 @@
+{% assign fa = false %}{% if page.lang == 'fa' %}{% assign fa = true %}{% endif %}
+{% assign archive = '/research/library/' %}{% if fa %}{% assign archive = '/fa/research/library/' %}{% endif %}
+{% assign local_root = '' %}{% if fa %}{% assign local_root = '/fa' %}{% endif %}
+{% include research-reel.html %}
+<section id="articles" class="latest" aria-labelledby="articles-title">
+  <div class="container">
+    <div class="list-heading">
+      <h2 id="articles-title">{% if fa %}تازه‌ترین یادداشت‌های فنی{% else %}Latest technical articles{% endif %}</h2>
+      <form action="{{ archive | relative_url }}" role="search" class="home-search">
+        <input name="q" type="search" dir="auto" placeholder="{% if fa %}جست‌وجو در کتابخانه{% else %}Search the library{% endif %}" aria-label="{% if fa %}جست‌وجو در کتابخانه{% else %}Search the library{% endif %}">
+        <button type="submit" aria-label="{% if fa %}جست‌وجو{% else %}Search{% endif %}"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button>
+      </form>
+    </div>
+    <div class="latest-grid">{% include library-feed.html count=5 %}</div>
+    <div class="topics-row">
+      <h3>{% if fa %}مرور بر اساس موضوع{% else %}Explore by topic{% endif %}</h3>
+      <a class="shortcut" href="{{ archive | relative_url }}">{% if fa %}همهٔ مطالب ←{% else %}All articles →{% endif %}</a>
+    </div>
+    <div class="topic-links">{% for subject in site.data.library_topics %}
+      <a href="{{ archive | relative_url }}?topic={{ subject.id }}">{{ subject[page.lang] }}</a>
+    {% endfor %}</div>
+    <div class="home-questions">
+      <h3>{% if fa %}پرسش و پاسخ پژوهشی{% else %}Research Q&amp;A{% endif %}</h3>
+      <ul>
+        <li><a href="{{ local_root }}/research/library/questions/oed/">{% if fa %}کدام بارگذاری‌ها شناسایی پارامترها را آسان‌تر می‌کنند؟{% else %}Which loads make material parameters easier to identify?{% endif %}</a></li>
+        <li><a href="{{ local_root }}/research/library/questions/piunet/">{% if fa %}چگونه می‌توان خواص بافت را از تصاویر تغییر شکل برآورد کرد؟{% else %}How can images of deformation reveal tissue properties?{% endif %}</a></li>
+        <li><a href="{{ local_root }}/research/library/questions/atlas/">{% if fa %}کدام مدل‌های رفتاری با داده‌های آزمایش سازگارند؟{% else %}Which material models agree with the measurements?{% endif %}</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="tools" class="home-tools" aria-labelledby="tools-title">
+  <div class="container">
+    <h2 id="tools-title">{% if fa %}ابزارهای تعاملی{% else %}Interactive tools{% endif %}</h2>
+    <div class="tool-list">
+      <a href="{{ local_root }}/research/library/mooney-rivlin-two-test-design-calculator/">
+        <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M4 2v30h40M7 28Q29 26 39 3M7 28Q27 19 40 15"/><circle cx="28" cy="17" r="2.7"/><circle cx="40" cy="15" r="2.7"/></svg>
+        <h3>{% if fa %}ماشین‌حساب مونی–ریولین{% else %}Mooney–Rivlin calculator{% endif %}</h3>
+        <span>{% if fa %}دو آزمون کشش را با توجه به محدودهٔ بارگذاری و نویز مقایسه کنید.{% else %}Compare two stretch tests under different loading limits and noise levels.{% endif %}</span>
+      </a>
+      <a href="{% if fa %}/fa{% endif %}/publications/optimal-experimental-design/#interactive-demo">
+        <svg viewBox="0 0 48 36" aria-hidden="true"><path d="M5 5Q22 50 43 5"/><circle cx="9" cy="14" r="3"/><circle cx="23" cy="27" r="3"/><circle cx="34" cy="21" r="3"/><circle cx="40" cy="11" r="3"/></svg>
+        <h3>{% if fa %}شبیه‌سازی نمونه‌برداری{% else %}Sampling simulation{% endif %}</h3>
+        <span>{% if fa %}نقاط اندازه‌گیری را جابه‌جا کنید و تأثیر آن را بر دقت برآورد پارامترها ببینید.{% else %}Move the measurement points and see how they affect parameter estimates.{% endif %}</span>
+      </a>
+      <a href="/piunet/index.html{% if fa %}?lang=fa{% endif %}">
+        <svg viewBox="0 0 48 36" aria-hidden="true"><path d="m24 2 19 9-19 9-19-9zM5 18l19 9 19-9M5 25l19 9 19-9"/><circle cx="24" cy="11" r="3"/></svg>
+        <h3>{% if fa %}نمایش سه‌بعدی <bdi>PI-UNet</bdi>{% else %}3D PI-UNet viewer{% endif %}</h3>
+        <span>{% if fa %}در مراحل مختلف بازسازی، نقشه‌های پیش‌بینی‌شده را با مقادیر مرجع مقایسه کنید.{% else %}Compare predicted tissue properties with the reference maps at each saved iteration.{% endif %}</span>
+      </a>
+    </div>
+  </div>
+</section>

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/finite-difference-stress-material-jacobian/
+alternate_url: /fa/research/library/finite-difference-stress-material-jacobian/
 lang: en
 dir: ltr
 title: "Checking finite-difference stress–material Jacobians before experimental design"

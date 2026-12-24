@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/contact-onset-compression-calibration/
+alternate_url: /fa/research/library/contact-onset-compression-calibration/
 lang: en
 dir: ltr
 title: "Can contact onset be mistaken for hyperelastic strain stiffening in compression?"
@@ -35,7 +36,7 @@ The formula is for the free-expansion limit at onset, not the post-contact respo
 
 The [published optimal experimental design paper by Asadi and Laksari (2025)](https://doi.org/10.1016/j.jmbbm.2025.107104), coauthored by this site's author, evaluates hyperelastic experiments through stress sensitivities to constitutive parameters. A contact experiment requires specifying the correct observation model for each regime before applying that design principle. The original paper does not validate the contact-onset experiment proposed here.
 
-For a fixed known initial radius R, treat B and μ as unknowns in the simplified example. A measured contact stretch supplies sensitivity to B, because dλc/dB = −2R²/B³, and zero sensitivity to μ. A force measurement at a known pre-contact stretch λ0 < 1 but greater than λc supplies sensitivity to μ, because d|F|/dμ = A0(λ0^(-2) − λ0), and zero sensitivity to B while the free-expansion assumptions hold. Together the two observations have independent local sensitivities. Measuring the transition alone cannot identify μ.
+For a fixed known initial radius R, treat B and μ as unknowns in the simplified example. A measured contact stretch supplies sensitivity to B, because dλc/dB = −2R²/B³, and zero sensitivity to μ. A force measurement at a known pre-contact stretch λ0 < 1 but greater than λc supplies sensitivity to μ, because d&#124;F&#124;/dμ = A0(λ0^(-2) − λ0), and zero sensitivity to B while the free-expansion assumptions hold. Together the two observations have independent local sensitivities. Measuring the transition alone cannot identify μ.
 
 A practical protocol is to measure unloaded specimen and casing dimensions, record synchronized force, axial stretch and radial motion, and use multiple clearances or a contact-free reference test to separate the material response from the transition. Record how contact was detected and its uncertainty; leave a margin around the predicted onset when selecting pre-contact samples. If post-contact data are needed, use a contact-capable forward model and validate against independent radial or contact observations. A contact-onset calibration is not a substitute for a multiaxial constitutive experiment when fitting several parameters.
 

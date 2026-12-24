@@ -1,0 +1,35 @@
+Scene materials • Reference densities for self-weight
+
+Choose a density to explore a loading scenario. A photograph alone does
+not establish material identity, bulk density, internal construction or
+the amount of reinforcement. Replace the starting value with project
+records or a measured mass and volume when available.
+
+For a viaduct, the stone option uses solid limestone as an analogy. Mortar,
+fill, cavities and other types of stone can change the effective density.
+Sandstone gives a second rock scenario. The two values do not establish
+bounds. Concrete assumes stone aggregate and moderate reinforcement.
+Timber uses fir lumber. Wood species and moisture affect density.
+Water is a fluid density reference only. Exclude it from solid regions.
+
+With all other inputs fixed, the linear self-weight model scales stresses
+and reaction forces in proportion to density. A 10% increase in density
+raises stress magnitudes and the support reaction by 10%. The table supplies
+no stiffness, strength, failure threshold or probability distribution.
+
+Sources and conversion
+
+Texas Department of Transportation, Bridge Detailing Guide, April 2022,
+Table 3-4 on printed page 3-8. Entries cover limestone, reinforced concrete,
+rolled steel, sandstone and water at 4 °C.
+https://ftp.txdot.gov/pub/txdot-info/brg/design/bridge-detailing-guide.pdf#page=41
+
+California Department of Industrial Relations, Title 8, Subchapter 4,
+Appendix B, Plate B-3. Entries cover fir lumber and common brick.
+https://www.dir.ca.gov/Title8/sub4_B.html
+
+Each source entry in scene_materials.json preserves the value in lb/ft³.
+Multiply by 16.01846 and round to the nearest kg/m³. The rounding preserves
+the conversion and conveys no additional measurement precision.
+NIST Special Publication 811, Appendix B.9, Mass Divided by Volume.
+https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9

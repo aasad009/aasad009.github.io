@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/residual-degrees-of-freedom-hyperelastic-calibration/
+alternate_url: /fa/research/library/residual-degrees-of-freedom-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Why a full-rank hyperelastic fit may have no residual degrees of freedom"

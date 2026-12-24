@@ -1,0 +1,86 @@
+Full-video overlays • Local batch export
+
+The exported Python file contains the selected settings, the tracking
+module flow.js, field_model.js and a small Node.js adapter. Keep the source
+video on your computer. No API key, npm packages, network connection or
+precomputed segmentation is required.
+
+Requirements
+
+Use Python 3.10 or later with NumPy and Pillow 10.1 or later, Node.js 18 or
+later, FFmpeg with libx264 and FFprobe. Put node, ffmpeg and ffprobe on PATH.
+Run only reviewed exports from a trusted installation. The script executes
+the bundled JavaScript in a temporary folder. Use trusted video files and
+current decoders.
+
+Command line
+
+    python overlay.py clip.webm overlay.mp4 --jsonl fields.jsonl
+
+Omit --jsonl to save only a silent H.264 MP4. Supply new destination names
+in existing writable folders. The script refuses to replace existing files.
+If processing is interrupted, discard any incomplete output. Use a local
+WebM, Matroska, MP4, MOV or AVI video. No audio track is copied.
+
+Python
+
+    from overlay import solve
+    summary = solve("clip.webm", "overlay.mp4", "fields.jsonl")
+    print(summary["frames"], summary["label"])
+
+Processing and interpretation
+
+The program decodes the first video stream throughout its duration at the
+configured constant frame rate. This can repeat or drop source frames.
+Use the original rate when timing matters. Frame zero supplies a reference.
+Every later sample compares with the preceding one. Acceleration requires
+three samples. A persistent worker processes one frame at a time. Output
+video and optional JSONL are streamed to disk. Long JSONL exports can be
+large even though processing memory is bounded.
+
+The tracking image has a maximum dimension of 320 pixels. Overlay video
+uses up to 1,920 pixels on its longest side plus a 64-pixel legend band.
+Narrow videos have side padding. The scale shows the chosen display limits.
+Colors saturate at the endpoints. Raw numerical samples are retained without
+clipping. For display, each supported grid point supplies one color and
+opacity sample. Bilinear interpolation blends opacity-weighted colors and
+support together. Missing nodes are transparent. An isolated sample fades
+to zero within one grid spacing along each axis. The visual smoothing
+cannot recover missing data or establish object boundaries. It leaves the
+JSONL values and sample counts unchanged. The overlay covers tracked
+texture throughout the scene, including different people and background.
+It neither identifies individuals nor assigns points to particular bodies.
+
+The JSONL header contains settings, original and tracking dimensions, scale,
+display limits, label and unit. Each subsequent record contains frame,
+time_s, dt, point counts, camera displacement and points. x,y are current
+tracking-grid coordinates. u,v are forward inter-frame displacement in
+tracking pixels. Raw speed and acceleration are in tracking pixels per
+second and per second squared. The display key contains the selected value
+in the units of the legend, or null if unavailable. display_count counts
+these usable values. The original image scale converts motion magnitudes
+using the ratio of the longest image dimensions.
+
+Speed optionally subtracts the median camera displacement from the tracked
+displacement before dividing by dt. This correction applies only to speed.
+Coherent motion of people can bias that median. These quantities remain
+image-plane motion, without calibration to physical distance.
+
+The field model combines local optical flow and current image colors to
+estimate inter-frame Biot strain in a corotated frame and polar rotation.
+Raw strain components are dimensionless. exy is a tensor shear component.
+Displayed principal strains, divergence, shear and match confidence are
+percentages. Rotation is displayed in degrees, raw values in radians.
+Confidence is a tracking score, not a calibrated error probability.
+Major and minor principal strain, divergence and rotation have symmetric
+color limits. The other scales start at zero.
+
+The provisional von Mises proxy uses an assumed isotropic plane-stress law
+with modulus E in MPa and Poisson ratio nu. Normal stresses use
+E/(1-nu²) times exx+nu*eyy and eyy+nu*exx. Shear stress is E*exy/(1+nu).
+Equivalent stress is sqrt(sx² - sx*sy + sy² + 3*tau²). It describes one
+sample interval only. It cannot recover cumulative stress, prestress,
+internal tissue loads or the individual material properties of multiple
+people. Perspective, occlusion, clothing, camera motion, low texture and
+frame-rate changes can dominate the result. No clinical, injury or safety
+conclusions can be drawn from these overlays.

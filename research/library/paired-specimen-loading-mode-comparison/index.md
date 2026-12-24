@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/paired-specimen-loading-mode-comparison/
+alternate_url: /fa/research/library/paired-specimen-loading-mode-comparison/
 lang: en
 dir: ltr
 title: "Should different loading modes be tested on the same soft-tissue specimen?"

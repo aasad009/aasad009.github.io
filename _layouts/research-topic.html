@@ -2,18 +2,27 @@
 layout: default
 ---
 {% assign is_fa = false %}{% if page.lang == 'fa' %}{% assign is_fa = true %}{% endif %}
-<main class="topic-page">
+<main class="topic-page{% if page.url contains '/research/library/' %} library-article{% endif %}">
   <header class="topic-hero">
-    <canvas id="field"></canvas>
-    <div class="container topic-hero-inner">
+    <div class="container topic-hero-inner reel-heading">
+      <div class="reel-copy">
+      {% if page.url contains '/research/library/' %}
+      {% if is_fa %}<a class="breadcrumb" href="{{ '/fa/research/library/' | relative_url }}">یادداشت‌ها و ابزارها ←</a>{% else %}<a class="breadcrumb" href="{{ '/research/library/' | relative_url }}">← Articles &amp; tools</a>{% endif %}
+      {% else %}
       <a class="breadcrumb" href="{% if is_fa %}{{ '/fa/#research' | relative_url }}{% else %}{{ '/#research' | relative_url }}{% endif %}">{% if is_fa %}← حوزه‌های پژوهشی{% else %}← Research themes{% endif %}</a>
+      {% endif %}
       <p class="topic-kicker">{{ page.kicker }}</p>
       <h1>{{ page.title }}</h1>
       <p class="topic-lede">{{ page.lede }}</p>
       {% if page.topic_terms %}<div class="topic-terms">{% for term in page.topic_terms %}<span>{{ term }}</span>{% endfor %}</div>{% endif %}
+      </div>
+      {% assign fa = is_fa %}{% include compact-reel.html %}
     </div>
   </header>
   <article class="topic-content container">
+    {% if page.url contains '/research/library/' %}{% assign diagram_source = page %}
+    {% if is_fa %}{% assign diagram_source = site.pages | where: 'url', page.alternate_url | first %}{% endif %}
+    {% include graphical-abstract.html doc=diagram_source full=true %}{% endif %}
     {{ content }}
     {% if page.related_pages %}<section class="topic-related"><h2>{% if is_fa %}صفحات مرتبط{% else %}Related pages{% endif %}</h2><div class="topic-related-grid">{% for item in page.related_pages %}<a class="card" href="{{ item.url | relative_url }}"><strong>{{ item.title }}</strong><span>{{ item.description }}</span></a>{% endfor %}</div></section>{% endif %}
   </article>

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/differentiable-fem-versus-stress-residual-inversion/
+alternate_url: /fa/research/library/differentiable-fem-versus-stress-residual-inversion/
 lang: en
 dir: ltr
 title: "Differentiable finite elements versus stress-residual inverse elasticity"

@@ -1,0 +1,120 @@
+Paired-frame transformer • Synthetic coupon experiment
+
+Scope and units
+
+Estimate one dimensionless horizontal engineering strain per frame relative
+to the initial frame. For example, 0.02 means 2% extension. Negative values
+indicate shortening. This is a narrowly trained synthetic experiment. It
+cannot infer tissue properties, forces, local strain, stress or injury.
+It uses two frames at a time without memory of intervening frames.
+
+The input is a bright, fully visible, horizontal rectangular coupon against a
+dark background. Keep the center band within the coupon, with dark margins at
+both ends. Keep the camera fixed and perpendicular. Use a fixed image scale.
+The training distribution covers uniform axial strain between −3% and +3%.
+Camera zoom, cropping, background changes, occlusion, perspective, rotation
+and nonuniform deformation can dominate the signal. There is no calibrated
+confidence estimate or general out-of-distribution detector. Never interpret
+results from arbitrary objects, body parts or people as measurements.
+
+Browser interface
+
+Load transformer.js as a normal script. No network, model download or
+third-party runtime is required once this script is present.
+
+    const strain = AtlasTransformer.predict(first.data, current.data, w, h)
+
+Provide packed RGBA bytes for equally sized frames, row-major, at least
+60 × 20 pixels. Alpha is ignored. For compatibility use opaque frames.
+The browser rejects very low or reversed center-to-edge contrast. Passing
+the contrast check does not guarantee a valid case.
+
+Method
+
+The model learns from raw video frames paired with known strain labels.
+Its fixed front end averages grayscale intensity between 41% and 59% of
+image height and pools the result into 20 equal-width strips. The end
+margins estimate background and the middle half estimates interior intensity.
+Each token contains reference and current strip intensities, their scaled
+difference, horizontal position and squared position. No material properties,
+object mask, force, tracked features or known displacements enter the model.
+
+The learned block uses a 12-channel projection, single-head scaled dot-product
+self-attention across strips, residual connections, a two-layer tanh network
+and pooled scalar readout. Antisymmetrizing the readout in log length ratio
+enforces zero output for identical images and reciprocal length ratios when
+the pair is reversed. A final exponential converts to engineering strain.
+There are 1,321 trainable parameters. The model can rely on silhouette change
+and is not a digital image correlation algorithm.
+
+Data and checks
+
+Seed 41373 generated 2,000 independent five-frame grayscale movies at
+160 × 56 pixels, with 8,000 labeled pairs. All textures are procedural.
+The generator varies width, height, center, speckle texture, brightness,
+noise, rigid displacement and transverse contraction. One tenth of movies
+use zero strain with rigid motion. The other frames use independent strains
+sampled uniformly within ±3%. Training used CPU PyTorch and AdamW for 14
+epochs. No frames from coupon.webm enter training.
+
+Mean absolute errors in dimensionless strain, rounded
+
+Dataset                           Transformer     Zero      Brightness ratio
+400 new movies, 1,600 pairs        0.001525     0.013390      0.001631
+Held-out coupon.webm, 60 frames    0.000253     0.010167      0.000333
+Large shifts and possible crops    0.057595     0.013556      0.079165
+
+The analytic brightness baseline divides the summed normalized intensity
+of the current strips by that of the reference and subtracts one. It is
+competitive. The zero baseline always predicts no change. An additional
+thresholded strip-count baseline is in training_summary.json. The synthetic
+validation 95th percentile absolute error was 0.004088 and the worst error
+was 0.039702. At shifts up to 15% of image width, cropping can invalidate
+the margin estimate. This stress test scored all synthetic pairs in Python
+using a clamped contrast denominator, even those the browser could reject.
+The transformer performed worse than the zero baseline in this test.
+
+The bundled synthetic clip was decoded with FFmpeg using bilinear resizing
+to 360 × 200 RGBA. At zero-based frame i the prescribed strain was
+0.02 × clamp((i − 5)/48, 0, 1). All 60 frames were compared with frame 0,
+including the unchanged reference. Frame 55 produced 0.019613 versus 0.020.
+Maximum absolute clip error was 0.000558. Python and Node predictions
+agreed within 0.0000002. Browser decoding and resampling may differ.
+Frames sharing a reference or texture are correlated. These tests do not
+establish performance on real video.
+
+Reproduction
+
+Keep train_transformer.py, transformer.js and coupon.webm together in a
+writable working copy. Install Python with NumPy and CPU PyTorch, plus
+FFmpeg and Node.js on PATH. From that directory run
+
+    python train_transformer.py --evaluate
+    python train_transformer.py
+
+The first command checks supplied weights. The second rebuilds the training
+set, retrains and replaces the embedded weight block in transformer.js.
+Both regenerate coupon_validation.npz and training_summary.json. The archive
+contains the first 16 validation movies. Load with numpy.load using keys
+gray (16,5,56,160 uint8) and strain (16,4 float32), where strain column 0
+corresponds to the second image relative to the first. The summary includes
+all 60 clip predictions and labels. Numerical results can vary by software
+version.
+
+The original training code, synthetic validation sample, weights and model
+implementation are dedicated under CC0 1.0 to the extent permitted by law.
+https://creativecommons.org/publicdomain/zero/1.0/
+This dedication does not extend to other atlas assets or dependencies.
+
+Reproducible dataset
+
+coupon_tokens.npz contains all normalized transformer projections used in
+training and validation. The arrays train_strips (2000 × 5 × 20) and
+validation_strips (400 × 5 × 20) hold the first and four loaded frames.
+The train_strain and validation_strain arrays hold four signed dimensionless
+axial strains per video relative to frame zero. Use build_tokens.py to
+reproduce these arrays. coupon_validation.npz contains 16 validation
+sequences at image resolution. The generator movies(100, SEED + i) in
+train_transformer.py recreates training batches for i = 0, 100, ... 1900.
+The separate validation generator uses offset 100000. Use the full bundle
+to reproduce evaluation, including the JavaScript template and weights.

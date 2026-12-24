@@ -1,0 +1,28 @@
+<section id="film-example" class="container film-example" aria-labelledby="film-heading">
+  {% if is_fa %}
+  <h2 id="film-heading">چرا با تغییر بارگذاری، پیش‌بینی‌ها از هم فاصله می‌گیرند؟</h2>
+  <p>در این مثال شبیه‌سازی‌شده، هر سه مدل به همان ۱۱ نقطهٔ تنش اسمی در کشش تک‌محوره برازش شده‌اند. نسبت کشش از ۱ تا ۱٫۵ تغییر می‌کند. در تمام نقاط، خطای هر سه مدل کمتر از حد مجاز ۰٫۴۰ کیلوپاسکال است. پس این آزمایش به‌تنهایی برای انتخاب یک مدل کافی نیست.</p>
+  <p>این بار نمونه را در دو راستای عمود بر هم، به یک اندازه و در هر راستا ۵۰٪ می‌کشیم. با ثابت نگه‌داشتن پارامترها، تنش اسمی پیش‌بینی‌شده در هر راستا به مدل انتخابی بستگی دارد.</p>
+  {% else %}
+  <h2 id="film-heading">Why do the predictions separate?</h2>
+  <p>We fitted three models to the same 11 simulated uniaxial stress measurements, from stretch 1.00 to 1.50. All three stay within ±0.40 kPa at every point. At that tolerance, the first test alone cannot distinguish them.</p>
+  <p>Now stretch the same specimen by 50% along two perpendicular axes. Keeping the fitted parameters fixed gives three different predictions for the nominal stress along each axis.</p>
+  {% endif %}
+  <table>
+    <caption>{% if is_fa %}تنش اسمی بر حسب کیلوپاسکال{% else %}Nominal stress in kPa{% endif %}</caption>
+    <thead><tr>{% if is_fa %}<th scope="col">مدل</th><th scope="col">بیشترین قدر مطلق خطا در کشش تک‌محوره</th><th scope="col">پیش‌بینی در کشش دومحورهٔ برابر</th>{% else %}<th scope="col">Model</th><th scope="col">Largest absolute error in uniaxial tension</th><th scope="col">Predicted stress in equibiaxial tension</th>{% endif %}</tr></thead>
+    <tbody>
+      <tr><th scope="row"><bdi>Neo-Hookean</bdi></th>{% if is_fa %}<td>۰٫۳۹۱</td><td>۱۱٫۴۶</td>{% else %}<td>0.391</td><td>11.46</td>{% endif %}</tr>
+      <tr><th scope="row"><bdi>Yeoh</bdi></th>{% if is_fa %}<td>۰٫۰۴۸</td><td>۱۶٫۳۷</td>{% else %}<td>0.048</td><td>16.37</td>{% endif %}</tr>
+      <tr><th scope="row"><bdi>Mooney–Rivlin</bdi></th>{% if is_fa %}<td>۰٫۰۲۳</td><td>۲۳٫۹۷</td>{% else %}<td>0.023</td><td>23.97</td>{% endif %}</tr>
+    </tbody>
+  </table>
+  <details>
+    <summary>{% if is_fa %}داده‌ها و فرض‌های این مثال{% else %}Data and assumptions behind the film{% endif %}</summary>
+    {% if is_fa %}
+    <p>در این مثال آموزشی، ماده همسانگرد و تراکم‌ناپذیر و تغییر شکل یکنواخت است. داده‌ها با مدل مونی–ریولین و ضرایب <bdi>C₁₀ = 2</bdi> و <bdi>C₀₁ = 3</bdi> کیلوپاسکال در گام‌های کشش ۰٫۰۵ تولید و به نزدیک‌ترین مضرب ۰٫۰۵ کیلوپاسکال گرد شده‌اند. هر مدل را جداگانه با روش کمترین مربعات برازش کرده‌ایم. این اعداد فقط به سه برازش ویدئو مربوط‌اند و نتایج اصلی پیش‌چاپ را گزارش نمی‌کنند.</p>
+    {% else %}
+    <p>This illustration assumes homogeneous deformation of an isotropic, incompressible material. We generated the data with Mooney–Rivlin coefficients C₁₀ = 2 and C₀₁ = 3 kPa at stretch increments of 0.05, rounded the stresses to the nearest 0.05 kPa, then fitted each model separately by least squares. These values describe the three fits in the film. The preprint addresses the broader set of compatible model families.</p>
+    {% endif %}
+  </details>
+</section>

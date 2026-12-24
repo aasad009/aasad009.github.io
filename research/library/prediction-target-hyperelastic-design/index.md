@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/prediction-target-hyperelastic-design/
+alternate_url: /fa/research/library/prediction-target-hyperelastic-design/
 lang: en
 dir: ltr
 title: "Prediction-target experimental design for hyperelastic calibration"

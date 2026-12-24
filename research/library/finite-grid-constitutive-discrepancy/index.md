@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/finite-grid-constitutive-discrepancy/
+alternate_url: /fa/research/library/finite-grid-constitutive-discrepancy/
 lang: en
 dir: ltr
 title: "Can a finite deformation grid certify hyperelastic agreement?"
@@ -26,15 +27,15 @@ Choose two energies, in kPa:
 - Neo-Hookean: W = 5(I₁ − 3), giving τ_NH = 10γ.
 - Second-order Yeoh: W = 4(I₁ − 3) + 0.5(I₁ − 3)², giving τ_Y = 8γ + 2γ³.
 
-Both predict the same shear stress at γ = 0 and γ = 1. But their signed difference is d(γ) = 2γ³ − 2γ. Its derivative is d′(γ) = 6γ² − 2. The largest absolute difference occurs at γ = 1/√3, where |d| = 4/(3√3) ≈ 0.769800 kPa.
+Both predict the same shear stress at γ = 0 and γ = 1. But their signed difference is d(γ) = 2γ³ − 2γ. Its derivative is d′(γ) = 6γ² − 2. The largest absolute difference occurs at γ = 1/√3, where &#124;d&#124; = 4/(3√3) ≈ 0.769800 kPa.
 
 With an illustrative tolerance of 0.5 kPa, endpoint sampling would accept the two responses as close, even though their continuous maximum exceeds the tolerance. An intermediate measurement at γ = 0.5 gives a discrepancy of 0.75 kPa and is already a counterexample.
 
 ## A two-sided decision rule from a derivative bound
 
-Let M be the maximum absolute discrepancy on a grid that includes the endpoints, with largest adjacent spacing h. If |d′(γ)| ≤ L throughout the domain, every point is within h/2 of a sample. The mean-value inequality gives
+Let M be the maximum absolute discrepancy on a grid that includes the endpoints, with largest adjacent spacing h. If &#124;d′(γ)&#124; ≤ L throughout the domain, every point is within h/2 of a sample. The mean-value inequality gives
 
-**M ≤ max over the continuous domain of |d| ≤ M + Lh/2.**
+**M ≤ max over the continuous domain of &#124;d&#124; ≤ M + Lh/2.**
 
 This provides three possible outcomes at a specified threshold ε:
 

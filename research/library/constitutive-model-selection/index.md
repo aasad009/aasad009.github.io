@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/constitutive-model-selection/
+alternate_url: /fa/research/library/constitutive-model-selection/
 lang: en
 dir: ltr
 title: "Hyperelastic constitutive model selection and adequacy"

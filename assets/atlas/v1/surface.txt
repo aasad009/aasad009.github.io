@@ -1,0 +1,67 @@
+Video surface inference • Local Python export
+
+Use a trusted installation of the atlas. Check the material inputs and
+export the Python script. The original video is supplied separately.
+Keep its framing and orientation. Re-export if the specimen or crop changes.
+
+For digital image correlation (DIC) and the patch model, select a reference
+object in the first image. The export embeds its binary mask, settings,
+dic.js, transformer.js, patch.js and movie.js.
+
+For the bending beam transformer, the export embeds beam_weights.js,
+beam.js and movie.js. It uses the whole frame and ignores any mask. Use
+a fixed camera and a bright, initially straight cantilever clamped at the
+left end on a dark background.
+Use an image aspect ratio near 8:3. At frame zero the visible beam spans
+10% to 90% of the image width, has height one sixth of the image height
+and is centered vertically. Image y increases downward. If the reviewed
+dimensions are small, the export scales them proportionally to at least
+320 × 120 pixels. Upsampling cannot restore missing detail.
+
+The script requires Python 3.10+, Node.js 18+, FFmpeg and FFprobe on PATH.
+It does not require npm packages, NumPy or an API key. Use a local regular
+video file in a WebM, Matroska, MP4, MOV or AVI container with timestamps.
+Run the following if you saved the script as surface.py.
+
+    python surface.py coupon.webm > fields.json
+
+For an export created with the bending beam model, use the beam video.
+
+    python surface.py beam.webm > bending_fields.json
+
+Or call the function from Python in the script directory.
+
+    from surface import solve
+    result = solve("coupon.webm")
+    for row in result["frames"]:
+        print(row["time"], row["valid"], row["median_MPa"])
+
+The command writes JSON to stdout. The caller chooses whether to redirect
+it to a new file. No images are uploaded. FFprobe inspects frame times and
+FFmpeg decodes the first frame and twelve additional evenly spaced frame
+indices, including the last. Short clips use every available frame. Frames
+are resized with bilinear interpolation, then compared to frame zero.
+Browser video seeking, resampling and variable frame rates can give slightly
+different results. The script unpacks its embedded JavaScript worker and
+any mask in a temporary folder. It does not install or fetch executable code.
+Inspect scripts before running them. Only use trusted media and up-to-date
+decoders. The export is intended for short clips.
+
+Each result includes the frame index, relative time in seconds, accepted
+point count and individual point data. Coordinates and displacements are
+in resized pixels. Strains are dimensionless. Pressures or stresses use MPa.
+Read the quantity field before interpreting principal_MPa. DIC returns
+maximum in-plane principal stress under a linear plane-stress assumption.
+The patch model returns an axial E times strain proxy. The bending beam
+model returns an axial bending stress proxy. Its quality field is null
+because it has no DIC correlation score. The optional transformer_strain
+value is a separate whole-coupon estimate in non-beam modes. If no points
+are accepted, the field is unavailable. Never interpret missing points as
+zero stress.
+
+Assume a fixed camera and a valid stress-free reference. DIC and patch
+inference require a textured planar sample. Range estimates vary only
+the supplied modulus. Neither tracking error nor model mismatch is
+included. The synthetic transformer models
+have no general real-video validation. See dic.txt, model.txt and patch.txt
+for individual assumptions and tests.

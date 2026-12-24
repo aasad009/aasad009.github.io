@@ -1,0 +1,155 @@
+{
+  "dims": [
+    180,
+    180,
+    180
+  ],
+  "spacing": [
+    0.625,
+    0.625,
+    0.625
+  ],
+  "affine": [
+    [
+      0.625,
+      0,
+      0,
+      20
+    ],
+    [
+      0,
+      0.625,
+      0,
+      20
+    ],
+    [
+      0,
+      0,
+      0.625,
+      348.75
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "labels": {
+    "1": "Femur",
+    "2": "Tibia",
+    "3": "Fibula",
+    "4": "Patella",
+    "5": "Medial femoral articular region",
+    "6": "Lateral femoral articular region",
+    "7": "Medial tibial articular region",
+    "8": "Lateral tibial articular region",
+    "9": "Medial joint space",
+    "10": "Lateral joint space"
+  },
+  "initial": [
+    52,
+    80,
+    91
+  ],
+  "anchors": {
+    "1": [
+      56,
+      82,
+      127
+    ],
+    "2": [
+      71,
+      82,
+      49
+    ],
+    "3": [
+      151,
+      59,
+      48
+    ],
+    "4": [
+      96,
+      136,
+      109
+    ],
+    "5": [
+      52,
+      80,
+      91
+    ],
+    "6": [
+      120,
+      80,
+      99
+    ],
+    "7": [
+      52,
+      80,
+      76
+    ],
+    "8": [
+      120,
+      80,
+      82
+    ],
+    "9": [
+      52,
+      80,
+      84
+    ],
+    "10": [
+      120,
+      80,
+      90
+    ]
+  },
+  "axis": [
+    "left",
+    "anterior",
+    "superior"
+  ],
+  "units": "mm",
+  "order": "C, z y x, x fastest",
+  "format": "gzip, two consecutive uint8 arrays, grayscale then label map",
+  "name": "Left knee · BodyParts3D",
+  "modality": "Voxelized surface anatomy",
+  "side": "left",
+  "attribution": "BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan",
+  "license": "CC BY-SA 2.1 JP",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+  "source": "https://doi.org/10.18908/lsdba.nbdc00837-000",
+  "publication": "https://doi.org/10.1093/nar/gkn613",
+  "stlRepository": "https://github.com/Kevin-Mattheus-Moerman/BodyParts3D",
+  "version": "3.0 (20110915)",
+  "sources": [
+    {
+      "name": "left femur",
+      "file": "FMA24475.stl",
+      "gitBlob": "665670a8bc085616d5ed9da7f4789f1af8e1dd8b",
+      "triangles": 13202
+    },
+    {
+      "name": "left tibia",
+      "file": "FMA24478.stl",
+      "gitBlob": "b9270774fac7ef3761727b8240685c0906660af4",
+      "triangles": 6822
+    },
+    {
+      "name": "left fibula",
+      "file": "FMA24481.stl",
+      "gitBlob": "c7ae15a6db9d5716c3405771a2861f4c571b62c1",
+      "triangles": 4544
+    },
+    {
+      "name": "left patella",
+      "file": "FMA24487.stl",
+      "gitBlob": "5e12c86b298d46138441d0f325a9aafcdc8be360",
+      "triangles": 1338
+    }
+  ],
+  "reference": "One male anatomical model. Bone surfaces were reflected along y and rasterized on an isotropic grid. Display intensities are synthetic. No CT, MRI, material map, or subject-level correspondence with the evidence records is implied.",
+  "locatorNote": "Labels 5–8 indicate shallow portions of opposing bone surfaces. Labels 9–10 mark the intervening space. These are geometric search regions, with no segmented cartilage, meniscus, or ligament. Evidence refers to named structures in other studies.",
+  "graySteps": 3,
+  "compressedSHA256": "107daf425d2daa9642d236a0669ed4934d61eb7938677a38798fd1b87c304beb"
+}

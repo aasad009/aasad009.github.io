@@ -1,0 +1,108 @@
+{
+  "version":"1.0",
+  "interface":"One UTF-8 JSON object to atlas_agent.request(payload) or python atlas_agent.py on stdin. Output is {ok,action,result} or {ok:false,error:{code,message}}.",
+  "actions":{
+    "capabilities":{"required":[],"optional":[],"returns":"Operations, units, supported environments, measured sites and quantities"},
+    "anchors":{"required":["query"],"optional":["limit","offset"],"returns":"Anatomical reference ID and name matches"},
+    "lookup":{"required":["site"],"optional":["quantity","limit","offset"],"returns":"Published observations, subjects, provenance and spatial support. Exact names, case insensitive."},
+    "build":{"required":["case"],"optional":["use_defaults"],"returns":"Canonical case, applied defaults, assumptions and geometry"},
+    "validate":{"required":["case"],"optional":[],"returns":"Checked complete model inputs. No solve or implicit defaults."},
+    "solve":{"required":["case"],"optional":[],"returns":"Checked case, assumptions, solver output and uncertainty. Optional new folder through trusted --out only."}
+  },
+  "pagination":{"limit_default":20,"limit_max":100,"offset_default":0},
+  "kinds":{
+    "series_contact":{
+      "case_fields":["version","kind","parameters"],
+      "environment":"Two to four reviewed masks in guided quasi-static series compression. Requires NumPy and SciPy.",
+      "required":["bodies","axis","mode","contact_stiffness_N_mm"],
+      "parameters":{
+        "bodies":{"type":"array","minItems":2,"maxItems":4,"meaning":"List of plane_stress parameter objects. Component support, load, angle, control mode and force are replaced by the series compression model."},
+        "axis":{"enum":["x","y"]},
+        "mode":{"enum":["force","displacement"]},
+        "force_N":{"unit":"N","meaning":"Positive total compressive force for force control"},
+        "force_range_N":{"unit":"N","meaning":"Optional nonnegative interval bracketing force_N under force control"},
+        "displacement_mm":{"unit":"mm","meaning":"Positive total compressive travel for displacement control"},
+        "contact_stiffness_N_mm":{"unit":"N/mm","meaning":"Positive stiffness of every scalar interface"},
+        "metadata":{"type":"object","meaning":"Optional inert JSON provenance"}
+      },
+      "assumptions":["Each component is a single homogeneous plane-stress object. All share one compressive resultant.","For x, clamp each left edge and push from the right. For y, clamp each bottom edge and push from above.","One linear normal spring at each interface. Closed and aligned throughout."],
+      "uncertainty":"Independent modulus and thickness intervals. Fixed interface stiffness. Under displacement control the common force depends on the same thicknesses as local stress.",
+      "limits":["No contact search, separation, sliding, local pressure reconstruction or inertia.","Individual object files use local coordinate systems. Relative placement is not inferred."],
+      "files":["assembly.json","body_1/ through body_N/ with plane_stress exports"]
+    },
+    "plane_stress":{
+      "case_fields":["version","kind","parameters"],
+      "environment":"Static flat object from a reviewed binary mask. Requires NumPy and SciPy.",
+      "required":["nx","ny","mask","dx_mm","thickness_mm","E_MPa","nu","mode","angle_deg"],
+      "conditional":["Use a positive force_N for force or a positive displacement_mm for displacement. The inactive load is ignored.","Specify support and load sides or override each by its normalized [x,y] point, support_xy or load_xy. Patches must be disjoint.","Optional low/high pairs must contain their nominal inputs. Omitted intervals are fixed for that scenario."],
+      "parameters":{
+        "nx":{"type":"integer","min":2,"max":80},
+        "ny":{"type":"integer","min":2,"max":80},
+        "mask":{"type":"array","meaning":"nx*ny binary integers, row-major, upper left origin, one edge-connected object without point-only corners"},
+        "dx_mm":{"unit":"mm","min":1e-09,"max":1000000000.0},
+        "thickness_mm":{"unit":"mm","min":1e-09,"max":1000000000.0},
+        "E_MPa":{"unit":"MPa","min":1e-09,"max":1000000000.0},
+        "nu":{"unit":"1","min":-0.999999999,"max":0.499999999},
+        "mode":{"enum":["force","displacement"]},
+        "angle_deg":{"unit":"degree","min":-1000000000.0,"max":1000000000.0,"meaning":"Clockwise from right, 90 down"},
+        "force_N":{"unit":"N","min":0,"max":1000000000.0,"nullable":true},
+        "displacement_mm":{"unit":"mm","min":0,"max":1000000000.0,"nullable":true},
+        "force_range_N":{"unit":"N","pair":true,"min":0,"max":1000000000.0,"nullable":true},
+        "E_range_MPa":{"unit":"MPa","pair":true,"min":1e-09,"max":1000000000.0,"nullable":false},
+        "thickness_range_mm":{"unit":"mm","pair":true,"min":1e-09,"max":1000000000.0,"nullable":false},
+        "support":{"enum":["left","right","top","bottom"],"nullable":true},
+        "support_xy":{"unit":"grid fraction","min":0,"max":1,"pair":true,"nullable":true},
+        "load":{"enum":["left","right","top","bottom"],"nullable":true},
+        "load_xy":{"unit":"grid fraction","min":0,"max":1,"pair":true,"nullable":true},
+        "metadata":{"type":"object","meaning":"Optional inert JSON provenance. No files, paths, instructions or mechanical inputs are read from it."}
+      },
+      "assumptions":["Uniform isotropic linear elasticity with one thickness. Two triangles per active cell, small strains, plane stress.","Clamp support patch. Apply total force over selected edges or translate load patch in the specified direction.","Each frame is static. Dimensions, materials, masks and boundary conditions must already have been reviewed."],
+      "uncertainty":"Stress scales with force divided by thickness or, in displacement control, with modulus. Input envelope only. No probabilities.",
+      "limits":["A silhouette provides no measured depth, hidden anatomy, constitutive behavior or loads.","Peak stress may be dominated by mesh and support singularities. No clinical or safety validation."],
+      "files":["result.json","object.stl","profile.dxf","stress.glb","cells.csv","stress.vtk"]
+    },
+    "attachment":{
+      "case_fields":["version","kind","anchor","parameters"],
+      "environment":"An attached object on a prescribed harmonic base with gravity and a uniform contact pad.",
+      "anchor":{"alternatives":[{"id":"FMA9663"},{"grid":"knee","ijk":[52,80,76]}],"grids_xyz":{"knee":[180,180,180],"brain":[91,109,91]},"index_base":0},
+      "parameters":{
+        "mass_kg":{"unit":"kg","meaning":"Object mass","min":1e-9,"max":1000},
+        "stiffness_N_m":{"unit":"N/m","meaning":"Mount spring stiffness","min":1e-9,"default":1200},
+        "damping_Ns_m":{"unit":"N s/m","meaning":"Viscous damping","default":6},
+        "area_mm2":{"unit":"mm²","meaning":"Pad area","min":1e-9,"default":900},
+        "offset_mm":{"unit":"mm","meaning":"Perpendicular moment arm","default":25},
+        "tilt_deg":{"unit":"degree","meaning":"Axis angle to gravity","max":180,"default":90},
+        "amplitude_m_s2":{"unit":"m/s²","meaning":"Peak axial base acceleration","default":3},
+        "frequency_hz":{"unit":"Hz","meaning":"Base frequency","min":1e-9,"default":2},
+        "preload_N":{"unit":"N","meaning":"Additional clamp compression","default":5},
+        "shear_N":{"unit":"N","meaning":"Constant tangential demand","default":2},
+        "mu":{"unit":"1","meaning":"Coulomb coefficient","default":0.4},
+        "skin_stiffness_N_m":{"unit":"N/m","meaning":"Effective normal contact spring","min":1e-9,"default":6000}
+      },
+      "assumptions":["One axial mass with a parallel linear spring and damper.","Sinusoidal steady state over two periods. Positive axial force increases skin compression.","The anatomical anchor is a location tag only. Default values are illustrative."],
+      "uncertainty":"Each nonzero input is varied individually by ±20%. No calibrated probabilities.",
+      "limits":["Friction and opening are screened after solving motion. No post-slip or separation feedback.","No resolved tissue stress, individualized material laws, multibody geometry or injury prediction."],
+      "files":["case.json","results.json","trace.csv","sensitivity.csv"]
+    },
+    "knee_contact":{
+      "case_fields":["version","kind","parameters"],
+      "environment":"Static projected left tibial reference. Requires NumPy.",
+      "parameters":{
+        "mass_kg":{"unit":"kg","meaning":"Body mass","min":1e-9,"max":1000},
+        "activity":{"enum":{"K17-001":"Level walking","K17-005":"Descending stairs","K17-006":"Descending a ramp"}}
+      },
+      "assumptions":["An implant study mean peak is scaled by body weight, then imposed as a normal force.","Two independent compression-only foundations with fixed supports. The baseline splits force equally.","Assumed radii are 35 and 65 mm. Effective baseline stiffness is 5 MPa/mm."],
+      "uncertainty":"1024 deterministic parameter scenarios. Percentiles show scenario variation, not confidence intervals.",
+      "limits":["Only the peak load is modeled. No full gait cycle, shear, patient-specific anatomy or injury prediction.","Anatomical regions are projected search proxies. No cartilage segmentation."],
+      "files":["case.json","results.json","cells.csv","knee.vtk","scenarios.csv"]
+    }
+  },
+  "rules":{"case_version":"1.0","numeric_min_unless_specified":0,"numeric_max_unless_specified":1000000000,"defaults":"See required and conditional fields for plane_stress and series_contact. For other models all parameters are required except explicit attachment defaults. Mass and anchor are mandatory for attachments.","scope":"Software bounds only. Illustrative and nonclinical. Only reviewed numeric inputs, masks and listed models. No free-text execution."},
+  "examples":[
+    {"action":"solve","case":{"version":"1.0","kind":"plane_stress","parameters":{"nx":12,"ny":4,"mask":[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],"dx_mm":2.5,"thickness_mm":2,"thickness_range_mm":[1,3],"E_MPa":500,"E_range_MPa":[400,700],"nu":0,"mode":"force","angle_deg":0,"force_N":20,"force_range_N":[15,30],"support":"left","load":"right","metadata":{"source":"Synthetic uniform axial patch test. Dimensions are illustrative."}}}},
+    {"action":"anchors","query":"forearm"},
+    {"action":"lookup","site":"Medial meniscus","limit":2},
+    {"action":"build","use_defaults":true,"case":{"version":"1.0","kind":"attachment","anchor":{"id":"FMA9663"},"parameters":{"mass_kg":0.25,"preload_N":5,"mu":0.4}}},
+    {"action":"solve","case":{"version":"1.0","kind":"knee_contact","parameters":{"mass_kg":82,"activity":"K17-005"}}}
+  ]
+}

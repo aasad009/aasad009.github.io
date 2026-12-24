@@ -1,0 +1,33 @@
+Left knee reference volume and anatomical search regions
+
+BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan
+
+This adaptation (knee.gz and its associated volume metadata and anatomical locators) is made available under the same CC BY-SA 2.1 Japan license.
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+
+Source data
+BodyParts3D, release 3.0, 15 September 2011, one male reference anatomy.
+https://doi.org/10.18908/lsdba.nbdc00837-000
+Mitsuhashi N, Fujieda K, Tamura T, Kawamoto S, Takagi T, Okubo K.
+BodyParts3D: 3D structure database for anatomical concepts.
+Nucleic Acids Research. 2009, 37(Database issue), D782–D785.
+https://doi.org/10.1093/nar/gkn613
+
+STL conversion
+Kevin Mattheus Moerman, BodyParts3D repository
+https://github.com/Kevin-Mattheus-Moerman/BodyParts3D
+Source directory assets/BodyParts3D_data/stl/
+The English names were verified against assets/BodyParts3D_data/parts_list_e.txt.
+The original Git blob IDs for all four input files are recorded in knee.json.
+
+Adaptation
+FMA24475 left femur, FMA24478 left tibia, FMA24481 left fibula and FMA24487 left patella were cropped around the joint and rasterized as closed surfaces using VTK 9.3.1. No bone volumes overlapped on this grid. Original y was negated so increasing coordinates point toward the subject's left, anterior and superior directions respectively. Zero-based voxel centers start at (20, 20, 348.75) mm with 0.625 mm isotropic spacing. Dimensions are 180 × 180 × 180. Decompress knee.gz into consecutive grayscale and label arrays, each 5,832,000 unsigned 8-bit values, with x varying fastest, then y, then z.
+
+The grayscale rendering uses synthetic contours for visibility. Intensities have no physical units. This image is a voxelization of surface models. It contains no measured density, material property, MRI signal or clinical CT values.
+
+Labels 1–4 identify the femur, tibia, fibula and patella. Labels 5–8 identify shallow regions of femur (5 medial, 6 lateral) and tibia (7 medial, 8 lateral) facing the joint. To reconstruct the full femur combine labels 1, 5 and 6. For the full tibia combine 2, 7 and 8. Labels 9 and 10 mark the intervening medial and lateral joint spaces. The remaining background is label 0.
+
+These locations serve as anatomical search regions. No cartilage, meniscus, ligament, or other soft tissue was segmented. A selected location links to evidence by anatomical name only. Measurements from other study participants and specimens have no spatial registration to this reference.
+
+Locator construction
+At each x-y location, the opposing surfaces are the lowest femur voxel f and highest tibia voxel t in zero-based z indices. Columns with t ≥ 70, f ≤ 110 and 0 < f − t ≤ 24 were intersected with two ellipses centered at (54.5, 69) and (94.5, 70) mm, with respective semiaxes (15.5, 23) and (15, 21.5) mm. Each projected mask was opened with two iterations of the four-neighbor cross. Up to eight voxels inside each opposing bone were assigned its articular-region label. Empty voxels strictly between f and t were assigned the corresponding joint-space label. The thickness of a locator has no anatomical interpretation.

@@ -8,48 +8,10 @@ dir: ltr
 alternate_url: /fa/
 permalink: /
 ---
-<main id="top">
-    <header class="hero">
-      <canvas id="field"></canvas>
+<main id="top" class="homepage">
+  {% include home-library.html %}
 
-      {% include science-background.html %}
-
-      <div class="container hero-content">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="dot"></span>
-            Amirreza (Amir) Asadi · PhD Candidate · University of California, Riverside
-          </div>
-
-          <h1>
-            <span class="gradient-text">Computational biomechanics</span><br />
-            for nonlinear tissue characterization.
-          </h1>
-
-          <p class="hero-subtitle">
-            I develop mechanics-informed computational methods for recovering
-            spatially resolved soft-tissue properties from deformation and medical-imaging data.
-          </p>
-
-          <div class="hero-actions">
-            <a class="button primary" href="#research">Explore my research</a>
-            <a class="button secondary" href="#publications">View publications</a>
-            <a class="button secondary" href="/research/library/">Technical reference library</a>
-          </div>
-
-          <div class="hero-meta">
-            <span>Hyperelasticity</span>
-            <span>Inverse problems</span>
-            <span>Physics-informed AI</span>
-            <span>Medical imaging</span>
-            <span>Elastography</span>
-          </div>
-        </div>
-
-      </div>
-    </header>
-
-    <section id="research">
+  <section id="research">
       <div class="container">
         <div class="section-heading">
           <h2>Research themes</h2>
@@ -112,119 +74,9 @@ permalink: /
       </div>
     </section>
 
-    <section id="publications">
-  <div class="container">
-    <div class="section-heading">
-      <h2>Selected publications and preprints</h2>
-      <p>A developing research program linking information-aware experiment design with mechanics-constrained nonlinear inverse characterization.</p>
-    </div>
-    <div class="publication-list">
-      {% assign papers = site.publications | sort: 'year' | reverse %}
-      {% for paper in papers %}
-      <article class="publication">
-        {% if paper.graphical_abstract %}
-        <a class="publication-thumb" href="{{ paper.url | relative_url }}" aria-label="View {{ paper.title | escape }}">
-          <img
-            src="{{ paper.graphical_abstract | relative_url }}"
-            alt="{{ paper.graphical_abstract_alt | default: paper.title | escape }}"
-            width="1664"
-            height="936"
-            loading="lazy"
-            decoding="async"
-          />
-        </a>
-        {% endif %}
+    {% include home-publications.html %}
 
-        <div class="publication-body">
-          <div class="publication-meta">
-            <span class="pub-year">{{ paper.year }}</span>
-            <span class="pub-journal">{{ paper.journal }}</span>
-          </div>
-          <h3><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3>
-          <p class="publication-authors">{{ paper.authors | join: ' and ' }}</p>
-          <div class="publication-actions">
-            <a class="pill primary-link" href="{{ paper.url | relative_url }}">Paper page</a>
-            <a class="pill" href="https://doi.org/{{ paper.doi }}" target="_blank" rel="noopener noreferrer">DOI</a>
-          </div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-    <section id="news">
-      <div class="container">
-        <div class="section-heading">
-          <h2>News</h2>
-          <p>Recent research and professional milestones.</p>
-        </div>
-
-        <div class="news-list">
-          <div class="news-item">
-            <div class="news-date">Jul 2026</div>
-            <div>PI-UNet paper accepted in <em>Annals of Biomedical Engineering</em>.</div>
-          </div>
-          <div class="news-item">
-            <div class="news-date">Earlier 2026</div>
-            <div>
-              Received the <strong>Outstanding Poster Presentation Award</strong>
-              at the Annual Research Symposium organized by the Materials Science
-              &amp; Mechanical Engineering Graduate Student Association at UC Riverside.
-            </div>
-          </div>
-          <div class="news-item">
-            <div class="news-date">2025</div>
-            <div>Published work on optimal hyperelastic characterization and experimental design in JMBBM.</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="honors">
-      <div class="container">
-        <div class="section-heading">
-          <h2>Honors &amp; recognition</h2>
-          <p>
-            Recognition for communicating research in computational biomechanics,
-            nonlinear tissue characterization, and physics-informed learning.
-          </p>
-        </div>
-
-        <article class="award-card">
-          <div class="award-image">
-            <img
-              src="award-poster-2026.jpg"
-              alt="Amirreza Asadi holding the Outstanding Poster Presentation Award at UC Riverside"
-              width="1600"
-              height="1200"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-
-          <div class="award-content">
-            <div class="award-badge">Outstanding Poster Presentation Award · 2026</div>
-
-            <h3>Annual Research Symposium at UC Riverside</h3>
-
-            <p>
-              Recognized for presenting research on MRI-based voxel-wise nonlinear
-              mechanical characterization of soft tissue using information-aware
-              loading design and physics-informed neural networks.
-            </p>
-
-            <p><a href="/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/">View poster record</a> · <a href="/research/presentations/sb3c-2025-optimal-experiment/">SB3C 2025 conference presentation</a></p>
-            <p class="award-organization">
-              Materials Science &amp; Mechanical Engineering Graduate Student Association
-              · University of California, Riverside
-            </p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="about">
+  <section id="about">
       <div class="container">
         <div class="section-heading">
           <h2>About</h2>
@@ -326,8 +178,7 @@ permalink: /
         <div class="section-heading">
           <h2>Contact</h2>
           <p>
-            For research discussions, collaborations, or internship opportunities,
-            reach me through email or the profiles below.
+            To discuss my research or propose a collaboration, contact me by email or through the profiles below.
           </p>
         </div>
 

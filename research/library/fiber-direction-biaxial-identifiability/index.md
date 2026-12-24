@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/fiber-direction-biaxial-identifiability/
+alternate_url: /fa/research/library/fiber-direction-biaxial-identifiability/
 lang: en
 dir: ltr
 title: "Can biaxial normal stresses identify an unknown fiber direction?"

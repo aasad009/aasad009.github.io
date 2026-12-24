@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/physics-informed-loss-identifiability/
+alternate_url: /fa/research/library/physics-informed-loss-identifiability/
 lang: en
 dir: ltr
 title: "Why a low physics-informed loss does not guarantee identifiable material parameters"

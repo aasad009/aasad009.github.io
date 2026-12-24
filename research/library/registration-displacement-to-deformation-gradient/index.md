@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/registration-displacement-to-deformation-gradient/
+alternate_url: /fa/research/library/registration-displacement-to-deformation-gradient/
 lang: en
 dir: ltr
 title: "From registered image displacements to a physical deformation gradient"

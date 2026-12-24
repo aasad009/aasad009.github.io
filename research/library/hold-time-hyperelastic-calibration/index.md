@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/hold-time-hyperelastic-calibration/
+alternate_url: /fa/research/library/hold-time-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Does hold time bias stiffness estimated in a hyperelastic tensile test?"

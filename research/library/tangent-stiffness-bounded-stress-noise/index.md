@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/tangent-stiffness-bounded-stress-noise/
+alternate_url: /fa/research/library/tangent-stiffness-bounded-stress-noise/
 lang: en
 dir: ltr
 title: "Estimating hyperelastic tangent stiffness under bounded stress noise"

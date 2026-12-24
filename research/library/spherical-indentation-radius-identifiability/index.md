@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/spherical-indentation-radius-identifiability/
+alternate_url: /fa/research/library/spherical-indentation-radius-identifiability/
 lang: en
 dir: ltr
 title: "Can shallow spherical indentation distinguish modulus from probe radius?"

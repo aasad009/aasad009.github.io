@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/tensile-bending-alignment-hyperelastic-calibration/
+alternate_url: /fa/research/library/tensile-bending-alignment-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Can unintended bending bias a hyperelastic tensile calibration?"
@@ -22,7 +23,7 @@ Consider a homogeneous rectangular specimen, with symmetric cross-section, initi
 ε₊ = ε₀ + κh/2,  
 ε₋ = ε₀ − κh/2.
 
-Here ε₀ is the centerline axial strain and κ is the curvature change. The face average estimates ε₀; half the face difference estimates the bending contribution εᵦ = κh/2. The two strain measurements should correspond to the same axial gauge region, load state and reference configuration. Using absolute values, the ratio B = |ε₊ − ε₋| / |ε₊ + ε₋| quantifies the relative bending contribution in this approximation. Do not use this ratio when the mean strain is indistinguishable from zero; report the absolute difference and measurement uncertainty instead.
+Here ε₀ is the centerline axial strain and κ is the curvature change. The face average estimates ε₀; half the face difference estimates the bending contribution εᵦ = κh/2. The two strain measurements should correspond to the same axial gauge region, load state and reference configuration. Using absolute values, the ratio B = &#124;ε₊ − ε₋&#124; / &#124;ε₊ + ε₋&#124; quantifies the relative bending contribution in this approximation. Do not use this ratio when the mean strain is indistinguishable from zero; report the absolute difference and measurement uncertainty instead.
 
 ## Worked example: a 20% bending contribution
 

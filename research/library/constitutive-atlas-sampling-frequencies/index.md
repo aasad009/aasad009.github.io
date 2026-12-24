@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/constitutive-atlas-sampling-frequencies/
+alternate_url: /fa/research/library/constitutive-atlas-sampling-frequencies/
 lang: en
 dir: ltr
 title: "Why constitutive atlas label frequencies are not material probabilities"

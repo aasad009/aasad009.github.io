@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/nonlinear-inverse-elastography/
+alternate_url: /fa/research/library/nonlinear-inverse-elastography/
 lang: en
 dir: ltr
 title: "Physics-informed nonlinear inverse elastography"

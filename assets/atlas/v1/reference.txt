@@ -1,0 +1,59 @@
+Local reference extension · Human Mechanical Atlas 1.0
+
+Place reference.py, atlas.sqlite, anatomy.json, anatomy.txt, cells.json.gz,
+cells.txt, contact.json and contact.txt in one folder. With Python 3.9 or
+newer, run the following from that folder.
+
+python reference.py --out atlas-reference.sqlite
+
+The optional --root argument selects the source folder. The script opens
+atlas.sqlite read-only and copies it to a new local database. Choose a fresh
+output name for each build. Existing files are never replaced. No dependencies
+outside Python's standard library or network connections are needed.
+
+All original evidence tables remain unchanged. The added tables have three
+distinct purposes. See reference_sources for source file checksums, metadata,
+full attribution and license notices. Preserve the respective notices and
+license terms if redistributing any layer. See database.txt for the core schema.
+
+Anatomy
+
+anatomy.fma is a reference identifier. part_of links each child to one or more
+parent structures. A missing mesh_url means the catalog has no standalone
+surface link for that node. The database stores links, not mesh files. Reference
+anatomy does not imply the existence of mechanical measurements for that site.
+
+SELECT a.fma, a.name, p.name AS parent, a.mesh_url
+FROM part_of r JOIN anatomy a ON a.fma=r.child
+JOIN anatomy p ON p.fma=r.parent WHERE a.name LIKE '%femur%';
+
+Cell associations
+
+cell_paths holds the source topic, final cell type and ordered path as JSON.
+cell_steps stores intermediate structures in order, beginning at ordinal 1.
+There are no intermediate steps when the source only specifies a topic and cell.
+Text matching does not establish correspondence to an FMA ID, a specific
+participant or a voxel. No cell counts or tissue properties are inferred.
+
+SELECT topic, cell_type, path_json FROM cell_paths
+WHERE topic='Brain' ORDER BY path_id LIMIT 5;
+
+Illustrative contact scenarios
+
+contact_cases.observation_id links a simulated case to its published load
+input. contact_parameters, contact_sensitivity and contact_refinement preserve
+settings, sensitivity ranges and numerical refinement results. contact_grid
+includes every pixel. Its region codes are 0 outside, 7 medial and 8 lateral.
+The flattened index is x + 180*y. pressure_maps exposes the modeled domain
+only, keeping genuine zero pressures separate from out-of-domain pixels.
+The spacing is 0.625 mm. Integrate only the baseline to check normal load.
+
+SELECT m.activity, round(sum(m.base_MPa)*0.625*0.625,2) AS integrated_N,
+       round(c.force_N,2) AS prescribed_N, max(m.base_MPa) AS peak_MPa
+FROM pressure_maps m JOIN contact_cases c USING(observation_id)
+GROUP BY m.observation_id, m.activity, c.force_N;
+
+Pointwise p05_MPa and p95_MPa describe scenario variability. These maps do
+not represent measured pressures or confidence limits. For quantiles of
+complete-map peaks, use peak_p05_MPa and peak_p95_MPa in contact_cases.
+See contact.txt for assumptions and limitations.

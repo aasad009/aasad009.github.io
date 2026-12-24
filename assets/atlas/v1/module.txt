@@ -1,0 +1,71 @@
+Human Mechanical Atlas  |  Python 3.9+  |  Version 1
+
+Put mechanics.py and atlas.json in the same directory. Copy brain.gz and
+knee.gz there for anatomical queries. Keep the corresponding grid attribution
+files. Python's standard library is sufficient. Start Python in that directory.
+
+    from mechanics import Atlas
+    a = Atlas()
+    print(a.version, a.date)
+    v = a.voxel("knee", 52, 80, 91)
+    print(v["anatomy"], v["association"], v["tests"])
+    print(a.series_ids(source="K14", eligible_only=True))
+    name = "K14-T1-C1"
+    s = a.series(name)
+    print(s["axis"], s["response"], s["records"][0]["study"])
+    print(a.predict(name, 100, unit="N"))
+    print([p["value"] for p in a.simulate(name, [67, 89, 100, 134], unit="N")])
+    print(a.validate(name))
+
+Use Atlas("/path/to/atlas.json") to select a different local copy.
+For explicit online access, pass the public dataset directory or atlas.json
+URL to Atlas.from_url(). For example, with a local test server started in
+the data directory using python -m http.server 8000 --bind 127.0.0.1, use
+Atlas.from_url("http://127.0.0.1:8000/"). Volumes load on first use.
+
+What the example means
+
+Kiapour et al. (2014), Table 1, doi.org/10.1177/0363546513509961.
+The K14-T1-C1 series reports group mean anterior tibial translation after
+sensor insertion under anterior drawer loading at 25 degrees of flexion.
+For 100 N, linear interpolation between 89 N and 134 N gives 2.118 mm.
+Each input is evaluated independently. There is no time axis, hysteresis,
+memory, unloading law, structural solver or individualized prediction.
+A call outside 67–134 N raises ValueError. Always supply the published
+input unit exactly. The response includes source, limits, flags and the
+observation IDs that support the estimate. A missing prediction interval
+means the uncertainty is unknown. Reported SD measures group spread.
+
+Query and audit
+
+a.query(system="Brain", site="White matter") retrieves observations, flags,
+study context and mapping status. Use a.grouped(scale="Tissue") for groups
+keyed by study ID, protocol, scale, subject-group ID, site, test ID,
+quantity and unit. These methods never average the results.
+a.voxel(grid, x, y, z) takes zero-based voxel indices in the stored grid.
+The coordinate transform returns reference millimeters. Anatomical proxies
+link to studies by region only. There is no specimen registration. A site
+with no mapped evidence returns an empty observation list.
+a.series(name) includes eligibility and exclusions. Dynamic, harmonic,
+inversion-derived and flagged series are available for inspection only.
+Interpolation is restricted to static strain and anterior-force series.
+Strain values on the percent axis use 6 for 6%. Equilibrium tangent modulus
+is a fitted slope, insufficient to reconstruct stress history.
+
+Internal checks on this release
+
+    from statistics import mean
+    for series_id in a.series_ids(eligible_only=True):
+        rows = a.validate(series_id)
+        print(series_id, mean(x["absolute_error"] for x in rows), rows[0]["unit"])
+
+Each check removes one interior input and estimates its response from
+adjacent retained points of that same series. K14-T1-C1 predicts 1.757 mm
+at 89 N from the two endpoints, versus the withheld 1.800 mm. The four
+translation series have a mean absolute error of 0.103 mm across four
+checks. The single ACL strain check errs by 0.481 percentage points.
+For six equilibrium meniscal modulus series, 12 checks give a mean
+absolute error of 15.45 kPa. The largest relative error reaches 167.4%.
+The checks reuse specimens and neighboring group summaries. They test
+interpolation only. Accuracy in new people, protocols and clinical settings
+remains unmeasured. Consult study rights and source notices before reuse.

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/interface-excluded-material-map-validation/
+alternate_url: /fa/research/library/interface-excluded-material-map-validation/
 lang: en
 dir: ltr
 title: "Interface-excluded errors versus full-region errors in elastography"

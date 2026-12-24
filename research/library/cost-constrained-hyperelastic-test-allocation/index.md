@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/cost-constrained-hyperelastic-test-allocation/
+alternate_url: /fa/research/library/cost-constrained-hyperelastic-test-allocation/
 lang: en
 dir: ltr
 title: "Allocating hyperelastic measurements under unequal test costs"

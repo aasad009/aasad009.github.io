@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/mooney-rivlin-identifiability/
+alternate_url: /fa/research/library/mooney-rivlin-identifiability/
 lang: en
 dir: ltr
 title: "Mooney–Rivlin parameter identifiability"
@@ -31,7 +32,7 @@ As an analytical illustration, choose C10 = 0.6 kPa and C01 = 0.4 kPa:
 | 1.50 | 0.8667 |
 | 2.00 | 0.8000 |
 
-These values are calculated from the stated law, not experimental measurements. For independent additive nominal-stress errors with standard deviation s_P and exact stretch, the diagnostic has standard deviation s_P/[2|λ − λ⁻²|]. The division becomes noise-sensitive close to the undeformed state. Plotting C_app against 1/λ can reveal deviations from the expected linear trend, but fitting the original stress data with their uncertainty weights is preferable to unweighted fitting of the transformed data. If stretch is also uncertain, this simple variance expression no longer suffices.
+These values are calculated from the stated law, not experimental measurements. For independent additive nominal-stress errors with standard deviation s_P and exact stretch, the diagnostic has standard deviation s_P/[2&#124;λ − λ⁻²&#124;]. The division becomes noise-sensitive close to the undeformed state. Plotting C_app against 1/λ can reveal deviations from the expected linear trend, but fitting the original stress data with their uncertainty weights is preferable to unweighted fitting of the transformed data. If stretch is also uncertain, this simple variance expression no longer suffices.
 
 The published [Asadi and Laksari OED study](https://doi.org/10.1016/j.jmbbm.2025.107104) uses the stress–material Jacobian to quantify sensitivity within a chosen family and to choose informative loading configurations. The diagnostic above is general constitutive algebra, not a result measured in that paper. A companion experimental strategy is to compare constant-coefficient models using withheld deformation modes, consistent stress measures, and repeated tests. If using a piecewise law in finite-element simulations, also check stress continuity, appropriate tangent behavior, and whether the formulation derives from a consistent energy; a smaller calibration residual alone establishes none of these. Rate dependence, damage, compressibility and measurement artifacts can also generate systematic trends.
 

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/block-correlated-hyperelastic-design-benchmark/
+alternate_url: /fa/research/library/block-correlated-hyperelastic-design-benchmark/
 lang: en
 dir: ltr
 title: "Designing hyperelastic tests with shared instrument drift: a block-covariance benchmark"

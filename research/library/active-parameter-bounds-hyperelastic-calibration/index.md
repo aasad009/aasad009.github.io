@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/active-parameter-bounds-hyperelastic-calibration/
+alternate_url: /fa/research/library/active-parameter-bounds-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Active parameter bounds and confidence intervals in hyperelastic calibration"

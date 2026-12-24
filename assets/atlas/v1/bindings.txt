@@ -1,0 +1,65 @@
+Human Mechanical Atlas v1 • Local MATLAB and R readers
+
+Extract the package and work in its data folder. Keep atlas.json and the
+reader together. Optional simulated knee maps also require contact.json.
+Both readers take site, activity and data folder in that order. Defaults
+are empty strings for both filters and the current folder for data.
+The readers make no network requests and write no files.
+
+MATLAB with jsondecode
+
+    a = atlas_read();
+    disp(a.sites)
+    x = atlas_read('Tibiofemoral joint','Level walking','.');
+    disp(x.evidence(1))
+    disp(x.load)
+    disp(x.simulation)
+    imagesc(x.base_MPa,'AlphaData',isfinite(x.base_MPa))
+    axis image
+    colorbar
+    title('Simulated knee pressure (MPa)')
+    force = sum(x.base_MPa(:),'omitnan') * x.settings.spacing_mm^2;
+    assert(abs(force-x.simulation.force_N) < 0.02)
+
+MATLAB changes punctuation in JSON object keys to valid field names.
+Use matlab.lang.makeValidName on a test ID when looking up x.atlas.tests.
+
+R with the jsonlite package
+
+    source("atlas_read.R")
+    a <- atlas_read()
+    print(a$sites)
+    x <- atlas_read("Tibiofemoral joint", "Level walking", ".")
+    print(x$evidence[[1]])
+    print(x$load)
+    print(x$simulation)
+    z <- x$base_MPa
+    image(t(z[nrow(z):1, ]), asp = 1, axes = FALSE,
+          main = "Simulated knee pressure (MPa)")
+    force <- sum(z, na.rm = TRUE) * x$settings$spacing_mm^2
+    stopifnot(abs(force - x$simulation$force_N) < 0.02)
+
+Reading the result
+
+atlas holds the decoded source and evidence contains observations joined
+to test metadata. The site filter accepts one exact name, ignoring case.
+An empty filter selects every site. For example, atlas_read('Medial meniscus')
+only reads published evidence. Unknown names raise an error.
+
+The optional activity selects a separate, precomputed knee scenario.
+It is independent of the site filter and always describes the tibial contact
+domain. Use an activity name or the corresponding published load ID.
+
+    Level walking        K17-001
+    Descending stairs    K17-005
+    Descending a ramp    K17-006
+
+load is the published peak force in body weights. simulation and settings
+describe the model and nominal force. base_MPa, p05_MPa and p95_MPa are
+simulated pressure fields. Read matrices as [row y, column x] with one-based
+indices. Region values 7 and 8 mark the medial and lateral domains. Outside
+these domains pressure is NaN in MATLAB or NA in R. Inside, zero is valid.
+Integrate only the baseline. Pointwise percentiles describe scenario
+variation. See contact.txt for model assumptions and limitations.
+
+The walking check should give approximately 1880.92 N and a peak of 5.601 MPa.

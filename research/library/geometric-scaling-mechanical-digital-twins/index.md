@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/geometric-scaling-mechanical-digital-twins/
+alternate_url: /fa/research/library/geometric-scaling-mechanical-digital-twins/
 lang: en
 dir: ltr
 title: "How force and displacement scale in geometrically similar mechanical digital twins"

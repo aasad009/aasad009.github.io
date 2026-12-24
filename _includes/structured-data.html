@@ -95,7 +95,7 @@
   "name":{{ page.title | jsonify }},
   "description":{{ page.description | jsonify }},
   "inLanguage":"fa",
-  "primaryImageOfPage":{{ page.graphical_abstract | absolute_url | jsonify }},
+  {% if page.graphical_abstract %}"primaryImageOfPage":{{ page.graphical_abstract | absolute_url | jsonify }},{% endif %}
   "author":{"@type":"Person","@id":"{{ person_id }}","name":"Amirreza Asadi","alternateName":"امیررضا اسدی"},
   "mainEntity":{
     "@type":"ScholarlyArticle",
@@ -115,6 +115,9 @@
   "headline":{{ page.title | jsonify }},
   "description":{{ page.description | jsonify }},
   "inLanguage":{{ page.lang | jsonify }},
+  {% if page.alternate_url and page.url contains '/research/library/' %}
+  "{% if page.lang == 'fa' %}translationOfWork{% else %}workTranslation{% endif %}":{"@id":"{{ page.alternate_url | absolute_url }}#article"},
+  {% endif %}
   "url":{{ page.url | absolute_url | jsonify }},
   "author":{"@type":"Person","@id":"{{ person_id }}","name":"Amirreza Asadi","alternateName":["Amir Asadi","امیررضا اسدی"]},
   "mainEntityOfPage":{{ page.url | absolute_url | jsonify }}{% if page.og_image %},

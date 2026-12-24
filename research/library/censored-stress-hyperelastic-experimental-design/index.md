@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/censored-stress-hyperelastic-experimental-design/
+alternate_url: /fa/research/library/censored-stress-hyperelastic-experimental-design/
 lang: en
 dir: ltr
 title: "How a clipped stress measurement changes hyperelastic experimental design"

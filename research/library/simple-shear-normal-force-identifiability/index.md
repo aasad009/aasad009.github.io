@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/simple-shear-normal-force-identifiability/
+alternate_url: /fa/research/library/simple-shear-normal-force-identifiability/
 lang: en
 dir: ltr
 title: "Can shear and normal force measurements identify both Mooney–Rivlin coefficients?"

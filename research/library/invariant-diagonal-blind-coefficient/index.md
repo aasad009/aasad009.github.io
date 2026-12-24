@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/invariant-diagonal-blind-coefficient/
+alternate_url: /fa/research/library/invariant-diagonal-blind-coefficient/
 lang: en
 dir: ltr
 title: "Why can planar and simple shear miss an entire polynomial hyperelastic coefficient?"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/empty-compatibility-set-shear-tests/
+alternate_url: /fa/research/library/empty-compatibility-set-shear-tests/
 lang: en
 dir: ltr
 title: "When no hyperelastic model fits: a bounded-error shear-test example"

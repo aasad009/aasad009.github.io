@@ -1,0 +1,112 @@
+Human Mechanical Atlas
+SQLite data guide · release 1.0
+
+Read the database
+
+Open atlas.sqlite with SQLite. The release table describes scope and date. The
+files table stores byte counts and SHA-256 digests of the source data. Grid
+versions, affine matrices and attribution are in grids. Redistribution of grid
+assets requires the applicable notices in brain.txt and knee.txt. Publication
+metadata does not grant access to underlying datasets or article text.
+
+Evidence is one row per reported observation. Use units, subject context,
+protocol, statistic, spread kind and limitations together. Sample sizes can be
+shared across rows. A trial range differs from a population standard deviation.
+Values in attributes are JSON scalars or arrays, preserving units and nulls.
+Papers and tags are a discovery index. A title alone is not measurement data.
+
+SELECT source_id, site, group_name, quantity, value, unit, spread_kind,
+       spread_value, condition, locator, limits
+FROM evidence WHERE system='Brain' AND quantity='Shear stiffness'
+ORDER BY source_id, site;
+
+SELECT c.series_id, point_no, channel, c.quantity, c.unit, c.value,
+       c.observation_id, s.doi
+FROM curves c JOIN tests t USING(test_id) JOIN subjects u USING(subject_id)
+JOIN sources s USING(source_id)
+ORDER BY c.series_id, point_no, channel;
+
+Series share one sampling axis across channels. Point numbers start at zero.
+A frequency or force sweep is not a time series. A summary series preserves
+published points without interpolating a personal waveform. Nulls are missing.
+
+Spatial linkage
+
+Each test can have many mappings. Each named voxel group can contain many
+labels. Locations returns one row per test, group and label, so use EXISTS
+to avoid counting an observation twice. Null group IDs indicate site-only
+links. Neither anatomical proxies nor user drawings imply participant-level
+registration. A null registration error means unknown, never zero.
+
+SELECT e.observation_id, e.site, e.quantity, e.value, e.unit, e.doi
+FROM evidence e WHERE EXISTS (
+  SELECT 1 FROM locations l WHERE l.test_id=e.test_id
+    AND l.grid_id='brain-v1' AND l.label=11
+);
+
+To look up any voxel, read the applicable external .gz file, decompress it
+and let N=nx*ny*nz. The byte at i=x+nx*(y+ny*z) gives display intensity.
+The byte at N+i gives the label. Coordinates are zero-based. Apply affine_json
+to [x,y,z,1] to get millimeters in that grid's frame. The two grids have
+different origins and coordinate conventions. Read the notices before use.
+Neither grayscale volume represents material stiffness.
+
+Fields is reserved for external static or time-varying spatial arrays.
+Maintainers may include a fields object keyed by field ID in atlas.json.
+Required keys are test, uri, quantity, unit, media_type, coordinates, license
+and provenance. Optional keys are grid (versioned ID), component_order,
+axis_quantity, axis_unit, axis_uri, transform and sha256. Document indexing,
+frame, units and registration. The exporter stores links without fetching
+them. No spatial measurement field is inferred from the anatomical display.
+
+Rebuild locally
+
+Python 3.9 or newer, standard library only. Place export.py with atlas.json,
+papers.json, queries.json, both grid JSON files, both .gz files, and both
+grid notices. Run in that directory.
+
+python export.py
+python export.py --out private.sqlite one.json two.json
+
+A build replaces the chosen database after validation. Keep original JSON
+files and include every desired draft each time. Contributions default to
+atlas-local.sqlite in the current directory. Keep this local. The release
+database cannot be the contribution target. Nothing is submitted online.
+The --root option selects another release directory.
+
+Draft format
+
+One object per file. The example below is synthetic and carries no evidence.
+The DOI is a placeholder. Replace it and all example values before use.
+
+{
+  "version":"1.0", "status":"unreviewed",
+  "doi":"10.0000/example", "locator":"Synthetic test only",
+  "site":"User region", "protocol":"Illustrative load cycle",
+  "regime":"dynamic", "grid":"brain-v1", "indices":[99,183],
+  "mapping":"user_drawn", "registration_error_mm":null,
+  "series":{
+    "axis":{"quantity":"Time","unit":"s","values":[0,0.1,0.2]},
+    "input":{"quantity":"Force","unit":"N","values":[0,1,null]},
+    "response":{"quantity":"Displacement","unit":"mm","values":[0,0.1,0.15]}
+  },
+  "notes":"Synthetic example only"
+}
+
+Allowed regimes are static, dynamic, harmonic and ramp_hold. Use time, elapsed
+time, t or زمان as the dynamic axis quantity and supply at least two strictly
+increasing times. Units are required. Dimensionless quantities use 1. All
+three channels must have equal length. Use finite numbers, with null allowed
+in input or response. At least one response measurement must be present.
+Use brain-v1 or knee-v1 with a nonempty array of distinct, in-bounds integer
+indices. User selections remain exact even across different labels or outside
+segmented tissue. The exporter checks DOI syntax only. It does not establish
+scientific provenance, permission to share, or registration accuracy.
+Use only de-identified data you are permitted to store.
+
+SELECT * FROM draft_coordinates ORDER BY draft_id, flat_index;
+SELECT * FROM draft_samples ORDER BY draft_id, point_no, channel;
+
+Drafts, draft_voxels, draft_channels and draft_samples form an isolated
+inbox. None appear in evidence or curves. Adding a draft to a release requires
+separate scientific and rights review.

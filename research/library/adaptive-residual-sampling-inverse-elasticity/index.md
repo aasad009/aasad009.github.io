@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/adaptive-residual-sampling-inverse-elasticity/
+alternate_url: /fa/research/library/adaptive-residual-sampling-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Residual-adaptive sampling for physics-informed inverse elasticity"

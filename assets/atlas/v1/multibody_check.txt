@@ -1,0 +1,42 @@
+Two bouncing bodies • Projected material-point check
+
+Run from the directory containing multibody_check.py, multibody.py,
+multibody.mp4, flow.js and field_model.js. Use Python 3.10+, Node.js 18+
+and FFmpeg on PATH. The renderer module imports NumPy and SciPy.
+
+    python -m pip install numpy scipy
+    python -B multibody_check.py
+
+The check reads the supplied six-second H.264 video. It writes no results
+to disk. FFmpeg downsamples all 144 frames to 320 × 180 RGBA using bilinear
+filtering. Node runs AtlasFlow and AtlasField at 24 frames/s on an 8-pixel
+grid. The learned stage estimates deformation and leaves track vectors
+unchanged. Camera subtraction is off. Only the evaluator sees the poses.
+
+For each grid center inside 80% of a ball's projected elliptical radius,
+the evaluator intersects a camera ray with the spheroid. It follows the
+same texture point back through the previous spin, shape and center, then
+projects it into the preceding frame. Both surface points must be visible
+and above the floor. The vector error is the length of the difference
+between measured and reference vectors in 960 × 540 source pixels. Speed
+error is the absolute difference between their lengths multiplied by 24.
+
+Reference run with FFmpeg 7.1.6 and Node 24.24.0
+Both bodies had eligible tracks in all 143 frame pairs.
+
+Body    Accepted / eligible    Metric            Median      P90      Maximum
+Ochre      5806 / 5860         Vector px/frame   0.2148    0.4236     42.0370
+                               Speed px/s        3.0499    7.9321    448.4823
+Teal       3881 / 3920         Vector px/frame   0.1964    0.3774     20.2232
+                               Speed px/s        2.6898    6.8976    311.1609
+
+These statistics pool accepted interior samples only. Fast contact and
+changing shape produced large outliers. The check excludes silhouettes,
+backgrounds and untracked points from error statistics. It does not validate
+strain, stress, physical speed, object identity, occlusions or real-world
+footage. Browser decoding and resampling can change individual tracks.
+
+The example models elastic contact with a vertical spring, guided lateral
+motion, prescribed spin and volume-preserving truncated spheroids. The
+reference clip has SHA-256
+d73b69ba96779c0579685a8f0553d5de3178d57290f0b3717968482c3e82780c

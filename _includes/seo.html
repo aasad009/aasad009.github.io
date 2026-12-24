@@ -5,12 +5,16 @@
 <title>{{ meta_title }}</title>
 <meta name="description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}" />
 <meta name="author" content="{{ site.author.name }}" />
+{% if site.maintenance_urls contains page.url %}
+<meta name="robots" content="noindex, follow" />
+{% else %}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+{% endif %}
 <link rel="canonical" href="{{ page.url | absolute_url }}" />
 <link rel="alternate" hreflang="{{ current_lang }}" href="{{ page.url | absolute_url }}" />
 {% if page.alternate_url %}<link rel="alternate" hreflang="{% if current_lang == 'fa' %}en{% else %}fa{% endif %}" href="{{ page.alternate_url | absolute_url }}" />{% endif %}
 <link rel="alternate" hreflang="x-default" href="{% if current_lang == 'fa' and page.alternate_url %}{{ page.alternate_url | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}" />
-<meta property="og:type" content="{% if page.layout == 'publication' and page.lang != 'fa' %}article{% else %}website{% endif %}" />
+<meta property="og:type" content="{% if page.url contains '/research/library/' and page.layout == 'research-topic' %}article{% elsif page.layout == 'publication' and page.lang != 'fa' %}article{% else %}website{% endif %}" />
 <meta property="og:title" content="{{ meta_title | escape }}" />
 <meta property="og:description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}" />
 <meta property="og:url" content="{{ page.url | absolute_url }}" />

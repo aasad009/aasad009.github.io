@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/finite-strain-traction-benchmark/
+alternate_url: /fa/research/library/finite-strain-traction-benchmark/
 lang: en
 dir: ltr
 title: "Finite-strain boundary traction verification benchmark"

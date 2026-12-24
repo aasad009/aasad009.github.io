@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: 'en' }}" dir="{{ page.dir | default: 'ltr' }}">
+<html lang="{{ page.lang | default: 'en' }}" dir="{% if page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -14,10 +14,19 @@
   <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.asset_version }}" />
   {% if page.layout == 'publication' or page.interactive_demo == 'oed_sampling' or page.interactive_demo == 'piunet_convergence' %}<link rel="stylesheet" href="{{ '/assets/css/publication.css' | relative_url }}?v={{ site.asset_version }}" />{% endif %}
   {% if page.lang == 'fa' %}<link rel="stylesheet" href="{{ '/assets/css/persian.css' | relative_url }}?v={{ site.asset_version }}" />{% endif %}
+  <link rel="stylesheet" href="{{ '/assets/css/library.css' | relative_url }}?v={{ site.asset_version }}" />
+  <script defer src="{{ '/assets/js/library.js' | relative_url }}?v={{ site.asset_version }}"></script>
+  {% assign home = false %}{% if page.url == '/' or page.url == '/fa/' %}{% assign home = true %}{% endif %}
+  {% unless home %}<link rel="stylesheet" href="{{ '/assets/css/compact-reel.css' | relative_url }}?v={{ site.asset_version }}" />{% endunless %}
+  <script defer src="{{ '/assets/js/research-reel.js' | relative_url }}?v={{ site.asset_version }}"></script>
   {% include structured-data.html %}
 </head>
 <body class="page-{{ page.layout | default: 'default' }} lang-{{ page.lang | default: 'en' }}">
   {% include header.html %}
+  {% unless home or page.layout == 'research-topic' or page.layout == 'library' or page.layout == 'publication' %}
+  {% assign fa = false %}{% if page.lang == 'fa' %}{% assign fa = true %}{% endif %}
+  <div class="container reel-default">{% include compact-reel.html %}</div>
+  {% endunless %}
   {{ content }}
   {% include footer.html %}
   <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.asset_version }}" defer></script>

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/pressure-free-stress-fingerprints/
+alternate_url: /fa/research/library/pressure-free-stress-fingerprints/
 lang: en
 dir: ltr
 title: "Pressure-free stress fingerprints for incompressible hyperelasticity"

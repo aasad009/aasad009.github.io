@@ -1,0 +1,10 @@
+{
+  "training_neighborhoods": 24576,
+  "test_neighborhoods": 4096,
+  "parameters": 957,
+  "units": "mean absolute component error of 2x2 gradient in synthetic tracks",
+  "transformer": 0.003392368322238326,
+  "ordinary_fit": 0.03437335789203644,
+  "confidence_fit": 0.030475350096821785,
+  "zero": 0.02179832011461258
+}

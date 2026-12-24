@@ -1,0 +1,26 @@
+{% comment %}
+  Attach one poster at build time. The player supplies the MP4 only on demand.
+  Brain and design use paired cortical surfaces from Wen, Landy and Rokers,
+  OpenNeuro ds004443 v1.0.0 (CC0), https://doi.org/10.18112/openneuro.ds004443.v1.0.0.
+  DIC uses a two-material simulated section with a grip reaction and D-optimal gauge
+  selection. The atlas uses a separate synthetic test explained on the atlas page.
+{% endcomment %}
+<div class="reel-stage">
+  {% assign films = 'brain design atlas' | split: ' ' %}
+  {% assign revisions = 'mri-1 dic-1 fit-1' | split: ' ' %}
+  {% for film in films %}
+    {% assign rev = revisions[forloop.index0] %}
+    {% capture stem %}/assets/films/{% if fa and film == 'atlas' %}fa/{% endif %}{{ film }}{% endcapture %}
+    {% capture still %}{{ stem }}{% if include.mini %}-preview.webp{% else %}.jpg{% endif %}?v={{ rev }}{% endcapture %}
+    <video muted playsinline disablepictureinpicture preload="none" width="3200" height="2240"
+      data-film="{{ stem }}.mp4?v={{ rev }}" data-compact="{{ stem }}-mobile.mp4?v={{ rev }}"
+      data-still="{{ still }}" aria-hidden="true" {% if forloop.index0 == include.start %}poster="{{ still }}"{% else %}hidden{% endif %}></video>
+  {% endfor %}
+  <div class="reel-controls" dir="ltr" hidden>
+    <button type="button" data-shift="-1" aria-label="{% if fa %}ویدئوی قبلی{% else %}Previous film{% endif %}"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button type="button" data-play aria-label="{% if fa %}پخش{% else %}Play{% endif %}"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4v16l14-8z"/></svg></button>
+    <button type="button" data-shift="1" aria-label="{% if fa %}ویدئوی بعدی{% else %}Next film{% endif %}"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    <span data-index>01 / 03</span>
+    {% if include.mini %}<button type="button" data-expand hidden aria-label="{% if fa %}تمام‌صفحه{% else %}Full screen{% endif %}"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>{% endif %}
+  </div>
+</div>

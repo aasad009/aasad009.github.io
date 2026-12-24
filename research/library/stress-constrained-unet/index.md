@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/stress-constrained-unet/
+alternate_url: /fa/research/library/stress-constrained-unet/
 lang: en
 dir: ltr
 title: "Stress-constrained physics-informed UNets for inverse mechanics"

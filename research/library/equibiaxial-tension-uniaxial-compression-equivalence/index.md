@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/equibiaxial-tension-uniaxial-compression-equivalence/
+alternate_url: /fa/research/library/equibiaxial-tension-uniaxial-compression-equivalence/
 lang: en
 dir: ltr
 title: "Is equibiaxial tension equivalent to uniaxial compression?"

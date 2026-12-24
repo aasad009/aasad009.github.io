@@ -1,0 +1,35 @@
+{% assign local_root = '' %}{% if fa %}{% assign local_root = '/fa' %}{% endif %}
+<header class="reel" aria-label="{% if fa %}ویدئوهای پژوهشی{% else %}Research films{% endif %}" aria-roledescription="{% if fa %}نمایش اسلاید{% else %}carousel{% endif %}">
+  <div class="container reel-inner">
+    <div class="reel-intro">
+      <span class="reel-identity">{% if fa %}امیررضا اسدی · دانشجوی دکتری · دانشگاه کالیفرنیا، ریورساید{% else %}Amirreza Asadi · PhD Candidate · UC Riverside{% endif %}</span>
+      <h1>{% if fa %}بیومکانیک محاسباتی{% else %}Computational biomechanics{% endif %}</h1>
+    </div>
+    {% include reel-stage.html start=0 %}
+    <div class="reel-info">
+      <div class="film-summaries" aria-live="off">
+        <article>
+          <h2>{% if fa %}نقشه‌برداری از سفتی بافت مغز{% else %}Mapping brain stiffness{% endif %}</h2>
+          <p>{% if fa %}مدل <bdi>PI-UNet</bdi> سفتی بافت را در نقاط مختلف مغز پیش‌بینی می‌کند. در این تصویرسازی بر پایهٔ ام‌آر‌آی، شاخه‌های مادهٔ سفید زیر قشر آبی‌رنگ مغز دیده می‌شوند.{% else %}PI-UNet predicts how stiffness varies across the brain. This MRI-based illustration reveals the branching white matter beneath the blue cortex.{% endif %}</p>
+          <a href="/piunet/index.html{% if fa %}?lang=fa{% endif %}">{% if fa %}کاوش در مدل سه‌بعدی ←{% else %}Explore the 3D viewer →{% endif %}</a>
+        </article>
+        <article hidden>
+          <h2>{% if fa %}کرنش را کجا اندازه بگیریم؟{% else %}Where should we measure strain?{% endif %}</h2>
+          <p>{% if fa %}در شبیه‌سازی کشش بافت مغز، سفتی یک ناحیه دو برابر دیگری است. با کشش ۱۰٪، همبستگی تصاویر دیجیتال (<bdi>DIC</bdi>) کرنش‌های موضعی ۶٫۴٪ و ۱۶٫۹٪ را نشان می‌دهد.{% else %}We simulated a 10% stretch in brain tissue with a 2:1 stiffness ratio. Digital image correlation (DIC) measured local strains of 6.4% and 16.9%.{% endif %}</p>
+          <a href="{{ local_root }}/publications/optimal-experimental-design/#interactive-demo">{% if fa %}انتخاب نقاط اندازه‌گیری ←{% else %}Choose measurement points →{% endif %}</a>
+        </article>
+        <article hidden>
+          <h2>{% if fa %}وقتی جهت کشش تغییر می‌کند{% else %}One dataset, three predictions{% endif %}</h2>
+          <p>{% if fa %}سه مدل با داده‌های شبیه‌سازی‌شدهٔ کشش تک‌محوره سازگارند. در کشش دومحورهٔ ۵۰٪، همین مدل‌ها تنش‌هایی از ۱۱٫۴۶ تا ۲۳٫۹۷ کیلوپاسکال پیش‌بینی می‌کنند.{% else %}Three models fit the same simulated uniaxial data within ±0.40 kPa. At 50% biaxial stretch, they predict 11.46 to 23.97 kPa without refitting.{% endif %}</p>
+          <a href="{{ local_root }}/publications/constitutive-compatibility-atlas/">{% if fa %}مرور اطلس سازگاری ←{% else %}Explore the compatibility atlas →{% endif %}</a>
+        </article>
+      </div>
+      <div class="reel-links">
+        <a href="{{ archive | relative_url }}">{% if fa %}همهٔ یادداشت‌ها{% else %}Browse articles{% endif %}</a>
+        <a href="#tools">{% if fa %}ابزارهای تعاملی{% else %}Interactive tools{% endif %}</a>
+        <a href="#publications">{% if fa %}مقالات علمی{% else %}Publications{% endif %}</a>
+      </div>
+    </div>
+    {% include reel-tabs.html start=0 %}
+  </div>
+</header>

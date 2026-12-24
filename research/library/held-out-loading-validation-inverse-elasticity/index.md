@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/held-out-loading-validation-inverse-elasticity/
+alternate_url: /fa/research/library/held-out-loading-validation-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Held-out loading and specimen-level validation in physics-informed inverse elasticity"

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/replicate-lack-of-fit-hyperelastic-calibration/
+alternate_url: /fa/research/library/replicate-lack-of-fit-hyperelastic-calibration/
 lang: en
 dir: ltr
 title: "Can replicate stress measurements distinguish noise from hyperelastic model lack of fit?"

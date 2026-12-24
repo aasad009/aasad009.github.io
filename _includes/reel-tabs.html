@@ -1,0 +1,5 @@
+<div class="reel-tabs" hidden>
+  <button type="button" aria-pressed="{% if include.start == 0 %}true{% else %}false{% endif %}"><span>01</span> <bdi>PI-UNet</bdi></button>
+  <button type="button" aria-pressed="{% if include.start == 1 %}true{% else %}false{% endif %}"><span>02</span> {% if fa %}طراحی آزمایش{% elsif include.mini %}Experiment{% else %}Experiment design{% endif %}</button>
+  <button type="button" aria-pressed="{% if include.start == 2 %}true{% else %}false{% endif %}"><span>03</span> {% if fa %}اطلس{% else %}Model atlas{% endif %}</button>
+</div>

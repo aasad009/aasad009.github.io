@@ -7,6 +7,7 @@ short_title: Constitutive compatibility atlas
 description: Noise-aware set-valued hyperelastic model-family identification under bounded error.
 lang: en
 dir: ltr
+alternate_url: /fa/publications/constitutive-compatibility-atlas/
 authors:
   - Amirreza Asadi
   - Kaveh Laksari

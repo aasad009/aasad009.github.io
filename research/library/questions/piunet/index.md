@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/questions/piunet/
+alternate_url: /fa/research/library/questions/piunet/
 lang: en
 dir: ltr
 title: "Physics-informed AI and voxel-wise inverse elastography: research questions and answers"

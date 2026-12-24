@@ -1,0 +1,122 @@
+Video to signed bending stress  |  Synthetic benchmark 1
+
+Try the prepared example at https://amirreza-asadi.com/mechanical-atlas/#beam
+Select Calculate. Blue indicates compression and red indicates tension.
+Pause and select a cell to inspect the estimate. Change the modulus with
+Revise, then calculate again. Export WebM, JSON, or the Python replay script.
+The standalone comparison film uses all 60 frames. The interactive browser
+and exported script use 13 time samples for responsiveness. Results vary
+with decoding, resampling and frame selection.
+
+What the model sees
+
+A fixed camera looks squarely at a left-clamped rectangular beam in an
+8:3 frame. The unloaded beam is horizontal and straight at mid-height,
+spans 10% to 90% of the width, and has a thickness of 1/6 of image height.
+Use a light solid profile against a dark background. There is no perspective
+or out-of-plane movement in training. The first frame is the reference.
+Inputs are two full grayscale images, area resized to 64 by 24. The model
+uses the reference and the pixel difference. It does not read tracked point
+positions, an outline, a material map, a known load or intervening frames.
+
+The 9,972-parameter transformer learns directly from the images to two
+signed top-edge axial strains at the clamped and free ends. It uses 16
+four-column tokens, learned positional embeddings, three attention heads,
+a residual feed-forward block and a linear readout. Subtracting the response
+to an unchanged pair fixes strain at zero when both images are identical.
+The decoder assumes a uniform, linearly elastic Euler–Bernoulli beam under
+quasi-static end shear and end moment. This constraint makes the through-
+thickness and longitudinal strain interpolation exact for the chosen
+synthetic family. The two coefficients are the independent predictions.
+The 64 by 8 cells displayed per accepted frame are interpolated values.
+
+Let s range from 0 at the fixed end to 1 at the free end. The deflection
+in positive-down image coordinates is
+
+    v(s) = D s² (3 − s)/2 + M s²
+
+D and M are contributions to end deflection in pixels, not forces or moments.
+With half thickness h = 2 pixels and span L = 51.2 pixels at training size,
+
+    ε_top(s) = h [3D(1 − s) + 2M] / L²
+    ε_xx(s,η) = η ε_top(s),   η = +1 at top, −1 at bottom
+    σ_xx = E ε_xx
+
+Positive stress means tension. E in MPa is a required assumption. The
+example takes E = 1000 MPa and varies it from 800 to 1200 MPa. That range
+illustrates sensitivity to E. It is not a statistical interval. In JSON
+use axial_MPa for signed axial stress. The common renderer also copies
+this quantity to principal_MPa for compatibility in beam mode. The field
+contains no separate estimate of principal stress. The displayed transverse
+motion is reconstructed from the two coefficients using the deflection
+law. This is a small-slope drawing model with fixed horizontal coordinates.
+The full frame is used regardless of the preview outline and preview mesh.
+
+Evidence and failure cases
+
+Training used 1,600 independent procedural movies, 5 frames per movie,
+4 labeled loaded pairs per movie. Noise, texture, brightness, subpixel
+centering, phase, end shear and moment vary. The same family generated
+320 separate monitoring movies. A new seed generated 400 additional
+test movies after training. No physical video contributed to training
+or evaluation. Mean absolute errors below are percentage points of
+engineering strain, averaged over 16 equally spaced top-edge locations
+at bin centers for every pair. The pairs within a movie are correlated.
+
+Sample                            Transformer   Beam fit   Predict zero
+320 monitoring movies                0.01249    0.00394       0.24139
+400 independent test movies          0.01302    0.00370       0.24299
+Same test, 1 px vertical shift        1.59547    0.90075       0.24299
+60 frames of beam.webm               0.00593    0.00036       0.40376
+
+The physics baseline uses a brightness centroid for each interior image
+column and least squares with the known two deflection functions. It has
+the lower error in the calibrated setting. The network learns this narrow
+inverse problem with limited precision. These numbers are from ungated
+predictions. A 1-pixel disturbance at 24-pixel height is 4.17% of the frame.
+A small shift of the loaded frame can dominate the signal. The browser
+rejects obvious format and silhouette mismatches. It cannot certify correct
+registration or assumptions. No inference of arbitrary 3D internal stress,
+injury, failure or material properties is supported. No clinical or safety
+validation is available.
+
+Reproduction
+
+In a working copy with Python 3.10+, NumPy, PyTorch (CPU), FFmpeg and Node,
+run the following from the directory containing this file.
+
+    python evaluate_beam.py
+    python train_beam.py --evaluate --output prediction.json
+
+The first command recreates the held-out sets, recomputes all comparisons,
+checks the JavaScript implementation against PyTorch on the same input
+pixels and writes beam_scores.json. The second exports normalized strain
+predictions from beam.webm. To regenerate training data and overwrite
+the weights in a separate working copy, run
+
+    python train_beam.py
+
+With PyTorch 2.16.0 on CPU, the training run used 38 epochs, AdamW and seed
+712311. The monitoring seed adds 1 and the separate test seed adds 2. To
+rebuild the demo, run beam_video.py in an empty directory. This script
+will never overwrite an existing beam.webm.
+
+beam_movies.npz contains uncompressed image content stored in compressed
+NumPy arrays. train_gray has shape [1600,5,24,64] and train_edges has
+shape [1600,5,2]. The file keys test_gray and test_edges store the 320
+monitoring movies. The distinct 400-movie test is generated in memory by
+evaluate_beam.py using dataset(400, SEED+2). Edge labels are dimensionless
+axial strain. Obtain an array of fields at 16 by 8 cell centers as follows.
+
+    import numpy as np
+    d = np.load("beam_movies.npz")
+    a, b = np.moveaxis(d["train_edges"], -1, 0)
+    s = (np.arange(16) + .5) / 16
+    eta = 1 - (np.arange(8) + .5) / 4
+    top = a[...,None]*(1-s) + b[...,None]*s
+    stress_MPa = 1000 * top[...,None] * eta
+
+Original beam code, synthetic data and weights are dedicated to the public
+domain under CC0 1.0 to the extent permitted by law. Other atlas resources
+and third-party packages retain their own licenses.
+https://creativecommons.org/publicdomain/zero/1.0/

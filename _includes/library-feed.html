@@ -1,0 +1,52 @@
+{%- comment -%}
+  Build both homepages and both archives from the actual published pages.
+  Legacy metadata is keyed by canonical path. New pages can carry it directly.
+  Sort by first release, then stable batch order and URL. Never use build time.
+{%- endcomment -%}
+{%- assign lib_fa = false -%}
+{%- if page.lang == 'fa' -%}{%- assign lib_fa = true -%}{%- endif -%}
+{%- assign lib_source = site.pages -%}
+{%- capture lib_keys -%}
+  {%- for doc in lib_source -%}
+    {%- assign prefix = doc.url | slice: 0, 18 -%}
+    {%- if prefix != '/research/library/' or doc.url == '/research/library/' or doc.title == nil -%}{%- continue -%}{%- endif -%}
+    {%- if doc.sitemap == false or doc.published == false or doc.draft or doc.lang == 'fa' -%}{%- continue -%}{%- endif -%}
+    {%- assign legacy = site.data.library_entries[doc.url] -%}
+    {%- assign stamp = doc.library_added | default: legacy.added | default: doc.date -%}
+    {%- comment -%}Expose unclassified new pages immediately, without displaying a guessed date.{%- endcomment -%}
+    {%- if stamp -%}{{ stamp | date: '%Y-%m-%d' }}{%- else -%}undated{%- endif -%}
+    |{{ doc.library_order | default: legacy.order | default: 0 | plus: 100000 }}|{{ doc.url }}|{{ forloop.index0 }};
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign lib_sorted = lib_keys | strip_newlines | split: ';' | sort | reverse -%}
+{%- assign lib_limit = include.count | default: lib_sorted.size -%}
+{%- for entry_key in lib_sorted limit:lib_limit -%}
+  {%- assign lib_index = entry_key | split: '|' | last | plus: 0 -%}
+  {%- assign item = lib_source[lib_index] -%}
+  {%- assign meta = site.data.library_entries[item.url] -%}
+  {%- assign added = item.library_added | default: meta.added | default: item.date -%}
+  {%- assign topic_id = item.library_topic | default: meta.topic | default: 'computation' -%}
+  {%- assign topic = site.data.library_topics | where: 'id', topic_id | first -%}
+  {%- assign heading_en = item.library_title | default: meta.headline | default: item.title -%}
+  {%- assign intro_en = item.library_summary | default: meta.summary | default: item.lede | default: item.description -%}
+  {%- assign heading_fa = item.title_fa | default: meta.fa -%}
+  {%- assign intro_fa = item.summary_fa | default: meta.intro_fa -%}
+  {%- assign heading = heading_en -%}
+  {%- assign intro = intro_en -%}
+  {%- assign target = item.url -%}
+  {%- if lib_fa -%}
+    {%- assign heading = heading_fa | default: heading_en -%}
+    {%- assign intro = intro_fa | default: intro_en -%}
+    {%- if item.alternate_url contains '/fa/research/library/' -%}{%- assign target = item.alternate_url -%}{%- endif -%}
+  {%- endif -%}
+  <article class="entry" id="entry-{{ item.url | remove_first: '/research/library/' | slugify }}" data-library-item data-topic="{{ topic_id | escape }}" data-added="{% if added %}{{ added | date: '%Y-%m-%d' }}{% endif %}"{% unless include.count %} data-search="{{ item.title | escape }} {{ heading_en | escape }} {{ heading_fa | escape }} {{ intro_fa | escape }} {{ item.description | escape }} {{ topic.en }} {{ topic.fa }}"{% endunless %}>
+    <div class="entry-meta">
+      <span>{% if lib_fa %}{{ topic.fa }}{% else %}{{ topic.en }}{% endif %}</span>
+      {% if added %}<time datetime="{{ added | date: '%Y-%m-%d' }}">{% if lib_fa %}{% assign months = 'ژانویه فوریه مارس آوریل مه ژوئن ژوئیه اوت سپتامبر اکتبر نوامبر دسامبر' | split: ' ' %}{% assign mi = added | date: '%m' | minus: 1 %}{% capture fa_date %}{{ added | date: '%-d' }} {{ months[mi] }} {{ added | date: '%Y' }}{% endcapture %}{{ fa_date | replace: '0','۰' | replace: '1','۱' | replace: '2','۲' | replace: '3','۳' | replace: '4','۴' | replace: '5','۵' | replace: '6','۶' | replace: '7','۷' | replace: '8','۸' | replace: '9','۹' }}{% else %}{{ added | date: '%b %-d, %Y' }}{% endif %}</time>{% endif %}
+    </div>
+    <h3><a href="{{ target | relative_url | escape }}"{% if lib_fa and target == item.url %} hreflang="en"{% endif %}><bdi dir="auto">{{ heading | escape }}</bdi></a></h3>
+    {% include graphical-abstract.html doc=item %}
+    <p><bdi dir="auto">{{ intro | strip_html | normalize_whitespace | escape }}</bdi></p>
+    <span class="entry-action" aria-hidden="true">{% if lib_fa %}{% if target == item.url %}متن کامل به انگلیسی{% else %}ادامهٔ مطلب{% endif %} ←{% else %}Read more →{% endif %}</span>
+  </article>
+{%- endfor -%}

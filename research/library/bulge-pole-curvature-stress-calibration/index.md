@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/bulge-pole-curvature-stress-calibration/
+alternate_url: /fa/research/library/bulge-pole-curvature-stress-calibration/
 lang: en
 dir: ltr
 title: "Can a spherical-cap assumption bias stress inferred from a bulge test?"

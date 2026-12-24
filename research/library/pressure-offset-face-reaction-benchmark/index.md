@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/pressure-offset-face-reaction-benchmark/
+alternate_url: /fa/research/library/pressure-offset-face-reaction-benchmark/
 lang: en
 dir: ltr
 title: "Can a net reaction force determine incompressible pressure? A runnable verification"

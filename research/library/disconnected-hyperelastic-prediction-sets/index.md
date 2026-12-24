@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/disconnected-hyperelastic-prediction-sets/
+alternate_url: /fa/research/library/disconnected-hyperelastic-prediction-sets/
 lang: en
 dir: ltr
 title: "Why a hyperelastic prediction envelope can hide incompatible observations"

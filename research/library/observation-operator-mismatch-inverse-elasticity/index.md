@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/observation-operator-mismatch-inverse-elasticity/
+alternate_url: /fa/research/library/observation-operator-mismatch-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Observation-operator mismatch in full-field inverse elasticity"

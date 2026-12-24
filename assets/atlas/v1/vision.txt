@@ -1,0 +1,161 @@
+Human Mechanical Atlas • Optional image and text drafting
+
+Run locally
+
+Use the complete software ZIP or a developer checkout containing the atlas
+website. Extract the entire archive with its folder hierarchy intact. In the
+folder containing assets/ and mechanical-atlas/, run this with Python 3.10+.
+
+    python assets/atlas/v1/vision_server.py
+
+Open http://127.0.0.1:8765/ in a browser on the same computer. The English
+and Persian pages are at /mechanical-atlas/ and /fa/mechanical-atlas/.
+Use --port 8766 if needed and change the URL accordingly. Stop with Ctrl+C.
+The smaller data-only ZIP lacks the website. The server uses the standard
+library and needs no API key for viewing. Do not expose or tunnel it.
+
+Two ways to draft a case
+
+1. Without an API key, copy only the appropriate section of vision_prompt.txt
+   into a multimodal chat of your choice. Use the first section for one
+   target or the section after the ASSEMBLY PROMPT ONLY divider for
+   multiple distinct objects. Attach the images and describe the case. Use the returned JSON in the atlas draft import. Check it
+   against the image and units before accepting. Pasting images or prompts
+   into a chat shares them with that service.
+
+2. To use the optional local bridge, select an OpenAI API model available
+   to your project with image input and strict Structured Outputs support.
+   Set OPENAI_API_KEY and ATLAS_VISION_MODEL in the server process environment
+   before startup. Store secrets outside the website and repository. For
+   example, in Bash enter the key at the hidden prompt.
+
+    read -r -s -p 'OpenAI API key: ' OPENAI_API_KEY
+    echo
+    export OPENAI_API_KEY
+    read -r -p 'Image-capable API model ID: ' ATLAS_VISION_MODEL
+    export ATLAS_VISION_MODEL
+    python assets/atlas/v1/vision_server.py
+    unset OPENAI_API_KEY ATLAS_VISION_MODEL
+
+Use the explicit model action only after checking the text and frames.
+The local connector sends the typed description and selected JPEG frames
+to the OpenAI Responses API for remote inference. API charges may apply.
+Do not submit identifiable, private or sensitive images or text without
+appropriate authorization. The request sets store to false. This does not
+guarantee zero retention. Review the applicable account data controls.
+The bridge does not log media, prompts or tokens. Its status route does
+not call the provider. A configured model has not necessarily been tested.
+Only use this local development server on a trusted computer. Local
+applications can initiate requests. Browser Host and Origin checks protect
+against cross-site requests but do not authenticate local processes.
+Never place your key in JavaScript, a URL, a request body or GitHub Pages.
+Public static hosting alone cannot run this Python endpoint.
+
+Local interface
+
+GET /atlas-vision returns {"enabled":false,"model":null} or a configured
+model ID with enabled true. From the local site, POST application/json to
+/atlas-vision only when the user chooses to submit. A text-only example is
+
+{"prompt":"Rectangular strip, width 75 mm, thickness 4 mm. Force 12 N.","frames":[]}
+
+For media, include width and height in pixels and 1 to 4 ordered frame
+strings prefixed data:image/jpeg;base64, with the encoded JPEG following
+the comma. Maximums are 6000 prompt characters, 2 MiB per decoded JPEG,
+4096 pixels per side and 12 MiB per JSON request. No remote image URLs or
+video files are accepted. Sample the frames in the browser. A successful
+response is the draft JSON object itself. Non-success responses have an
+error string. No automatic retries are made.
+
+Each tracks entry contains frame, visible, outline, object and occluded.
+Frame numbering starts at 0. The intended target must remain the same.
+An ambiguous target, missing boundary or occlusion should give an empty
+outline. Top-level outline follows the first frame. Text-only drawings are
+schematic with an empty tracks array. These are model-suggested polygons
+from a few frames. They cannot establish physical scale, hidden geometry,
+identity continuity or validated segmentation. Inspect each frame manually.
+
+Support, load point and clockwise direction are proposals. Origin is top
+left. Zero degrees points right and 90 points down. Check the boundaries
+explanation and confirm the fixture and loading before any solve. The
+server drops these proposals without an outline and a boundaries rationale.
+It keeps numeric dimensions and force only when matched to explicit typed
+values with units. For best results use width 75 mm, thickness 4 mm and
+force 12 N syntax. The template field is limited to named references
+explicitly mentioned in English. A reference does not establish a material
+law or safe operating limit. No simulation is triggered by this endpoint.
+
+Separate objects in guided compression
+
+For distinct interacting objects, add "assembly":true to the POST body with
+two to four ordered JPEG data URLs and a nonempty prompt. Leave this option
+out for tracking one object across repeated views. Use an explicit zero-based
+Frame N: label before each body's measured dimensions and any named template.
+For example, submit two suitable images and the following description.
+
+    Frame 0: pad, width 80 mm, thickness 8 mm.
+    Frame 1: block, width 52 mm, thickness 6 mm.
+    Guide them horizontally in series with the pad against a fixed left
+    stop. Compress from the right under a slowly applied 40 N load.
+
+The response uses task "assembly". bodies remains in image order. Each
+entry has frame, object, human, outline, width_mm, thickness_mm and template.
+Coordinates use the corresponding frame. order is a permutation starting
+at the fixed end. Axis x runs from the fixed left end to the loaded right.
+Axis y runs from the fixed bottom end to the loaded top. Read force_N,
+assumptions, questions and supported before proceeding. Missing numerical
+values are null. Measured values and materials need separate confirmation.
+An absent or unclear silhouette blocks solving. Never run an unsupported
+draft. The arrangement in a rejected draft may be a placeholder.
+
+Only guided uniaxial quasi-static compression in series can be proposed.
+Fast impacts, falling, unconstrained motion, bending and shear are outside
+this model. The model and text checks can miss a conflict or reject a valid
+request. Verify suitability independently. A person or body part is an
+illustrative silhouette only. There is no validated biomechanical response,
+injury assessment or safety recommendation. Obtain permission before
+sharing an image of a person.
+
+Several solid regions in one photograph
+
+For a scene, send exactly one JPEG in frames and add "scenery":true to
+the same POST body. The prompt can be empty. Leave assembly off. This
+draft describes separate visible profiles. It does not model interactions
+or track a single object over time. The bridge uses scenery_prompt.txt.
+An example response for a simple masonry pier is
+
+{
+  "task": "scenery",
+  "regions": [{
+    "object": "Left pier",
+    "outline": [[0.1,0.4],[0.2,0.4],[0.2,0.8],[0.1,0.8]],
+    "material": "brick",
+    "reason": "Staggered rows suggest brick. The base meets the pavement. The facing may conceal another material."
+  }],
+  "assumptions": ["The image does not establish the foundation details."]
+}
+
+The model can return zero to twelve candidate profiles. It is asked to
+omit non-solids and poorly supported or obscured targets. Each outline is
+a simple polygon with 3 to 64 ordered [x,y] pairs normalized by image width
+and height from the upper left. The server checks the keys, labels, point
+ranges and polygon geometry. Inspect the image for overlaps, missed holes,
+occlusions, false edges and support conditions. These checks cannot verify
+the proposed objects, materials or support against the actual scene.
+
+Allowed material IDs are stone, concrete, timber, steel, brick, sandstone
+and unknown. Read the reason for each choice. The density analogues in
+scene_materials.json come from the TxDOT Bridge Detailing Guide, Table
+3-4, and California DIR Appendix B, Plate B-3. See scene_materials.txt
+for the source links and assumptions. Select a suitable material from
+independent evidence before interpreting results. No measurement, load,
+strength, scale or physical property is returned as a case parameter.
+Review the independent base restraints and other idealizations in
+gravity.txt before using the profiles in a self-weight scenario.
+
+Official API references
+
+https://developers.openai.com/api/docs/guides/images-vision
+https://developers.openai.com/api/docs/guides/migrate-to-responses
+https://developers.openai.com/api/docs/guides/structured-outputs
+https://developers.openai.com/api/docs/guides/your-data

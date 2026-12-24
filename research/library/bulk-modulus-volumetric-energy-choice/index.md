@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/bulk-modulus-volumetric-energy-choice/
+alternate_url: /fa/research/library/bulk-modulus-volumetric-energy-choice/
 lang: en
 dir: ltr
 title: "Does the same bulk modulus imply the same finite-volume hyperelastic response?"

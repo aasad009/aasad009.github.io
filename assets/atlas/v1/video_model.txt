@@ -1,0 +1,158 @@
+Local video field model • atlas-track-attention-v1
+
+The model estimates how visible texture moves and stretches between two
+consecutive video frames. It can follow multiple moving areas without
+object labels. A moving pattern may belong to clothing, an object, the
+background or a reflection. The tracker cannot tell which is which.
+
+How to run it
+
+Load flow.js and field_model.js in that order in a browser or worker. In
+Node, require both files. Create one tracker per continuous clip and call
+the following function once per decoded RGBA frame at a fixed resolution.
+
+    const tracker = AtlasFlow.create(width, height, 8)
+    function analyze(rgba, seconds) {
+      const result = tracker.push(rgba, seconds)
+      return AtlasField.apply(result, tracker.step, rgba, width, height)
+    }
+
+Pass increasing timestamps in seconds. Start a new tracker after a cut or
+seek. The first frame supplies the reference. Each later frame replaces
+it. The analysis runs locally. See flow.txt for tracker conventions and
+video_export.txt for the Python batch workflow.
+
+The result contains points, valid, strain_valid, total and dt. Each point
+lies at (x,y) on the current frame. Its match on the preceding frame is
+(x - u, y - v). The horizontal axis points right and the vertical axis
+points down. Motion is in analysis pixels. Speed is in pixels per second
+and acceleration magnitude is in pixels per second squared. Acceleration
+needs three frames. Resizing changes pixel units. Use timestamps and
+consistent image dimensions when comparing runs.
+
+AtlasField.apply updates the result in place. It keeps the tracked motion
+and replaces the tracker's initial deformation fields. A failed match is
+absent. A tracked point can have null deformation values. Compare valid
+and strain_valid against total to assess coverage. Do not interpret a
+missing estimate as a stationary or unstrained surface.
+
+How the estimate is made
+
+1. A three-scale normalized correlation search and two-way subpixel
+   Lucas–Kanade refinement estimate forward displacements at regular
+   current-frame grid sites. The tracker rejects weak texture and poor
+   matches. Its q score is a tracking heuristic.
+
+2. A 957-parameter transformer assigns weights to a three-by-three
+   neighborhood of tracks around each site. The eight inputs per site
+   are two grid offsets, two displacement differences relative to the
+   center, their magnitude, tracking quality, an RGB difference and an
+   observation mask. RGB is averaged over three-by-three image pixels.
+   Displacement differences are divided by grid spacing and 0.08, then
+   clipped. Two self-attention heads of width six share a twelve-channel
+   embedding. A residual projection, sixteen-unit tanh layer and squared
+   sigmoid produce one weight per observed site. These weights help
+   suppress mismatched neighbors and motion across object boundaries.
+
+3. Weighted least squares fits a local affine displacement gradient B in
+   the current image coordinates. It adds 0.002 to each diagonal of the
+   spatial covariance matrix. The fit requires at least five observed
+   sites, a total weight of 2.8 or more, a central weight of at least
+   0.3 and adequate spatial spread. The deformation gradient mapping the
+   previous frame to the current frame is F = inverse(I - B).
+
+4. The polar decomposition F = R U separates in-plane rotation R from
+   the right stretch U = sqrt(Fᵀ F). The reported objective strain is
+   U - I in the preceding frame's axes. A rigid planar rotation alone
+   has zero strain in this idealization. The initial tracker uses left
+   stretch in the current axes and a larger neighborhood. Left and right
+   stretch have the same eigenvalues for any given F. The two fitted
+   gradients can differ. AtlasField rejects det(I - B) outside (0.6, 1.7)
+   and principal strain magnitudes above 0.22.
+
+Reading a field
+
+exx and eyy are normal strains. exy is tensor shear. principal and minor
+are the larger and smaller signed principal strains. shear is their
+difference, the maximum engineering shear strain. divergence is the
+strain trace. rotation is the clockwise angle in radians. All strains
+are dimensionless and incremental. Multiply by 100 for a percentage.
+Changing the sampling interval changes the incremental strain. Adding
+framewise maxima does not give cumulative stretch of a material point.
+
+camera_u and camera_v are componentwise medians across accepted tracks.
+Subtracting this vector from the displacement before computing speed can
+reduce camera translation when a stationary background dominates. A
+moving crowd can dominate those medians instead. Zoom, perspective,
+parallax, out-of-plane motion, occlusions and camera rotation can create
+apparent deformation. Neither tracking quality nor learned weights are
+calibrated uncertainty intervals.
+
+Training and neighborhood validation
+
+train_field.py generates 24,576 synthetic track neighborhoods with seed
+7139 and a separate 4,096-neighborhood set with seed 7140. The generator
+combines local affine motion, rotations, static cases, missing sites,
+quality-dependent noise, outliers and transitions to another motion
+region. Simulated RGB differences sometimes accompany these transitions.
+The model learns to reduce gradient error and identify inlier tracks.
+Training uses AdamW, a learning rate of 0.004, batches of 384 and 16
+epochs. It uses generated tracks and feature values. There are no human
+tissue labels, real video strain labels, stress labels or clinical data.
+
+field_scores.json reports the mean absolute error over all components of
+the known two-by-two gradient on the separate synthetic set. This set
+is evaluated during training. Lower values indicate smaller error.
+
+  Attention-weighted fit      0.003392
+  Equal-weight fit            0.034373
+  Tracking quality squared    0.030475
+  Always zero                 0.021798
+
+This comparison isolates the fit on synthetic neighborhoods. It excludes
+image matching and the final rejection filters. It does not compare with
+the tracker's own robust five-by-five fit or establish video accuracy.
+
+Paired-frame validation
+
+Run the following command from this folder with Node.js 18 or later.
+
+    node video_checks.cjs
+
+The script creates deterministic 320 by 180 RGBA images from smoothed
+random texture and bilinearly resampled copies, with eight-pixel spacing
+and 0.05 s intervals. It runs the actual tracker and the attention fit.
+The table gives accepted strain counts out of 819 sites and medians after
+the learned stage. The script also prints tracker-only measurements.
+
+  Input                         Sites    Measured result
+  Static texture                  815    Zero speed and zero strain
+  Blank or unrelated frames         0    No accepted tracks in these tests
+  Shift (3, -2) pixels            794    (3, -2) pixels, zero strain
+  Shift (2.45, -1.60) pixels      791    (2.439, -1.611) pixels
+  Two independently moving halves 767    (4, 1) left and (-3, -2) right
+  Stretch (1.025, 0.990)          814    exx 0.024915, eyy -0.009933
+                                         exy 0.000016
+  Rotation 0.040 rad              798    0.039825 rad, principal 0.001468
+
+The two-body medians exclude the central boundary. The rotation test
+shows a small spurious principal strain even when the true strain is zero.
+On the clean stretch example the robust tracker alone had slightly smaller
+median component errors. The learned fit can smooth or amplify local
+errors. Coverage and medians can conceal errors near boundaries.
+
+To retrain, copy train_field.py and field_model.js to a working directory
+with Python, NumPy and CPU PyTorch available. Run python train_field.py.
+It rewrites the embedded JavaScript weights and field_scores.json at
+checkpoints. Rerun video_checks.cjs with flow.js and the new field_model.js
+in the same folder. Numerical differences may occur across environments.
+
+Limits of interpretation
+
+The synthetic tests demonstrate projected motion and stretch under known
+image transformations. They provide no evidence of accuracy for internal
+deformation, forces or absolute stresses. Real material response requires
+additional geometry, calibration, material data and boundary conditions.
+An overlay alone cannot establish structural safety, tissue damage,
+injury risk or a diagnosis. Review the original frames and missing regions
+before interpreting any pattern.

@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/hard-equilibrium-versus-constitutive-consistency/
+alternate_url: /fa/research/library/hard-equilibrium-versus-constitutive-consistency/
 lang: en
 dir: ltr
 title: "Equilibrium by construction versus constitutive consistency in inverse elasticity"

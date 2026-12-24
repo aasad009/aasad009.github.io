@@ -1,0 +1,48 @@
+Brain reference grid
+23 December 2026
+
+A population MRI reference for spatial navigation. Tissue labels are estimates. The subcortical parcels describe group functional connectivity. No voxel contains a measured or inferred mechanical parameter.
+
+MNITemplate 1.0.1, Jean-Philippe Fortin and John Muschelli. MNI T1 template with FSL FAST tissue segmentation.
+Tian Y, Margulies DS, Breakspear M, Zalesky A. Topographic organization of the human subcortex unveiled with functional connectivity gradients. Nature Neuroscience 23, 1421–1432 (2020). https://doi.org/10.1038/s41593-020-00711-6
+
+Spatial reference
+
+MNI152, 91 × 109 × 91 voxels at 2 mm isotropic resolution.
+LAS voxel order. Increasing i moves toward the subject’s left, j anteriorly and k superiorly. The affine maps zero-based voxel centers to RAS millimeters. Positive world X is the subject’s right.
+
+The three native grids have identical dimensions and affines. The T1 intensity was scaled linearly from 0–8339 to 64 gray levels spanning 0–255. The 16 subcortical parcels replace the generic tissue label at 7,984 voxels. Each parcel code is its one-based Tian ID plus 10. No spatial resampling was applied.
+Gzip stream. First 902629 uint8 T1 voxels, then 902629 uint8 anatomical labels. Both arrays use x-fastest ordering, index x + 91*(y + 109*z).
+
+Source files
+
+T1 MRI
+https://github.com/Jfortin1/MNITemplate/blob/master/inst/extdata/MNI152_T1_2mm_Brain.nii.gz
+Git blob 83239f15b106d10fb3ff06192a08237db85404ef
+
+Tissue segmentation
+https://github.com/Jfortin1/MNITemplate/blob/master/inst/extdata/MNI152_T1_2mm_Brain_FAST_seg.nii.gz
+Git blob d5311eb659d5f396b088796bab97a026883811d5
+
+Tian S1 group parcellation, 3T
+https://github.com/yetianmed/subcortex/blob/master/Group-Parcellation/3T/Subcortex-Only/Tian_Subcortex_S1_3T.nii
+Git blob ccbec7b96b26d0494005465d45051525b31496b1
+
+Tian S1 label order
+https://github.com/yetianmed/subcortex/blob/master/Group-Parcellation/3T/Subcortex-Only/Tian_Subcortex_S1_3T_label.txt
+Git blob 7a5674536866faa2471ee6e0551f60cda9a822fb
+
+Terms and attribution
+
+The source R package declares GPL-2. Its inst/COPYRIGHTS file supplies the McGill notice reproduced below. This distribution contains a transformed image and segmentation. The R package and the FSL software are separate.
+
+https://github.com/Jfortin1/MNITemplate/blob/master/inst/COPYRIGHTS
+Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted, provided that the above copyright notice appear in all copies. The authors and McGill University make no representations about the suitability of this software for any purpose. It is provided “as is” without express or implied warranty. The authors are not responsible for any data loss, equipment damage, property loss, or injury to subjects or patients resulting from the use or misuse of this software package.
+
+https://github.com/yetianmed/subcortex/blob/master/license.txt
+Melbourne Subcortex Atlas License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of Melbourne Subcortex Atlas and associated documentation files, to use the atlas without restriction, including without limitation the rights to use, copy, modify, merge, publish and distribute, subject to the following condition:
+
+Any publication that uses the atlas in any way reference the paper below:
+Tian, Y., Margulies, D.S., Breakspear, M., Zalesky A. Topographic organization of the human subcortex unveiled with functional connectivity gradients. Nat Neurosci (2020). https://doi.org/10.1038/s41593-020-00711-6

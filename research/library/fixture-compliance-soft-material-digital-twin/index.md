@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/fixture-compliance-soft-material-digital-twin/
+alternate_url: /fa/research/library/fixture-compliance-soft-material-digital-twin/
 lang: en
 dir: ltr
 title: "Separating fixture compliance from soft-material stiffness in a mechanical digital twin"

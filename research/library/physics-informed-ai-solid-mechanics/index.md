@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/physics-informed-ai-solid-mechanics/
+alternate_url: /fa/research/library/physics-informed-ai-solid-mechanics/
 lang: en
 dir: ltr
 title: "Physics-informed AI for inverse problems in solid mechanics"

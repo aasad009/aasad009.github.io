@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/ogden-exponent-sign-identifiability/
+alternate_url: /fa/research/library/ogden-exponent-sign-identifiability/
 lang: en
 dir: ltr
 title: "Can planar tension distinguish positive and negative Ogden exponents?"

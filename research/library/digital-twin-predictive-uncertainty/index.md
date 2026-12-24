@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/digital-twin-predictive-uncertainty/
+alternate_url: /fa/research/library/digital-twin-predictive-uncertainty/
 lang: en
 dir: ltr
 title: "Propagating hyperelastic parameter uncertainty into mechanical digital twin predictions"

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="{{ page.lang }}" dir="{{ page.dir }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+{% include seo.html %}
+<link rel="icon" type="image/svg+xml" href="/assets/atlas/mark.svg">
+<link rel="alternate" type="application/json" title="Human Mechanical Atlas agent capabilities" href="/assets/atlas/v1/capabilities.json">
+<link rel="stylesheet" href="/assets/atlas/atlas.css?v=20">
+<link rel="stylesheet" href="/assets/atlas/motion.css?v=20">
+<link rel="stylesheet" href="/assets/atlas/chat.css?v=20">
+<link rel="stylesheet" href="/assets/atlas/studio-chat.css?v=20">
+<link rel="stylesheet" href="/assets/atlas/scenery.css?v=20">
+<link rel="preload" href="/assets/atlas/v1/atlas.json" as="fetch" crossorigin>
+{% if page.lang == "fa" %}<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">{% endif %}
+<script defer src="/assets/atlas/structure.js?v=20"></script>
+<script defer src="/assets/atlas/render.js?v=20"></script>
+<script defer src="/assets/atlas/v1/device.js?v=20"></script>
+<script defer src="/assets/atlas/v1/masks.js?v=20"></script>
+<script defer src="/assets/atlas/v1/solid.js?v=20"></script>
+<script defer src="/assets/atlas/v1/solid_export.js?v=20"></script>
+<script defer src="/assets/atlas/v1/scene.js?v=20"></script>
+<script defer src="/assets/atlas/v1/assembly.js?v=20"></script>
+<script defer src="/assets/atlas/v1/assembly_export.js?v=20"></script>
+<script defer src="/assets/atlas/v1/initial.js?v=20"></script>
+<script defer src="/assets/atlas/v1/dic.js?v=20"></script>
+<script defer src="/assets/atlas/v1/transformer.js?v=20"></script>
+<script defer src="/assets/atlas/v1/beam_weights.js?v=20"></script>
+<script defer src="/assets/atlas/v1/beam.js?v=20"></script>
+<script defer src="/assets/atlas/v1/patch.js?v=20"></script>
+<script defer src="/assets/atlas/v1/surface_export.js?v=20"></script>
+<script defer src="/assets/atlas/v1/movie.js?v=20"></script>
+<script defer src="/assets/atlas/v1/studio.js?v=20"></script>
+<script defer src="/assets/atlas/v1/case.js?v=20"></script>
+<script defer src="/assets/atlas/v1/python.js?v=20"></script>
+<script defer src="/assets/atlas/chat.js?v=20"></script>
+<script defer src="/assets/atlas/v1/chat-result.js?v=20"></script>
+<script defer src="/assets/atlas/v1/regions.js?v=20"></script>
+<script defer src="/assets/atlas/v1/gravity.js?v=20"></script>
+<script defer src="/assets/atlas/v1/gravity_export.js?v=20"></script>
+<script defer src="/assets/atlas/v1/scenery.js?v=20"></script>
+<script defer src="/assets/atlas/v1/flow.js?v=20"></script>
+<script defer src="/assets/atlas/v1/field_model.js?v=20"></script>
+<script defer src="/assets/atlas/v1/video_export.js?v=20"></script>
+<script defer src="/assets/atlas/v1/webm.js?v=20"></script>
+<script defer src="/assets/atlas/v1/video_times.js?v=20"></script>
+<script defer src="/assets/atlas/v1/motion.js?v=20"></script>
+<script defer src="/assets/atlas/atlas.js?v=20"></script>
+</head>
+<body>{{ content }}</body>
+</html>

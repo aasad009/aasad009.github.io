@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/mesh-convergence-inverse-elasticity/
+alternate_url: /fa/research/library/mesh-convergence-inverse-elasticity/
 lang: en
 dir: ltr
 title: "Mesh convergence of identified material parameters in inverse elasticity"

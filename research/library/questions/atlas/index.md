@@ -1,6 +1,7 @@
 ---
 layout: research-topic
 permalink: /research/library/questions/atlas/
+alternate_url: /fa/research/library/questions/atlas/
 lang: en
 dir: ltr
 title: "Constitutive model selection and compatibility: research questions and answers"
