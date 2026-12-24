@@ -1,0 +1,57 @@
+{
+  "version":"1.0",
+  "interface":"One UTF-8 JSON object to atlas_agent.request(payload) or python atlas_agent.py on stdin. Output is {ok,action,result} or {ok:false,error:{code,message}}.",
+  "actions":{
+    "capabilities":{"required":[],"optional":[],"returns":"Operations, units, supported environments, measured sites and quantities"},
+    "anchors":{"required":["query"],"optional":["limit","offset"],"returns":"Anatomical reference ID and name matches"},
+    "lookup":{"required":["site"],"optional":["quantity","limit","offset"],"returns":"Published observations, subjects, provenance and spatial support. Exact names, case insensitive."},
+    "build":{"required":["case"],"optional":["use_defaults"],"returns":"Canonical case, applied defaults, assumptions and geometry"},
+    "validate":{"required":["case"],"optional":[],"returns":"Checked complete model inputs. No solve or implicit defaults."},
+    "solve":{"required":["case"],"optional":[],"returns":"Checked case, assumptions, solver output and uncertainty. Optional new folder through trusted --out only."}
+  },
+  "pagination":{"limit_default":20,"limit_max":100,"offset_default":0},
+  "kinds":{
+    "attachment":{
+      "case_fields":["version","kind","anchor","parameters"],
+      "environment":"An attached object on a prescribed harmonic base with gravity and a uniform contact pad.",
+      "anchor":{"alternatives":[{"id":"FMA9663"},{"grid":"knee","ijk":[52,80,76]}],"grids_xyz":{"knee":[180,180,180],"brain":[91,109,91]},"index_base":0},
+      "parameters":{
+        "mass_kg":{"unit":"kg","meaning":"Object mass","min":1e-9,"max":1000},
+        "stiffness_N_m":{"unit":"N/m","meaning":"Mount spring stiffness","min":1e-9,"default":1200},
+        "damping_Ns_m":{"unit":"N s/m","meaning":"Viscous damping","default":6},
+        "area_mm2":{"unit":"mm²","meaning":"Pad area","min":1e-9,"default":900},
+        "offset_mm":{"unit":"mm","meaning":"Perpendicular moment arm","default":25},
+        "tilt_deg":{"unit":"degree","meaning":"Axis angle to gravity","max":180,"default":90},
+        "amplitude_m_s2":{"unit":"m/s²","meaning":"Peak axial base acceleration","default":3},
+        "frequency_hz":{"unit":"Hz","meaning":"Base frequency","min":1e-9,"default":2},
+        "preload_N":{"unit":"N","meaning":"Additional clamp compression","default":5},
+        "shear_N":{"unit":"N","meaning":"Constant tangential demand","default":2},
+        "mu":{"unit":"1","meaning":"Coulomb coefficient","default":0.4},
+        "skin_stiffness_N_m":{"unit":"N/m","meaning":"Effective normal contact spring","min":1e-9,"default":6000}
+      },
+      "assumptions":["One axial mass with a parallel linear spring and damper.","Sinusoidal steady state over two periods. Positive axial force increases skin compression.","The anatomical anchor is a location tag only. Default values are illustrative."],
+      "uncertainty":"Each nonzero input is varied individually by ±20%. No calibrated probabilities.",
+      "limits":["Friction and opening are screened after solving motion. No post-slip or separation feedback.","No resolved tissue stress, individualized material laws, multibody geometry or injury prediction."],
+      "files":["case.json","results.json","trace.csv","sensitivity.csv"]
+    },
+    "knee_contact":{
+      "case_fields":["version","kind","parameters"],
+      "environment":"Static projected left tibial reference. Requires NumPy.",
+      "parameters":{
+        "mass_kg":{"unit":"kg","meaning":"Body mass","min":1e-9,"max":1000},
+        "activity":{"enum":{"K17-001":"Level walking","K17-005":"Descending stairs","K17-006":"Descending a ramp"}}
+      },
+      "assumptions":["An implant study mean peak is scaled by body weight, then imposed as a normal force.","Two independent compression-only foundations with fixed supports. The baseline splits force equally.","Assumed radii are 35 and 65 mm. Effective baseline stiffness is 5 MPa/mm."],
+      "uncertainty":"1024 deterministic parameter scenarios. Percentiles show scenario variation, not confidence intervals.",
+      "limits":["Only the peak load is modeled. No full gait cycle, shear, patient-specific anatomy or injury prediction.","Anatomical regions are projected search proxies. No cartilage segmentation."],
+      "files":["case.json","results.json","cells.csv","knee.vtk","scenarios.csv"]
+    }
+  },
+  "rules":{"case_version":"1.0","numeric_min_unless_specified":0,"numeric_max_unless_specified":1000000000,"defaults":"Every parameter is required unless explicitly building an attachment with use_defaults set to true. Mass and anchor are always required for attachments.","scope":"Software bounds only. Illustrative and nonclinical. No arbitrary geometry imports, free-text execution or additional environments."},
+  "examples":[
+    {"action":"anchors","query":"forearm"},
+    {"action":"lookup","site":"Medial meniscus","limit":2},
+    {"action":"build","use_defaults":true,"case":{"version":"1.0","kind":"attachment","anchor":{"id":"FMA9663"},"parameters":{"mass_kg":0.25,"preload_N":5,"mu":0.4}}},
+    {"action":"solve","case":{"version":"1.0","kind":"knee_contact","parameters":{"mass_kg":82,"activity":"K17-005"}}}
+  ]
+}
