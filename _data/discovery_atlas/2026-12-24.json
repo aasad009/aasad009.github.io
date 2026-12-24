@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-24",
+  "role": "Atlas",
+  "decision": "Resolve bilingual blocker on existing PR #189; no additional article while coordinator draft #210 awaits build.",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr": 189,
+  "previous_head": "d89b39edfb71a39cece33dab44cf8c3f52505ffb",
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint October 14 2026; PubMed 42999324",
+    "evidence": "Public PDF text pp.14–16, data availability and limitations. Screenshot redirected to download interstitial. No private manuscript used."
+  },
+  "scout": {
+    "doi": "10.1088/2053-1591/ae638f",
+    "scope": "2026 Materials Research Express vol.13; conformal prediction of foam compression, abstract only, no quartile or volume claim; not cited in page."
+  },
+  "sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_count": 282,
+    "note": "TinyFish, includes Persian editions; not indexed count or directly comparable with English-only counts."
+  },
+  "urls": [
+    "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/"
+  ],
+  "validation": {
+    "checks": 21,
+    "scope": "source-level reciprocal alternates, RTL/language, front matter boundaries, citations, matching BibTeX status; full site build pending."
+  },
+  "states": {
+    "draft": "paired source validated",
+    "merged": "pending coordinator",
+    "deployed": "existing pages live via TinyFish; edits not deployed",
+    "sitemap": "existing pages included",
+    "requested": "not requested",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "question_bank": "Opening excerpt located, Atlas range not retrieved; no new topic selected."
+}
