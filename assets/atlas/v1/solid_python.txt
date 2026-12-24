@@ -1,0 +1,81 @@
+Image-mask analysis in Python
+
+Use Python 3.10 or later with NumPy and SciPy. A downloaded Python case
+contains the complete solver and a base64 JSON payload. The source picture
+and video are not required. Every coordinate refers to the selected object
+in one frame. Metadata is retained as data and is never executed.
+
+    python -m pip install numpy scipy
+    python my_part.py --out my_run
+
+Replace my_part.py with the saved filename. A new output directory is
+required when using --out. Without --out the command prints JSON and
+creates no files. A standalone script can be imported and varied.
+
+    from my_part import CASE, solve
+    result = solve()
+    print(result["peak_MPa"], result["peak_range_MPa"])
+    adjusted = dict(CASE, thickness_mm=4.0, thickness_range_mm=[3.5, 4.5])
+    second = solve(adjusted, out="new_run")
+
+An unmodified solid.py from the package has no built-in case. Pass the
+case dictionary to solve, or supply a separate JSON file on the command line.
+
+    python solid.py case.json --out another_run
+
+The CLI accepts a direct parameter object, a version 1.0 plane_stress case
+with a parameters object or a solve request containing that case. The Python
+functions validate(p) and solve(p, out=None) accept the direct object.
+The caller alone controls the output path.
+
+Minimum example for the imported module
+
+    from solid import solve
+    p = dict(nx=30, ny=10, mask=[1]*300, dx_mm=2.0, thickness_mm=3.0,
+             mode="force", force_N=15, angle_deg=0, E_MPa=1000.0,
+             nu=0.0, support="left", load="right",
+             force_range_N=[12,18], thickness_range_mm=[2.5,3.5])
+    result = solve(p)
+    print(result["peak_MPa"])   # 0.25 MPa
+    print(result["reaction_N"]) # 15 N
+
+Use mode="displacement" and displacement_mm for a prescribed translation.
+Each patch may use support_xy or load_xy as a normalized [x,y] in the
+object box. A point selects a near-boundary patch and supersedes the
+corresponding side. Review the selected patches before interpreting results.
+The grid represents one edge-connected region and rejects point-only
+contacts. See solid.txt for mesh, boundary and uncertainty definitions.
+
+Outputs
+
+result.json retains the full case, metadata, per-cell arrays, reaction and
+numerical checks. Arrays are indexed by row*nx+column. Zeros in the
+background are placeholders. Exclude mask=0 when computing summaries.
+cells.csv includes active cells only. The origin is the top left of the
+grid. Positive x points right, positive y points down. Coordinates in mm
+refer to cell centers. Each stress value is the average of two triangle
+von Mises stresses. Positive angle turns clockwise from x.
+stress.vtk uses the reference triangular grid and nodal displacements in
+mm. Triangle von Mises stresses in MPa may exceed a cell average. Patch
+labels identify cells that own selected edges.
+profile.dxf contains boundary line segments in mm, including hole edges.
+object.stl is a closed extrusion in mm with the given uniform thickness.
+The surface follows the pixel grid. The STL format stores no units.
+stress.glb contains a colored extrusion for Blender and other glTF viewers.
+Import it as glTF 2.0 and use Material Preview to see the stress colors.
+The scene uses metres and y up with positions [x,-y,-z]/1000. Colors
+range from dark blue at zero to red at the peak of this case. Different
+runs use different color scales. The GLB also has custom vertex attributes
+_ATLAS_CELL, _STRESS_MPA and _BOUNDARY. Boundary values are 0 for no
+patch, 1 for support, 2 for load or 3 for both on separate edges. Some
+viewers drop custom attributes. Use result.json for numerical analysis.
+
+Limits
+
+The 3D files visualize an assumed extrusion. Stress comes from a 2D
+homogeneous, small-strain, static plane-stress model. Silhouette, depth,
+support and material identification require independent checks. Sharp
+pixel corners and imposed patches can dominate the peak. Test resolution
+and boundary sensitivity. The material interval alone does not bound
+image-registration error, hidden geometry or model discrepancy. Treat
+large displacements or strains as a reason to reassess the model.
