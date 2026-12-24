@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-24",
+  "role": "UCR poster / PI-UNet imaging",
+  "base_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "previous": {
+    "pr": 183,
+    "merged": true,
+    "merge_commit": "440104f9fc21dcc3db91d8fd2af1b9c5f6da8a35",
+    "deployed": "TinyFish retrieved both English and Persian rendered article bodies; English canonical and index/follow verified; both listed in live sitemap",
+    "indexed": "unknown"
+  },
+  "poster": {
+    "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+    "sitemap": "listed",
+    "rights": "unconfirmed; no poster or abstract redistributed",
+    "scholar": "unresolved; no requests"
+  },
+  "sitemap_count": 282,
+  "decision": "PI-UNet question bank synthetic inclusion and validation question. Distinct from PR #183 spatial support of coefficient errors: postprocessing single-object assumption and component recall. Live sitemap and open PR titles screened; #210 is coordinator's separate bilingual batch.",
+  "resources": [
+    {
+      "path": "research/library/connected-component-filtering-elastography/index.md",
+      "url": "https://amirreza-asadi.com/research/library/connected-component-filtering-elastography/"
+    },
+    {
+      "path": "fa/research/library/connected-component-filtering-elastography/index.md",
+      "url": "https://amirreza-asadi.com/fa/research/library/connected-component-filtering-elastography/"
+    }
+  ],
+  "priority": "PI-UNet supporting technical guide",
+  "state": {
+    "draft": "complete EN/FA pair",
+    "merged": "pending",
+    "deployed": "not verified",
+    "sitemap": "pending",
+    "requested": "not requested",
+    "indexed": "unknown",
+    "measured": "not measured"
+  },
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published journal article; PubMed online 2026-08-02",
+      "checked": "Library full-text Methods unsupervised voxel-wise clustering, Fig. 6 caption and Limitations",
+      "scope": "largest 26-connected component retained for single synthetic tumor-like inclusion; no multi-inclusion or clinical validation"
+    },
+    {
+      "doi": "10.3389/fradi.2026.1758276",
+      "status": "published 2026-08-12, Frontiers in Radiology vol 6",
+      "checked": "publisher Methods 2.6",
+      "scope": "independent clinical MRI study, voxel and lesion metrics with explicit connectivity and physical cutoff; not elastography validation",
+      "journal_rank_and_annual_volume": "not verified; no quartile/high-output claim"
+    }
+  ],
+  "checks": {
+    "dice_percent": 97.43589743589743,
+    "object_recall_percent": 50,
+    "heading_count_each": 5,
+    "table_lines_each": 4,
+    "reciprocal_alternates": true,
+    "doi_links": "both pages",
+    "diagram_symbols": "inclusion volume overlap verified in mechanics.svg",
+    "internal_links": "both languages present in live sitemap",
+    "build": "not run; coordinator must run full build and check_library.py; update first-main publication date/order if needed"
+  },
+  "handoff": "Draft PR for coordinator's next bilingual batch, no manual list changes; verify full build, translated rendering, first-main date/order, sitemap and navigation before merge. Auditor only handles indexing after live verification.",
+  "indexing_requests": 0,
+  "new_deposits": 0
+}
