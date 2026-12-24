@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-22",
+  "role": "OED",
+  "base_commit": "d1a38b4646f31183a6e0cf5072ef8c55d92c0c8f",
+  "resource": {
+    "path": "publications/optimal-experimental-design/index.html",
+    "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+    "status": "revision_validated_pending_coordinator",
+    "priority": "primary OED",
+    "new_page": false,
+    "revision_deployed": false,
+    "requested": false,
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "prior_deployment": {
+    "pr": 171,
+    "merge_sha": "c9f5c655f6279764a1ef207f972b20855a408273",
+    "url": "https://amirreza-asadi.com/research/library/replicate-lack-of-fit-hyperelastic-calibration/",
+    "live": true,
+    "canonical": true,
+    "robots": "index, follow",
+    "doi_visible": true,
+    "navigation": true,
+    "sitemap": true,
+    "sitemap_reported_count": 139,
+    "method": "TinyFish fetch_content ttl 0"
+  },
+  "overlap_review": "Live sitemap reported 139 URLs; internal question bank OED-001–030 excerpts and benchmark Q001–014 reviewed. Paired-specimen and block-covariance guides already address adjacent replicate design questions. Prioritized a mathematical clarification on the primary publication landing page rather than another overlapping guide.",
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published 2025, volume 170 article 107104; online June 21; issue October",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "locator": "Library OED_ASADI.pdf §2.2–2.3, Eqs. 3, 6–7; synthetic results and §4; PubMed 40614648 and institutional record",
+    "scope": "J may be rectangular; square root det(JᵀJ) is the product of singular values and square root cond(JᵀJ) equals cond(J) when full column rank; Fisher information weights stress covariance."
+  },
+  "independent_scout": [
+    {
+      "doi": "10.1007/s11340-026-01290-6",
+      "title": "Discovery of Hyperelastic Constitutive Laws from Experimental Data with EUCLID",
+      "scope": "Publisher abstract and PubMed metadata checked; natural rubber, force and full-field data; distinct constitutive discovery study, not evidence for OED paper; not added to landing page to avoid mixing authorship or findings."
+    }
+  ],
+  "validation": {
+    "source_blob": "5f7caacba5ea7aaa8c689fabf291b9811f16976e",
+    "exact_phrase_replacements": 2,
+    "method_snapshot_replacement": 1,
+    "structured_data_parses": true,
+    "non_schema_scripts_unchanged": true,
+    "href_src_sequence_unchanged": true,
+    "authors_in_source_metadata": "both authors confirmed; TinyFish metadata extraction returned one and is not evidence that the other is absent",
+    "build": "pending coordinator"
+  },
+  "handoff": "Coordinator must reconcile live rendered page and pinned main source before deployment: TinyFish live page included additional explanatory sections and full online publication date while pinned source differs. Confirm correct deployment source and preserve live demo and other sections. No new URL or sitemap submission needed. Update only if safe after comparison. No indexing request.",
+  "limitations": "Journal quartiles and annual publication volumes unverified; no ranking claim. No new deposit. No changes to shared site or translations. This ledger records a source revision, not a live change."
+}
