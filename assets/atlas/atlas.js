@@ -78,7 +78,7 @@ async function boot(){
  const open=r||['planes','knee','brain','explore'].includes(hash)?'explore':Object.hasOwn(tabs,hash)?hash:'plan';
  library(open,false);
  const region=r?.test.system.toLowerCase()||(hash==='knee'?'knee':'brain');
- if(['studio','plate','video','assembly'].includes(hash)){root.querySelector('[data-studio="'+hash+'"]')?.click();return}
+ if(['studio','plate','video','assembly','beam'].includes(hash)){root.querySelector('[data-studio="'+hash+'"]')?.click();return}
  if(open!=='explore')return;
  await load(!['knee','brain'].includes(region)?'brain':region,r?.site);
  if(r)detail(r);
@@ -389,6 +389,10 @@ function guide(){
  <h3>${L('Vision and object mechanics','بینایی و مکانیک اجسام')}</h3>
  <p>${L('Select up to four photos, one video, or a text description. Automatic contrast masks and local numerical solvers run on this page. Connect a multimodal model with the local server in the full software package.','حداکثر چهار عکس، یک ویدیو یا متن را انتخاب کنید. تفکیک با کنتراست و حلگرها در مرورگر اجرا می‌شوند. برای اتصال مدل چندرسانه‌ای از سرور محلی بستهٔ نرم‌افزار استفاده کنید.')}</p>
  <div class="actions">${ext('atlas-studio.zip',L('Full software · ZIP','نرم‌افزار کامل'))+link(path+'vision.txt',L('Connect vision','اتصال بینایی'))+link(path+'solid.txt',L('Plane stress','تنش صفحه‌ای'))+link(path+'assembly.txt',L('Interactions','برهم‌کنش‌ها'))+ext('plate_request.json',L('Plate example','نمونه صفحه'))}</div>
+ <h3>${L('Video to bending stress','ویدیو به تنش خمشی')}</h3>
+ <p>${L('The beam transformer reads pairs of raw frames. It learns two bending strains from 1,600 synthetic movies. A beam model converts those predictions into a signed axial stress field. On 400 unseen synthetic movies, fitting the known beam equation was more accurate.','ترنسفورمر تیر از جفت تصویر دو کرنش خمشی را برآورد می‌کند. آموزش با ۱۶۰۰ ویدیوی مصنوعی انجام شد. تنش از مدل تیر به دست می‌آید. روی ۴۰۰ نمونهٔ جدید برازش معادلهٔ تیر دقیق‌تر بود.')}</p>
+ <video controls muted preload="none" playsinline style="width:100%;max-width:780px;border-radius:10px;margin-top:14px" src="${path}beam_estimate.mp4"></video>
+ <div class="actions">${link(path+'beam.txt',L('Methods and scores','روش و ارزیابی'))+ext('beam_movies.npz',L('1,920 raw videos · NPZ','۱۹۲۰ ویدیوی خام'))+ext('train_beam.py',L('Training code','کد آموزش'))+ext('beam_weights.js',L('Weights','وزن‌ها'))+ext('beam.webm',L('Input video','ویدیوی ورودی'))+ext('beam_estimate.mp4',L('Field animation','انیمیشن تنش'))}</div>
  <h3>${L('Video to surface stress','ویدیو به تنش سطحی')}</h3>
  <p>${L('Train on 2,000 procedural coupon videos and check 400 independent videos. The global transformer estimates one axial strain per frame pair. The patch model uses local texture matches. Both are synthetic experiments. Physical stress requires an assumed constitutive law.','مدل بر روی ۲۰۰۰ ویدیوی مصنوعی آموزش و بر روی ۴۰۰ نمونهٔ مستقل بررسی شده است. ترنسفورمر کلی یک کرنش محوری و مدل موضعی کرنش در نواحی کوچک را برآورد می‌کند. تبدیل به تنش به فرض‌های ماده نیاز دارد.')}</p>
  <video controls muted preload="none" playsinline style="width:100%;max-width:780px;border-radius:10px;margin-top:14px" src="${path}video_estimate.mp4"></video>
@@ -818,8 +822,8 @@ function planner(){
  <div class="uploads" id="hm-uploads"></div>
  <label id="hm-connected" hidden><input id="hm-optin" type="checkbox"> ${L('Use connected model · send prompt and selected frames to OpenAI','ارسال توضیح و فریم‌های انتخابی به OpenAI')} <bdi id="hm-provider"></bdi></label>
  <div role="status" id="hm-hint"></div>
- <div class="examples"><small>${L('Try an example','مثال‌ها')}</small>${[['plate',L('Perforated plate','صفحه سوراخ‌دار')],['assembly',L('Two objects','دو جسم')],['video',L('Video','ویدیو')]].map(([key,v])=>btn('studio',v,`data-studio="${key}"`)).join('')}${labels.map((v,i)=>btn('example',esc(v),`data-sample="${i}" title="${esc(samples[i])}"`)).join('')}</div>
- <div class="endrow">${btn('newcase',L('Start over','از ابتدا'))+btn('undo',L('Undo last request','لغو آخرین درخواست'))}${link(path+'video_estimate.mp4',L('Watch stress demo','نمایش ویدیو'))}${link(path+'vision.txt',L('Connect vision model','اتصال مدل بینایی'))}${btn('studio',L('Open 3D studio','استودیوی سه‌بعدی'),'data-studio="studio"')}</div></div>
+ <div class="examples"><small>${L('Try an example','مثال‌ها')}</small>${[['plate',L('Perforated plate','صفحه سوراخ‌دار')],['assembly',L('Two objects','دو جسم')],['beam',L('Beam transformer','ترنسفورمر تیر')],['video',L('Tensile video','ویدیوی کشش')]].map(([key,v])=>btn('studio',v,`data-studio="${key}"`)).join('')}${labels.map((v,i)=>btn('example',esc(v),`data-sample="${i}" title="${esc(samples[i])}"`)).join('')}</div>
+ <div class="endrow">${btn('newcase',L('Start over','از ابتدا'))+btn('undo',L('Undo last request','لغو آخرین درخواست'))}${link(path+'beam_estimate.mp4',L('Watch stress demo','نمایش ویدیو'))}${link(path+'vision.txt',L('Connect vision model','اتصال مدل بینایی'))}${btn('studio',L('Open 3D studio','استودیوی سه‌بعدی'),'data-studio="studio"')}</div></div>
  <div class="plan" id="hm-plan"></div></div>`;
  const stage=$('plan'),input=$('request'),prepare=$('prepare'),shell=$('builder'),hint=$('hint');
  const reset=box.querySelector('[data-do=newcase]'),undo=box.querySelector('[data-do=undo]');
