@@ -29,7 +29,7 @@ async function boot(){
  groups=Object.values(d.groups);
  all=d.observations.map(r=>{const test=d.tests[r.test],src=d.sources[test.source],subject=d.subjects[test.subject],maps=d.mappings.filter(m=>m.test===r.test&&m.voxel_group).map(m=>d.groups[m.voxel_group]);
    return {...r,test,src,subject,maps,site:test.site,series:Object.values(d.series).find(s=>s.observations.includes(r.id))};});
- const tabs={plan:L('Chat','گفتگو'),explore:L('Voxel explorer','کاوشگر'),anatomy:L('Body atlas','آناتومی'),data:L('Results','نتایج'),coverage:L('Coverage','پوشش'),gait:L('Gait','گام'),device:L('Attach','اتصال'),estimate:L('Estimate','برآورد'),papers:indexTitle,downloads:L('Data & API','داده و API')};
+ const tabs={motion:L('Video mechanics','مکانیک ویدیو'),plan:L('Chat','گفتگو'),explore:L('Voxel explorer','کاوشگر'),anatomy:L('Body atlas','آناتومی'),data:L('Results','نتایج'),coverage:L('Coverage','پوشش'),gait:L('Gait','گام'),device:L('Attach','اتصال'),estimate:L('Estimate','برآورد'),papers:indexTitle,downloads:L('Data & API','داده و API')};
  chat=AtlasChat.setup({root,L,tabs,esc,newChat:()=>{previousPlan=null;turns=[];planText='';resumeChat=null;library('plan');$('request').focus()},resume:item=>{previousPlan=null;turns=[];planText='';resumeChat=item;library('plan')}});
  root.addEventListener('atlas-revision',e=>chat.revise(e.detail?.text),true);
  $('work').removeAttribute('aria-live');
@@ -77,7 +77,7 @@ async function boot(){
  setupPen();
  const hash=location.hash.slice(1);
  let r=hash.startsWith('result=')?byId(hash.slice(7)):null;
- const open=r||['planes','knee','brain','explore'].includes(hash)?'explore':Object.hasOwn(tabs,hash)?hash:'plan';
+ const open=['','motion','bouncing','stretch'].includes(hash)?'motion':r||['planes','knee','brain','explore'].includes(hash)?'explore':Object.hasOwn(tabs,hash)?hash:'plan';
  library(open,false);
  const region=r?.test.system.toLowerCase()||(hash==='knee'?'knee':'brain');
  if(hash==='walking'){$('builder').querySelector('[data-sample="1"]').click();return}
@@ -327,15 +327,21 @@ function library(which,scroll=true){
  if(pendingJob){pendingJob.terminate();pendingJob=null}tab=which;curPage=0;
  root.querySelectorAll('#hm-nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.do===tab));
  const p=tab==='papers',a=$('tools'),home=tab==='explore';
- document.body.classList.toggle('planning',tab==='plan');
+ document.body.classList.toggle('planning',tab==='plan'||tab==='motion');
+ document.body.classList.toggle('motion',tab==='motion');
+ root.querySelector('#ac-title h1').textContent=tab==='motion'?L('Video mechanics','مکانیک ویدیو'):L('Mechanical Atlas','اطلس مکانیکی');
  if(structureView){structureView.destroy();structureView=null}
  $('lab').hidden=$('bar').hidden=!home;$('shelf').hidden=home;$('editor').hidden=!draw||!home;
  document.body.classList.toggle('home',home);
- if(scroll){$('nav').querySelector('[aria-pressed=true]').scrollIntoView({inline:'nearest',block:'nearest'});window.scrollTo(0,0);history.replaceState(null,'',tab==='plan'?location.pathname:'#'+tab)}
- $('lang').href=$('lang').pathname+(tab==='plan'?'':'#'+tab);
+ if(scroll){window.scrollTo(0,0);history.replaceState(null,'',tab==='motion'?location.pathname:'#'+tab)}
+ $('lang').href=$('lang').pathname+(tab==='motion'?'':'#'+tab);
  if(home){if(!vol&&scroll)load(system||'brain');$('tools').innerHTML='';$('results').innerHTML='';return;}
  $('title').innerHTML=`<h2>${esc($('nav').querySelector('[aria-pressed=true]').textContent)}</h2>`;
  $('tools').innerHTML='';$('results').innerHTML='';a.oninput=null;
+ if(tab==='motion'){
+  $('title').innerHTML='';
+  disposeStudio=AtlasMotion.start({host:$('results'),path,L,esc,preset:location.hash.slice(1),home:()=>library('motion')});return
+ }
  if(tab==='plan')return planner();
  if(tab==='coverage')return coverage();
  if(tab==='device')return device();
@@ -389,6 +395,8 @@ function guide(){
  <h2>${release}</h2>
  <p>${L('Version 1.0 links publications, specimens or groups, protocols, observations, load–response series and spatial mappings. Static, dynamic and harmonic inputs have explicit units. No material law is required.','نسخهٔ ۱ شامل منابع، گروه‌ها و نمونه‌ها، پروتکل‌ها، مشاهدات، سری‌های بار و پاسخ و نگاشت مکانی است. ورودی‌های ایستا، پویا و تناوبی واحد مشخص دارند و نیازی به مدل رفتاری نیست.')}</p>
  <div class="actions">${ext('mechanical-atlas-v1.zip',L('Full data & code · ZIP','داده و کد کامل · ZIP'))+ext('atlas.sqlite','SQLite')+ext('atlas.json','JSON')+ext('papers.json',indexTitle+' JSON')+ext('queries.json',L('Searches','جست‌وجوها'))}</div>
+ <h3>${L('Whole-frame video heatmaps','نقشه‌های ویدیویی')}</h3>
+ <div class="actions">${link(path+'video_model.txt',L('Field transformer','ترنسفورمر میدان'))+link(path+'video_export.txt',L('Batch export','خروجی دسته‌ای'))+ext('multibody.mp4',L('Original clip','کلیپ اصلی'))+ext('multibody_speed.mp4',L('Speed overlay','نقشه سرعت'))+ext('multibody_shear.mp4',L('Shear overlay','نقشه برش'))}</div>
  <h3>${L('Vision and object mechanics','بینایی و مکانیک اجسام')}</h3>
  <p>${L('Select up to four photos, one video, or a text description. Automatic contrast masks and local numerical solvers run on this page. Connect a multimodal model with the local server in the full software package.','حداکثر چهار عکس، یک ویدیو یا متن را انتخاب کنید. تفکیک با کنتراست و حلگرها در مرورگر اجرا می‌شوند. برای اتصال مدل چندرسانه‌ای از سرور محلی بستهٔ نرم‌افزار استفاده کنید.')}</p>
  <div class="actions">${ext('atlas-studio.zip',L('Full software · ZIP','نرم‌افزار کامل'))+link(path+'vision.txt',L('Connect vision','اتصال بینایی'))+link(path+'solid.txt',L('Plane stress','تنش صفحه‌ای'))+link(path+'assembly.txt',L('Interactions','برهم‌کنش‌ها'))+ext('plate_request.json',L('Plate example','نمونه صفحه'))}</div>
@@ -467,7 +475,7 @@ function act(a,b){
   case 'close':$('popup').close();break;
   case 'more':library('data');$('filter').value=r.site;$('query').value=r.src.doi;list();break;
   case 'locate':$('popup').close();if(!['Brain','Knee'].includes(r.test.system)){library('data');$('filter').value=r.site;list();break}library('explore');if(system===r.test.system.toLowerCase())focusSite(r.site);else load(r.test.system.toLowerCase(),r.site);$('lab').scrollIntoView();break;
-  case 'plan':case 'explore':case 'anatomy':case 'estimate':case 'device':case 'gait':case 'coverage':case 'data':case 'papers':case 'downloads':library(a);break;
+  case 'motion':case 'plan':case 'explore':case 'anatomy':case 'estimate':case 'device':case 'gait':case 'coverage':case 'data':case 'papers':case 'downloads':library(a);break;
   case 'method':library('downloads');break;
   case 'clearfilters':library(tab,false);break;
   case 'prev':case 'next':curPage+=a==='prev'?-1:1;list();window.scrollTo(0,0);break;

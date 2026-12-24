@@ -32,28 +32,15 @@ function setup({root,L,tabs,esc,newChat,resume,example}){
  const label=(id,k,name,txt='')=>'<button type="button" class="ac-action" id="ac-'+id+'" title="'+name+'" aria-label="'+name+'">'+icon(k)+(txt?'<span>'+txt+'</span>':'')+'</button>';
  const nav=root.querySelector('#hm-nav'),lang=root.querySelector('#hm-lang'),author=root.querySelector('.author');
  const head=root.querySelector('.appbar');head.className='ac-header';
- head.innerHTML=label('menu','panel',L('Toggle sidebar','نوار کناری'))+'<button id="ac-title" aria-expanded="false"><h1>'+L('Mechanical Atlas','اطلس مکانیکی')+'</h1>'+icon('down',15)+'</button><div id="ac-info" hidden><strong>'+L('Human Mechanical Atlas','اطلس مکانیکی بدن انسان')+'</strong><p>'+L('Estimate stress from images, videos or text. Review the assumptions and export Python.','تنش را از عکس، ویدیو یا متن تخمین بزنید. فرض‌ها را بررسی و کد پایتون دریافت کنید.')+'</p><button data-do="downloads">'+icon('api')+L('Data & API','داده و API')+'</button><a href="/assets/atlas/v1/vision.txt" target="_blank">'+icon('slide')+L('Connect a vision model','اتصال مدل بینایی')+'</a><a href="/assets/atlas/v1/atlas-studio.zip" download>'+icon('cube')+L('Download software','دریافت نرم‌افزار')+'</a></div><div id="ac-right">'+label('fresh','new',L('New chat','گفتگوی جدید'))+'</div>';
+ head.innerHTML='<button id="ac-title" aria-controls="ac-info" aria-expanded="false"><h1>'+L('Video mechanics','مکانیک ویدیو')+'</h1>'+icon('down',15)+'</button><div id="ac-info" hidden><a href="/assets/atlas/v1/video_model.txt" target="_blank">'+icon('bars')+L('How it works','روش کار')+'</a><a href="/assets/atlas/v1/video-mechanics.zip" download>'+icon('api')+L('Video code & weights','کد و وزن‌های مدل ویدیو')+'</a><details><summary>'+L('More tools','ابزارهای بیشتر')+'</summary><div id="ac-navwrap"></div>'+label('search','search',L('Search chats','جستجوی گفتگو'),L('Search chats','جستجوی گفتگو'))+'</details></div><div id="ac-right">'+label('fresh','new',L('New chat','گفتگوی جدید'))+'</div>';
  const right=$('right');right.prepend(lang);lang.title=L('Persian','English');
- const side=document.createElement('div');side.className='ac-sidebar';
- const fresh=L('New chat','گفتگوی جدید'),search=L('Search chats','جستجوی گفتگو'),tools=L('Tools','ابزارها');
- side.innerHTML='<div class="ac-brand"><button id="ac-home" title="'+fresh+'" aria-label="'+fresh+'">'+icon('logo',25)+'</button>'+label('fold','panel',L('Close sidebar','بستن منو'))+'</div><div class="ac-list">'+label('new','new',fresh,fresh)+label('search','search',search,search)+label('tools','cube',tools,tools)+'<div class="ac-expanded"><div id="ac-navwrap"></div><div class="ac-caption">'+L('Recent chats','گفتگوهای اخیر')+'</div><div id="ac-recents"></div></div></div><div class="ac-footer"><button data-do="downloads" aria-label="'+L('Data & API','داده و API')+'" title="'+L('Data & API','داده و API')+'">'+icon('api')+'<span>'+L('Data & API','داده و API')+'</span></button></div>';
- root.prepend(side);
+ const search=L('Search chats','جستجوی گفتگو');
  $('navwrap').append(nav);$('info').append(author);
- const order={plan:'chat',explore:'cube',anatomy:'atlas',data:'table',coverage:'bars',gait:'run',device:'attach',estimate:'slide',papers:'paper',downloads:'api'};
+ const order={motion:'video',plan:'chat',explore:'cube',anatomy:'atlas',data:'table',coverage:'bars',gait:'run',device:'attach',estimate:'slide',papers:'paper',downloads:'api'};
  nav.innerHTML=Object.entries(tabs).map(([k,v])=>'<button data-do="'+k+'">'+icon(order[k],18)+'<span>'+esc(v)+'</span></button>').join('');
  const popup=document.createElement('dialog');popup.id='ac-searchbox';root.append(popup);
  popup.innerHTML='<div class="ac-find">'+icon('search')+'<input type="search" aria-label="'+search+'" placeholder="'+search+'">'+label('done','close',L('Close','بستن'))+'</div><div id="ac-found"></div><small>'+L('Prompts stay in this tab. Photos and videos are not saved.','متن در این زبانه می‌ماند. عکس و ویدیو ذخیره نمی‌شوند.')+'</small>';
  const input=popup.querySelector('input'),key='atlas.text.history.v1';
- const backdrop=document.createElement('div');backdrop.id='ac-shade';root.prepend(backdrop);
- const mobile=matchMedia('(max-width:1080px)');
- function expand(on){
-  root.classList.toggle('ac-open',on);
-  $('menu').setAttribute('aria-expanded',on);
-  side.inert=!on&&mobile.matches;
-  if(mobile.matches)root.querySelector('#hm-work').inert=on;
- }
- mobile.onchange=()=>{root.querySelector('#hm-work').inert=false;expand(false)};
- expand(false);
  let chats=[],current='';
  try{chats=JSON.parse(sessionStorage.getItem(key)||'[]').filter(t=>typeof t.id==='string'&&typeof t.title==='string'&&Array.isArray(t.messages)&&t.messages.every(m=>typeof m==='string')).slice(0,32)}catch{}
  function fill(el,q=''){
@@ -64,12 +51,12 @@ function setup({root,L,tabs,esc,newChat,resume,example}){
    const div=document.createElement('div');div.className='ac-item';div.classList.toggle('ac-current',current===item.id);
    div.innerHTML='<button dir="auto">'+esc(item.title)+'</button><button aria-label="'+L('Remove from history','حذف از سابقه')+'">'+icon('trash',15)+'</button>';
    div.firstChild.title=item.title;
-   div.firstChild.onclick=()=>{current=item.id;popup.close();expand(false);resume(structuredClone(item));redraw()};
+   div.firstChild.onclick=()=>{current=item.id;popup.close();resume(structuredClone(item));redraw()};
    div.lastChild.onclick=()=>{chats=chats.filter(t=>t!==item);if(current===item.id)current='';store();fill(el,q)};
    el.append(div)
   }
  }
- function redraw(){fill($('recents'));if(popup.open)fill($('found'),input.value)}
+ function redraw(){if(popup.open)fill($('found'),input.value)}
  function store(){try{sessionStorage.setItem(key,JSON.stringify(chats))}catch{}redraw()}
  function freshState(){current='';redraw()}
  function remember(messages,preset='',media=false){
@@ -81,21 +68,21 @@ function setup({root,L,tabs,esc,newChat,resume,example}){
  function revise(q){const t=chats.find(x=>x.id===current);if(t&&q)remember([...t.messages,q],t.preset,t.media)}
  function info(open){$('info').hidden=!open;$('title').setAttribute('aria-expanded',open)}
  $('title').onclick=()=>info($('info').hidden);
- document.addEventListener('click',e=>{if(!e.target.closest('#ac-title'))info(false)});
- $('menu').onclick=()=>expand(true);$('fold').onclick=backdrop.onclick=()=>expand(false);
- $('home').onclick=$('fresh').onclick=$('new').onclick=()=>{freshState();expand(false);newChat()};
- $('tools').onclick=()=>{const show=!root.classList.contains('ac-open')||nav.hidden;expand(true);nav.hidden=!show};
- $('search').onclick=()=>{expand(false);input.value='';fill($('found'));popup.showModal();input.focus()};
+ document.addEventListener('click',e=>{
+  if(!e.target.closest('#ac-title,#ac-info')||e.target.closest('#ac-info button,#ac-info a'))info(false)
+ });
+ $('fresh').onclick=()=>{freshState();newChat()};
+ $('search').onclick=()=>{input.value='';fill($('found'));popup.showModal();input.focus()};
  $('done').onclick=()=>popup.close();input.oninput=()=>fill($('found'),input.value);
  popup.addEventListener('click',e=>{if(e.target===popup)popup.close()});
- side.addEventListener('click',e=>{if(mobile.matches&&e.target.closest('[data-do]'))expand(false)});
  document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'){info(false);expand(false)}
+  if(e.key==='Escape'&&!$('info').hidden){info(false);$('title').focus()}
+  if(document.body.classList.contains('motion'))return
   if((e.ctrlKey||e.metaKey)&&!e.shiftKey&&e.key.toLowerCase()==='k'){e.preventDefault();$('search').click()}
-  if((e.ctrlKey||e.metaKey)&&e.shiftKey&&e.key.toLowerCase()==='o'){e.preventDefault();$('new').click()}
+  if((e.ctrlKey||e.metaKey)&&e.shiftKey&&e.key.toLowerCase()==='o'){e.preventDefault();$('fresh').click()}
  });
  redraw();
- return {remember,revise,freshState,icon,expand}
+ return {remember,revise,freshState,icon}
 }
 scope.AtlasChat={icon,setup}
 })(globalThis);
