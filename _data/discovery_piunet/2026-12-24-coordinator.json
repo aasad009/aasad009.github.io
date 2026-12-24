@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-24",
+  "base": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2_verified": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "live": {
+    "sitemap_unique": 282,
+    "english_library_descendants": 128,
+    "persian_library_descendants": 128,
+    "unmatched_slugs": 0,
+    "newly_verified_prior_batch": 5,
+    "verified_primary_doi_page_links": 10,
+    "home_newest_five_match": true,
+    "method": "TinyFish public fetch, canonical/robots/language/switch and DOI href checks for 10 URLs; sitemap extracted unique list; home and archive links inspected. No raw built-site check."
+  },
+  "incoming": {
+    "article_prs": [
+      188,
+      191,
+      192,
+      201,
+      207
+    ],
+    "ledger_prs": [
+      190,
+      208
+    ],
+    "deferred": [
+      {
+        "pr": 180,
+        "reason": "Draft OED landing page; live/source discrepancy."
+      },
+      {
+        "pr": 189,
+        "reason": "Primary Atlas landing page revision still needs synchronized Persian version and verification against public source."
+      }
+    ]
+  },
+  "checks": [
+    {
+      "slug": "leverage-deleted-residual-hyperelastic-calibration",
+      "headings": 4,
+      "table_lines": 6,
+      "code_blocks": 1,
+      "doi": true,
+      "alternate": true
+    },
+    {
+      "slug": "tiled-unet-inference-equilibrium-validation",
+      "headings": 5,
+      "table_lines": 5,
+      "code_blocks": 0,
+      "doi": true,
+      "alternate": true
+    },
+    {
+      "slug": "gravity-body-force-mechanical-digital-twins",
+      "headings": 4,
+      "table_lines": 7,
+      "code_blocks": 3,
+      "doi": true,
+      "alternate": true
+    },
+    {
+      "slug": "simultaneous-noise-envelope-hyperelastic-compatibility",
+      "headings": 5,
+      "table_lines": 5,
+      "code_blocks": 0,
+      "doi": true,
+      "alternate": true
+    },
+    {
+      "slug": "poroelastic-diffusivity-permeability-identifiability",
+      "headings": 5,
+      "table_lines": 7,
+      "code_blocks": 1,
+      "doi": true,
+      "alternate": true
+    }
+  ],
+  "publication_state": "Draft coordinator batch only; no main merge or deployment. Provisional library_added date must be corrected if first-main UTC publication changes. Full built-site check required.",
+  "indexing": "No requests; prior auditor Google authentication blocker; fresh indexing unmeasured.",
+  "retrieval": "Producer PR208 records #1 for a new neutral TinyFish scholarly query; not a longitudinal improvement. No deposit yet.",
+  "literature_leads": [
+    "https://arxiv.org/abs/2611.34310",
+    "https://arxiv.org/abs/2611.26528"
+  ],
+  "limitations": "Producer original manuscript checks reused. Source structure and matching code verified; no independent Jekyll build, no raw mobile diagram verification, no usage telemetry. Existing application, films, shared indices untouched."
+}
