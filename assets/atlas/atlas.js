@@ -12,6 +12,7 @@ const root=document.querySelector('#hma'), $=id=>root.querySelector('#hm-'+id),
  options=(list,prompt)=>`${prompt?`<option value="">${prompt}</option>`:''}${list.map(([k,v])=>`<option value="${esc(k)}">${esc(v)}</option>`).join('')}`,
  modes=[L('3D anatomy','نمای سه‌بعدی'),L('Axial','محوری'),L('Coronal','تاجی'),L('Sagittal','سهمی'),L('3 planes','سه صفحه')],
  regimes={static:L('Static','ایستا'),force_ramp:L('Force ramp','افزایش نیرو'),ramp_hold:L('Ramp and hold','افزایش و مکث'),dynamic:L('Dynamic','پویا'),harmonic:L('Harmonic','تناوبی'),context:L('Context','زمینه'),unspecified:L('Unspecified','نامشخص')};
+let chat,resumeChat=null;
 let structureView=null,d,papers,trans={},all,vol,render,system,xyz,mode=0,selected,sites,groups,filtered=[],curPage=0,tab='data',draw=false,ink=new Set(),pen=false,loadId=0;
 const T=s=>fa&&trans[s]?trans[s]:s,t=s=>esc(T(s)),unknown=L('Unknown','نامشخص'),
  opt=(xs,p)=>options(uniq(xs).sort().map(x=>[x,T(x)]),p),
@@ -28,8 +29,9 @@ async function boot(){
  groups=Object.values(d.groups);
  all=d.observations.map(r=>{const test=d.tests[r.test],src=d.sources[test.source],subject=d.subjects[test.subject],maps=d.mappings.filter(m=>m.test===r.test&&m.voxel_group).map(m=>d.groups[m.voxel_group]);
    return {...r,test,src,subject,maps,site:test.site,series:Object.values(d.series).find(s=>s.observations.includes(r.id))};});
- const tabs={plan:L('Start','شروع'),explore:L('Explorer','کاوشگر'),anatomy:L('Body atlas','آناتومی'),data:L('Results','نتایج'),coverage:L('Coverage','پوشش'),gait:L('Gait','گام'),device:L('Attach','اتصال'),estimate:L('Estimate','برآورد'),papers:indexTitle,downloads:L('Data & API','داده و API')};
- $('nav').innerHTML=Object.entries(tabs).map(([k,s])=>btn(k,s)).join('');
+ const tabs={plan:L('Chat','گفتگو'),explore:L('Voxel explorer','کاوشگر'),anatomy:L('Body atlas','آناتومی'),data:L('Results','نتایج'),coverage:L('Coverage','پوشش'),gait:L('Gait','گام'),device:L('Attach','اتصال'),estimate:L('Estimate','برآورد'),papers:indexTitle,downloads:L('Data & API','داده و API')};
+ chat=AtlasChat.setup({root,L,tabs,esc,newChat:()=>{previousPlan=null;turns=[];planText='';resumeChat=null;library('plan');$('request').focus()},resume:item=>{previousPlan=null;turns=[];planText='';resumeChat=item;library('plan')}});
+ root.addEventListener('atlas-revision',e=>chat.revise(e.detail?.text),true);
  $('work').removeAttribute('aria-live');
  $('work').innerHTML=`
  <div class="lab" id="hm-lab">
@@ -78,7 +80,8 @@ async function boot(){
  const open=r||['planes','knee','brain','explore'].includes(hash)?'explore':Object.hasOwn(tabs,hash)?hash:'plan';
  library(open,false);
  const region=r?.test.system.toLowerCase()||(hash==='knee'?'knee':'brain');
- if(['studio','plate','video','assembly','beam'].includes(hash)){root.querySelector('[data-studio="'+hash+'"]')?.click();return}
+ if(hash==='walking'){$('builder').querySelector('[data-sample="1"]').click();return}
+ if(['studio','plate','video','assembly','beam','scene'].includes(hash)){root.querySelector('[data-studio="'+hash+'"]')?.click();return}
  if(open!=='explore')return;
  await load(!['knee','brain'].includes(region)?'brain':region,r?.site);
  if(r)detail(r);
@@ -389,6 +392,9 @@ function guide(){
  <h3>${L('Vision and object mechanics','بینایی و مکانیک اجسام')}</h3>
  <p>${L('Select up to four photos, one video, or a text description. Automatic contrast masks and local numerical solvers run on this page. Connect a multimodal model with the local server in the full software package.','حداکثر چهار عکس، یک ویدیو یا متن را انتخاب کنید. تفکیک با کنتراست و حلگرها در مرورگر اجرا می‌شوند. برای اتصال مدل چندرسانه‌ای از سرور محلی بستهٔ نرم‌افزار استفاده کنید.')}</p>
  <div class="actions">${ext('atlas-studio.zip',L('Full software · ZIP','نرم‌افزار کامل'))+link(path+'vision.txt',L('Connect vision','اتصال بینایی'))+link(path+'solid.txt',L('Plane stress','تنش صفحه‌ای'))+link(path+'assembly.txt',L('Interactions','برهم‌کنش‌ها'))+ext('plate_request.json',L('Plate example','نمونه صفحه'))}</div>
+ <h3>${L('Image to stress map','تصویر به نقشهٔ تنش')}</h3>
+ <p>${L('Drop a single photograph to run a self-weight scenario. The browser attempts local DETR segmentation and falls back to connected color regions. Only modeled regions receive estimated stresses. Select any colored cell for its in-plane tensor.','برای اجرای سناریوی وزن، یک عکس رها کنید. در صورت ناموفق بودن مدل محلی تفکیک، نواحی رنگی پیوسته به کار می‌روند. با انتخاب هر سلول رنگی مؤلفه‌های تنش را ببینید.')}</p>
+ <div class="actions">${link(path+'gravity.txt',L('Solver and Python','حلگر و پایتون'))+link(path+'scene_materials.txt',L('Material sources','منابع مواد'))+ext('scene_materials.json',L('Density data','داده‌های چگالی'))+link(location.pathname+'#scene',L('Viaduct example','مثال پل قوسی'))}</div>
  <h3>${L('Video to bending stress','ویدیو به تنش خمشی')}</h3>
  <p>${L('The beam transformer reads pairs of raw frames. It learns two bending strains from 1,600 synthetic movies. A beam model converts those predictions into a signed axial stress field. On 400 unseen synthetic movies, fitting the known beam equation was more accurate.','ترنسفورمر تیر از جفت تصویر دو کرنش خمشی را برآورد می‌کند. آموزش با ۱۶۰۰ ویدیوی مصنوعی انجام شد. تنش از مدل تیر به دست می‌آید. روی ۴۰۰ نمونهٔ جدید برازش معادلهٔ تیر دقیق‌تر بود.')}</p>
  <video controls muted preload="none" playsinline style="width:100%;max-width:780px;border-radius:10px;margin-top:14px" src="${path}beam_estimate.mp4"></video>
@@ -809,44 +815,67 @@ function planner(){
 
  $('title').innerHTML=$('tools').innerHTML='';
  const labels=[L('Stair descent','پایین آمدن از پله'),L('Walking','راه رفتن'),L('Ramp descent','سطح شیب‌دار'),L('Wearable sensor','حسگر پوشیدنی'),L('Brain stiffness','سفتی مغز')];
- box.innerHTML=`<div class="builder" id="hm-builder"><div class="prompt">
- <div class="over"><i></i> ${L('Image · Video · Text','عکس · ویدیو · متن')}</div>
- <h2>${L('Human Mechanical Atlas','اطلس مکانیکی بدن انسان')}</h2>
- <p class="about">${L('Add a photo or video, combine objects, or describe a load case. Review the 3D model, calculate stress and export runnable Python.','عکس یا ویدیو اضافه کنید، اشیا را ترکیب کنید یا بارگذاری را شرح دهید. مدل سه‌بعدی را بررسی کنید، تنش را محاسبه و کد پایتون را دریافت کنید.')}</p>
- <div class="apirow">${btn('downloads',L('Data & agent API ↗','داده و API عامل ↗'))}<span dir="ltr">Python · JavaScript · TypeScript · R · MATLAB</span></div>
+ const I=chat.icon;
+ const demos={scene:L('Viaduct scene','پل قوسی'),beam:L('Bending beam','خمش تیر'),video:L('Tensile test','کشش'),plate:L('Perforated plate','صفحه سوراخ‌دار'),assembly:L('Two objects','دو جسم'),studio:L('3D studio','استودیو')};
+ box.innerHTML=`<div class="builder" id="hm-builder">
+ <div class="ac-intro"><h2>${L('What would you like to simulate?','چه چیزی را شبیه‌سازی کنیم؟')}</h2></div>
  <div id="hm-chat"></div>
- <label for="hm-request" id="hm-ask"></label>
- <div class="compose">
- <textarea aria-label="${L('Describe your case','شرح مسئله')}" id="hm-request" rows="3" maxlength="550" dir="auto" placeholder="${esc(samples[0])}"></textarea>
- <div class="submitrow"><input type="file" hidden id="hm-media" multiple accept="image/*,video/*">${btn('pickmedia',L('＋ Photos or video','＋ عکس یا ویدیو'),'id="hm-pickmedia"')}<small hidden>${L('Runs in your browser','اجرا در مرورگر شما')}</small>${btn('prepare','','id="hm-prepare"')}</div></div>
- <div class="uploads" id="hm-uploads"></div>
- <label id="hm-connected" hidden><input id="hm-optin" type="checkbox"> ${L('Use connected model · send prompt and selected frames to OpenAI','ارسال توضیح و فریم‌های انتخابی به OpenAI')} <bdi id="hm-provider"></bdi></label>
- <div role="status" id="hm-hint"></div>
- <div class="examples"><small>${L('Try an example','مثال‌ها')}</small>${[['plate',L('Perforated plate','صفحه سوراخ‌دار')],['assembly',L('Two objects','دو جسم')],['beam',L('Beam transformer','ترنسفورمر تیر')],['video',L('Tensile video','ویدیوی کشش')]].map(([key,v])=>btn('studio',v,`data-studio="${key}"`)).join('')}${labels.map((v,i)=>btn('example',esc(v),`data-sample="${i}" title="${esc(samples[i])}"`)).join('')}</div>
- <div class="endrow">${btn('newcase',L('Start over','از ابتدا'))+btn('undo',L('Undo last request','لغو آخرین درخواست'))}${link(path+'beam_estimate.mp4',L('Watch stress demo','نمایش ویدیو'))}${link(path+'vision.txt',L('Connect vision model','اتصال مدل بینایی'))}${btn('studio',L('Open 3D studio','استودیوی سه‌بعدی'),'data-studio="studio"')}</div></div>
- <div class="plan" id="hm-plan"></div></div>`;
+ <div class="plan" id="hm-plan"></div>
+ <div class="prompt">
+ <div id="hm-hint" role="status"></div>
+ <label id="hm-connected" hidden><input id="hm-optin" type="checkbox"> ${L('Use connected model · send text and selected frames to OpenAI','ارسال متن و فریم‌های منتخب به OpenAI')} <bdi id="hm-provider"></bdi></label>
+ <label for="hm-request" id="hm-ask" hidden></label>
+ <div class="compose"><div class="uploads" id="hm-uploads"></div>
+ <div class="ac-entry">
+ <input type="file" hidden id="hm-media" multiple accept="image/*,video/*">
+ ${btn('pickmedia',I('plus',23),'id="hm-pickmedia" aria-label="'+L('Add photos or video','افزودن عکس یا ویدیو')+'" title="'+L('Add photos or video','افزودن عکس یا ویدیو')+'"')}
+ <textarea aria-label="${L('Describe your case','شرح مسئله')}" id="hm-request" rows="1" maxlength="1500" dir="auto"></textarea>
+ ${btn('prepare',I('up',22),'id="hm-prepare"')}</div></div>
+ <div id="ac-extra"><div class="ac-demos" aria-label="${L('Try an example','مثال‌ها')}">
+ <button data-studio="scene"><img src="${path}viaduct.svg" alt=""><span>${L('Viaduct','پل قوسی')}</span></button>
+ <button data-studio="beam"><img src="${path}beam-preview.jpg" alt=""><span>${L('Beam video','ویدیوی تیر')}</span></button>
+ <button data-sample="1"><img src="/assets/atlas/walk.svg" alt=""><span>${L('Walking','راه رفتن')}</span></button>
+ <button type="button" id="ac-examples" aria-label="${L('More examples','مثال‌های بیشتر')}" title="${L('More examples','مثال‌های بیشتر')}" aria-expanded="false">${I('more',18)}</button></div>
+ <div class="examples" hidden>${Object.keys(demos).slice(2).map((key,i)=>btn('studio',I(['image','video','video','cube','logo','cube'][i],18)+esc(demos[key]),`data-studio="${key}"`)).join('')}${labels.map((v,i)=>i===1?'':btn('example',I(['run','run','run','attach','atlas'][i],18)+esc(v),`data-sample="${i}" title="${esc(samples[i])}"`)).join('')}</div></div>
+ <div class="endrow">${btn('undo',L('Undo last request','لغو درخواست آخر'))}${btn('newcase',L('New chat','گفتگوی جدید'))}</div>
+ </div></div>`;
  const stage=$('plan'),input=$('request'),prepare=$('prepare'),shell=$('builder'),hint=$('hint');
  const reset=box.querySelector('[data-do=newcase]'),undo=box.querySelector('[data-do=undo]');
- let media=[];
+ const list=shell.querySelector('.examples'),more=shell.querySelector('#ac-examples');
+ more.onclick=()=>{list.hidden=!list.hidden;more.setAttribute('aria-expanded',!list.hidden)};
+ const placeholder=L(matchMedia('(max-width:600px)').matches?'Ask or add media':'Describe a problem or drop an image or video','شرح مسئله، عکس یا ویدیو');
+ let media=[],previewURLs=[];
+ function resize(){input.style.height='auto';input.style.height=Math.min(182,input.scrollHeight)+'px';prepare.classList.toggle('ac-ready',!!input.value.trim()||!!media.length)}
+ function revoke(){previewURLs.forEach(u=>URL.revokeObjectURL(u));previewURLs=[]}
+ input.onpaste=e=>{const files=[...e.clipboardData.files];if(files.length){e.preventDefault();selectMedia([...media,...files]);if(!hint.textContent&&!previousPlan&&media.length===1&&!input.value.trim()&&!$('optin').checked)build()}};
+
  AtlasStudio.modelInfo().then(model=>{if(model&&input.isConnected){$('connected').hidden=false;$('provider').textContent=model}});
  function selectMedia(files){
   const arr=[...files];
   if(arr.length>4||(arr.length>1&&arr.some(f=>!f.type.startsWith('image/')))){hint.textContent=L('Select one video or up to four photos.','یک ویدیو یا حداکثر چهار عکس انتخاب کنید.');return}
-  media=arr;hint.textContent='';
-  $('uploads').innerHTML=arr.map((f,i)=>btn('removefile',(i+1)+' · '+esc(f.name.slice(0,32))+' ×',`data-remove="${i}"`)).join('');
+  revoke();media=arr;hint.textContent='';
+  $('uploads').innerHTML=arr.map((f,i)=>{const thumb=f.type.startsWith('image/')&&!f.type.includes('svg');const u=thumb?URL.createObjectURL(f):null;if(u)previewURLs.push(u);return btn('removefile',(u?'<img alt="" src="'+u+'">':I('video'))+'<span>'+esc(f.name.slice(0,32))+'</span>'+I('close',15),'data-remove="'+i+'"')}).join('');
   $('uploads').querySelectorAll('button').forEach(b=>b.onclick=()=>selectMedia(media.filter((_,i)=>i!==+b.dataset.remove)));
-  input.placeholder=arr.length>1?L('Press object 2 against object 1 with 15 N.','جسم دوم را با ۱۵ نیوتن به جسم اول فشار بده.'):arr.length?L('Name the object and describe its loading…','نام جسم و بارگذاری را مشخص کنید…'):samples[0];
-  input.focus()
+  input.placeholder=arr.length>1?L('Press object 2 against object 1 with 15 N.','جسم دوم را با ۱۵ نیوتن به جسم اول فشار بده.'):arr.length?L('Name the object and describe its loading…','نام جسم و بارگذاری را مشخص کنید…'):placeholder;
+  resize();input.focus()
  }
  $('pickmedia').onclick=()=>$('media').click();
- $('media').onchange=e=>{selectMedia(e.target.files);e.target.value=''};
+ $('media').onchange=e=>{selectMedia([...media,...e.target.files]);e.target.value='';if(!hint.textContent&&!previousPlan&&media.length===1&&!input.value.trim()&&!$('optin').checked)build()};
  const zone=shell.querySelector('.compose');
- zone.ondragover=e=>e.preventDefault();zone.ondrop=e=>{e.preventDefault();selectMedia(e.dataTransfer.files)};
+ shell.ondragover=e=>{e.preventDefault();zone.classList.add('ac-drag')};shell.ondragleave=e=>{if(!shell.contains(e.relatedTarget))zone.classList.remove('ac-drag')};
+ shell.ondrop=e=>{e.preventDefault();zone.classList.remove('ac-drag');selectMedia([...media,...e.dataTransfer.files]);if(!hint.textContent&&!previousPlan&&media.length===1&&!$('optin').checked)build()};
  function openStudio(preset='',query='',draft=null,files=[]){
-  cancel();document.body.classList.add('studying');
+  cancel();revoke();document.body.classList.add('studying');
+  const scene=preset==='scene'||(files.length===1&&files[0].type.startsWith('image/')&&!/\b(plate|cantilever|attach|pressure|load|tension|compress|pull|push|force)\b|\d\s*N\b|نیوتن|فشار|کشش/i.test(query));
+  const label=query||demos[preset]||(files[0]?.type.startsWith('video/')?L('Video analysis','تحلیل ویدیو'):L('Image analysis','تحلیل عکس'));
+  chat.remember([label],preset,files.length>0);
+  const exit=()=>{chat.freshState();previousPlan=null;turns=[];planText='';library('plan')};
   const connected=$('optin').checked;
   history.replaceState(null,'','#'+(preset||'studio'));window.scrollTo(0,0);
-  disposeStudio=AtlasStudio.studio({host:box,file:files[0],files,query,preset,draft,connected,all,L,esc,path,volume,exit:()=>{previousPlan=null;turns=[];planText='';library('plan')}})
+  if(scene){
+   disposeStudio=AtlasScenery.start({host:box,file:files[0],query,connected,L,esc,path,exit,studio:()=>{disposeStudio?.();disposeStudio=AtlasStudio.studio({host:box,file:files[0],files,query,preset:'',connected,all,L,esc,path,volume,exit})}});return
+  }
+  disposeStudio=AtlasStudio.studio({host:box,file:files[0],files,query,preset,draft,connected,all,L,esc,path,volume,exit})
  }
  box.querySelectorAll('[data-studio]').forEach(b=>b.onclick=()=>openStudio(b.dataset.studio));
  function cancel(){pendingJob?.terminate();pendingJob=null;stage.oninput=null}
@@ -854,25 +883,23 @@ function planner(){
   const on=!!previousPlan;
   shell.classList.toggle('active',on);
   $('ask').textContent=on?L('What would you like to change?','چه چیزی تغییر کند؟'):L('What would you like to do?','چه کاری می‌خواهید انجام دهید؟');
-  prepare.textContent=on?L('Revise','اصلاح'):L('Prepare →','آماده‌سازی ←');
-  input.placeholder=!on?samples[0]:previousPlan.intent==='attach'?L('Move it to the wrist and use 8 N preload.','روی مچ دست با پیش بار ۸ نیوتن'):previousPlan.intent==='lookup'?L('Find published data for skin.','داده‌های پوست را پیدا کن.'):L('Make it 75 kg and switch to level walking.','وزن را ۷۵ کیلوگرم کن و راه رفتن را انتخاب کن.');
+  prepare.title=on?L('Send revision','ارسال تغییر'):L('Send','ارسال');prepare.setAttribute('aria-label',prepare.title);resize();
+  input.placeholder=!on?placeholder:previousPlan.intent==='attach'?L('Move it to the wrist and use 8 N preload.','روی مچ دست با پیش بار ۸ نیوتن'):previousPlan.intent==='lookup'?L('Find published data for skin.','داده‌های پوست را پیدا کن.'):L('Make it 75 kg and switch to level walking.','وزن را ۷۵ کیلوگرم کن و راه رفتن را انتخاب کن.');
   undo.hidden=turns.length<2;reset.hidden=!on;
-  $('chat').innerHTML=turns.slice(-3).map(v=>`<div dir="auto">${esc(v.text)}</div>`).join('');
+  $('chat').innerHTML=turns.map((v,i)=>{
+   const old=turns[i+1]?.before;
+   return `<div class="ac-user" dir="auto">${esc(v.text)}</div>`+(old?`<p class="ac-reply">${esc(v.reply||choices[old.intent]||L('Request reviewed','درخواست بررسی شد'))}</p>`:'')
+  }).join('');
  }
- function intro(){
-  cancel();refresh();
-  stage.innerHTML=`<div class="portrait" dir="ltr"><div class="orbits"></div><img src="/assets/atlas/body.svg" alt="">
-  ${btn('explore',`<i></i><span>${L('Voxel explorer','کاوش وکسل')}</span>`,'class="landmark lm1"')}
-  ${btn('device',`<i></i><span>${L('Skin contact','تماس پوست')}</span>`,'class="landmark lm2"')}
-  ${btn('gait',`<i></i><span>${L('Knee loading','بار زانو')}</span>`,'class="landmark lm3"')}
-  </div>`;
- }
- function jump(){if(matchMedia('(max-width: 850px)').matches)stage.scrollIntoView({block:'start'})}
+ function intro(){cancel();refresh();stage.innerHTML=''}
+ function jump(){requestAnimationFrame(()=>{if(stage.isConnected)stage.scrollIntoView({block:'start',behavior:'smooth'})})}
  function show(plan){
   cancel();previousPlan=plan;refresh();
   const {intent,fields,anchor,caution,model}=plan;
+  if(turns.length)chat.remember(turns.map(t=>t.text));
+  stage.dataset.run='';
   const manual=`<div class="switcher">${values.map(([k,v])=>btn('manual',v,`data-tool="${k}" aria-pressed="${intent===k}"`)).join('')}</div>`;
-  stage.innerHTML=`<div class="over">${L('Review the analysis','بازبینی تحلیل')}</div>${manual}`;
+  stage.innerHTML=intent==='unknown'?manual:`<div class="ac-response">${I('logo',20)} <strong>${esc(choices[intent])}</strong></div>`;
   stage.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>{const next=b.dataset.tool;const same=(intent==='attach')===(next==='attach');show({...plan,intent:next,fields:same?fields:{},edited:same?plan.edited:[],caution:caution==='unmatched'?caution:''})});
   if(intent==='unknown'){
    stage.insertAdjacentHTML('beforeend',`<div class="note">${L('I couldn’t match this to one analysis with supported units. Choose a method above or try one example at a time. The atlas cannot simulate arbitrary anatomy or diagnose an injury.','درخواست به یک تحلیل پشتیبانی‌شده اشاره نمی‌کند. یکی از روش‌های بالا را برگزینید یا شرح را تغییر دهید. شبیه‌سازی عمومی تمام نواحی و تشخیص آسیب در دسترس نیست.')}</div>`);
@@ -903,26 +930,39 @@ if __name__ == "__main__":
         print(r["site"], r["quantity"], r["value"], r["unit"], r["doi"])
 `);
    for(const k of ['found','foundpapers'])stage.querySelector('[data-do='+k+']').onclick=()=>{const t=$('term').value;library(k==='found'?'data':'papers');$('query').value=t;list()};
+   const renderMatches=()=>{const results=entries.filter(v=>v.keywords.includes(plan.term)).slice(0,4);
+    $('matches').innerHTML=results.map(x=>btn('detail',esc(x.site)+' · '+esc(x.quantity)+' <bdi>'+esc(x.value)+' '+esc(x.unit)+'</bdi>','data-id="'+esc(x.id)+'"')).join('')};
+   $('matched').insertAdjacentHTML('afterend','<div id="hm-matches"></div>');renderMatches();
+   $('term').oninput=()=>{check();renderMatches()};
    return
   }
   const attach=intent==='attach',defaults=attach?AtlasCases.attachmentDefaults:{mass_kg:70};
   const limits=attach?L('Prescribed sinusoidal acceleration · effective pad contact · one moving mass.','شتاب سینوسی تجویزشده، تماس مؤثر پد و یک جرم متحرک.'):L('Left tibial reference · projected articular regions · 4,534 spring cells.','مرجع درشت‌نی چپ، تصویر نواحی مفصلی و ۴۵۳۴ سلول فنری.');
   const namesByKey=Object.fromEntries(Object.keys(AtlasCases.attachmentDefaults).map((key,i)=>[key,[L('Mass','جرم')+' (kg)',L('Mount stiffness','سفتی اتصال')+' (N/m)',L('Damping','میرایی')+' (N·s/m)',L('Area','مساحت')+' (mm²)',L('Offset','بازو')+' (mm)',L('Tilt','زاویه')+' (°)',L('Acceleration','شتاب')+' (m/s²)',L('Frequency','بسامد')+' (Hz)',L('Preload','پیش‌بار')+' (N)',L('Shear','برش')+' (N)',L('Friction','اصطکاک')+' μ',L('Contact stiffness','سفتی تماس')+' (N/m)'][i]]));
-  stage.insertAdjacentHTML('beforeend',`<p>${limits}</p>
+  stage.insertAdjacentHTML('beforeend',`<div class="ac-live" role="status" id="hm-steplabel"></div>
+  <section id="hm-visual"></section>
+  <details id="hm-config"><summary>${L('Model, loads and assumptions','مدل، بارها و فرض‌ها')}</summary>${manual}<p>${limits}</p>
   ${caution?`<div class="note">${L('Check the selected tool and all fields. Some wording, units or values could not be confirmed. Only the settings below are used.','ابزار و ورودی‌ها را بررسی کنید. بعضی واژگان، واحدها یا مقادیر تأیید نشدند. فقط تنظیمات زیر استفاده خواهند شد.')}</div>`:''}
   ${attach?`<label>${L('Anchor','محل اتصال')}<select id="hm-anchorplan">${options(Object.entries(names))}</select></label>`:''}
   <div class="params">${Object.entries(defaults).map(([key,value])=>`<label>${namesByKey[key]} <small>${fields[key]===undefined?L('Assumed','فرضی'):L('Parsed','از متن')}</small><input id="hm-p-${key}" dir="ltr" type="number" min="0" step="any" value="${fields[key]??value}"></label>`).join('')}</div>
   <canvas id="hm-initial" width="900" height="440" tabindex="0"></canvas><p class="quiet">${L('Initial reference · Drag to rotate. The preview shows the setup before solving.','مرجع اولیه · برای چرخش بکشید. تنظیمات پیش از حل نمایش داده می‌شود.')}</p><div id="hm-spec"></div>
-  <div class="actions">${btn('getpy',L('Download Python ↓','دانلود پایتون ↓'),'id="hm-getpy"')+btn('run',L('Calculate','محاسبه'),'id="hm-run"')+btn('getcase',L('Case JSON ↓','پروندهٔ JSON ↓'),'id="hm-getcase"')+btn('agentcase',L('Agent JSON ↓','JSON عامل ↓'),'id="hm-agentcase"')}</div>
-  <p>${attach?L('Python 3.10+ · standard library only','پایتون ۳٫۱۰ به بالا، بدون بستهٔ اضافی'):L('Python 3.10+ · requires NumPy','پایتون ۳٫۱۰ به بالا، همراه با NumPy')} · ${L('One file, ready to run offline.','یک فایل برای اجرای آفلاین.')}</p>
+  </details><div class="actions">${btn('getpy',L('Download Python ↓','دانلود پایتون ↓'),'id="hm-getpy"')+btn('run',L('Calculate','محاسبه'),'id="hm-run"')+btn('getcase',L('Case JSON ↓','پروندهٔ JSON ↓'),'id="hm-getcase"')+btn('agentcase',L('Agent JSON ↓','JSON عامل ↓'),'id="hm-agentcase"')}</div>
+  <div role="status" id="hm-progress"></div><details id="hm-reproduce"><summary>${L('Python and solver inputs','پایتون و ورودی‌های حلگر')}</summary><p>${attach?L('Python 3.10+ · standard library only','پایتون ۳٫۱۰ به بالا، بدون بستهٔ اضافی'):L('Python 3.10+ · requires NumPy','پایتون ۳٫۱۰ به بالا، همراه با NumPy')} · ${L('One file, ready to run offline.','یک فایل برای اجرای آفلاین.')}</p>
   <div class="codehead"><b>${L('Use the downloaded function','استفاده از تابع دانلودشده')}</b>${btn('copy',L('Copy snippet','کپی نمونه'),'id="hm-copy"')}</div>
   <pre dir="ltr" id="hm-snippet"></pre>
   <details><summary>${L('Run from a terminal','اجرا در ترمینال')}</summary><pre dir="ltr">${attach?'':'python -m pip install numpy\n'}python atlas_case.py --out my_results</pre><p>${L('Choose a new folder for each run.','برای هر اجرا پوشهٔ جدیدی انتخاب کنید.')}</p></details>
-  <div role="status" id="hm-progress"></div><details><summary>${L('Solver inputs','ورودی‌های حلگر')}</summary><pre dir="ltr" id="hm-payload"></pre></details>`);
+  <details><summary>${L('Solver inputs','ورودی‌های حلگر')}</summary><pre dir="ltr" id="hm-payload"></pre></details></details>`);
+  stage.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>{const next=b.dataset.tool;show({...plan,intent:next,fields:(next==='attach')===attach?fields:{},edited:[],caution:''})});
   if(attach)$('anchorplan').value=anchor||'FMA9663';
+  const visual=$('visual'),setupCanvas=$('initial'),setupSlot=setupCanvas.parentNode;
+  visual.append(setupCanvas);let timer;
+  const status=$('steplabel');
+  function endRun(){stage.querySelector('[data-do=fullresult]')?.remove();clearTimeout(timer);pendingJob?.terminate();pendingJob=null}
+  function phase(s){status.textContent=s}
   plan.edited??=[];for(const key of plan.edited)if($('p-'+key))$('p-'+key).closest('label').querySelector('small').textContent=L('Edited','ویرایش‌شده');
   let obj;
   function review(){
+    endRun();visual.replaceChildren(setupCanvas);phase(L('Preparing geometry and loads…','آماده‌سازی هندسه و بارها…'));
     const params=Object.fromEntries(Object.keys(defaults).map(k=>[k,$('p-'+k).valueAsNumber]));
     $('progress').textContent='';$('agentcase').disabled=$('getpy').disabled=$('getcase').disabled=$('run').disabled=$('copy').disabled=true;$('snippet').textContent='';
     try{
@@ -933,14 +973,14 @@ if __name__ == "__main__":
      window.AtlasInitial?.($('initial'),obj,path).catch(()=>{$('progress').textContent=L('Preview unavailable','پیش‌نمایش در دسترس نیست')});
      $('payload').textContent=JSON.stringify(obj,null,2);$('agentcase').disabled=$('getpy').disabled=$('getcase').disabled=$('run').disabled=$('copy').disabled=false;
      $('snippet').textContent=`from atlas_case import solve\n\nresult = solve()\nprint(${attach?'result["extrema"]["peak_pressure_kPa"]':'result["peak_MPa"]'}, "${attach?'kPa':'MPa'}")`;
-    }catch(e){obj=null;$('payload').textContent='';$('spec').textContent=L('Check inputs. Knee body mass must be 1–300 kg. Required mass, contact area, stiffness and frequency must be positive.','ورودی‌ها را بررسی کنید. جرم بدن باید بین ۱ و ۳۰۰ کیلوگرم باشد. جرم، مساحت، سفتی و بسامد باید مثبت باشند.')}
+    }catch(e){phase(L('Check model inputs','ورودی‌ها را بررسی کنید'));$('config').open=true;obj=null;$('payload').textContent='';$('spec').textContent=L('Check inputs. Knee body mass must be 1–300 kg. Required mass, contact area, stiffness and frequency must be positive.','ورودی‌ها را بررسی کنید. جرم بدن باید بین ۱ و ۳۰۰ کیلوگرم باشد. جرم، مساحت، سفتی و بسامد باید مثبت باشند.')}
   }
   review();stage.oninput=e=>{
    if(e.target.tagName==='INPUT'){
     e.target.closest('label').querySelector('small').textContent=L('Edited','ویرایش‌شده');
     const key=e.target.id.slice(5);plan.edited=uniq([...plan.edited,key]);fields[key]=e.target.valueAsNumber;
    }else if(e.target.id==='hm-anchorplan')plan.anchor=e.target.value;
-   review()
+   review();phase(L('Inputs changed · Calculate to update','برای بروزرسانی محاسبه کنید'))
   };
   $('copy').onclick=async()=>{
     const target=$('snippet'),code=target.textContent;
@@ -960,20 +1000,41 @@ if __name__ == "__main__":
   };
   $('getcase').onclick=()=>{if(obj)save('case.json',obj)};
   $('agentcase').onclick=()=>{if(obj)save('request.json',agentPayload(obj))};
-  $('run').onclick=()=>{
-    if(!obj)return;
-    if(attach){deviceSpec=obj.parameters;requestedAnchor={id:obj.anchor.id,name:names[obj.anchor.id]};library('device');return}
-    const job=new Worker(path+'knee-worker.js');pendingJob=job;
-    const target=obj;
-    stage.querySelectorAll('button,select,input').forEach(b=>b.disabled=true);
-    $('progress').textContent=L('Solving 1,024 contact scenarios…','در حال حل ۱۰۲۴ سناریوی تماس…');
-    const done=ev=>{
-      job.terminate();if(pendingJob!==job||!stage.isConnected)return;pendingJob=null;
-      if(ev.data?.solved){customRun=ev.data.solved;customSpec=target;library('gait')}
-      else{stage.querySelectorAll('button,select,input').forEach(b=>b.disabled=false);$('progress').textContent=L('Solver failed. Check the case or run the downloaded file locally.','حل انجام نشد. ورودی‌ها را بررسی کنید.')}
+  function run(){
+    if(!obj||!stage.isConnected||!visual.isConnected)return;
+    endRun();const target=obj;
+    const finish=r=>{
+      if(!visual.isConnected||obj!==target)return;
+      const slot=document.createElement('div');visual.replaceChildren(slot);
+      setupSlot.insertBefore(setupCanvas,$('spec'));
+      phase(attach?L('Estimated response over two cycles','پاسخ برآوردشده در دو چرخه'):L('Estimated knee contact pressure','فشار تماس زانو'));
+      AtlasChatResult(slot,obj,r,L);
+      const summary=attach?Math.max(...r.map(v=>v.pressure_kPa)).toFixed(2)+' kPa':r.peak_MPa.toFixed(2)+' MPa';
+      if(turns.length)turns.at(-1).reply=choices[intent]+' · '+summary;
+      $('run').textContent=L('Run again','اجرای مجدد');
+      const full=stage.querySelector('[data-do=fullresult]')||document.createElement('button');
+      full.dataset.do='fullresult';full.textContent=L('Full results','نتایج کامل');full.onclick=()=>{
+       if(attach){deviceSpec=obj.parameters;requestedAnchor={id:obj.anchor.id,name:names[obj.anchor.id]};library('device')}
+       else{customRun=r;customSpec=target;library('gait')}
+      };stage.querySelector('.actions').prepend(full)
     };
-    job.onmessage=job.onerror=done;job.postMessage(obj.parameters);
-  };
+    const fail=()=>{phase(L('Unable to solve this case. Check the inputs.','حل ناموفق بود. ورودی‌ها را بررسی کنید.'));$('config').open=true};
+    if(attach){try{finish(AtlasDevice.analyze(obj.parameters))}catch(e){console.error(e);fail()}return}
+    phase(L('Solving 1,024 contact scenarios…','حل ۱۰۲۴ سناریوی تماس…'));
+    const job=new Worker(path+'knee-worker.js');pendingJob=job;
+    job.onmessage=job.onerror=ev=>{job.terminate();if(pendingJob!==job||!visual.isConnected)return;pendingJob=null;
+     if(ev.data?.solved)finish(ev.data.solved);else fail()
+    };job.postMessage(obj.parameters);
+  }
+  $('run').onclick=run;
+  if(obj){
+   const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+   const replay=()=>{if(!visual.isConnected)return;
+    phase(attach?L('Mount, preload and contact','اتصال و پیش‌بار'):L('Load and supports · ','بار و تکیه‌گاه · ')+obj.loads.force_N.toFixed(1)+' N');
+    if(!reduce)timer=setTimeout(run,1500);else run()
+   };
+   timer=setTimeout(replay,reduce?20:920)
+  }
  }
  async function build(start=false){
   const q=input.value.trim();if(start&&media.length)selectMedia([]);if(!start&&media.length&&!prepare.disabled){openStudio('',q,null,media);return}if(!q||prepare.disabled){if(!q){hint.textContent=L('Enter a request or choose an example below.','شرح مسئله را بنویسید یا از مثال‌های زیر انتخاب کنید.');input.focus()}return}
@@ -981,6 +1042,8 @@ if __name__ == "__main__":
   hint.textContent=L('Reading your request locally…','در حال پردازش محلی…');
   try{
     const connected=$('optin').checked;
+    if(!prev&&/\b(viaduct|stone bridge|arch bridge)\b|پل قوسی/i.test(q)){openStudio('scene',q);return}
+    if(!prev&&/\b(bending beam demo|beam video|beam transformer)\b/i.test(q)){openStudio('beam',q);return}
     const draft=connected?await AtlasStudio.agent(q,[]):null;
     if(!stage.isConnected||input.value.trim()!==q)return;
     if(draft?.task==='solid'){openStudio('studio',q,draft);return}
@@ -1003,13 +1066,27 @@ if __name__ == "__main__":
   }catch(e){console.error(e);hint.textContent=L('Could not prepare the case. Try the Gait or Attach controls.','ساخت مسئله انجام نشد. از ابزار گام یا اتصال استفاده کنید.')}
   finally{prepare.disabled=false}
  }
- reset.onclick=()=>{previousPlan=null;turns=[];input.value=planText=hint.textContent='';intro();input.focus()};
+ reset.onclick=()=>{chat.freshState();previousPlan=null;turns=[];input.value=planText=hint.textContent='';intro();input.focus()};
  undo.onclick=()=>{if(turns.length<2)return;const last=turns.pop();planText=last.priorText;hint.textContent=input.value='';show(last.before)};
- input.oninput=()=>{hint.textContent=''};
+ input.oninput=()=>{resize();hint.textContent=''};
  input.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();build()}};
  prepare.onclick=()=>build();
  box.querySelectorAll('[data-sample]').forEach(b=>b.onclick=()=>{input.value=samples[+b.dataset.sample];build(true)});
  if(previousPlan)show(previousPlan);else intro();
+ if(resumeChat){
+  const old=resumeChat;resumeChat=null;
+  if(old.media){input.value=old.messages.join(' ');resize();hint.textContent=L('Add the original media to run this request again.','برای اجرای دوباره فایل را اضافه کنید.');return}
+  if(Object.hasOwn(demos,old.preset)){openStudio(old.preset,old.messages.length===1&&Object.values(demos).includes(old.messages[0])?'':old.messages.join(' '));return}
+  for(const q of old.messages.slice(0,60)){
+   const prev=previousPlan,model={intent:AtlasCases.route(q),source:'local rules'};
+   const plan=AtlasCases.parse(q,model,prev);
+   if(prev&&((Object.hasOwn(AtlasCases.acts,prev.intent)&&Object.hasOwn(AtlasCases.acts,plan.intent))||(prev.intent==='attach'&&plan.intent==='attach'))){
+    plan.fields={...prev.fields,...plan.fields};plan.anchor??=prev.anchor
+   }
+   turns.push({text:q,before:prev,priorText:planText});planText=q;previousPlan=plan
+  }
+  if(previousPlan)show(previousPlan)
+ }
 }
 boot().catch(e=>{$('work').textContent=L('Unable to open the viewer. The files below are available directly.','نمایشگر باز نشد. فایل‌ها را از زیر دریافت کنید.');root.querySelector('.hm-fallback').hidden=false;console.error(e)});
 })();

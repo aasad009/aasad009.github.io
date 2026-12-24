@@ -43,6 +43,10 @@ BODY = record(frame={"type":"integer"},object=TEXT,human=FLAG,outline=POLY,width
 ASSEMBLY = record(task={"type":"string","enum":["assembly"]},bodies={"type":"array","items":BODY},
                   axis={"type":"string","enum":["x","y"]},order={"type":"array","items":{"type":"integer"}},
                   force_N=NULLABLE,assumptions=NOTES,questions=NOTES,supported=FLAG)
+ANALOGUES = ["stone","concrete","timber","steel","brick","sandstone","unknown"]
+REGION = record(object=TEXT,outline=POLY,material={"type":"string","enum":ANALOGUES},reason=TEXT)
+SCENERY = record(task={"type":"string","enum":["scenery"]},
+                 regions={"type":"array","items":REGION,"maxItems":12},assumptions=NOTES)
 
 
 def check(condition):
@@ -77,12 +81,14 @@ def jpeg_size(url):
 
 
 def validate_input(data):
-    check(type(data) is dict and set(data)<={"prompt","frames","width","height","assembly"})
+    check(type(data) is dict and set(data)<={"prompt","frames","width","height","assembly","scenery"})
     prompt, frames = data.get("prompt",""), data.get("frames",[])
     check(type(prompt) is str and len(prompt)<=6000)
     check(type(frames) is list and len(frames)<=4 and (frames or prompt.strip()))
-    assembly=data.get("assembly",False)
-    check(type(assembly) is bool)
+    assembly,scenery=data.get("assembly",False),data.get("scenery",False)
+    check(type(assembly) is bool and type(scenery) is bool and not (assembly and scenery))
+    if scenery:
+        check(len(frames)==1)
     if assembly:
         check(len(frames)>=2 and prompt.strip())
     for name in ("width","height"):
@@ -93,15 +99,21 @@ def validate_input(data):
     return prompt, frames
 
 
-def infer(prompt,frames,key,model,assembly=False):
+def infer(prompt,frames,key,model,assembly=False,scenery=False):
     # Only this explicit POST path makes a network request. No redirects or proxy.
+    if scenery:
+        instructions=(HERE/"scenery_prompt.txt").read_text(encoding="utf-8")
+        schema=SCENERY
+        prompt=prompt.strip() or "Outline the visible supported solid regions, if any."
+    else:
+        ordinary,multi=(HERE/"vision_prompt.txt").read_text(encoding="utf-8").split("--- ASSEMBLY PROMPT ONLY ---")
+        instructions=multi if assembly else ordinary.split("When using this prompt manually")[0]
+        schema=ASSEMBLY if assembly else SCHEMA
     content = [{"type":"input_text","text":prompt or "Identify the single clear target, if present."}]
     content.extend({"type":"input_image","image_url":frame} for frame in frames)
-    ordinary, multi=(HERE/"vision_prompt.txt").read_text(encoding="utf-8").split("--- ASSEMBLY PROMPT ONLY ---")
-    instructions=multi if assembly else ordinary.split("When using this prompt manually")[0]
     body=dict(model=model,store=False,instructions=instructions,
               input=[{"role":"user","content":content}],max_output_tokens=6400,
-              text={"format":dict(type="json_schema",name="atlas_draft",strict=True,schema=ASSEMBLY if assembly else SCHEMA)})
+              text={"format":dict(type="json_schema",name="atlas_draft",strict=True,schema=schema)})
     conn=http.client.HTTPSConnection("api.openai.com",timeout=120)
     try:
         conn.request("POST","/v1/responses",json.dumps(body).encode(),
@@ -138,6 +150,48 @@ def polygon(v):
 
 def short(v):
     return type(v) is str and len(v)<=500 and not any(c in v for c in "<>\x00")
+
+
+def scene_outline(vertices):
+    """Reject crossing edges, non-adjacent touches and backtracking."""
+    pts=polygon(vertices)
+    check(pts)
+    def turn(a,b,c):
+        return (b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0])
+    edges=list(zip(pts,pts[1:]+pts[:1]))
+    for i,(a,b) in enumerate(edges):
+        prev=pts[i-1]
+        if turn(prev,a,b)==0:
+            check(sum((prev[k]-a[k])*(b[k]-a[k]) for k in (0,1))<0)
+        for j in range(i+2,len(edges)):
+            if i==0 and j==len(edges)-1:
+                continue
+            c,d=edges[j]
+            if any(max(a[k],b[k])<min(c[k],d[k]) or max(c[k],d[k])<min(a[k],b[k]) for k in (0,1)):
+                continue
+            check(turn(a,b,c)*turn(a,b,d)>0 or turn(c,d,a)*turn(c,d,b)>0)
+    return pts
+
+
+def scene_note(v):
+    return (short(v) and bool(v.strip()) and not any(ord(c)<32 for c in v)
+            and not re.search(r"https?://|\d\s*(?:(?:[kmg]?pa|[km]?n|mm|cm|m|ft|kg|lb|psi)\b|نیوتن|پاسکال|متر)",v,re.I))
+
+
+def validate_scenery(d,prompt,count):
+    check(count==1 and type(d) is dict and set(d)==set(SCENERY["required"]))
+    check(d["task"]=="scenery" and type(d["regions"]) is list and len(d["regions"])<=12)
+    check(type(d["assumptions"]) is list and len(d["assumptions"])<=8 and all(map(scene_note,d["assumptions"])))
+    outlines=set()
+    for region in d["regions"]:
+        check(type(region) is dict and set(region)==set(REGION["required"]))
+        check(scene_note(region["object"]) and scene_note(region["reason"]))
+        check(region["material"] in ANALOGUES)
+        region["outline"]=scene_outline(region["outline"])
+        key=frozenset(map(tuple,region["outline"]))
+        check(key not in outlines)
+        outlines.add(key)
+    return d
 
 
 def typed_values(prompt):
@@ -337,13 +391,17 @@ class Handler(BaseHTTPRequestHandler):
             data=json.loads(data.decode("utf-8"))
             prompt,frames=validate_input(data)
             assembly=data.get("assembly",False)
+            scenery=data.get("scenery",False)
         except (ValueError,RecursionError,TimeoutError):
             return self.send(400,{"error":"Invalid prompt, JPEG frames or request size."})
         if not LOCK.acquire(blocking=False):
             return self.send(429,{"error":"A draft is already in progress."})
         try:
-            validate=validate_assembly if assembly else validate_draft
-            draft=validate(infer(prompt,frames,key,model,assembly),prompt,len(frames))
+            if scenery:
+                draft=validate_scenery(infer(prompt,frames,key,model,scenery=True),prompt,len(frames))
+            else:
+                validate=validate_assembly if assembly else validate_draft
+                draft=validate(infer(prompt,frames,key,model,assembly),prompt,len(frames))
         except (OSError,http.client.HTTPException,ValueError,TypeError,KeyError,AttributeError,ArithmeticError,RecursionError):
             return self.send(502,{"error":"Draft unavailable. Check the selected model, API access or case clarity."})
         finally:

@@ -1,0 +1,53 @@
+Human Mechanical Atlas • Self-weight in a flat profile
+
+Load gravity.js and call AtlasGravity.solve(p). A Node example is
+
+  const p = {nx:10, ny:4, mask:Array(40).fill(1), dx_mm:10,
+    thickness_mm:4, E_MPa:1000, nu:0.3, density_kg_m3:1000}
+  const r = require('./gravity.js').solve(p)
+
+Use 1–80 cells per side. The binary mask is row-major, x right and y down,
+starting at the upper left. Occupied cells must connect through edges.
+Holes are allowed. Corners touching only diagonally have separate nodes.
+Exposed downward edges within the lowest 4% of occupied height are fixed
+in x and y at both ends. Check support_cells for these zero-based cells.
+This idealized clamp can strongly affect local stress and peak values.
+
+The model assumes homogeneous isotropic linear elasticity, uniform depth,
+plane stress, small strains and small displacements. It excludes inertia,
+contact, buckling and out-of-plane loading. Each square is split from upper
+left to lower right into two constant-strain triangles. Each triangle's
+weight under 9.80665 m/s² is divided equally among its three vertices,
+including constrained vertices. A banded Cholesky solve enforces equilibrium.
+
+xx, yy and xy are signed stresses in MPa averaged over each cell's two
+triangles. Tension is positive. vm = sqrt(xx² − xx·yy + yy² + 3xy²) in MPa.
+Arrays follow mask indexing and are zero outside the body. ux_mm and uy_mm
+average the four corner displacements. reaction_N is the magnitude of the
+net support force. residual is the norm of the free-node force imbalance
+divided by weight_N. Changing uniform E rescales displacement only. Changing
+uniform thickness rescales the weight and reactions but leaves stresses
+unchanged. Check max_abs_principal_strain and max_displacement_mm before
+using the linear approximation. Refine the grid to assess sensitivity.
+
+Checks in Node
+The example weighs 0.1569064 N. For a rectangle, the row mean of yy is
+−density_kg_m3 × 9.80665 × (row + 0.5) × dx_mm × 10⁻⁹ MPa. Absolute errors
+were below 10⁻¹² MPa on 1×1, 1×80, 80×1, 10×4, 30×60 and 80×80 rectangles.
+The net reaction matched the weight to relative error below 10⁻⁸ on those
+grids and on perforated, stepped and thin L-shaped profiles. These checks
+cover numerical equilibrium under the stated assumptions. The actual
+geometry, supports, material and loads must be established independently.
+
+Offline Python export
+The Python download embeds the reviewed grids, gravity.js and its Node
+adapter. It requires Python 3.10+ and Node.js 18+ with no additional packages.
+Save it as gravity_case.py. Run python gravity_case.py > fields.json or use
+
+  from gravity_case import solve
+  for r in solve():
+      print(r["ox"], r["oy"], max(r["vm"]), r["reaction_N"])
+
+Each region is solved independently. For local index k and nx taken from
+r["parameters"], global grid coordinates are (ox + k % nx, oy + k // nx).
+To change a case, pass solve() an edited copy of the PARAMETERS list.

@@ -28,11 +28,20 @@ function studio({host,file,files=[],connected=false,query='',preset='',draft,all
  const sides=[['left',L('Left','چپ')],['right',L('Right','راست')],['top',L('Top','بالا')],['bottom',L('Bottom','پایین')]];
  const measured=all.filter(r=>['Tensile modulus','Effective Young’s modulus'].includes(r.quantity));
  const names=[...new Set(measured.map(r=>r.site))];
- host.innerHTML=`<section class="vs">
- <div class="vsh"><div><div class="over">${L('Image · Video · Text','عکس · ویدیو · متن')}</div><h2>${L('Mechanics studio','استودیوی مکانیک')}</h2></div>
+ const initialTitle=files.length>1||preset==='assembly'?L('Guided compression','فشار هدایت‌شده'):preset==='beam'?L('Beam bending','خمش تیر'):preset==='video'?L('Surface motion','حرکت سطح'):preset==='plate'?L('Plate with a hole','صفحهٔ سوراخ‌دار'):file?.type?.startsWith('video/')?L('Video analysis','تحلیل ویدیو'):file?L('Image analysis','تحلیل تصویر'):L('Profile analysis','تحلیل مقطع');
+ const arrow='<svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>';
+ host.innerHTML=`<section class="vs vs-chat">
+ <div class="vsh"><h2 id="vs-title">${initialTitle}</h2>
  <div class="vbuttons">${button('back',L('← New case','مسئلهٔ جدید'))}${button('replace',L('Open media','باز کردن فایل'))}<input hidden type="file" id="vs-file" accept="image/*,video/*"></div></div>
- <div class="vgrid"><div class="vleft"><div hidden id="vs-movie"></div><div id="vs-static">
- <div class="vview"><div class="vbuttons" id="vs-views">${[['mask',L('Source','تصویر')],['solid',L('3D model','مدل سه‌بعدی')],['stress',L('Stress','تنش')],['span',L('Uncertainty','عدم قطعیت')]].map(([k,t])=>button(k,t)).join('')}${button('orbit','↺')}</div>
+ <div class="vgrid"><div class="vleft">
+ <div id="vs-process">
+  <div class="vprogress"><strong id="vs-now" role="status">${L('Preparing the source…','آماده‌سازی ورودی…')}</strong>${button('stop',L('Stop','توقف'))}</div>
+  <div class="vsteps" id="vs-steps"></div>
+  <div id="vs-running"></div>
+ </div>
+ <div id="vs-stage" hidden><canvas id="vs-sequence" aria-label="${L('Source and detected outlines','تصویر و مرزهای شناسایی‌شده')}"></canvas><div id="vs-caption"></div></div>
+ <div hidden id="vs-movie"></div><div id="vs-static">
+ <div class="vview"><div class="vbuttons" id="vs-views">${[['mask',L('Source','تصویر')],['solid',L('3D model','مدل سه‌بعدی')],['stress',L('Stress','تنش')],['span',L('Uncertainty','عدم قطعیت')]].map(([k,t])=>button(k,t)).join('')}${button('orbit',L('Reset view','بازنشانی نما'))}</div>
  <div id="vs-holder"><canvas id="vs-img" aria-label="Object and field overlay"></canvas><canvas id="vs-render" width="1040" height="640" hidden aria-label="Drag to rotate the extruded model"></canvas></div>
  <div class="vlegend" id="vs-legend" dir="ltr"></div><div id="vs-readout" dir="auto"></div>
  <div class="vbuttons" id="vs-frames"></div><div id="vs-scrub" hidden><input type="range" id="vs-time" min="0" step=".02" value="0"><output id="vs-at"></output></div></div>
@@ -44,16 +53,21 @@ function studio({host,file,files=[],connected=false,query='',preset='',draft,all
  <p>${L('Run the exported Python to write VTK, DXF, STL, GLB and CSV to a new directory.','با اجرای پایتون فایل‌های VTK، DXF، STL، GLB و CSV را بسازید.')}</p><pre dir="ltr">python -m pip install numpy scipy
 python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="_blank">${L('Formulation and checks ↗','روش و آزمون‌ها ↗')}</a></details>
  </div></div><div class="vpanel">
- <div class="over">${L('Prepared case · Initial state','مسئله آماده · حالت اولیه')}</div>
+ <div id="vs-origin" hidden></div>
  <h3 id="vs-pose">${L('Model at t = 0','مدل در t = 0')}</h3><div id="vs-method" hidden>${select('methodsel',L('Video analysis','تحلیل ویدیو'),[['dic',L('Track surface strain · DIC','کرنش سطحی · DIC')],['patch',L('Patch transformer · experimental','ترنسفورمر موضعی · آزمایشی')],['beam',L('Beam transformer · experimental','ترنسفورمر تیر · آزمایشی')],['fe',L('Forward static simulation','حل ایستای مستقیم')]])}
  <small id="vs-help"></small><div id="vs-beamlinks" hidden><a href="${path}beam_estimate.mp4" target="_blank">${L('Watch comparison','ویدیوی مقایسه')} ↗</a> · <a href="${path}beam.txt" target="_blank">${L('Beam benchmark','آزمون تیر')} ↗</a></div><a href="${path}dic.txt" target="_blank">DIC ↗</a> <a href="${path}model.txt" target="_blank">${L('Transformer tests','آزمون مدل')} ↗</a></div><div id="vs-summary"></div>
  <div id="vs-counts"></div>
  <p id="vs-advice"></p>
  <small id="vs-notice">${L('Calculate uses the displayed assumptions for a static snapshot. Verify scale, thickness and load.','محاسبه برای یک لحظهٔ ایستا از فرض‌های نمایش داده شده استفاده می‌کند. مقیاس، ضخامت و بار را بررسی کنید.')}</small>
- <label><textarea id="vs-revtext" rows="2" dir="auto" placeholder="${L('Describe a revision, e.g. set force to 20 N','تغییر را شرح دهید، مثلاً ۲۰ نیوتن')}"></textarea></label>
- <label id="vs-connect"><input id="vs-via" type="checkbox"> ${L('Use connected model for revisions · send text and frames to OpenAI','ارسال متن و فریم به OpenAI برای اصلاح با مدل متصل')}</label>
- <div class="vbuttons vcmd">${button('solve',L('Calculate','محاسبه'),'primary')+button('revise',L('Revise','اصلاح'))}</div><p role="status" id="vs-error"></p>
- <details id="vs-manual"><summary>${L('Object, model and boundary settings','تنظیم جسم، مدل و قیود')}</summary>
+ <div class="vbuttons vcmd">${button('solve',L('Calculate','محاسبه'),'primary')}</div>
+ <div id="vs-thread" role="log" aria-label="${L('Revisions','تغییرات')}" aria-live="polite" aria-relevant="additions"></div>
+ <div class="vcompose">
+  <textarea id="vs-revtext" rows="2" maxlength="1000" aria-label="${L('Describe a revision','شرح تغییر')}" dir="auto" placeholder="${L('Change the force to 20 N','نیرو را به ۲۰ نیوتن تغییر بده')}"></textarea>
+  <div class="vcompose-foot"><small id="vs-routing"></small>${button('revise','<span>'+L('Revise','اصلاح')+'</span>'+arrow)}</div>
+ </div>
+ <label id="vs-connect" hidden><input id="vs-via" type="checkbox"> ${L('Send revisions and up to four frames to OpenAI','ارسال تغییرات و حداکثر چهار فریم به OpenAI')}</label>
+ <p role="status" id="vs-error"></p>
+ <details id="vs-manual"><summary>${L('Edit model settings','ویرایش تنظیمات مدل')}</summary>
  <h3>${L('1  ·  Object and frame','۱ · جسم و فریم')}</h3>
  <div id="vs-group" hidden><div class="vpairs">${select('axis',L('Compression','فشار'),[['x',L('Horizontal','افقی')],['y',L('Vertical','عمودی')]])+field('k',L('Interface · N/mm','تماس · N/mm'),1000)}</div>${button('reverse',L('Reverse order','ترتیب معکوس'))}</div>
  <div id="vs-select"></div>
@@ -168,6 +182,105 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
  }
 
  const movie=AtlasMovie.create($('movie'),L);
+ let generation=0,observing=false,waiting=false;
+ const shell=host.querySelector('.vs-chat'),reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ function step(i,title,caption=''){
+  const labels=[L('Source','ورودی'),L('Outline','مرز'),L('Mesh','شبکه'),inverse()?L('Track','ردیابی'):L('Solve','حل'),L('Results','نتایج')];
+  $('steps').innerHTML=labels.map((s,j)=>`<span class="${j<i?'done':j===i?'here':''}" ${j===i?'aria-current="step"':''}>${s}</span>`).join('');
+  $('now').textContent=title;$('running').textContent=caption;
+ }
+ function stage(visible){
+  expose('stage',visible);if(visible)expose('movie',false);
+  expose('static',!visible&&$('movie').hidden)
+ }
+ function stopFollowing(){
+  if(!observing&&!waiting)return;
+  generation++;waiting=observing=false;scan++;movie.stop();stage(false);expose('stop',false);
+  $('now').textContent=L('Manual review','بازبینی دستی');$('running').textContent='';
+  $('steps').replaceChildren();$('process').hidden=true;
+  if(current()&&$('movie').hidden)draw()
+ }
+ function interrupt(e){
+  if(e.target.closest('#vs-stop')||(!observing&&!waiting))return;
+  if(e.type==='keydown'&&e.key==='Escape'){stopFollowing();return}
+  if(e.type==='wheel'&&!e.target.closest('#vs-render'))return;
+  if(e.target.closest('button,input,textarea,select,canvas,summary,a'))stopFollowing()
+ }
+ for(const event of ['pointerdown','keydown','wheel','input','change','click'])shell.addEventListener(event,interrupt,{capture:true,passive:true});
+ $('stop').onclick=stopFollowing;
+ function begin(){
+  generation++;waiting=true;observing=false;expose('process',true);expose('stop',true);
+  step(0,L('Preparing the source…','آماده‌سازی ورودی…'));
+  return generation
+ }
+ // Preview the original pixels and accepted masks from the actual sampled frames.
+ function showSamples(masked){
+  const stack=multi?order.map(i=>frames[i]):frames.slice(0,4);
+  const c=$('sequence'),g=c.getContext('2d');
+  c.width=1040;c.height=640;
+  const cols=stack.length===1?1:2,rows=Math.ceil(stack.length/cols);
+  const w=c.width/cols,h=c.height/rows;
+  g.fillStyle='#f3f3f3';g.fillRect(0,0,c.width,c.height);
+  stack.forEach((f,i)=>{
+   const k=Math.min((w-20)/f.img.width,(h-22)/f.img.height);
+   const dw=f.img.width*k,dh=f.img.height*k,x=i%cols*w+(w-dw)*.5,y=Math.floor(i/cols)*h+(h-dh)*.5;
+   g.drawImage(f.img,x,y,dw,dh);
+   const a=f.objects[f.chosen];
+   if(masked&&a){
+    const layer=canvas(a.w,a.h),ctx=layer.getContext('2d'),d=ctx.createImageData(a.w,a.h);
+    for(let j=0;j<a.mask.length;j++)if(a.mask[j]){
+     const edge=!a.mask[j-1]||!a.mask[j+1]||!a.mask[j-a.w]||!a.mask[j+a.w];
+     d.data.set(edge?[255,184,47,255]:[0,190,155,112],j*4)
+    }
+    ctx.putImageData(d,0,0);g.drawImage(layer,x,y,dw,dh)
+   }
+   if(stack.length>1){
+    const label=(video?f.time.toFixed(2)+' s':L('Object ','جسم ')+(i+1))+(masked&&!a?'  ?':'');
+    g.font='500 23px system-ui';g.fillStyle='rgba(0,0,0,.72)';g.fillRect(x+6,y+6,g.measureText(label).width+24,36);
+    g.fillStyle='white';g.fillText(label,x+18,y+32)
+   }
+  });
+  $('caption').textContent=masked?L('Green marks the selected region. Orange traces its boundary.','ناحیهٔ سبز انتخاب شده و مرز آن نارنجی است.'):video?L('Sampled frames from this clip','فریم‌های نمونه از ویدیوی شما'):L('Original projection','تصویر اولیه');
+  stage(true);
+  if(!reduceMotion&&c.animate)c.animate([{opacity:.4},{opacity:1}],{duration:250});
+ }
+ async function observe(id){
+  if(id!==generation||!active||!current())return;
+  waiting=false;observing=true;
+  const still=()=>id===generation&&active&&observing;
+  const wait=ms=>new Promise(resolve=>setTimeout(resolve,reduceMotion?85:ms));
+  try{
+   step(0,video?L('Reading the sampled frames','بررسی فریم‌های نمونه'):L('Reading the source','بررسی ورودی'));
+   showSamples(false);await wait(740);if(!still())return;
+   step(1,L('Checking the selected outline','بررسی مرز انتخاب‌شده'));
+   showSamples(true);await wait(950);if(!still())return;
+   stage(false);
+   if(!obj()||(multi&&frames.some(f=>!f.objects[f.chosen]))||$('solve').disabled||$('error').textContent){
+    $('manual').open=true;throw Error($('error').textContent||L('Select a clear outline for each object, then Calculate.','مرز هر شیء را مشخص و سپس محاسبه کنید.'))
+   }
+   in3d=true;view='solid';scene.replay?.();draw();
+   if($('solve').disabled)throw Error($('error').textContent||L('Review the model settings.','تنظیمات مدل را بررسی کنید.'));
+   step(2,inverse()?L('Previewing the reference surface','نمایش سطح مرجع'):L('Preparing the mesh and loads','آماده‌سازی شبکه و بارها'),
+    inverse()?L('Only the visible surface is tracked. No force is inferred.','فقط سطح قابل مشاهده ردیابی می‌شود. نیرویی تخمین زده نمی‌شود.'):L('Scale, thickness, material and loading use the displayed assumptions.','مقیاس، ضخامت، ماده و بار بر پایهٔ فرض‌های نمایش‌داده‌شده‌اند.'));
+   await wait(1680);if(!still())return;
+   step(3,inverse()?L('Analyzing the video','تحلیل ویدیو'):L('Solving the static load case','حل بارگذاری ایستا'),$('counts').textContent);
+   await wait(190);if(!still())return;
+   await calculate(id);if(!still())return;
+   step(4,inverse()?L('Surface estimate','برآورد سطحی'):L('Calculated stress field','میدان تنش محاسبه‌شده'));
+   if(reduceMotion&&inverse())movie.stop();
+   if(!inverse())await wait(1080)
+  }catch(e){if(still())failed(id,e)}
+  finally{if(still()){observing=false;expose('stop',false)}}
+ }
+ function failed(id,e){
+  if(!active||id!==generation)return;
+  waiting=observing=false;stage(false);expose('stop',false);$('steps').replaceChildren();
+  $('now').textContent=L('Review needed','نیازمند بررسی');$('running').textContent='';error(e)
+ }
+ function startFrom(load){
+  const id=begin();
+  Promise.resolve().then(load).then(()=>observe(id)).catch(e=>failed(id,e))
+ }
  let scan=0;
  function backToSetup(){movie.stop();scan++;expose('movie',false);expose('static',true)}
  const beamMode=()=>!!video&&$('methodsel').value==='beam';
@@ -186,12 +299,22 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
    for(let i=0;i<n;i++){
     if(scan!==id||!active)return;
     msg((beam?L('Estimating bending ','تخمین خمش '):L('Tracking surface motion ','ردیابی سطح '))+(i+1)+' / '+n);await sleep();
+    if(scan!==id||!active)return;
     const target=i?await seek(Math.max(0,video.duration-.03)*i/(n-1)):ref;
     if(scan!==id||!active)return;
-    rows.push(AtlasMovie.evaluate(ref,target,mask,settings))
+    rows.push(AtlasMovie.evaluate(ref,target,mask,settings));
+    if(observing){
+     $('running').textContent=(i+1)+' / '+n+'  ·  '+target.time.toFixed(2)+' s  ·  '+rows[i].valid+' / '+rows[i].total+L(' accepted',' پذیرفته');
+     const c=$('sequence'),g=c.getContext('2d'),m=Math.min(c.width/target.img.width,c.height/target.img.height),tw=target.img.width*m,th=target.img.height*m,ox=(c.width-tw)/2,oy=(c.height-th)/2;
+     g.fillStyle='#f4f4f4';g.fillRect(0,0,c.width,c.height);g.drawImage(target.img,ox,oy,tw,th);
+     g.fillStyle='#00dfb8';g.strokeStyle='#0b3037';g.lineWidth=1;
+     for(const pt of rows[i].points){g.beginPath();g.arc(ox+(pt.x+pt.u)*tw/w,oy+(pt.y+pt.v)*th/h,3,0,Math.PI*2);g.fill();g.stroke()}
+     $('caption').textContent=beam?L('Model grid on the current frame','شبکه روی فریم کنونی'):L('Accepted surface patches','نواحی سطحی معتبر');
+     stage(true)
+    }
    }
    if(!rows.slice(1).some(r=>r.valid))throw Error(rows.at(-1).reason||L('No reliable motion. Use a well-lit speckled sample.','حرکت قابل اعتماد شناسایی نشد.'));
-   expose('movie',true);expose('static',false);
+   expose('stage',false);expose('movie',true);expose('static',false);
    const r=rows.at(-1);
    $('counts').textContent=L('Final sample · ','نمونه پایانی · ')+r.valid+' / '+r.total+L(' accepted patches',' نقطهٔ معتبر')+(r.valid?' · εxx '+(100*r.median_strain).toFixed(3)+'% · '+r.median_MPa.toFixed(3)+' MPa':'');
    $('pose').textContent=L('Video estimate · 13 frames','برآورد ویدیو · ۱۳ فریم');
@@ -200,8 +323,9 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
     $('counts').textContent=rows.filter(f=>f.valid).length+' / '+rows.length+L(' frames · Peak |σxx| at cell centers ',' فریم · بیشینه قدر مطلق تنش ')+peak.toFixed(3)+' MPa'
    }
    msg(beam?L('Select any cell to inspect the local estimate.','برای بررسی برآورد موضعی یک سلول را انتخاب کنید.'):L('Select a surface patch to inspect the estimate.','برای بررسی برآورد یک ناحیه را انتخاب کنید.'));
-   movie.show(rows,settings,()=>{backToSetup();draw()});$('movie').scrollIntoView({block:'nearest'})
-  }finally{if(active)$('solve').disabled=false}
+   line('answer',$('counts').textContent);
+   movie.show(rows,settings,()=>{backToSetup();draw()});if(!observing)$('movie').scrollIntoView({block:'nearest'})
+  }finally{if(active&&scan===id)$('solve').disabled=false}
  }
  const scene=S.create($('render'),(k,i)=>{if(multi&&order[i]!==index){remember();activeFrame(order[i],true)}if(params)read(k)});
  const input=id=>$(id).tagName==='SELECT'?Number($(id).value):$(id).valueAsNumber,set=(id,x)=>{$(id).value=String(x)};
@@ -214,7 +338,13 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
  function clear(){reset();support=load=null;points=[];mode='inspect';view='mask'}
  const click=(id,fn)=>$(id).onclick=async()=>{try{await fn()}catch(e){error(e)}};
  click('back',exit);click('replace',()=>$('file').click());
- $('file').onchange=()=>{if($('file').files[0])open($('file').files[0]).catch(error)};
+ $('file').onchange=()=>{
+  const next=$('file').files[0];if(!next)return;
+  $('title').textContent=next.type.startsWith('video/')?L('Video analysis','تحلیل ویدیو'):L('Image analysis','تحلیل تصویر');
+  $('thread').replaceChildren();$('revtext').value='';$('advice').textContent='';
+  $('via').checked=false;routeLabel();origin([next],qval());
+  startFrom(()=>open(next))
+ };
  set('res',44);set('load','right');
  function sample(source,time=0){
   const width=source.videoWidth||source.naturalWidth||source.width,height=source.videoHeight||source.naturalHeight||source.height;
@@ -264,7 +394,18 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   for(let i=0;i<frames.length;i++)guess(frames[i],i?frames[i-1].objects[frames[i-1].chosen]:null);
   if(url&&!video){URL.revokeObjectURL(url);url=null}
   expose('method',!!video);
-  if(video&&(preset==='beam'||/\b(?:bending beam|cantilever|beam transformer)\b/i.test(qval())))set('methodsel','beam');
+  if(video){
+   const pixels=frames[0].data,s=AtlasCases.normalize(qval());
+   let beam=false;
+   if(scope.AtlasBeam&&Math.abs(widthRatio()-8/3)<.05){
+    try{beam=AtlasBeam.fit(AtlasBeam.pool(pixels.data,pixels.width,pixels.height),[0,0])<.18}catch{}
+   }
+   function widthRatio(){return pixels.width/pixels.height}
+   set('methodsel',/\bpatch\b|ترنسفورمر موضعی/.test(s)?'patch':/\bdic\b/.test(s)?'dic':
+    /forward static|static simulation|حل ایستا/.test(s)?'fe':
+    beam||(!source&&preset==='beam')||/\b(?:bending beam|cantilever|beam transformer)\b/.test(s)?'beam':'dic');
+   if(source&&beamMode())$('title').textContent=L('Beam bending','خمش تیر')
+  }
   if(video&&['video','beam'].includes(preset)&&!source){set('e',1000);set('lo',800);set('hi',1200)}
   activeFrame(0);if(draft){applyProposal(draft);draft=null}
  }
@@ -306,7 +447,7 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   if(video&&index>0&&!result)$('pose').textContent=L('Snapshot','تصویر')+' · '+current().time.toFixed(2)+' s';
   for(const id of ['request','case','fix','pull'])expose(id,!inverse()&&(!(id==='fix'||id==='pull')||!multi));
   $('notice').textContent=inverse()?L('Assumes an initially stress-free plane. Tracking estimates changes at the surface only. Python export needs Node.js and FFmpeg.','سطح اولیه بدون تنش فرض می‌شود. فقط تغییرات سطح بررسی می‌شود.'):L('Calculate uses the displayed assumptions for a static snapshot. Verify scale, thickness and load.','فرض‌ها برای حل ایستا هستند. مقیاس، ضخامت و بار را بررسی کنید.');
-  $('revtext').placeholder=inverse()?L('Revise the modulus, e.g. use 850 MPa','مثلاً مدول ۸۵۰ MPa'):L('Describe a revision, e.g. set force to 20 N','تغییر را شرح دهید، مثلاً ۲۰ نیوتن');
+  $('revtext').placeholder=inverse()?L('Try “change E to 850 MPa”','مثلاً مدول ۸۵۰ MPa'):L('Try “set force to 20 N” or “thickness 3 mm”','مثلاً نیرو ۲۰ نیوتن یا ضخامت ۳ mm');
   $('summary').textContent=(activeObj?.label||L('Profile','مقطع'))+' · '+input('w')+' × '+(activeObj?(input('w')*activeObj.bbox[3]/activeObj.bbox[2]).toFixed(1):'?')+' × '+input('t')+' mm\n'+($('material').value||L('Assumed material','مادهٔ فرضی'))+' · E '+input('e')+' ['+input('lo')+'–'+input('hi')+'] MPa · ν '+input('nu')+'\n'+caption+' · '+(disp?input('disp')+' mm':input('f')+' N ± '+input('df')+'%')+' · '+input('deg')+'°';
   if(video){
    $('help').textContent=inverse()?L('From the first frame to the last, 13 samples. Use fixed camera, flat specimen and visible texture. The preview mesh is for forward analysis. Video estimates use surface patches.','۱۳ نمونه از فریم نخست تا پایان. دوربین ثابت و نمونهٔ صاف و بافت‌دار لازم است. شبکه برای تحلیل مستقیم است.'):L('Static load case on the selected frame.','بار ایستا روی فریم انتخاب شده.');
@@ -345,7 +486,7 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
     }
     g.putImageData(d,0,0);ctx.drawImage(q,0,0,W,H)
    }
-   if(!inverse())for(const key of ['support','load']){
+   if(!inverse()&&!multi)for(const key of ['support','load']){
     const fixed=key==='support',pair=(fixed?support:load)||({left:[0,.5],right:[1,.5],top:[.5,0],bottom:[.5,1]})[$(key).value];
     const [x,y]=A.map(a,pair);ctx.save();ctx.translate(x*W,y*H);ctx.scale(W/820,W/820);
     ctx.fillStyle=fixed?'#65edff':'#ffb55e';ctx.strokeStyle='#0d2732';ctx.lineWidth=2.5;
@@ -555,21 +696,21 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
   try{await navigator.clipboard.writeText(msgText);msg(L('Prompt copied. Attach the same media in a vision chat and paste the JSON here.','دستور کپی شد. تصویر را در گفتگو پیوست و پاسخ JSON را وارد کنید.'))}
   catch{download('vision_prompt.txt',msgText,'text/plain')}
  });
- click('apply',()=>applyProposal(JSON.parse($('draft').value)));
+ click('apply',()=>startFrom(()=>applyProposal(JSON.parse($('draft').value))));
  async function ask(){
-  const id=token;$('agent').disabled=true;msg(L('Requesting a vision proposal…','در حال دریافت پیشنهاد…'));
-  try{const answer=await agent(qval(),frames.slice(0,4),multi);if(active&&id===token)applyProposal(answer)}
-  finally{$('agent').disabled=false}
+  const id=token,run=generation;$('agent').disabled=true;msg(L('Requesting a vision proposal…','در حال دریافت پیشنهاد…'));
+  try{const answer=await agent(qval(),frames.slice(0,4),multi);if(active&&id===token&&run===generation)applyProposal(answer)}
+  finally{if(active)$('agent').disabled=false}
  }
- click('agent',ask);
+ click('agent',()=>startFrom(ask));
 
 
- click('solve',async()=>{
+ async function calculate(autoId=null){
   $('error').textContent='';if(inverse()){backToSetup();return runMovie()}
   const p=values();$('solve').disabled=true;
   msg(L('Solving triangular elements…','محاسبهٔ المان‌های مثلثی…'));
   try{
-   const snap=obj();await sleep();if(!active||obj()!==snap)return;
+   const snap=obj();await sleep();if(!active||obj()!==snap||(autoId!==null&&autoId!==generation))return;
    if(multi)assemblyResult=AtlasAssembly.solve(config());
    const res=multi?assemblyResult.fields[order.indexOf(index)]:AtlasSolid.solve(p);
    result=res;params=p;view='stress';mode='inspect';showOutput(true);
@@ -581,9 +722,11 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
     $('stats').innerHTML=[[L('Peak across objects','اوج تنش'),f(r.peak_MPa)+' MPa'],[L('Resultant','برآیند'),f(r.force_N)+' N'],[L('Total travel','حرکت کل'),f(r.total_travel_mm)+' mm'],[L('Closure per interface','فشردگی تماس'),f(r.interface_travel_mm)+' mm']].map(([t,v])=>`<span>${t}<bdi>${v}</bdi></span>`).join('');
     $('warn').textContent=L('Aligned, guided compression with elastic separators. No sliding, opening or resolved local contact pressure. Human profiles are illustrative only.','فشار هدایت‌شده با رابط فنری، بدون لغزش یا جدایش. نیمرخ انسان صرفاً نمونه است.')+' '+(r.fields.some(x=>x.max_abs_principal_strain>.05)?L('Large strain warning.','هشدار کرنش بزرگ.'):'');
    }
-   msg(L('Calculated · relative equilibrium residual ','محاسبه شد · خطای نسبی تعادل ')+res.residual.toExponential(2));draw();$('holder').scrollIntoView({block:'nearest'})
-  }finally{$('solve').disabled=false}
- });
+   line('answer',multi?L('Calculated peak across objects','اوج محاسبه‌شده در بین اجسام')+' · '+f(assemblyResult.peak_MPa)+' MPa':L('Calculated peak von Mises stress','اوج تنش فون‌مایزز')+' · '+f(res.peak_MPa)+' MPa');
+   msg(L('Calculated · relative equilibrium residual ','محاسبه شد · خطای نسبی تعادل ')+res.residual.toExponential(2));draw();if(!observing)$('holder').scrollIntoView({block:'nearest'})
+  }finally{if(active&&(!autoId||autoId===generation))$('solve').disabled=false}
+ }
+ click('solve',()=>calculate());
  click('obj',()=>download('profile.obj',S.obj(values()),'text/plain'));
  async function exportPython(){
   if(inverse()){
@@ -598,24 +741,79 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
  click('case',()=>download('profile.json',multi?config():values()));
  click('json',()=>download('fields.json',multi?{case:config(),...assemblyResult}:{case:params,...result}));
  click('pic',()=>{if(in3d)paintImage();const a=document.createElement('a');a.href=$('img').toDataURL();a.download='overlay.png';a.click()});
+ // A transient transcript. Only validated revisions signal the surrounding shell.
+ function line(role,text,parent=$('thread')){
+  if(!text)return;
+  const item=document.createElement('div');
+  item.className='vline v'+role;item.dir='auto';item.textContent=text;
+  parent.appendChild(item);
+  if(parent===$('thread'))parent.scrollTop=parent.scrollHeight;
+ }
+ function origin(items,prompt){
+  const head=$('origin');head.replaceChildren();
+  if(items.length)line('attachment',items.map(f=>f.name||L('Media','رسانه')).join(' · '),head);
+  if(prompt.trim())line('user',prompt.trim(),head);
+  head.hidden=!head.childElementCount
+ }
+ origin(files.length?files:file?[file]:[],query);
+ const routeLabel=()=>{$('routing').textContent=$('via').checked?L('Connected model','مدل متصل'):L('Local commands','دستور محلی')};
+ $('via').onchange=routeLabel;routeLabel();
+ function snapshot(){
+  const entries=[
+   ['w',L('Width','عرض'),'mm'],['t',L('Thickness','ضخامت'),'mm'],['material',L('Material','ماده'),''],
+   ['e','E','MPa'],['nu','ν',''],['methodsel',L('Method','روش'),'']
+  ];
+  if(!inverse())entries.push(['mode',L('Control','کنترل'),''],['f',L('Force','نیرو'),'N'],['disp',L('Travel','حرکت'),'mm'],
+   ...(multi?[['axis',L('Axis','محور'),''],['k',L('Interface','تماس'),'N/mm']]:[['deg',L('Direction','جهت'),'°'],['support',L('Support','تکیه‌گاه'),''],['load',L('Loaded edge','لبهٔ بار'),'']]));
+  const values=entries.map(([id,label,unit])=>{
+   const el=$(id),v=el.tagName==='SELECT'?el.selectedOptions[0]?.textContent:el.value;
+   return [id,label+' '+(v||'—')+(unit?' '+unit:'')]
+  });
+  values.push(['part',L('Object','جسم')+' '+((current()?.chosen??-1)+1)]);
+  return new Map(values)
+ }
+ function resetComposer(){
+  const box=$('revtext');box.style.height='auto';box.style.height=Math.min(134,box.scrollHeight)+'px';
+ }
+ $('revtext').oninput=resetComposer;
  click('revise',async()=>{
-  const q=$('revtext').value.trim();if(!q){$('revtext').focus();msg(L('Describe one change first.','یک تغییر بنویسید.'));return}
-  if($('via').checked){set('prompt',qval()+'\n'+q);await ask()}
-  else{
-   if(!multi&&unsupported(qval())&&!unsupported(q)&&!inverse())set('prompt',q);
-   if(multi&&unsupported(q)){blocked=true;reset();draw();return}
-   const change=multi&&/(compress|squeeze|push|press|stack|against|فشار)/i.test(q)&&interaction(AtlasCases.normalize(q));
-   if(change){reset();draw()}
-   const changed=change||chooseByRevision(q)||proposeText(q);
-   if(!changed){$('error').textContent=L('I couldn’t apply that revision. Try “set force to 20 N”, “fix the left edge”, “E 35 MPa” or choose a model below.','تغییر انجام نشد. مقدار با واحد وارد کنید یا مدل را انتخاب کنید.');return}
+  const entry=$('revtext'),q=entry.value.trim();
+  if(!q){entry.focus();msg(L('Describe one change first.','یک تغییر بنویسید.'));return}
+  if(!current()){$('error').textContent=L('Wait for the media to load.','منتظر بارگذاری بمانید.');return}
+  const before=snapshot(),id=token,via=$('via').checked;
+  $('error').textContent='';line('user',q);$('revise').disabled=true;entry.readOnly=true;
+  try{
+   if(via){
+    const previous=qval();set('prompt',previous+'\n'+q);
+    try{await ask()}catch(e){if(active&&id===token)set('prompt',previous);throw e}
+   }else{
+    if(!multi&&unsupported(qval())&&!unsupported(q)&&!inverse())set('prompt',q);
+    if(multi&&unsupported(q)){blocked=true;reset();draw();return}
+    const change=multi&&/(compress|squeeze|push|press|stack|against|فشار)/i.test(q)&&interaction(AtlasCases.normalize(q));
+    if(change){reset();draw()}
+    const changed=change||chooseByRevision(q)||proposeText(q);
+    if(!changed){
+     line('answer',inverse()?L('Try a modulus with units, such as “E 850 MPa”, or select the analysis method above.','مدول را با واحد وارد کنید، مانند E 850 MPa، یا روش تحلیل را بالا انتخاب کنید.'):L('That command was not recognized. Try “set force to 20 N” or edit the settings below.','دستور شناسایی نشد. مثلاً نیرو را به ۲۰ نیوتن تغییر دهید یا تنظیمات را باز کنید.'));
+     entry.select();return
+    }
+   }
+   if(!active||id!==token)return;
+   if($('error').textContent||$('solve').disabled){
+    line('answer',L('Review the outline and inputs before calculating.','پیش از محاسبه، مرز و ورودی‌ها را بررسی کنید.'));return
+   }
+   const changes=[...snapshot()].filter(([key,value])=>before.get(key)!==value).map(([,value])=>value);
+   const reply=changes.length?changes.join(' · '):via?L('Proposal refreshed. Review the selected region.','پیشنهاد به‌روز شد. ناحیهٔ انتخابی را بررسی کنید.'):L('The values in the summary are unchanged.','مقادیر در خلاصه تغییری نکرده‌اند.');
+   line('answer',reply);set('revtext','');resetComposer();
+   if(changes.length||via)host.dispatchEvent(new CustomEvent('atlas-revision',{detail:{text:q}}))
+  }finally{
+   if(active){$('revise').disabled=false;entry.readOnly=false}
   }
-  set('revtext','')
  });
  function chooseByRevision(q){
   const i=+q.match(/(?:object|جسم)\s*(\d+)/i)?.[1]-1;
   if(Number.isInteger(i)&&current()?.objects[i]){current().chosen=i;activeFrame(index);return true}return false
  }
- $('revtext').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();$('revise').click()}};
+ $('revtext').onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();$('revise').click()}};
  for(let id of ['w','t','res','dt','e','lo','hi','nu','f','df','deg','disp','mode','support','load']){
   $(id).oninput=()=>{
    if(id==='support')support=null;if(id==='load')load=null;
@@ -625,8 +823,9 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
  }
  $('material').onchange=()=>chooseMat($('material').value).catch(error);
  modelInfo().then(m=>{
+  if(!active)return;
   $('status').textContent=m?m+' · '+L('Sending uses your configured API. Up to four frames and the description go to OpenAI.','با انتخاب ارسال، توضیحات و حداکثر چهار فریم به OpenAI ارسال می‌شود.'):L('This static site uses local geometry tools. To use multimodal inference, run the local server or import a proposal.','این سایت ابزار محلی دارد. برای تحلیل چندرسانه‌ای سرور محلی را اجرا یا پیشنهاد را وارد کنید.');
-  expose('agent',!!m);expose('connect',!!m);$('via').checked=!!(connected&&m)
+  expose('agent',!!m);expose('connect',!!m);$('via').checked=!!(connected&&m);routeLabel()
  });
  expose('agent',false);expose('connect',false);
  $('ref').textContent=L('Unspecified inputs use illustrative assumptions. Select an analogue only if defensible.','مقادیر نامشخص فرضی‌اند. تنها در صورت اعتبار مرجع مشابه را انتخاب کنید.');
@@ -636,12 +835,13 @@ python atlas_solid.py --out new_results</pre><a href="${path}solid.txt" target="
  if(multi){
    $('advice').textContent=L('Aligned compression only. Each outline is a uniform proxy, including human profiles. Scale, stiffness and contacts are assumptions unless specified.','فقط فشار محوری. نیمرخ‌ها از جمله انسان مدل یکنواخت و فرضی‌اند.');
    $('obj').textContent=L('Active OBJ ↓','جسم فعال OBJ ↓');
-   openMulti().catch(error)
- }else open(file).then(async()=>{
+   startFrom(openMulti)
+ }else startFrom(async()=>{
+  const run=generation;await open(file);if(!active||run!==generation)return;
   if(query)proposeText(query);
   if(connected&&file)await ask();
-  if(!obj())$('manual').open=true
- }).catch(error);
+  if(active&&!obj())$('manual').open=true
+ });
  return ()=>{movie.stop();active=false;token++;worker?.terminate();if(url)URL.revokeObjectURL(url)}
 }
 scope.AtlasStudio={studio,agent,modelInfo}
