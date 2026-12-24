@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-23",
+  "role": "scientific ML",
+  "base_commit": "9c346b52834fb6e89df3a4d2d413d43efb1249df",
+  "resource": {
+    "title": "Can tiled UNet inference preserve equilibrium in voxel-wise inverse elasticity?",
+    "path": "research/library/tiled-unet-inference-equilibrium-validation/index.md",
+    "canonical": "https://amirreza-asadi.com/research/library/tiled-unet-inference-equilibrium-validation/",
+    "priority": "PI-UNet",
+    "new_standalone_resource": true,
+    "status": "staged_pending_coordinator",
+    "merged": "pending",
+    "deployed": "not verified",
+    "sitemap": "pending",
+    "requested": "not requested by producer",
+    "indexed": "unknown",
+    "measured": "unmeasured"
+  },
+  "gap": "Screened main library index, published library navigation, PI-UNet Q&A, _data/paper_question_bank.json (no tile/patch/halo/receptive/domain-decomposition matches), open PR titles and live sitemap extraction (144 reported URLs). Existing stitched-volume guide addresses image acquisition/registration artifacts, not fixed-weight network tiling or patch optimization. Existing internal interface guide concerns mechanical interfaces, not memory partition equivalence.",
+  "sources": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published journal article verified PubMed PMID 42542989; Library published Methods (full 3D batches, architecture and equations 1–8) checked."
+    },
+    {
+      "doi": "10.6028/jres.126.009",
+      "status": "NIST publication record and PMC full-text methods verified; convolutional segmentation inference, not inverse mechanics."
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.12343",
+      "status": "May 12 2026 preprint, abstract and introduction verified; forward nonlinear solid solver, not inverse validation."
+    }
+  ],
+  "checks": {
+    "whole": [
+      1.3333333333333333,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1.3333333333333333
+    ],
+    "tiles": [
+      1.3333333333333333,
+      2,
+      2,
+      1.3333333333333333,
+      1.3333333333333333,
+      2,
+      2,
+      1.3333333333333333
+    ],
+    "halo": [
+      1.3333333333333333,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1.3333333333333333
+    ],
+    "interior_divergence_whole": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "interior_divergence_tiled": [
+      -0.33333333333333337,
+      -0.33333333333333337,
+      0.33333333333333337,
+      0.33333333333333337
+    ],
+    "max_stress_difference": 0.6666666666666667,
+    "max_halo_difference": 0,
+    "passed": true
+  },
+  "previous": {
+    "pr": 174,
+    "merged": true,
+    "merge_commit": "c9f5c655f6279764a1ef207f972b20855a408273",
+    "canonical": "https://amirreza-asadi.com/research/library/rotation-consistency-physics-informed-inverse-elasticity/",
+    "rendered": true,
+    "sitemap_inclusion": true,
+    "indexing": "unknown"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "handoff": {
+    "navigation": "Coordinator add to scientific ML section of reference library",
+    "sitemap": "Verify actual canonical, indexability and sitemap inclusion after deployment",
+    "indexing": "Auditor only; queue after deployment",
+    "build": "not run",
+    "journal_quartile_claims": "none; sources selected for relevance",
+    "limitations": "Sitemap count from TinyFish extracted title, not raw XML. No trained-network benchmark or clinical claim."
+  }
+}
