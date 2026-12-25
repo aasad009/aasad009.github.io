@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this educational software, cite it and the related original preprint as appropriate."
+title: "Invariant energy gradient recovery benchmark"
+type: software
+authors:
+  - family-names: Asadi
+    given-names: Amirreza
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/aasad009/aasad009.github.io"
+references:
+  - type: article
+    title: "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization"
+    authors:
+      - family-names: Asadi
+        given-names: Amirreza
+      - family-names: Laksari
+        given-names: Kaveh
+    year: 2026
+    doi: "10.64898/2026.10.12.758616"
+    notes: "bioRxiv preprint, not peer reviewed"
