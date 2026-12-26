@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-25",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "previous": {
+    "pr2": {
+      "merged": true,
+      "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+    },
+    "pr207": {
+      "state": "open",
+      "mergeable": true,
+      "head": "00f2e5b9fc5b671353ff1f7960d9cfc88ea60a06",
+      "included_in_coordinator_draft": 210,
+      "merged": false,
+      "deployed": "not verified",
+      "sitemap": "absent from retrieved live sitemap",
+      "indexed": "unmeasured"
+    },
+    "coordinator_pr210": {
+      "draft": true,
+      "mergeable": true,
+      "head": "4fa5c27e55fda9109995913c1709be24ce67370e",
+      "build": "pending"
+    }
+  },
+  "live_sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_count": 282,
+    "method": "TinyFish extraction, ttl 0; not indexing"
+  },
+  "primary": {
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "doi": "https://doi.org/10.1016/j.jmbbm.2025.107104",
+    "status": "Published October 2025, JMBBM 170:107104",
+    "evidence": "Library Methods 2.1–2.2 and Table 2 excerpts; university research record confirms status; example is separate educational extension."
+  },
+  "journals": [
+    {
+      "title": "Materials",
+      "scope": "Materials characterization, continuum mechanics, tribology and materials engineering",
+      "scope_source": "https://www.mdpi.com/journal/Materials/about",
+      "quartile": {
+        "system": "2025 JCR June 2026",
+        "category": "Materials Science, Multidisciplinary",
+        "rank": "236/472",
+        "quartile": "Q2",
+        "source": "https://www.mdpi.com/journal/materials/news-and-conferences/news/17122"
+      },
+      "output": {
+        "period": "2026 Dec-2, vol 19 issue 24",
+        "publisher_listed": 267,
+        "source": "https://www.mdpi.com/1996-1944/19/24",
+        "note": "Both issue heading and Articles count 267; snapshot, not research-only or search volume."
+      }
+    },
+    {
+      "title": "Polymers",
+      "scope": "Polymer science",
+      "scope_source": "https://www.mdpi.com/journal/polymers",
+      "quartile": {
+        "system": "2025 JCR",
+        "category": "Polymer Science",
+        "quartile": "Q1",
+        "source": "https://mdpi.cn/announcements/3334"
+      },
+      "output": {
+        "period": "2026 Dec-2, vol 18 issue 24",
+        "publisher_listed": 160,
+        "source": "https://www.mdpi.com/2073-4360/18/24"
+      },
+      "note": "Adjacent evidence only; not counted as Q2/Q3."
+    }
+  ],
+  "scouted": [
+    {
+      "doi": "10.3390/polym18141687",
+      "status": "published July 8 2026",
+      "evidence": "Abstract and Methods section 2.2, motivation only"
+    },
+    {
+      "doi": "10.3390/polym14102124",
+      "status": "published 2022",
+      "evidence": "Section 2.2, equations 1–6, and simulation discussion; ordinary exponential only"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32588",
+      "status": "preprint Dec 19 2026",
+      "evidence": "Abstract only; HTML unavailable; friction topic overlaps lateral-constraint guide, defer"
+    },
+    {
+      "doi": "10.1016/j.ijengsci.2026.104661",
+      "status": "published Dec 1 2026",
+      "evidence": "Institutional abstract; already cited in bulge-pole-curvature guide, avoid duplicate"
+    }
+  ],
+  "screening": {
+    "question_bank": "_data/paper_question_bank.json inspected",
+    "open_prs_reviewed": 14,
+    "distinct_from": [
+      "hold-time-hyperelastic-calibration: elapsed hold duration, not ramp filtering of amplitude",
+      "single-frequency-viscoelastic-identifiability: harmonic observation ambiguity",
+      "poroelastic-diffusivity-permeability-identifiability: diffusion product ambiguity"
+    ],
+    "intent": "Does finite ramp duration suppress observable viscoelastic modes even when the hold fit is exact?"
+  },
+  "urls": [
+    {
+      "canonical": "https://amirreza-asadi.com/research/library/finite-ramp-relaxation-modulus-bias/",
+      "state": "draft",
+      "merged": false,
+      "deployed": false,
+      "sitemap": "pending",
+      "navigation": "automatic build; verify",
+      "indexing_request": "not requested",
+      "indexed": "unmeasured",
+      "priority": "normal"
+    },
+    {
+      "canonical": "https://amirreza-asadi.com/fa/research/library/finite-ramp-relaxation-modulus-bias/",
+      "state": "draft",
+      "merged": false,
+      "deployed": false,
+      "sitemap": "pending",
+      "navigation": "automatic build; verify",
+      "indexing_request": "not requested",
+      "indexed": "unmeasured",
+      "priority": "normal"
+    }
+  ],
+  "validation": {
+    "f": [
+      0.9516258196404043,
+      0.6321205588285577,
+      0.3167376438773787
+    ],
+    "step_fit_deltaE_kPa": [
+      19.032516392808084,
+      12.642411176571153,
+      6.334752877547574
+    ],
+    "middle_underestimate_percent": 36.787944117144235,
+    "equilibrium_stress_kPa": 0.1,
+    "scope": "illustrative linear small-strain model only",
+    "library_added": "2026-12-26 provisional UTC; coordinator confirm actual first-main date",
+    "build": "pending coordinator"
+  }
+}
