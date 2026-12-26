@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-26",
+  "role": "OED",
+  "primary": {
+    "doi": "10.1016/j.jmbbm.2025.107104",
+    "status": "published 2025",
+    "source": "OED_ASADI.pdf pp. 3–4, §2.2–2.3 Eqs. 3, 5–8; §2.6 heading",
+    "metadata": "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+  },
+  "base": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "previous_pr": 180,
+  "decision": "Correct canonical publication collection, not excluded legacy HTML; no new guide while coordinator backlog remains.",
+  "provenance": {
+    "config": "_config.yml excludes publications/optimal-experimental-design/index.html and defines publications collection",
+    "english": "_publications/optimal-experimental-design.md",
+    "persian": "fa/publications/optimal-experimental-design/index.md",
+    "layout": "_layouts/publication.html renders seo_sections and oed_sampling",
+    "prior_blobs": [
+      "f867f2719b4b712f0a9f303e4fb197c4cb28b3fb",
+      "1f5858f5850bfdc8d3613a8b2534075f4758bebf"
+    ]
+  },
+  "urls": [
+    {
+      "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+      "state": "existing live; correction staged only"
+    },
+    {
+      "url": "https://amirreza-asadi.com/fa/publications/optimal-experimental-design/",
+      "state": "existing live; correction staged only"
+    }
+  ],
+  "sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported": 282,
+    "method": "TinyFish rendered extraction; not raw XML"
+  },
+  "validation": "Unique targeted text replacements, unchanged line and paragraph counts, preserved DOI, layout, reciprocal alternates, demo, graphics and BibTeX. Full YAML/Jekyll build pending coordinator.",
+  "fresh_sources": [
+    {
+      "url": "https://doi.org/10.3389/fbioe.2026.1840657",
+      "status": "published experimental pericardium study, section 3.1 excerpt screened; not added to landing page"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.18109",
+      "status": "preprint abstract screened; not cited on landing page"
+    }
+  ],
+  "indexing": "No request; actual indexing not measured",
+  "handoff": "Supersede PR #180's legacy HTML patch after coordinator verifies build and paired rendered pages. Do not merge either independently."
+}
