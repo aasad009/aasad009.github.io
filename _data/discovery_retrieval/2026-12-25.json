@@ -1,0 +1,145 @@
+{
+  "audit_date": "2026-12-25",
+  "base_commit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "previous_pr": {
+    "number": 208,
+    "status": "open",
+    "mergeable": true,
+    "head_sha": "133b3f6bfc6ac4f791159c29df7c7ef70428e819"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "scope": "Scholarly metadata and PI-UNet NIH public access pathway; no new scientific claims or public page.",
+  "records": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2025,
+      "status": "published",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "pmcid": "PMC13128257",
+      "nihms": "NIHMS2148083",
+      "next_action": "No duplicate deposit."
+    },
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2026,
+      "status": "published online ahead of print per PubMed",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "openalex": "https://openalex.org/W7172208141",
+      "accepted": "2026-07-24",
+      "published_online": "2026-08-02",
+      "full_text_access": "No PMCID or NIHMS ID shown in retrieved PubMed record; not definitive evidence of absence.",
+      "next_action": "Check existing NIHMS submission with corresponding author before depositing."
+    },
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2026,
+      "status": "preprint, October 14 version; later publication not verified",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "full_text_record": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+      "next_action": "Keep preprint label."
+    }
+  ],
+  "deposit_readiness": {
+    "doi": "https://doi.org/10.1007/s10439-026-04321-4",
+    "funding": [
+      "R21EB032187",
+      "1R01NS131554-01"
+    ],
+    "evidence": "Published original article title page and acknowledgments checked; public author page corroborates funding: https://amirreza-asadi.com/publications/pi-unet/ . No publisher manuscript text reproduced.",
+    "policy": [
+      "https://grants.nih.gov/policy-and-compliance/policy-topics/public-access/nih-public-access-policy-overview",
+      "https://www.grants.nih.gov/grants/guide/notice-files/NOT-OD-25-101.html",
+      "https://www.nihms.nih.gov/about/publicaccess/"
+    ],
+    "finding": "NIH policy effective July 1, 2025 requires NIH-funded accepted manuscripts to be submitted to PMC upon acceptance and released without embargo on official publication date. Published acceptance date and NIH funding meet stated criteria. Prior generic Springer 12-month institutional repository guidance must not be treated as the NIH public access rule. Verify actual compliance and any existing deposit with PI/UCR; no license accepted or assigned.",
+    "status": "NIHMS submission status unverified; no deposit made",
+    "next_steps": [
+      "Check existing NIHMS/My NCBI My Bibliography record or publisher deposit with corresponding author; avoid duplication.",
+      "Verify clean final accepted version with figures and eligible supplements; exclude restricted anatomical data, confirm rights and obtain authorized approvals.",
+      "If no submission exists, coordinate NIHMS deposit and required reviews via normal authorized workflow; record NIHMS ID then actual PMCID and public release separately.",
+      "Check UC repository status separately; do not assume NIH rights automatically authorize release to other platforms."
+    ],
+    "access_registry": {
+      "nihms": "https://www.nihms.nih.gov/ — no authenticated session inspected",
+      "escholarship": "Title search returned no exact match; direct related record fetch triggered robot check, stopped."
+    }
+  },
+  "retrieval": [
+    {
+      "platform": "TinyFish research_paper",
+      "query": "three dimensional voxel-wise hyperelastic parameter inversion from volumetric displacement and boundary force measurements",
+      "target_doi": "10.1007/s10439-026-04321-4",
+      "position": 1,
+      "prior_position": 1,
+      "urls": [
+        "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+        "https://www.nature.com/articles/s41467-026-76509-0",
+        "https://arxiv.org/abs/2601.09660",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9554734/",
+        "https://link.springer.com/article/10.1007/s10237-026-02090-6",
+        "https://link.springer.com/article/10.1007/S11340-020-00607-3",
+        "https://ijadseh.com/index.php/ijadseh/article/view/48",
+        "https://deepblue.lib.umich.edu/items/e9a7ec22-9ce1-4398-adbe-25665bed1fd4",
+        "https://search.proquest.com/openview/e65fdd93c72cc007242234d3d57c051e/1?pq-origsite=gscholar&cbl=2026366&diss=y",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5894349"
+      ]
+    },
+    {
+      "platform": "TinyFish research_paper",
+      "query": "marine plankton seasonal nutrient cycling ocean chlorophyll",
+      "matches": 0,
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/0079661195000151",
+        "https://www.int-res.com/journals/meps/articles/meps152051",
+        "https://bg.copernicus.org/articles/9/217/2012/",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.4319/lo.1996.41.6.1281",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2022JG006798",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1002/2015GB005276",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lno.10338",
+        "https://scholarlypublishingcollective.org/msup/aehm/article-abstract/4/2/139/170044",
+        "https://link.springer.com/article/10.1007/BF00014586",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/96gb02561"
+      ]
+    },
+    {
+      "platform": "TinyFish web, escholarship.org domain filter",
+      "query": "\"Stress-Constrained Physics-Informed UNet\"",
+      "matches": 0,
+      "urls": [
+        "https://escholarship.org/content/qt3kp6w183/qt3kp6w183.pdf",
+        "https://escholarship.org/content/qt2n15q9w2/qt2n15q9w2.pdf",
+        "https://escholarship.org/content/qt01w609qc/qt01w609qc.pdf",
+        "https://escholarship.org/uc/item/4g839337",
+        "https://escholarship.org/content/qt0xs1002k/qt0xs1002k_noSplash_59353616f66f1b2d49c470bf0d1bb200.pdf",
+        "https://escholarship.org/uc/item/00m5b1x1",
+        "https://escholarship.org/uc/item/2n15q9w2",
+        "https://escholarship.org/uc/item/3z38c2vp",
+        "https://escholarship.org/content/qt3507s96d/qt3507s96d.pdf",
+        "https://escholarship.org/uc/item/8c07x49r"
+      ],
+      "limitation": "No exact result in first 10, not proof of absence. Related record 00m5b1x1 surfaced for prior work; direct fetch robot challenge, not bypassed."
+    }
+  ],
+  "limitations": "Search observations only, not independent AI retrieval or Google rankings. Publisher direct web fetch unavailable. No public pages, deposits, indexing requests, expenses, or deployment. Conference records not retested this focused run."
+}
