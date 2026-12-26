@@ -40,24 +40,24 @@ seo_sections:
       <p>Hyperelastic parameter identification is an inverse problem: measured deformation and stress are used to estimate the coefficients of a constitutive model. The estimated parameters can become unstable when the selected loading states provide redundant information or respond similarly to multiple parameters. This paper treats loading selection as a quantitative experimental-design problem rather than relying on uniformly spaced or operator-selected stretches.</p>
   - heading: What the stress–material Jacobian measures
     body: >-
-      <p>The stress–material Jacobian measures how changes in constitutive parameters change the predicted stress response. Its determinant represents local information volume, while its condition number reveals whether parameter sensitivities are nearly collinear. Together, these quantities identify deformation modes and loading levels that are informative, well-conditioned, and less sensitive to measurement noise.</p>
+      <p>The stress–material Jacobian measures how changes in constitutive parameters change the predicted stress response. The sensitivity matrix J can be rectangular. The study evaluates the square root of the determinant of JᵀJ and the square root of its condition number. For full column rank, these equal the product of the singular values of J and its 2-norm condition number, respectively. Under Gaussian stress-observation errors with known, fixed covariance R, the local Fisher information is JᵀR⁻¹J. These metrics depend on the observation model and parameter scaling; full local rank does not guarantee global uniqueness.</p>
   - heading: Why this matters for tissue mechanics
     body: >-
       <p>Biological soft tissues are often characterized with nonlinear models such as Neo-Hookean, Mooney–Rivlin, and Ogden formulations. Selecting informative tests can reduce the number of measurements while improving repeatability across noise realizations, making constitutive parameter estimates more useful for biomechanics simulations, comparison across studies, and mechanics-based imaging.</p>
 abstract_html: >-
-  <p>Reliable identification of hyperelastic material parameters is essential for modeling the mechanical behavior of materials, including biological tissues. Yet experimental configurations often lack quantitative design guidelines, which can produce high variance and poor reproducibility. This work introduces a stress–material Jacobian framework for selecting the loading mode, loading level, and number of experiments used in hyperelastic material characterization.</p><p>By analyzing the determinant and condition number of the Jacobian that relates stress space to material-parameter space, the framework identifies experimental configurations that reduce sensitivity to noise, improve robustness, and limit the number of required tests. The approach is demonstrated for Neo-Hookean, Mooney–Rivlin, and Ogden models under multiple loading conditions, and the results show improved parameter-identification reproducibility and robustness to measurement uncertainty.</p>
+  <p>Reliable identification of hyperelastic material parameters is essential for modeling the mechanical behavior of materials, including biological tissues. Yet experimental configurations often lack quantitative design guidelines, which can produce high variance and poor reproducibility. This work introduces a stress–material Jacobian framework for selecting the loading mode, loading level, and number of experiments used in hyperelastic material characterization.</p><p>Using determinant and conditioning metrics derived from the stress–material Jacobian, the framework selects loading configurations intended to reduce noise sensitivity and the number of required tests. The approach is demonstrated for Neo-Hookean, Mooney–Rivlin, and Ogden models under multiple loading conditions, and synthetic noisy-data examples illustrate improved reproducibility and robustness to measurement uncertainty; they do not establish a universal clinical guarantee.</p>
 contributions:
   - Introduces the stress–material Jacobian as a quantitative measure of experimental information content.
   - Optimizes loading mode, deformation level, and measurement count for hyperelastic parameter identification.
-  - Uses determinant and conditioning metrics to distinguish robust configurations from noise-sensitive ones.
-  - Demonstrates the framework for Neo-Hookean, Mooney–Rivlin, and Ogden constitutive models.
+  - Uses Gram-matrix determinant and conditioning metrics to distinguish informative configurations from noise-sensitive ones.
+  - Demonstrates the framework for Neo-Hookean, Mooney–Rivlin, and Ogden constitutive models in idealized loading configurations.
 methods:
   - label: Inputs
     value: Candidate loading modes, stretch levels, and measurement sets
   - label: Information object
     value: Stress–material Jacobian and its information matrix
   - label: Design criteria
-    value: Determinant, condition number, robustness, and reproducibility
+    value: Square-root determinant and condition number of the Gram matrix JᵀJ
   - label: Output
     value: An experimentally efficient and better-conditioned characterization protocol
 bibtex: |-
