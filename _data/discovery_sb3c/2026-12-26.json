@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-26",
+  "role": "SB3C / practical OED",
+  "base_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous": {
+    "pr": 213,
+    "head_sha": "606510fe9b24786492a5ebeb3e6fe6babe0ac6eb",
+    "state": "open draft, mergeable reported; both article URLs absent from live sitemap",
+    "action": "leave to coordinator; no new technical article added"
+  },
+  "screening": {
+    "sitemap_unique_urls": 282,
+    "question_bank": "OED-001–012 inspected; priority original conference record source correction, not new article",
+    "open_prs_count": 17
+  },
+  "conference": {
+    "title": "Precise Identification of Hyperelastic Material Parameters Through Optimal Experiment",
+    "id": "SBC2025-162330",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "event": "2025 ASME SB3C Summer Bioengineering Conference",
+    "presentation_date": "2025-06-24",
+    "session": "5.3.2 Head & Injury II",
+    "source_url": "https://sbc.secure-platform.com/a/solicitations/257/sessiongallery/19627/application/162330",
+    "program_url": "https://event.asme.org/Events/media/library/resources/sb3c/SBC-2025-Final-Program.pdf#page=58",
+    "abstract": "Original linked two-page extended abstract opened normally via TinyFish standard public browser on December 26; title, both authors, introduction and methods headings observed. Full body/results not transcribed or independently verified; no abstract-specific results asserted.",
+    "pdf": "Linked on official submission page; direct URL is signed and not published or archived here.",
+    "rights": "Public access is not permission to redistribute; no copy or deposit.",
+    "scholar": "association unverified; no access restriction bypass",
+    "proceedings_doi": "unverified",
+    "live_en": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live_en_state": "existing version live, self-canonical/index-follow; new source link staged only",
+    "fa": "https://amirreza-asadi.com/fa/research/presentations/sb3c-2025-optimal-experiment/",
+    "fa_state": "new translated bibliographic counterpart staged; pre-release 404",
+    "indexing": "not requested; unmeasured"
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "evidence": "PubMed PMID 40614648 and institutional Arizona record verify authors/title/year/volume; no new manuscript-specific scientific claims"
+    }
+  ],
+  "validation": {
+    "bilingual": "equal section counts, table rows, citation identifiers and external URLs, reciprocal alternates, verified local reading targets in live sitemap",
+    "build": "pending coordinator; no manual shared file edits"
+  },
+  "handoff": "Coordinate full Jekyll build, navigation/alternate and sitemap checks with PI-UNet; verify both live URLs and source link after merge. Auditor alone requests indexing. No new research article, no separate deposit or site."
+}
