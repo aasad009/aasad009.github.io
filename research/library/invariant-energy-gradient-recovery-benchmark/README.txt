@@ -1,0 +1,2 @@
+Invariant energy gradient recovery: educational benchmark
+Run: node invariant-gradient.js (Node.js, no dependencies). Exports matrix, predict, recover, verify. All stresses and derivatives in kPa; stretches dimensionless; s is independent difference noise SD. No experimental data. See article for assumptions. Mathematical tests run in V8; Node CLI not yet checked. Related primary preprint: https://doi.org/10.64898/2026.10.12.758616. No separate research publication or DOI.
