@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-27",
+  "role": "Atlas",
+  "decision": "Prioritize actionable archival metadata correction and pending bilingual integration over new pages. No public article changed; existing primary page PR and code companion PR are open. Live sitemap and pending PRs screened; no new intent claimed.",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "expected_head": "be73754d44265e415f8b664dd9f9c1b97a9b8593",
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "website_pr": {
+    "number": 189,
+    "state": "open, mergeable",
+    "workflow_runs_on_head": 0,
+    "coordinator": "PI-UNet; full build and integration pending"
+  },
+  "code_pr": {
+    "repo": "aasad009/constitutive-compatibility-atlas",
+    "number": 1,
+    "head": "1a4b8d38374ba7c51e3f87422c76db8533dc1c7f",
+    "state": "open, mergeable",
+    "review": "README-only patch checked against public bibliographic record and previously checked data availability; coordinator integration pending"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint, posted 2026-10-14",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+    "fulltext": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/",
+    "limitation": "Direct PMC open challenged by CAPTCHA; stopped. Public search result and previously recorded public Data availability evidence used; no confidential material."
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_count": 282,
+    "urls": [
+      "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/"
+    ],
+    "verified": "TinyFish fetch_content; both canonical URLs self-referential, index/follow and original DOI links present, sitemap lists both.",
+    "revision_deployed": false,
+    "indexing_requested": "not by Atlas",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "archive": {
+    "doi": "10.5281/zenodo.22818725",
+    "metadata_url": "https://api.datacite.org/dois/10.5281/zenodo.22818725",
+    "state": "findable",
+    "registered": "2026-09-17",
+    "metadata_updated": "2026-09-17",
+    "type": "Dataset",
+    "rights": "CC BY 4.0 (registered metadata; individual upstream rights not established)",
+    "existing_relation": {
+      "relatedIdentifier": "10.5281/zenodo.22818724",
+      "relatedIdentifierType": "DOI",
+      "relationType": "IsVersionOf"
+    },
+    "gaps": [
+      "descriptions empty",
+      "subjects empty",
+      "both creator nameIdentifiers empty",
+      "no preprint relatedIdentifier"
+    ],
+    "proposal_for_authorized_zenodo_editor": {
+      "preserve_existing_version_relation": true,
+      "append_related_identifier": {
+        "relatedIdentifier": "10.64898/2026.10.12.758616",
+        "relatedIdentifierType": "DOI",
+        "relationType": "IsSupplementTo"
+      },
+      "creators": [
+        {
+          "name": "Asadi, Amirreza",
+          "orcid": "https://orcid.org/0009-0004-6941-8808"
+        },
+        {
+          "name": "Laksari, Kaveh",
+          "orcid": "https://orcid.org/0000-0002-7570-4796"
+        }
+      ],
+      "subjects": [
+        "Hyperelasticity",
+        "Constitutive modeling",
+        "Model identifiability",
+        "Bounded-error calibration",
+        "Biomechanics"
+      ],
+      "description": "Companion reproducibility archive for Asadi and Laksari (2026), Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization, bioRxiv preprint DOI 10.64898/2026.10.12.758616. The manuscript identifies this version as containing the frozen atlas, numerical certification outputs, experimental-validation outputs and analysis notebook. Consult the preprint and upstream experimental sources for assumptions, provenance and reuse terms.",
+      "guidance": "https://support.datacite.org/docs/contributing-citations-and-references",
+      "validation": "Do not claim independent citation; this is a genuine companion-output relation. Confirm creator identifiers and archive inventory with authorized depositor; update existing record metadata only, no new version, deposit or file changes.",
+      "status": "prepared only; authorized Zenodo editing session not established; no attempt to bypass access."
+    }
+  },
+  "scout": {
+    "url": "https://arxiv.org/abs/2604.14264",
+    "topic": "Non-unique energy representations in ultra-compressible materials; distinct scope from incompressible Atlas",
+    "status": "abstract-level preprint lead only; no quartile or journal-volume claim, no new article or citation added"
+  },
+  "handoff": "PI-UNet coordinator: integrate PR 189 only after full build validation. Scholarly discovery lead: review proposed metadata fields and update existing Zenodo record only with authorized depositor access. No indexing requests or purchases."
+}
