@@ -36,8 +36,14 @@ bibliographic_records:
   - label: "Kaveh Laksari — ORCID"
     url: "https://orcid.org/0000-0002-7570-4796"
 abstract_html: >-
-  <p>This preprint studies which candidate incompressible isotropic hyperelastic families can reproduce responses within a declared deformation domain and discrepancy tolerance. Multiple compatible families or no compatible family are valid outcomes. The results are conditional on the model library, parameter bounds and error model.</p><p>See the <a href="https://pubmed.ncbi.nlm.nih.gov/42999324/">PubMed record</a> for the original abstract and publication status.</p>
+  <p>If two material models predict stresses that differ by less than the measurement error, how can they be distinguished? This preprint examines which incompressible isotropic hyperelastic families can reproduce mechanical responses over a specified deformation domain and within a declared discrepancy tolerance.</p><p>Several families may remain compatible, or none of the examined families may reproduce the response to the required accuracy. These outcomes depend on the candidate library, admissible parameter bounds and error assumptions.</p><p>See the <a href="https://pubmed.ncbi.nlm.nih.gov/42999324/">PubMed record</a> for the original abstract and publication status.</p>
 seo_sections:
+  - heading: "Which additional experiment could distinguish the models?"
+    body: >-
+      <p>Two models may give nearly identical responses in uniaxial tension but differ in shear. The atlas helps identify deformations for which differences between compatible predictions may exceed the error tolerance. Such deformations can guide selection of the next experiment.</p>
+  - heading: "Publication status and data access"
+    body: >-
+      <p>This <a href="https://doi.org/10.64898/2026.10.12.758616">preprint</a> was posted on bioRxiv on October 14, 2026 and has not been peer reviewed. For the associated code and data, use the <a href="https://doi.org/10.5281/zenodo.22818725">archived Zenodo version</a>, which has a separate identifier.</p>
   - heading: "Reproducibility and version-specific citation"
     body: >-
       <p>For the scientific method and findings, cite Asadi and Laksari (2026), <a href="https://doi.org/10.64898/2026.10.12.758616">Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization</a>, the bioRxiv preprint posted October 14, 2026 (not peer reviewed).</p><p>For the associated code and data, cite Asadi and Laksari (2026), <em>Noise-Aware Constitutive Compatibility Atlas: Code and Data</em>, Zenodo, <a href="https://doi.org/10.5281/zenodo.22818725">version-specific dataset DOI 10.5281/zenodo.22818725</a>. The preprint's data-availability statement identifies the archived atlas, certification and experimental-validation outputs, and analysis notebook. The <a href="https://github.com/aasad009/constitutive-compatibility-atlas">working code repository</a> may evolve independently of the archived version. The dataset DOI is not a second publication of the manuscript.</p>
@@ -51,6 +57,8 @@ contributions:
 methods:
   - label: Scope
     value: Incompressible isotropic hyperelasticity
+  - label: Input
+    value: Mechanical response, deformation domain, parameter bounds and discrepancy tolerance
   - label: Output
     value: Compatible families rather than a forced model winner
 bibtex: |-
