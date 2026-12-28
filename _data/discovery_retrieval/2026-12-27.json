@@ -1,0 +1,96 @@
+{
+  "audit_date": "2026-12-27",
+  "base_commit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior_prs": [
+    {
+      "number": 208,
+      "state": "open",
+      "mergeable": true
+    },
+    {
+      "number": 216,
+      "state": "open",
+      "mergeable": true
+    },
+    {
+      "number": 2,
+      "state": "merged",
+      "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+    }
+  ],
+  "scope": "PI-UNet public-access policy reconciliation and repeated retrieval control; no new scientific claims",
+  "records": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2026,
+      "status": "published; prior verified metadata",
+      "database": "EurekaMag",
+      "record": "https://eurekamag.com/research/109/010/109010558.php",
+      "record_id": "109010558",
+      "pmid": "42542989",
+      "full_text_access": "Bibliographic/abstract record, not verified full-text access",
+      "next_action": "No new duplicate listing needed."
+    },
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "database": "PubMed",
+      "record": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "record_id": "42542989",
+      "status": "Current direct fetch returned browser challenge; stopped",
+      "full_text_access": "unmeasured in current run",
+      "next_action": "Verify existing NIHMS record with author/PI via normal authorized login; no duplicate deposit."
+    }
+  ],
+  "policy_reconciliation": {
+    "nih": "https://grants.nih.gov/grants/policy/nihgps/HTML5/section_8/8.2.2_nih_public_access_policy.htm",
+    "publisher": "https://www.springernature.com/gp/open-science/us-federal-agency-compliance",
+    "nihms_process": "https://www.nihms.nih.gov/about/overview/",
+    "pmc_author_routes": "https://pmc.ncbi.nlm.nih.gov/about/submission-methods/",
+    "finding": "Current NIH policy requires immediate public access for qualifying accepted manuscripts. Springer's current US federal funding FAQ describes its standard subscription terms as incompatible with immediate access and recommends gold OA. Neither source establishes the article-specific executed agreement or whether a rights reservation applies. Do not assume generic permission for zero-embargo sharing outside PMC, and do not purchase OA. NIHMS permits an authorized delegate to submit, but requires author/PI approval before conversion and final approval before PMCID assignment.",
+    "next_action": "Author/PI and institutional scholarly communications office should reconcile executed publishing terms, NIH rights and existing NIHMS status before any deposit. Verify clean accepted version and supplements; use normal NIHMS pathway if authorized. No legal consent or deposit performed."
+  },
+  "retrieval": [
+    {
+      "platform": "TinyFish research_paper",
+      "query": "three dimensional voxel-wise hyperelastic parameter inversion from volumetric displacement and boundary force measurements",
+      "target_doi": "10.1007/s10439-026-04321-4",
+      "position": 1,
+      "prior_position": 1,
+      "urls": [
+        "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+        "https://www.nature.com/articles/s41467-026-76509-0",
+        "https://arxiv.org/abs/2601.09660",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9554734/",
+        "https://link.springer.com/article/10.1007/s10237-026-02090-6",
+        "https://link.springer.com/article/10.1007/S11340-020-00607-3",
+        "https://ijadseh.com/index.php/ijadseh/article/view/48",
+        "https://deepblue.lib.umich.edu/items/e9a7ec22-9ce1-4398-adbe-25665bed1fd4",
+        "https://search.proquest.com/openview/e65fdd93c72cc007242234d3d57c051e/1?pq-origsite=gscholar&cbl=2026366&diss=y",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5894349"
+      ]
+    },
+    {
+      "platform": "TinyFish research_paper",
+      "query": "marine plankton seasonal nutrient cycling ocean chlorophyll",
+      "matches": 0,
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/0079661195000151",
+        "https://www.int-res.com/journals/meps/articles/meps152051",
+        "https://bg.copernicus.org/articles/9/217/2012/",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.4319/lo.1996.41.6.1281",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2022JG006798",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1002/2015GB005276",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lno.10338",
+        "https://scholarlypublishingcollective.org/msup/aehm/article-abstract/4/2/139/170044",
+        "https://link.springer.com/article/10.1007/BF00014586",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/96gb02561"
+      ]
+    }
+  ],
+  "limitations": "Search results are not independent AI retrieval or Google ranking. OED, Atlas and secondary presentations not retested in this focused audit. No new canonical resource, indexing request, deposit, purchase or deployment. Coordinator owns merges."
+}

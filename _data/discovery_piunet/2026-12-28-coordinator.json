@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-28",
+  "cutoff": "08:03 Pacific run start",
+  "base_main": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior_head": "9e2e49d0dc30a5a0d427453b2133ed1c49926bc2",
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "open_prs_observed": 20,
+  "coordinator_pr": 210,
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 282,
+    "en_library": 128,
+    "fa_library": 128,
+    "missing_pairs": 0,
+    "method": "TinyFish URL text deduplicated; not exhaustive HTTP test",
+    "finite_ramp_en_fa_status": 404,
+    "new_live_verified": 0
+  },
+  "staged": {
+    "technical_pairs": 10,
+    "by_paper": {
+      "OED": 5,
+      "PIUNet": 3,
+      "Atlas": 2
+    },
+    "publication_corrections": [
+      217,
+      218
+    ],
+    "new_producer_ledgers": [
+      219,
+      220
+    ],
+    "first_publication_dates": "provisional; reconcile UTC date and unique order immediately before release"
+  },
+  "scholarly": {
+    "piunet": {
+      "doi": "10.1007/s10439-026-04321-4",
+      "pubmed": "42542989",
+      "openalex": "W7172208141",
+      "status": "published ahead of print; PMC deposit unverified",
+      "retrieval": {
+        "source_pr": 220,
+        "position": 1,
+        "negative_control_matches": 0,
+        "platform": "TinyFish research_paper",
+        "date": "2026-12-27"
+      }
+    },
+    "oed": {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published; institutional record confirmed"
+    },
+    "atlas": {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint; PMC13742692"
+    }
+  },
+  "validation": {
+    "previous_workflow_runs": 0,
+    "local_git": "Could not resolve host: github.com",
+    "bundle_jekyll": "not on PATH",
+    "decision": "Add read-only PR validation workflow to draft, no deployment and no paid runner; retain draft until real build/check results and date reconciliation."
+  },
+  "indexing": "No new requests or confirmations. Current Search Console coverage, impressions, and clicks unavailable.",
+  "next": "Check actual CI result, correct release dates/order, verify both rendered home/archive and all new DOI links before and after coordinated deployment. Reconcile article-specific NIH publishing agreement and existing NIHMS submission. No new site or article while release blocked."
+}
