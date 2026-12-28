@@ -36,6 +36,11 @@
     {
       "doi": "10.1016/j.ijengsci.2026.104596",
       "checked": "SciLifeLab and indexed KTH institutional record confirm journal 227, 104596 (2026); public April preprint abstract checked; KTH direct fetch denied. No claims beyond abstract; no journal rankings reported."
+    },
+    {
+      "doi": "10.1016/j.jbiomech.2026.113532",
+      "status": "Published: Ingalkar, Kakaletsis, Rausch, Kuhl and Martonová, Journal of Biomechanics 206, 113532 (September 2026)",
+      "checked": "FAU institutional record https://cris.fau.de/publications/368858807/ and PubMed https://pubmed.ncbi.nlm.nih.gov/42664699/; metadata and abstract only. Separate study, not an OED citation claim or validation of worked example."
     }
   ],
   "validation": {
@@ -71,5 +76,17 @@
     "merged": true,
     "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
   },
-  "new_scholarly_deposits": 0
+  "new_scholarly_deposits": 0,
+  "release_recheck_2026_12_28": {
+    "prior_head": "e76b559dcb58a815de4eb5d545aef9e94fe43f26",
+    "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+    "pr": 212,
+    "pr_state": "open, mergeable; no workflow runs or combined status entries before revision",
+    "sitemap_reported_total": 282,
+    "source_review": "OED published PDF title, abstract, section 2.2 excerpt and Table 2 scope rechecked; corrected independent additive Gaussian noise of known variance assumption in both articles",
+    "numerical_recheck": "All four rows reproduced to displayed six decimal places",
+    "local_link_targets": "Both linked articles and both Persian equivalents verified on main",
+    "build": "Not run: runtime cannot resolve github.com and bundle executable unavailable. Coordinator must validate rendered site and set actual first publication UTC date/order.",
+    "decision": "Correct pending pair rather than add another unpublished article. No main/shared changes or indexing requests."
+  }
 }
