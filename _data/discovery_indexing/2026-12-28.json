@@ -1,0 +1,105 @@
+{
+  "audit_date": "2026-12-28",
+  "role": "Search Visibility Auditor",
+  "main_at_audit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "audit_pr": {
+    "number": 190,
+    "expected_head_checked": "6f135a43c561193cfeb946173b64582d51f371cd",
+    "state": "open",
+    "mergeability": "fetch_pr reported false; later get_pr_info reported true; do not infer merge readiness; coordinator must validate",
+    "comparison": {
+      "ahead": 5,
+      "behind": 20,
+      "branch_changed_files": 5,
+      "all_role_ledgers": true
+    }
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_url_count": 282,
+    "count_basis": "TinyFish extracted sitemap title; not an independent raw XML or uniqueness recount",
+    "etag": "W/\"6b2d14bb-2646c\"",
+    "last_modified": "Thu, 24 Dec 2026 12:48:59 GMT",
+    "robots": {
+      "url": "https://amirreza-asadi.com/robots.txt",
+      "allow_all": true,
+      "sitemap_declared": true,
+      "etag": "W/\"6b2d14bb-115\""
+    },
+    "scope": "Targeted public recheck of sitemap, robots, English/Persian conference pages and Persian viewer; no full-site revalidation."
+  },
+  "primary": [
+    {
+      "paper": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "Published journal article, 2025; 170:107104",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "additional_record": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+      "note": "Newly observed in this audit: existing Arizona Regents research portal bibliographic record matches both authors, title, volume, article number, DOI and published status; includes links labeled Scopus publication and citations. Not an independent citation or proof of Scopus indexing; destination not checked. Reconcile with scholarly lead before adding metadata."
+    },
+    {
+      "paper": "PI-UNet",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published online 2026-08-02; ahead of print in available PubMed record",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "note": "English and Persian paper landing pages returned in public web search, not a Google Search Console indexing confirmation."
+    },
+    {
+      "paper": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint, 2026; no subsequent journal publication verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+    }
+  ],
+  "queue_updates": [
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "state": "Public fetch returned English self-canonical, index/follow, both authors in body, direct OED DOI, official program link. Still old text says original abstract not archived here. Do not repeat request without history reconciliation.",
+      "pr": 218,
+      "next": "After merge/deployment verify official abstract link; no proceedings DOI verified."
+    },
+    {
+      "url": "https://amirreza-asadi.com/fa/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "state": "Public fetch explicitly returned HTTP 404 page_not_found; PR #218 remains draft/open/unmerged. Not eligible for indexing.",
+      "next": "Verify deployment, reciprocal hreflang, canonical and sitemap before request-history reconciliation."
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "priority": "secondary",
+      "state": "Carry forward Dec 27 evidence only; not refetched today."
+    }
+  ],
+  "coordinator_handoff": {
+    "viewer": {
+      "url": "https://amirreza-asadi.com/piunet/?lang=fa",
+      "observed": "Public extraction language en, canonical https://amirreza-asadi.com/piunet/, no direct DOI link; query-variant page listed in sitemap extraction. Source blob 6db7d58e0d4dcbab1b05e11ffe89c3fcff662703 lines 3,13–24 confirms client-side canonical/title/lang rewrite.",
+      "sitemap_source_blob": "cc936d16a84a91c89a90b0712dd5afe977451392",
+      "recommended_change": "Coordinator may temporarily treat query string as a language UI state rather than an independent search target: remove explicit query-variant <url> block from sitemap.xml, remove alternate_url front matter from piunet/index.html and corresponding fa hreflang and client-side canonical rewrite together, retain language switch and translated title/description/lang updates. This is a fallback only if stable independent /fa/ viewer route is not being implemented. Prefer stable self-canonical language paths if feasible; keep existing query link functional. Add an ordinary persistent original PI-UNet DOI hyperlink and study attribution to viewer UI in both languages. Do not change JS numerical behavior. No edits to shared files made by auditor.",
+      "acceptance_checks": [
+        "English and Persian query still load viewer data and toggle language; asset requests and saved iteration controls work.",
+        "If single canonical fallback: both URL responses declare /piunet/ canonical; sitemap lists it once and does not advertise query alias in alternate links. If separate routes: reciprocal language alternates and self canonicals in initial HTML; both listed once.",
+        "Visible direct https://doi.org/10.1007/s10439-026-04321-4 link; author attribution Asadi and Laksari; no new scientific claims."
+      ]
+    },
+    "scholarly": "Reconcile existing Arizona Regents OED record with scholarly discovery lead; do not create duplicate record."
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "last_restriction": "Historical 2026-12-15 reauthentication challenge per Dec 27 ledger; no restoration evidence; exact challenge text unavailable in today's excerpt",
+    "last_successful_request": "2026-12-08 historical",
+    "last_confirmed_indexed": 46,
+    "aggregate_date": "2026-12-06 historical",
+    "historical_accepted_requests": 28,
+    "new_attempts": 0,
+    "new_confirmed_indexed": 0,
+    "pending_queue_total": null,
+    "access": "No Google session opened. After normal user authorization restored, verify property and sitemap processing, inspect original landing pages first and reconcile recent accepted requests; 7–14 day review cadence after any new request."
+  },
+  "limitations": "Public search results contain cached bibliographic metadata; no fresh full-text scientific claims, journal quartiles or clinical claims. TinyFish public fetch only; no raw XML, HTTP header audit beyond returned validators, rendered Google-selected canonical or full navigation check. No new content page, independent deployment, purchases, or schedule changes. Existing role PR updated, not merged. Contents API does not expose expected parent SHA; branch head checked immediately before planned append."
+}
