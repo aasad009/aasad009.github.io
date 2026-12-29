@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-24",
+  "role": "discovery_tools",
+  "base_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior": {
+    "pr": 186,
+    "merged": true,
+    "merge_sha": "440104f9fc21dcc3db91d8fd2af1b9c5f6da8a35",
+    "sitemap_inclusion": "observed EN and FA in live sitemap (282 URLs, includes translations)"
+  },
+  "pr2": {
+    "ancestor_verified": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "screening": {
+    "question_bank": "initial excerpts",
+    "open_prs": [
+      213,
+      212,
+      211,
+      210,
+      208,
+      207,
+      201,
+      192,
+      191,
+      190,
+      189,
+      188,
+      180
+    ],
+    "choice": "Local invariant energy derivative inversion, distinct from existing pressure elimination, polynomial coefficient blindness and global parameter identifiability; sitemap and related pages screened."
+  },
+  "sources": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint, Oct 14 2026; PubMed 42999324",
+      "sections": "public PDF indexed excerpts pp 4,6, equations 1,3–4; direct PMC CAPTCHA; no private text"
+    },
+    {
+      "doi": "10.1002/nme.70311",
+      "status": "published March 17 2026, IJNME 127(6) e70311; abstract verified; quartile and annual volume not verified"
+    }
+  ],
+  "resource": {
+    "title": "Can principal stress differences recover both invariant energy derivatives?",
+    "url": "https://amirreza-asadi.com/research/library/invariant-energy-gradient-recovery-benchmark/",
+    "alternate": "https://amirreza-asadi.com/fa/research/library/invariant-energy-gradient-recovery-benchmark/",
+    "priority": "Atlas primary",
+    "status": "staged",
+    "handoff": "Coordinator build, check_library.py, Node CLI, confirm first main publication date UTC, verify both rendered pages, automatic navigation and sitemap; auditor queue after deployment."
+  },
+  "validation": {
+    "runtime": "V8",
+    "results": {
+      "checks": 17,
+      "distinct": {
+        "identifiable": true,
+        "det": 0.7472249999999994,
+        "w": [
+          3,
+          2.0000000000000018
+        ],
+        "sd": [
+          0.05783899887283578,
+          0.05300977075499042
+        ]
+      },
+      "nearRepeated": {
+        "identifiable": true,
+        "det": 0.013242565241865734,
+        "w": [
+          2.9999999999990905,
+          2
+        ],
+        "sd": [
+          7.676235526560896,
+          4.91672951050903
+        ]
+      },
+      "d": [
+        9.224999999999998,
+        4.409999999999998
+      ]
+    },
+    "site_build": "not run",
+    "node_cli": "PASS: Node.js v22.16.0, 17/17 original checks, CommonJS import PASS; tested file git blob SHA e4ca76c626fba195cde1fee961ada1cd70318dd3 matched GitHub",
+    "bilingual_parity": "headings, tables, code and reciprocal links checked in source"
+  },
+  "discovery": {
+    "new_scientific_resources": 1,
+    "language_pages": 2,
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "requested": "no",
+    "indexed": "unmeasured",
+    "traffic": "unmeasured"
+  },
+  "followup_2026_12_26": {
+    "date_utc": "2026-12-27",
+    "date_pacific": "2026-12-26",
+    "decision": "Finish validation of pending bilingual resource rather than duplicate or add to backlog of 18 open PRs. No new scientific resource this run.",
+    "main": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+    "pr": 214,
+    "head_tested": "e73cbc418248cafe6cadf395b9a8f2cf44859223",
+    "mergeable_at_check": true,
+    "merged": false,
+    "sitemap_reported_count": 282,
+    "sitemap_note": "TinyFish fetched sitemap; includes language variants; no new deployment verified.",
+    "original_source": "Public preprint PDF sections 2.1–2.2, equations 1 and 3–4 reread; PubMed still labels preprint; PDF screenshot encountered CAPTCHA, not bypassed.",
+    "fresh_source": {
+      "doi": "10.1007/s11340-026-01290-6",
+      "title": "Discovery of Hyperelastic Constitutive Laws from Experimental Data with EUCLID",
+      "journal": "Experimental Mechanics",
+      "publication": "2026-04-21; volume 66(5), 877–908",
+      "relevance": "Independent experimental comparison of constitutive discovery and calibration, global and full-field data. Not validation of local derivative benchmark.",
+      "quartile_and_annual_output": "Not verified this run; no ranking claim."
+    },
+    "source_parity": "Reviewed both complete page bodies; reciprocal links, four sections, table and command preserved. No rendered-site validation.",
+    "question_bank": "Search returned no matching files; guessed _data/question_bank.json returned 404. Previous screening retained, not newly verified.",
+    "blocker": "Jekyll/Bundler not installed in local execution environment; no pull_request workflow runs returned for tested head. Coordinator must run built-site validation and confirm first publication date, update both article validation-status sentences and README if desired, then merge/deploy. No indexing request or indexing claim."
+  },
+  "followup_2026_12_28": {
+    "date_pacific": "2026-12-28",
+    "date_utc": "2026-12-29",
+    "main": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+    "pr": 214,
+    "expected_head": "611218380b3d53467fc409d53bb588bb136fdf32",
+    "pr2_merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+    "open_prs_observed": 20,
+    "mergeable_at_check": true,
+    "merged": false,
+    "live_sitemap_count": 282,
+    "english_http": 404,
+    "persian_http": 404,
+    "sitemap_source": "TinyFish live fetch",
+    "question_bank": "Recovered _data/paper_question_bank.json; initial 100 lines inspected; no new topic selected due to backlog.",
+    "primary_source": "PubMed 42999324 confirms Oct 14 2026 bioRxiv preprint; public PDF Section 2.2 equations 3–5 reread; screenshot CAPTCHA not bypassed.",
+    "independent_source": "Wiley verified Awada et al. 10.1002/nme.70311 authors, March 17 2026 and 127(6) e70311; also screened 10.1002/nme.70427 (Sept 4 2026, 127(17) e70427) for PI-UNet lead, no independent validation claim or journal quartile/output claim.",
+    "decision": "Correct stale Node validation statements in both complete language drafts and README using prior recorded execution evidence; no new article amid pending release backlog.",
+    "validation": "Script blob unchanged from prior executed file; no new CLI execution claimed. No status checks or PR workflow runs returned for expected head. Coordinator must run Jekyll and library checks; set library_added to actual first main publication UTC date; verify live pages and navigation/sitemap before auditor queue.",
+    "discovery": {
+      "new_articles": 0,
+      "merged": false,
+      "deployed": false,
+      "requested": false,
+      "indexed": "unmeasured"
+    }
+  }
+}
