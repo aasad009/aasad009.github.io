@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-28",
+  "role": "Atlas",
+  "decision": "Close remaining section-level bilingual parity gaps in pending primary publication release; no new page while coordinator batch awaits build.",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "expected_head": "c3443d8ad82b982ffc3230946f73cc5fe64f43c1",
+  "pr2_merged_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "website_pr": {
+    "number": 189,
+    "state_before": "open; mergeable=false",
+    "compare": {
+      "ahead": 4,
+      "behind": 0
+    },
+    "workflow_runs_on_previous_head": 0,
+    "coordinator_pr": 210,
+    "overlap_with_coordinator_batch": 0
+  },
+  "checks": {
+    "frontMatter": true,
+    "fourSections": true,
+    "threeMethods": true,
+    "reciprocal": true,
+    "language": true,
+    "sameExternalLinks": true,
+    "citation": true
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "count": 282,
+    "urls": [
+      "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/"
+    ],
+    "method": "TinyFish fetch_content ttl=0; both pages returned; new provenance section absent; existing sitemap reports 282",
+    "revision_deployed": false,
+    "indexing_requested": "not by Atlas",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint posted 2026-10-14",
+    "pubmed": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+    "evidence": "Current public bibliographic result and indexed public Methods 2.1/Data availability excerpts; no new results or private manuscript material"
+  },
+  "scout": {
+    "url": "https://arxiv.org/abs/2609.13001",
+    "title": "Reliable training of neural hyperelastic models via full-field data",
+    "status": "Abstract-level preprint lead; no journal ranking or new public citation asserted"
+  },
+  "code_pr": {
+    "url": "https://github.com/aasad009/constitutive-compatibility-atlas/pull/1",
+    "head": "1a4b8d38374ba7c51e3f87422c76db8533dc1c7f",
+    "state": "open, mergeable",
+    "coordinator": "scholarly discovery lead"
+  },
+  "handoff": "PI-UNet coordinator: four matching explanatory sections, three input/output/scope fields and same external links. Existing PR #189 not in #210 file list; incorporate after build and validate rendered bilingual pages, not a separate deployment. Archive correction in Dec 27 ledger awaits authorized editor. No indexing or deposit requests."
+}

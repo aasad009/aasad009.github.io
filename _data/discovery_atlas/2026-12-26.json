@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-26",
+  "role": "Atlas",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "website_pr": {
+    "number": 189,
+    "expected_head": "d667bd2109b0b86a1a2e647f2ce5d40c484f5b37",
+    "state": "open, mergeable at initial check",
+    "decision": "Complete direct primary citation for brain validation source in both languages rather than create redundant pages while integration pending",
+    "changes": [
+      "_publications/constitutive-compatibility-atlas.md",
+      "fa/publications/constitutive-compatibility-atlas/index.md"
+    ]
+  },
+  "source": {
+    "original": "https://doi.org/10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint posted 2026-10-14; PubMed 42999324",
+    "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/pdf/#page=16",
+    "checked": "Introduction, external validation sections 3.6–3.7, discussion, data availability and bibliography reference 18 from public extracted text; screenshot returned CAPTCHA; no further access attempted.",
+    "brain_source": "https://doi.org/10.1016/j.actbio.2016.10.036",
+    "brain_source_metadata": "https://pubmed.ncbi.nlm.nih.gov/27989920/",
+    "brain_source_citation": "Budday et al., Mechanical characterization of human brain tissue, Acta Biomaterialia 48 (2017), 319–340."
+  },
+  "scout": {
+    "url": "https://arxiv.org/abs/2609.13001",
+    "scope": "2026-09-11 preprint, full-field hyperelastic neural model calibration; abstract only, not cited in revised pages; no journal quartile or volume claim."
+  },
+  "sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_count": 282,
+    "source": "TinyFish fresh fetch; includes both languages"
+  },
+  "urls": [
+    "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+    "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/"
+  ],
+  "states": {
+    "draft": "paired exact-substitution source checks passed; full build pending",
+    "merged": "pending",
+    "deployed": "existing pages live and self-canonical with index/follow; revised citations not deployed",
+    "sitemap": "existing pages included",
+    "requested": "not requested",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "code_pr": {
+    "url": "https://github.com/aasad009/constitutive-compatibility-atlas/pull/1",
+    "head": "1a4b8d38374ba7c51e3f87422c76db8533dc1c7f",
+    "state": "open, mergeable; coordinator handoff remains",
+    "citation_cff": "Absent on PR branch; deferred because repository-level authorship metadata needs confirmation; no duplicate record."
+  },
+  "archive": {
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22818725",
+    "missing": [
+      "descriptions",
+      "subjects",
+      "creator ORCIDs",
+      "relationship to preprint"
+    ],
+    "note": "Verified again via TinyFish; no external metadata write."
+  },
+  "question_bank": "GitHub code search question_bank returned no results; no new article proposed.",
+  "handoff": "PI-UNet coordinator: integrate both languages together after full build. Scholarly coordinator: review code PR and archive metadata; do not infer indexing from metadata registration."
+}
