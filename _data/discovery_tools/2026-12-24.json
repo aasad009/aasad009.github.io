@@ -120,5 +120,32 @@
     "source_parity": "Reviewed both complete page bodies; reciprocal links, four sections, table and command preserved. No rendered-site validation.",
     "question_bank": "Search returned no matching files; guessed _data/question_bank.json returned 404. Previous screening retained, not newly verified.",
     "blocker": "Jekyll/Bundler not installed in local execution environment; no pull_request workflow runs returned for tested head. Coordinator must run built-site validation and confirm first publication date, update both article validation-status sentences and README if desired, then merge/deploy. No indexing request or indexing claim."
+  },
+  "followup_2026_12_28": {
+    "date_pacific": "2026-12-28",
+    "date_utc": "2026-12-29",
+    "main": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+    "pr": 214,
+    "expected_head": "611218380b3d53467fc409d53bb588bb136fdf32",
+    "pr2_merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+    "open_prs_observed": 20,
+    "mergeable_at_check": true,
+    "merged": false,
+    "live_sitemap_count": 282,
+    "english_http": 404,
+    "persian_http": 404,
+    "sitemap_source": "TinyFish live fetch",
+    "question_bank": "Recovered _data/paper_question_bank.json; initial 100 lines inspected; no new topic selected due to backlog.",
+    "primary_source": "PubMed 42999324 confirms Oct 14 2026 bioRxiv preprint; public PDF Section 2.2 equations 3–5 reread; screenshot CAPTCHA not bypassed.",
+    "independent_source": "Wiley verified Awada et al. 10.1002/nme.70311 authors, March 17 2026 and 127(6) e70311; also screened 10.1002/nme.70427 (Sept 4 2026, 127(17) e70427) for PI-UNet lead, no independent validation claim or journal quartile/output claim.",
+    "decision": "Correct stale Node validation statements in both complete language drafts and README using prior recorded execution evidence; no new article amid pending release backlog.",
+    "validation": "Script blob unchanged from prior executed file; no new CLI execution claimed. No status checks or PR workflow runs returned for expected head. Coordinator must run Jekyll and library checks; set library_added to actual first main publication UTC date; verify live pages and navigation/sitemap before auditor queue.",
+    "discovery": {
+      "new_articles": 0,
+      "merged": false,
+      "deployed": false,
+      "requested": false,
+      "indexed": "unmeasured"
+    }
   }
 }

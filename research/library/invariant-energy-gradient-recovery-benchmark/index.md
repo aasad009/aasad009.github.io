@@ -58,7 +58,7 @@ Download [invariant-gradient.js](/research/library/invariant-energy-gradient-rec
 node invariant-gradient.js
 ```
 
-The code reports both estimates, propagated standard deviations and 17 verification checks, including invalid inputs and permutation of principal labels. The determinant cutoff is a floating-point rank heuristic, not a statistical identifiability threshold. The mathematical functions were executed in V8 during staging; Node CLI and rendered-site checks remain for the coordinator.
+The code reports both estimates, propagated standard deviations and 17 verification checks, including invalid inputs and permutation of principal labels. The determinant cutoff is a floating-point rank heuristic, not a statistical identifiability threshold. The mathematical functions were executed in V8 during staging. A subsequent Node.js v22.16.0 run of the identical script passed all 17 checks, including a separate CommonJS import check. Rendered-site validation remains pending.
 
 [README](/research/library/invariant-energy-gradient-recovery-benchmark/README.txt) · [Software license](/research/library/invariant-energy-gradient-recovery-benchmark/LICENSE.txt) · [Citation metadata](/research/library/invariant-energy-gradient-recovery-benchmark/CITATION.cff)
 
