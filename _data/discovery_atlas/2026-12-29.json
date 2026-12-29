@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-29",
+  "role": "Atlas",
+  "decision": "Release readiness and coordinator handoff rather than another article: ten bilingual article pairs are already queued and the shared rendered check has a specific fix pending. No new scientific claims or page changes.",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "expected_head": "46e6a3885588c3b0ce2b5523368c158bb485901f",
+  "pr2_merged_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "website_pr": {
+    "number": 189,
+    "mergeable": true,
+    "workflow_runs_on_checked_head": 0,
+    "changed_files_overlap_with_210": 0
+  },
+  "coordinator": {
+    "pr": 210,
+    "head": "fbc8a5077b9c8f5ea2fbe0159d2f3680ce6f1d18",
+    "run": "https://github.com/aasad009/aasad009.github.io/actions/runs/52559440284",
+    "jekyll_build": "success",
+    "rendered_library_check": "failure",
+    "failure": "/research/library/biaxial-apron-force-bias/: headings, tables, rows or code differ [[5, 0, 1, 5, 0], [5, 0, 1, 5, 3]]",
+    "fix_pr": 221,
+    "fix_status": "open draft, coordinator to integrate and rerun; not yet rendered-validated"
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "count": 282,
+    "urls": [
+      "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/"
+    ],
+    "method": "TinyFish fetch_content ttl=0 sitemap and pages; compact page metadata re-read with ttl=600",
+    "canonical_self": true,
+    "robots_index_follow": true,
+    "original_doi_visible": true,
+    "new_provenance_section_present": false,
+    "revision_deployed": false,
+    "indexing_requested": "not by Atlas",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint posted 2026-10-14, PubMed PMID 42999324",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+    "evidence": "Public bibliographic record rechecked; public indexed Introduction and Data availability excerpts match existing README scope and sources. No new scientific claims."
+  },
+  "scout": {
+    "url": "https://arxiv.org/abs/2612.02550",
+    "title": "Statistical model distillation for discovery of inelastic constitutive models with quantified uncertainty",
+    "status": "Dec 1, 2026 preprint, abstract-screened only; adjacent probabilistic approach, not evidence of Atlas performance; no journal quartile or volume asserted."
+  },
+  "code_pr": {
+    "url": "https://github.com/aasad009/constitutive-compatibility-atlas/pull/1",
+    "head": "1a4b8d38374ba7c51e3f87422c76db8533dc1c7f",
+    "state": "open, mergeable",
+    "changed_files": [
+      "README.md"
+    ],
+    "review": "Rechecked DOI, authors, preprint date, archive DOI, distinct upstream data and limitations against public evidence.",
+    "coordinator": "scholarly discovery lead"
+  },
+  "handoff": "Integrate synchronized #189 with the shared release after #221 fix; check final rendered EN/FA publication pages and current main, no overlapping files with current #210. Scholarly discovery lead to integrate README-only code PR #1 and seek authorized Zenodo editor. No independent deployment, deposit or indexing requests."
+}
