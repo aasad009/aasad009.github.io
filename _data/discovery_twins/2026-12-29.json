@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-29",
+  "role": "mechanics_digital_twins",
+  "decision": "Resolve previously reported bilingual corrections in staged release rather than add unpublished backlog. Prior producer PR 192 remains open; coordinator PR 210 remains draft.",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2_merge": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "release_base": "fbc8a5077b9c8f5ea2fbe0159d2f3680ce6f1d18",
+  "primary": {
+    "doi": "https://doi.org/10.1007/s10439-026-04321-4",
+    "publication": "Asadi and Laksari, Annals of Biomedical Engineering (2026), online August 2; PubMed 42542989; published PDF pp. 5–7, Eq. 2 and Eqs. 7–8 and same-load limitation rechecked"
+  },
+  "corrections": [
+    "Qualified inertial assumption in both ledes",
+    "Clarified Persian terminology for traction, stress divergence, finite strain",
+    "Explicit mean and maximum engineering strain limitation; unchanged benchmark modulus values"
+  ],
+  "checks": {
+    "identical_code": true,
+    "heading_parity": true,
+    "table_parity": true,
+    "link_parity": true,
+    "canonical_pair": true,
+    "strain_numbers": true
+  },
+  "ci": {
+    "run_id": 52559440284,
+    "jekyll": "success",
+    "rendered_library": "failure: biaxial-apron-force-bias code-block parity mismatch, 0 vs 3",
+    "this_patch": "source checks only; coordinator must run full validation"
+  },
+  "public": {
+    "english": "https://amirreza-asadi.com/research/library/gravity-body-force-mechanical-digital-twins/",
+    "persian": "https://amirreza-asadi.com/fa/research/library/gravity-body-force-mechanical-digital-twins/",
+    "state": "staged, not verified deployed; direct web opens failed; public archive did not list gravity",
+    "sitemap": "direct retrieval failed; latest same-day auditor count 282, not independently recounted here",
+    "indexing": "unverified; no request"
+  },
+  "question_bank": "_data/paper_question_bank.json confirmed; no new resource selected",
+  "independent_scout": {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42636153/",
+    "scope": "2026 study of prestress/material anisotropy separation in dynamic elastography, abstract only; not cited as validation of gravity example"
+  },
+  "journal_metrics": "not audited",
+  "handoff": "Merge correction into coordinator branch only; integrate outstanding parity fixes, rerun full rendered checks, set first-main publication date before merge, verify both live canonicals/sitemap/navigation; auditor owns indexing.",
+  "purchases": 0
+}
