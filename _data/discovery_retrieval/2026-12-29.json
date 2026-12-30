@@ -1,0 +1,159 @@
+{
+  "audit_date": "2026-12-29",
+  "base_commit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "previous_role_head": "7a1bb658bd9085799841f8ca7e774f9a9c09d9e6",
+  "scope": "NIH public access award-date evidence and practical deposit readiness; repeat exact neutral retrieval and control",
+  "pending_prs": [
+    {
+      "number": 208,
+      "state": "open",
+      "mergeable": true
+    },
+    {
+      "number": 216,
+      "state": "open",
+      "mergeable": true
+    },
+    {
+      "number": 220,
+      "state": "open",
+      "mergeable": true
+    }
+  ],
+  "original_benchmark": {
+    "pr": 2,
+    "merged_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "records": [
+    {
+      "doi": "10.1007/s10439-026-04321-4",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "journal": "Annals of Biomedical Engineering",
+      "year": 2026,
+      "accepted": "2026-07-24",
+      "published_online": "2026-08-02",
+      "version": "published journal article; PubMed ahead of print",
+      "database": "PubMed",
+      "record_id": "42542989",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "full_text_access": "No PMCID or NIHMS identifier displayed in retrieved public metadata; submission status unknown",
+      "funding": [
+        "R21EB032187",
+        "1R01NS131554-01"
+      ],
+      "primary_evidence": "Published article title page, acknowledgments, data and code availability sections inspected; bibliographic facts only, no manuscript text reproduced."
+    },
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2026,
+      "version": "bioRxiv preprint; no later publication verified",
+      "database": "PubMed",
+      "record_id": "42999324",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "full_text_access": "PMC record identifier PMC13742692 listed; direct full text availability not retested",
+      "next_action": "Keep preprint classification."
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "year": 2025,
+      "version": "published journal article; volume 170 article 107104",
+      "database": "Arizona Regents research portal",
+      "url": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+      "full_text_access": "Bibliographic record, not a verified manuscript deposit",
+      "next_action": "Existing record, no duplicate needed."
+    }
+  ],
+  "policy_evidence": {
+    "uc_policy": "https://osc.universityofcalifornia.edu/scholarly-publishing/policies-legislation/nih-public-access-2025/",
+    "nih_policy": "https://grants.nih.gov/grants/policy/nihgps/HTML5/section_8/8.2.2_nih_public_access_policy.htm",
+    "award_ucr": {
+      "url": "https://gtv.ucr.edu/",
+      "award": "R01NS131554",
+      "displayed_project_end": "2027-03-31"
+    },
+    "award_hhs": {
+      "url": "https://taggs.hhs.gov/Detail/RecipDetail?arg_EntityId=ab2aya2UGiTUB3PlYUnMjw%3D%3D",
+      "award": "R01NS131554",
+      "displayed_action_date": "2026-05-13",
+      "displayed_fiscal_year": 2026
+    },
+    "older_award": {
+      "url": "https://reporter.nih.gov/quickSearch/R21EB032187",
+      "finding": "Records FY2021–2023; formal closure date not established."
+    },
+    "finding": "UC guidance distinguishes awards closed before July 1, 2025. Public UCR and HHS records provide strong corroboration that the R01 acknowledged in PI-UNet was active in 2026; the paper was accepted July 24, 2026. This supports applicability of the revised NIH policy; confirm notice of award, executed agreement and any existing submission with author/PI and institutional office. No assertion of compliance or noncompliance.",
+    "institutional_help": "https://library.ucr.edu/research-support/scholarly-communication-services",
+    "submission_lookup_help": "https://support.nlm.nih.gov/knowledgebase/article/KA-05251/en-us",
+    "submission_help": "https://www.nihms.nih.gov/submission/submit/",
+    "next_actions": [
+      "Author/PI check existing NIHMS record using PMID 42542989 in normal authorized account; if record not associated with account use official NIHMS help desk route rather than creating duplicate.",
+      "Consult UCR Scholarly Communication Services regarding executed publisher agreement and NIH rights. Confirm award status and whether deposit already made.",
+      "Prepare final peer-reviewed author accepted manuscript including figures, captions, tables and applicable supplements; do not upload version of record or restricted MRI-derived anatomy. Confirm coauthor authorization and rights before submission.",
+      "If no existing submission and rights confirmed, use NIHMS with applicable release terms; retain NIHMS ID and eventual PMCID separately. No purchase or consent assumed."
+    ]
+  },
+  "retrieval": [
+    {
+      "platform": "TinyFish research_paper",
+      "query": "three dimensional voxel-wise hyperelastic parameter inversion from volumetric displacement and boundary force measurements",
+      "target_doi": "10.1007/s10439-026-04321-4",
+      "position": 1,
+      "prior_position": 1,
+      "urls": [
+        "https://link.springer.com/article/10.1007/s10439-026-04321-4",
+        "https://www.nature.com/articles/s41467-026-76509-0",
+        "https://arxiv.org/abs/2601.09660",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9554734/",
+        "https://link.springer.com/article/10.1007/s10237-026-02090-6",
+        "https://link.springer.com/article/10.1007/S11340-020-00607-3",
+        "https://ijadseh.com/index.php/ijadseh/article/view/48",
+        "https://deepblue.lib.umich.edu/items/e9a7ec22-9ce1-4398-adbe-25665bed1fd4",
+        "https://search.proquest.com/openview/e65fdd93c72cc007242234d3d57c051e/1?pq-origsite=gscholar&cbl=2026366&diss=y",
+        "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5894349"
+      ]
+    },
+    {
+      "platform": "TinyFish research_paper",
+      "query": "marine plankton seasonal nutrient cycling ocean chlorophyll",
+      "matches": 0,
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/0079661195000151",
+        "https://www.int-res.com/journals/meps/articles/meps152051",
+        "https://bg.copernicus.org/articles/9/217/2012/",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.4319/lo.1996.41.6.1281",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/2022JG006798",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1002/2015GB005276",
+        "https://aslopubs.onlinelibrary.wiley.com/doi/abs/10.1002/lno.10338",
+        "https://scholarlypublishingcollective.org/msup/aehm/article-abstract/4/2/139/170044",
+        "https://link.springer.com/article/10.1007/BF00014586",
+        "https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/96gb02561"
+      ]
+    }
+  ],
+  "literature_scout": [
+    {
+      "doi": "10.1002/nme.70427",
+      "title": "Robust Inverse Identification of Heterogeneous Hyperelastic Materials Under Large Deformation via Residual-Adaptive Physics-Informed Neural Networks",
+      "url": "https://advanced.onlinelibrary.wiley.com/doi/full/10.1002/nme.70427",
+      "published": "2026-09-04",
+      "volume": 127,
+      "issue": 17,
+      "status": "Publisher abstract checked only; candidate for PI-UNet content agent to assess relative versus absolute parameter inference and measurement requirements; no citation or novelty claim, quartile and journal output unmeasured."
+    }
+  ],
+  "limitations": "Current public metadata checks and repeat search only; no independent AI retrieval, Google ranking or index status measurement. OED and Atlas not retested with neutral prompts; secondary presentations not retested. No manuscript deposit, new public page, indexing request, account signup, purchase or deployment. Reuse existing role PR 220 to avoid opening fourth pending PR; coordinator owns merge."
+}
