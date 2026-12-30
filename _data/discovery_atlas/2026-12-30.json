@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-30",
+  "role": "Atlas",
+  "decision": "Prioritize releasing existing validated bilingual material over adding another page while release queue is open. No article or shared configuration changes.",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "expected_head": "792c8803aac897bd5047289513241f1c3d733afc",
+  "pr2_merged_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "website_pr": {
+    "number": 189,
+    "state": "open",
+    "mergeable": true,
+    "workflow_runs_on_checked_head": 0,
+    "changed_files_overlap_with_210": 0,
+    "source_review": "Both publication front matters contain both authors, matching DOI and date, reciprocal alternates, four corresponding explanatory sections, archive and external provenance links."
+  },
+  "coordinator": {
+    "pr": 210,
+    "state": "open draft",
+    "head": "407fec5c2e4134c5742af0f9bd506c191fb07494",
+    "run": "https://github.com/aasad009/aasad009.github.io/actions/runs/52787632799",
+    "jekyll_build": "success",
+    "rendered_library_check": "success",
+    "scope": "Green on #210 checked head only; #189 not incorporated (no changed Atlas publication files), #221 still open draft; subsequent changes including #222–224 require final-head validation. Do not assume #221 still needed without comparing current content."
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "count": 282,
+    "urls": [
+      "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+      "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/"
+    ],
+    "method": "TinyFish fetch_content ttl=0; three results, zero errors",
+    "canonical_self": true,
+    "robots_index_follow": true,
+    "original_doi_link": true,
+    "new_external_provenance_links_present": false,
+    "revision_deployed": false,
+    "indexing_requested": "not by Atlas",
+    "indexed": "unknown",
+    "measured": "unknown",
+    "metadata_note": "Extractor shows only Amirreza in EN citation_author and none in FA citation fields; source lists both authors. This may be extractor collapse; coordinator should inspect actual rendered head tags before any change to shared layout."
+  },
+  "source": {
+    "doi": "10.64898/2026.10.12.758616",
+    "status": "bioRxiv preprint posted 2026-10-14; PMID 42999324",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+    "evidence": "Public record and indexed Data availability section rechecked; names external datasets and archive v1. No new manuscript claims."
+  },
+  "scout": {
+    "url": "https://doi.org/10.1016/j.ijmecsci.2026.111366",
+    "title": "A new physics-motivated constitutive model of hyperelastic polymer networks",
+    "journal": "International Journal of Mechanical Sciences",
+    "volume": 314,
+    "year": 2026,
+    "status": "Published research; institutional record abstract screened for multiaxial validation and constitutive model comparisons; no inference of Atlas performance; quartile and annual publication volume unverified.",
+    "source": "https://research.tudelft.nl/en/publications/a-new-physics-motivated-constitutive-model-of-hyperelastic-polyme/"
+  },
+  "code_pr": {
+    "url": "https://github.com/aasad009/constitutive-compatibility-atlas/pull/1",
+    "head": "1a4b8d38374ba7c51e3f87422c76db8533dc1c7f",
+    "state": "open, mergeable",
+    "coordinator": "scholarly discovery lead"
+  },
+  "handoff": "Integrate #189 without overlapping #210 files, run full non-deploying validation on final head, inspect rendered bilingual publication pages and citation metadata, then coordinator alone merges/deploys. No new article, deposit, purchase or indexing request."
+}
