@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-27",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "decision": "Release audit and source backlog only; two existing bilingual role PRs remain open and sitemap is unchanged. No additional article until distinctness is established and coordinator has handled existing queue.",
+  "prior": {
+    "pr2": {
+      "merged": true,
+      "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+    },
+    "pr207": {
+      "state": "open",
+      "mergeable": true,
+      "merged": false,
+      "coordinator_pr": 210
+    },
+    "pr215": {
+      "state": "open",
+      "mergeable": true,
+      "merged": false,
+      "head": "cde01ff0143cad58b3c0885d2e3cba352b2250fd"
+    },
+    "coordinator_pr210": {
+      "state": "open",
+      "draft": true,
+      "mergeable": true,
+      "head": "9e2e49d0dc30a5a0d427453b2133ed1c49926bc2",
+      "build": "not verified"
+    }
+  },
+  "live_sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_count": 282,
+    "method": "TinyFish ttl 0; 282 unique extracted URL strings; not indexing",
+    "change_since_dec25": 0
+  },
+  "primary": {
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "doi": "https://doi.org/10.1016/j.jmbbm.2025.107104",
+    "status": "Published October 2025, JMBBM 170:107104",
+    "evidence": "Library published Methods 2.2 equations 1–6 and Table 2 checked; stress parameter sensitivity for elastic model, not identification of rate-dependent dissipation.",
+    "scholarly_records": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+        "pmid": "40614648",
+        "pmcid": "PMC13128257",
+        "nihms": "NIHMS2148083",
+        "note": "PubMed lists these identifiers; full-text archive availability not separately checked."
+      },
+      {
+        "url": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+        "note": "Institutional record lists matching authors, DOI, published status and Scopus publication identifier 105009457848. No duplicate deposit needed on evidence of existing record."
+      }
+    ]
+  },
+  "journals": [
+    {
+      "title": "Materials",
+      "scope": "Materials science and engineering including polymeric materials and soft matter",
+      "scope_source": "https://www.mdpi.com/journal/materials",
+      "quartile": {
+        "system": "2025 JCR, released June 2026",
+        "category": "Materials Science, Multidisciplinary",
+        "rank": "236/472",
+        "quartile": "Q2",
+        "source": "https://www.mdpi.com/news/17122"
+      },
+      "output": [
+        {
+          "period": "2026 November-2, vol 19 issue 22",
+          "publisher_listed": 171,
+          "source": "https://www.mdpi.com/1996-1944/19/22"
+        },
+        {
+          "period": "2026 December-1, vol 19 issue 23",
+          "publisher_listed": 299,
+          "source": "https://www.mdpi.com/1996-1944/19/23"
+        },
+        {
+          "period": "2026 December-2, vol 19 issue 24",
+          "publisher_listed": 267,
+          "source": "https://www.mdpi.com/1996-1944/19/24"
+        }
+      ],
+      "note": "December total 566 publisher-listed items across two issues; not restricted to original research articles, readership, or search demand."
+    }
+  ],
+  "scouted": [
+    {
+      "doi": "https://doi.org/10.3390/ma19224829",
+      "title": "Collision Response Analysis of a Suspended Rubber-Tube Height-Restriction Warning Frame Subjected to Overheight Vehicle Impact Using LS-DYNA",
+      "authors": [
+        "Lintao Cao",
+        "Jiawei Yan"
+      ],
+      "published": "2026-11-13",
+      "source": "https://www.mdpi.com/1996-1944/19/22/4829",
+      "evidence": "Section 2.2: quasi-static calibration of two-coefficient Mooney–Rivlin rubber model; authors explicitly identify omission of viscoelastic and hysteretic effects. Motivation only; no claim of independent validation of OED."
+    }
+  ],
+  "screening": {
+    "question_bank": "_data/paper_question_bank.json screened for rate/dynamic/hysteresis",
+    "candidate": "Can a perfectly fitted quasi-static hyperelastic law identify cyclic energy dissipation?",
+    "general_theory": "A reversible hyperelastic response integrates to zero net constitutive work over a closed deformation path when the same state is recovered; measured structural loop area can also include friction, inertia and fixture effects. Distinguish these before fitting dissipative parameters.",
+    "related_existing_live": "https://amirreza-asadi.com/research/library/bulk-hyperelastic-calibration-lattice-impact/",
+    "status": "candidate only; overlaps impact context and pending relaxation pages; standalone intent not yet verified",
+    "reason": "Prioritize pending bilingual release over increasing draft backlog. No new article or URL."
+  },
+  "urls": [
+    {
+      "canonical": "https://amirreza-asadi.com/research/library/finite-ramp-relaxation-modulus-bias/",
+      "state": "PR215 open, staged",
+      "merged": false,
+      "deployed": "not verified",
+      "sitemap": "not found in extracted URLs",
+      "indexing_request": "not requested by role",
+      "indexed": "unmeasured"
+    },
+    {
+      "canonical": "https://amirreza-asadi.com/fa/research/library/finite-ramp-relaxation-modulus-bias/",
+      "state": "PR215 open, staged",
+      "merged": false,
+      "deployed": "not verified",
+      "sitemap": "not found in extracted URLs",
+      "indexing_request": "not requested by role",
+      "indexed": "unmeasured"
+    }
+  ],
+  "handoff": "Coordinator: prioritize validation and deployment of existing bilingual PRs #207/#210 and #215; scholarly discovery lead may reuse verified PubMed and institution identifiers. No shared site edits, indexing requests, or purchases."
+}

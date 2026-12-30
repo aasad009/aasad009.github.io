@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-23",
+  "role": "Journal Scope Intelligence",
+  "base_commit": "e5a688e55b0a2251e851ad6f026946cd168916d6",
+  "base_tree": "cf99f54fe6319adfc8b2e5cc09835f5c5fd86521",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_pr_177": {
+    "merged": true,
+    "merge_commit": "c9f5c655f6279764a1ef207f972b20855a408273",
+    "url": "https://amirreza-asadi.com/research/library/spherical-indentation-radius-identifiability/",
+    "rendered_content_retrieved": true,
+    "sitemap_included": true,
+    "persian_sitemap_included": true,
+    "indexed": "unmeasured"
+  },
+  "live_sitemap": {
+    "source": "https://amirreza-asadi.com/sitemap.xml",
+    "count": 282,
+    "english_library_paths": 129,
+    "method": "TinyFish extracted 282 URL lines; bilingual expansion, not comparable one-to-one with earlier counts; paths include library archive and question pages"
+  },
+  "screening": {
+    "question_bank": "_data/paper_question_bank.json; OED-013/015 observation and design",
+    "open_prs_reviewed": 7,
+    "distinct_from": [
+      "drainage-length-poroelastic-digital-twins (geometry and drainage boundaries)",
+      "hold-time-hyperelastic-calibration (apparent static modulus)",
+      "single-frequency-viscoelastic-identifiability (Maxwell model)"
+    ],
+    "reason": "New intent: diffusivity product ambiguity at fixed geometry, independently measured drained aggregate modulus; not drainage-length diagnostic."
+  },
+  "primary": {
+    "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+    "authors": [
+      "Amirreza Asadi",
+      "Kaveh Laksari"
+    ],
+    "doi": "https://doi.org/10.1016/j.jmbbm.2025.107104",
+    "status": "Published October 2025, JMBBM 170:107104",
+    "metadata": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+    "evidence": "Library Methods 2.1–2.2 excerpts and Table 2 checked; design analogy only, no permeability result."
+  },
+  "journals": [
+    {
+      "title": "Soft Matter",
+      "scope": "Interdisciplinary soft matter research; experimental, theoretical and computational",
+      "scope_source": "https://www.rsc.org/publishing/journals/soft-matter?e=1",
+      "quartile": {
+        "system": "2025 JCR, June 2026 release",
+        "category": "Physics, Multidisciplinary",
+        "rank": "33/112",
+        "quartile": "Q2",
+        "additional_categories": [
+          {
+            "category": "Polymer Science",
+            "rank": "56/96",
+            "quartile": "Q3"
+          },
+          {
+            "category": "Materials Science, Multidisciplinary",
+            "rank": "286/472",
+            "quartile": "Q3"
+          }
+        ],
+        "sources": [
+          "https://journalcompass.com/en/journals/soft-matter-1744683x.html",
+          "https://akaturk.com/journals/145691?lang=en"
+        ],
+        "note": "Third-party JCR mirrors agree; publisher confirms 2025 JIF 2.9; official subscription JCR record not checked."
+      },
+      "output": {
+        "period": "2025",
+        "articles_reported": 729,
+        "source": "https://dizin.docent.com.tr/en/dergiler/1744683X",
+        "note": "Third-party JCR mirror count, not an independently counted publisher total; Peeref reports 767 without a clearly matched period, not combined."
+      }
+    }
+  ],
+  "scouted": [
+    {
+      "doi": "10.1039/d5sm00811e",
+      "status": "Published online ahead of print Dec 16 2026",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/43196269/",
+      "evidence": "PubMed abstract reviewed; RSC full-text landing bot_blocked, no bypass; motivates topic only."
+    },
+    {
+      "doi": "10.3390/app11209405",
+      "status": "Published 2021",
+      "source": "https://www.mdpi.com/2076-3417/11/20/9405",
+      "evidence": "Section 3.1 full-text excerpt: confined linear biphasic diffusivity product."
+    }
+  ],
+  "backlog": [
+    {
+      "intent": "Can poroelastic relaxation time identify permeability without a drained modulus?",
+      "state": "bilingual staged draft",
+      "related": [
+        "OED-013",
+        "OED-015"
+      ]
+    }
+  ],
+  "urls": [
+    {
+      "canonical": "https://amirreza-asadi.com/research/library/poroelastic-diffusivity-permeability-identifiability/",
+      "state": "draft",
+      "merged": false,
+      "deployed": false,
+      "sitemap": "pending",
+      "navigation": "automatic on build, verify",
+      "indexing_request": "not requested",
+      "indexed": "unmeasured",
+      "priority": "normal"
+    },
+    {
+      "canonical": "https://amirreza-asadi.com/fa/research/library/poroelastic-diffusivity-permeability-identifiability/",
+      "state": "draft",
+      "merged": false,
+      "deployed": false,
+      "sitemap": "pending",
+      "navigation": "automatic on build, verify",
+      "indexing_request": "not requested",
+      "indexed": "unmeasured",
+      "priority": "normal"
+    }
+  ],
+  "validation": {
+    "structure": {
+      "headings": 5,
+      "tableRows": 7,
+      "fences": 2
+    },
+    "numeric": {
+      "D_A": 1e-8,
+      "D_B": 1e-8,
+      "tau_s": 162.11389382774044,
+      "drained_stress_kPa": [
+        0.4,
+        0.8
+      ],
+      "determinant": -1,
+      "permeability_bias_percent": -20
+    },
+    "language": "complete paired bodies, matching references, quantities and sections; reciprocal URLs; valid listed diagram symbols",
+    "library_added": "2026-12-24 provisional first main UTC publication date; coordinator confirm/update if merge later",
+    "site_build": "pending coordinator; run bundle exec jekyll build and python3 _checks/check_library.py _site",
+    "limitations": "Linear ideal biphasic example; no clinical or original experimental claim; no private material."
+  }
+}

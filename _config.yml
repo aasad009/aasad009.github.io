@@ -30,6 +30,7 @@ defaults:
       lang: en
       dir: ltr
 exclude:
+  - vendor/bundle
   - README.md
   - TEMPLATE-GUIDE.md
   - SEO-DEPLOYMENT-GUIDE.md

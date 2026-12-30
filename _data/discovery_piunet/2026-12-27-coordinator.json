@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-27",
+  "cutoff": "morning Pacific",
+  "base_main": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior_coordinator_head": "5c6acd77cd3219bfcbe019bc8818ce395baf9f19",
+  "pr2": {
+    "merged": true,
+    "sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "open_prs_observed": 18,
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_urls": 282,
+    "en_library": 128,
+    "fa_library": 128,
+    "missing_language_pairs": 0,
+    "method": "TinyFish fetched sitemap text, deduplicated URL lines; not exhaustive per-URL status test",
+    "finite_ramp_both": "HTTP 404",
+    "new_live_verified": 0
+  },
+  "staged": {
+    "technical_article_pairs": 10,
+    "previous_coordinator_pairs": 6,
+    "newly_consolidated": [
+      211,
+      212,
+      213,
+      214
+    ],
+    "publication_correction": 217,
+    "conference_record": 218,
+    "producer_files": [
+      {
+        "pr": 211,
+        "files": 3
+      },
+      {
+        "pr": 212,
+        "files": 3
+      },
+      {
+        "pr": 213,
+        "files": 3
+      },
+      {
+        "pr": 214,
+        "files": 7
+      },
+      {
+        "pr": 217,
+        "files": 3
+      },
+      {
+        "pr": 218,
+        "files": 3
+      }
+    ],
+    "local_link_correction": "Persian biaxial apron article links to new Persian SB3C record",
+    "publication_date_and_order": "provisional; update on first publication UTC after complete release plan",
+    "status": "draft only; do not merge before Jekyll and built bilingual checks"
+  },
+  "conference": {
+    "official": "https://sbc.secure-platform.com/a/solicitations/257/sessiongallery/19627/application/162330",
+    "verification": "TinyFish fresh fetch confirmed title, extended abstract and June 24 session. Producer #218 reports linked two-page PDF viewed; independent fetch did not expose PDF link. No proceedings DOI, Scholar association or redistribution asserted."
+  },
+  "oed": {
+    "primary": "10.1016/j.jmbbm.2025.107104",
+    "status": "published; PubMed 40614648, PMC13128257, NIHMS2148083",
+    "correction": "PR217 targets active bilingual sources instead of excluded legacy HTML in PR180; published Methods excerpts checked for rectangular Jacobian Gram metrics"
+  },
+  "piunet": {
+    "primary": "10.1007/s10439-026-04321-4",
+    "status": "published online ahead of print, PubMed 42542989, OpenAlex W7172208141; PMC deposit not established",
+    "methods": "Library excerpts checked on stress residual, face-averaged reactions and synthetic clustering"
+  },
+  "atlas": {
+    "primary": "10.64898/2026.10.12.758616",
+    "status": "public bioRxiv preprint; no later publication established"
+  },
+  "validation": {
+    "four_pending_pairs": "matching section counts, table rows, fenced code, DOI references, reciprocal language URLs, diagram front matter reviewed; producer evidence reused, not independent full scientific audit",
+    "workflow_runs_for_previous_head": 0,
+    "full_build": "not executed",
+    "merge": "not performed"
+  },
+  "indexing": "no requests; current indexing/impressions not measured",
+  "next": "build/check, date/order reconciliation, validate archive and home cards, verify deployment, auditor handoff; resolve other publication revisions separately"
+}

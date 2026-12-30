@@ -1,0 +1,27 @@
+name: Validate bilingual discovery release
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+concurrency:
+  group: discovery-library-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  library:
+    if: startsWith(github.head_ref, 'discovery-piunet-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Build without deploying
+        run: bundle exec jekyll build
+      - name: Verify rendered English and Persian library
+        run: python3 _checks/check_library.py _site

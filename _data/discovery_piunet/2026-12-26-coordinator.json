@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-26",
+  "main": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior_draft_head": "4fa5c27e55fda9109995913c1709be24ce67370e",
+  "sitemap": {
+    "url": "https://amirreza-asadi.com/sitemap.xml",
+    "reported_unique": 282,
+    "standalone_guide_pairs": 125,
+    "method": "TinyFish HTML extraction, not raw XML"
+  },
+  "new_producer_prs": [
+    215,
+    216
+  ],
+  "other_pending_pairs": [
+    211,
+    212,
+    213,
+    214
+  ],
+  "publication": {
+    "state": "draft only",
+    "new_pair": "finite-ramp-relaxation-modulus-bias",
+    "source": "PR 215",
+    "primary_doi": "10.1016/j.jmbbm.2025.107104",
+    "review": "English and Persian body reviewed; same five headings, formulas, table values, limitations, citations and reciprocal URLs. Small-strain linear viscoelastic educational extension, not original paper result.",
+    "publication_date": "provisional; correct UTC date and unique order at release",
+    "build": "not executed: local GitHub DNS failure, bundle and Jekyll unavailable, previous head has no CI statuses or workflow runs",
+    "deployment": "not verified",
+    "indexing": "not requested; current status unmeasured"
+  },
+  "retrieval": {
+    "source_pr": 216,
+    "observation": "PI-UNet first in repeated targeted neutral TinyFish academic query; unrelated negative control no matches; not Google ranking or LLM citation.",
+    "nihms": "submission not verified; policy and funding support applicability; no deposit"
+  },
+  "limits": [
+    "Full consolidation of PRs 211–216 exceeded per-execution tool-call cap; stage only new PR 215 and evidence 216 in bounded operation, leave four other complete pairs intact.",
+    "No fresh scientific claims beyond checked source text and producer evidence. No build, merge, deposit, indexing request, or independent site launch."
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-23",
+  "role": "mechanics_digital_twins",
+  "base_commit": "9c346b52834fb6e89df3a4d2d413d43efb1249df",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous_work": {
+    "pr": 175,
+    "merged": true,
+    "merge_commit": "c9f5c655f6279764a1ef207f972b20855a408273",
+    "live_url": "https://amirreza-asadi.com/research/library/drainage-length-poroelastic-digital-twins/",
+    "verified": "TinyFish rendered title, self-canonical, index/follow, DOI, library link and sitemap inclusion; raw HTTP headers not checked",
+    "indexed": "unknown"
+  },
+  "screening": {
+    "sitemap_reported_count": 144,
+    "question_bank": [
+      "PIUNET-021",
+      "PIUNET-028",
+      "PIUNET-188"
+    ],
+    "open_prs": [
+      180,
+      188,
+      189,
+      190,
+      191
+    ],
+    "decision": "Dedicated static gravity balance and submerged density-contrast benchmark; distinct from inertia, preload, force tare, and drainage guides. No gravity/body-force slug observed in live sitemap."
+  },
+  "primary": {
+    "doi": "https://doi.org/10.1007/s10439-026-04321-4",
+    "status": "published online 2026-08-02, PubMed 42542989",
+    "evidence": "Library version of record abstract, Methods equations 2 and 7–8, limitations synthetic only; full-text excerpts checked"
+  },
+  "independent": [
+    {
+      "doi": "10.1117/1.JMI.5.1.015003",
+      "evidence": "PubMed metadata and PMC methods gravity excitation"
+    },
+    {
+      "doi": "10.1016/j.clinbiomech.2026.106880",
+      "evidence": "PubMed publication metadata and accessible abstract; claims limited to abstract"
+    }
+  ],
+  "benchmark": {
+    "air": {
+      "deltaPa": 1030.05,
+      "deltaN": 0.103005,
+      "extension_m": 0.015150250000000002,
+      "apparentE_Pa": 6600.551146020693,
+      "bias_percent": -33.994488539793075
+    },
+    "water": {
+      "deltaPa": 49.050000000000004,
+      "deltaN": 0.0049050000000000005,
+      "extension_m": 0.010245250000000001,
+      "apparentE_Pa": 9760.62077548132,
+      "bias_percent": -2.393792245186799
+    },
+    "checks_passed": 8,
+    "scope": "Manufactured small-strain linear rod and excess-stress approximation; no experimental or finite-strain simulation; five related URLs observed in live sitemap."
+  },
+  "resource": {
+    "title": "When does gravity bias material calibration in mechanical digital twins?",
+    "path": "research/library/gravity-body-force-mechanical-digital-twins/index.md",
+    "url": "https://amirreza-asadi.com/research/library/gravity-body-force-mechanical-digital-twins/",
+    "priority": "primary PI-UNet supporting guide",
+    "draft": "complete",
+    "merged": "pending",
+    "deployed": "unverified",
+    "sitemap": "pending coordinator",
+    "requested": "not requested",
+    "indexed": "unknown",
+    "measured": "unknown"
+  },
+  "handoff": "PI-UNet coordinator: full build, add library navigation and eligible sitemap/llms/registry; verify public URL and hand off to auditor only after deployment.",
+  "journal_metrics": "Not audited; no quartile or annual volume claims.",
+  "purchases": 0
+}

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-24",
+  "role": "SB3C / practical OED",
+  "base_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2": {
+    "merged": true,
+    "merge_sha": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "previous": {
+    "pr": 185,
+    "merged": true,
+    "merge_sha": "440104f9fc21dcc3db91d8fd2af1b9c5f6da8a35",
+    "live_en": "https://amirreza-asadi.com/research/library/out-of-plane-optical-stretch-bias/",
+    "live_fa": "https://amirreza-asadi.com/fa/research/library/out-of-plane-optical-stretch-bias/",
+    "canonical_verified": true,
+    "sitemap": true,
+    "indexed": "unmeasured"
+  },
+  "conference": {
+    "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+    "live": true,
+    "sitemap": true,
+    "canonical_verified": true,
+    "abstract": "Gmail exact title/ID search recovered acceptance and author confirmation, no original in returned messages; Library search surfaced journal article, not abstract; public search no matching original. No archive deposit.",
+    "scholar": "association unverified; no restricted fetch retried"
+  },
+  "screening": {
+    "live_sitemap_unique_urls": 282,
+    "includes_persian": true,
+    "question_bank": "OED-002 through OED-010 checked",
+    "gap": "Apron boundary-load artifact distinct from electronic force cross-talk and ideal loading-mode identification; no apron slug in sitemap or code-search match; open PR titles screened."
+  },
+  "resource": {
+    "title": "Can the specimen apron bias biaxial hyperelastic calibration?",
+    "en": "https://amirreza-asadi.com/research/library/biaxial-apron-force-bias/",
+    "fa": "https://amirreza-asadi.com/fa/research/library/biaxial-apron-force-bias/",
+    "status": "staged only; draft PR",
+    "priority": "primary OED",
+    "navigation": "pending coordinated build",
+    "sitemap": "pending",
+    "indexing": "not requested; unmeasured",
+    "library_added": "2026-12-25 provisional UTC first-main publication date; coordinator to confirm order/date"
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "evidence": "Published Library OED_ASADI.pdf Section 2.2 and Table 2; PubMed PMID 40614648 verifies publication"
+    },
+    {
+      "doi": "10.1016/j.jmbbm.2023.106291",
+      "evidence": "PubMed PMID 38103333 published abstract, Feb 2024; experimental silicone and numerical study"
+    },
+    {
+      "doi": "10.3389/fbioe.2025.1494793",
+      "evidence": "Publisher full text Section 2.1.3, April 7 2025"
+    }
+  ],
+  "calculation": {
+    "lambda": 1.2,
+    "mu_kPa": 10,
+    "A0_mm2": 20,
+    "extra_N": 0.04,
+    "ideal_P_kPa": 7.9812242798353905,
+    "ideal_F_N": 0.1596244855967078,
+    "fitted_mu_kPa": 12.505881215558635,
+    "bias_percent": 25.05881215558634
+  },
+  "validation": {
+    "numerical": "JS assertions passed",
+    "paired_structure": {
+      "headings": 5,
+      "rows": 6,
+      "doi": 3
+    },
+    "reciprocal_alternates": true,
+    "diagrams": "existing biaxial, specimen, stretch symbols",
+    "full_build": "pending; coordinator required",
+    "journal_ranking": "not asserted"
+  },
+  "handoff": "Coordinator to verify actual first-main date and order, run Jekyll and check_library.py before release, validate both canonical pages and sitemap; auditor alone requests indexing. No shared files changed."
+}

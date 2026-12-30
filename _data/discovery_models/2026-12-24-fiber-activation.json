@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-24",
+  "role": "Hyperelastic Model Library",
+  "base_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "resource": {
+    "title": "When does a tension-only fiber become invisible to hyperelastic calibration?",
+    "paths": [
+      "research/library/tension-only-fiber-activation-identifiability/index.md",
+      "fa/research/library/tension-only-fiber-activation-identifiability/index.md"
+    ],
+    "urls": [
+      "https://amirreza-asadi.com/research/library/tension-only-fiber-activation-identifiability/",
+      "https://amirreza-asadi.com/fa/research/library/tension-only-fiber-activation-identifiability/"
+    ],
+    "priority": "primary OED",
+    "status": "staged; bilingual pair; not merged/deployed",
+    "gap": "Current live sitemap (282 URLs), library entries, question bank and open PRs checked; existing reflected orientation ambiguity guide is distinct from tensile recruitment and exact zero stiffness sensitivity.",
+    "first_publication_metadata": "2026-12-24 provisional UTC; coordinator must set actual first publication day if merge later and confirm unique order.",
+    "indexing": {
+      "requested": false,
+      "indexed": "unmeasured",
+      "status": "pending deployment"
+    },
+    "handoff": "Coordinator: verify built-site checks, synchronized EN/FA navigation, sitemap, canonical/alternate, and indexing queue; no manual list edits."
+  },
+  "sources": [
+    {
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published, Asadi and Laksari, JMBBM 170, 107104 (2025)",
+      "checked": "Library OED_ASADI.pdf Section 2.2, Eq. 1–7 excerpts, Table 2 and scope; institutional metadata checked. Anisotropic example is independent educational derivation."
+    },
+    {
+      "doi": "10.1016/j.euromechsol.2014.09.005",
+      "checked": "University of Glasgow repository published metadata and abstract only"
+    },
+    {
+      "doi": "10.1016/j.ijengsci.2026.104596",
+      "checked": "SciLifeLab and indexed KTH institutional record confirm journal 227, 104596 (2026); public April preprint abstract checked; KTH direct fetch denied. No claims beyond abstract; no journal rankings reported."
+    }
+  ],
+  "validation": {
+    "headings": [
+      6,
+      6
+    ],
+    "tableLines": [
+      6,
+      6
+    ],
+    "identicalCode": true,
+    "reciprocal": true,
+    "directDOI": true,
+    "states": 4,
+    "max_k_finite_difference_error": 1.2444906216657614e-13,
+    "max_energy_derivative_shear_error_kPa": 5.4513282776724736e-11,
+    "local_build": "not run; coordinator must run Jekyll and _checks/check_library.py",
+    "solver_execution": false
+  },
+  "previous_resource": {
+    "pr": 184,
+    "merged": true,
+    "merge_commit": "440104f9fc21dcc3db91d8fd2af1b9c5f6da8a35",
+    "url": "https://amirreza-asadi.com/research/library/bulk-modulus-volumetric-energy-choice/",
+    "sitemap_en_and_fa_verified": true,
+    "english_rendered_canonical_and_index_follow_verified": true,
+    "sitemap_reported_total": 282,
+    "actual_indexing": "unmeasured",
+    "checked": "2026-12-24"
+  },
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "new_scholarly_deposits": 0
+}

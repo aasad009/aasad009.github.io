@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-23",
+  "role": "inverse identification",
+  "paper_focus": "Atlas",
+  "original_doi": "10.64898/2026.10.12.758616",
+  "title": "Pointwise versus simultaneous noise envelopes in hyperelastic compatibility",
+  "base_commit": "dc02641368c4f4c4c2ce243c836182f4ac8269dc",
+  "paths": [
+    "research/library/simultaneous-noise-envelope-hyperelastic-compatibility/index.md",
+    "fa/research/library/simultaneous-noise-envelope-hyperelastic-compatibility/index.md"
+  ],
+  "urls": [
+    "https://amirreza-asadi.com/research/library/simultaneous-noise-envelope-hyperelastic-compatibility/",
+    "https://amirreza-asadi.com/fa/research/library/simultaneous-noise-envelope-hyperelastic-compatibility/"
+  ],
+  "screening": {
+    "historical_pr2_merge": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+    "prior_pr": 176,
+    "prior_merge": "c9f5c655f6279764a1ef207f972b20855a408273",
+    "prior_source_pair": "both present on main",
+    "prior_live": "not independently verified: web open inaccessible",
+    "live_sitemap": "web open inaccessible; auditor PR #190 reports 144 extracted URLs; not independently reverified",
+    "question_bank": "screened tolerance/confidence entries; no dedicated simultaneous coverage question",
+    "main_library_directory_count": 127,
+    "open_prs": "screened current titles/bodies; no same intent",
+    "distinction": "joint probabilistic envelope coverage vs existing near-zero normalization and covariance weighting articles"
+  },
+  "source_evidence": [
+    {
+      "doi": "10.64898/2026.10.12.758616",
+      "version": "bioRxiv preprint posted 2026-10-14; PubMed and PMC record",
+      "checked": "public full-text indexed Section 2.3 equations 7–9, page 7; PDF screenshot unavailable; PMC direct opening CAPTCHA",
+      "limit": "3% declared analysis tolerance is not universal coverage; example is not Atlas validation"
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.11708",
+      "checked": "2025 preprint Section 1 equations 2–4",
+      "limit": "linear constrained inverse problems, not hyperelastic validation"
+    }
+  ],
+  "fresh_scout": [
+    {
+      "doi": "10.1137/25M1789056",
+      "checked": "publisher abstract and author list; 2026 December published record",
+      "limit": "functional intervals, not evidence for this hyperelastic example; not cited as joint coverage method"
+    },
+    {
+      "doi": "10.1007/s00466-026-02850-2",
+      "checked": "publisher abstract, 2026 volume 78 pages 2415–2439",
+      "limit": "mechanics context, not statistical coverage evidence; no quartile or journal output claims"
+    }
+  ],
+  "validation": {
+    "method": "SciPy norm.ppf and 0.95**n; exact formula",
+    "n": [
+      1,
+      10,
+      100
+    ],
+    "joint_marginal_95": [
+      0.95,
+      0.5987369392383787,
+      0.0059205292203339975
+    ],
+    "joint_multiplier": [
+      1.959963984540054,
+      2.799625219301087,
+      3.4739788691540388
+    ],
+    "bonferroni_n10": 2.807033768343811,
+    "article_pair": "matching reciprocal alternates, five headings, table rows, DOI and calculations; bilingual conceptual diagram on English page",
+    "build": "pending coordinator; adjust provisional library_added 2026-12-24 to actual first main publication UTC date"
+  },
+  "discovery": {
+    "draft": "complete bilingual source",
+    "merged": "pending",
+    "deployed": "pending",
+    "sitemap": "pending",
+    "navigation": "automatic on build; verify",
+    "requested": "not requested",
+    "indexed": "unmeasured",
+    "measured": "unmeasured",
+    "priority": "primary-linked",
+    "handoff": "PI-UNet coordinator validate Jekyll build + _checks/check_library.py, date, links, rendered pages, navigation and sitemap; then auditor queue both eligible URLs"
+  },
+  "purchases": 0
+}
