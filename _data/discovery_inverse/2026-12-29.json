@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-29",
+  "role": "inverse identification",
+  "action": "correct existing staged bilingual article; no new page",
+  "paper_focus": "Atlas",
+  "original_doi": "10.64898/2026.10.12.758616",
+  "version": "bioRxiv v1 posted 2026-10-14; PMC still labels preprint",
+  "main_sha": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "coordinator_pr": 210,
+  "coordinator_base": "fbc8a5077b9c8f5ea2fbe0159d2f3680ce6f1d18",
+  "producer_pr": 201,
+  "historical_pr2_merge": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "source_evidence": "Prior ledger Section 2.3 Eqs 7–9; current public PMC full text metadata, Section 2.4 and Discussion 4.3–4.5 reconfirmed via indexed excerpts. Distinguish candidate-centered normalization from fixed known Gaussian measurement scales; clarify feasibility is in observation space, not parameter space.",
+  "fresh_scout": {
+    "url": "https://arxiv.org/abs/2607.18734",
+    "status": "2026 preprint abstract only; Bayesian mechanics UQ, not evidence for Gaussian joint coverage example; no quartile claim"
+  },
+  "validation": {
+    "heading_counts": [
+      5,
+      5
+    ],
+    "table_line_counts": [
+      5,
+      5
+    ],
+    "doi": "present both",
+    "alternate_urls": "reciprocal",
+    "numerical_values": "unchanged",
+    "build": "pending coordinator",
+    "publication_date": "provisional; correct on first main publication UTC date"
+  },
+  "discovery": {
+    "urls": [
+      "https://amirreza-asadi.com/research/library/simultaneous-noise-envelope-hyperelastic-compatibility/",
+      "https://amirreza-asadi.com/fa/research/library/simultaneous-noise-envelope-hyperelastic-compatibility/"
+    ],
+    "live_sitemap": "TinyFish direct fetch title reports 282 URLs",
+    "deployed": "both HTTP 404 at check",
+    "merged": "pending",
+    "sitemap": "not listed as deployed",
+    "requested": "not requested",
+    "indexed": "unmeasured",
+    "measured": "unmeasured",
+    "priority": "primary-linked"
+  },
+  "handoff": "Merge correction into coordinator staging branch after review; run full build and check_library; close or supersede producer #201 only after batch inclusion confirmed. No direct main merge, indexing request, or purchase."
+}

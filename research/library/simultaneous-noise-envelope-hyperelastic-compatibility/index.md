@@ -32,6 +32,8 @@ For hyperelastic calibration, let the measured stress observations be yᵢ, mode
 
 In [Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization](https://doi.org/10.64898/2026.10.12.758616), Asadi and Laksari (2026, bioRxiv preprint, not peer reviewed), Section 2.3 distinguishes the symmetric distance used to construct the atlas from the candidate-centered observation score used for inference. The latter minimizes the largest scaled observation discrepancy over the admissible parameter set. The preprint declares a 3% analysis tolerance; it does not identify that number with a 95% probability of coverage. DOI: 10.64898/2026.10.12.758616.
 
+The observation score in the Atlas uses normalization based on the candidate response. By contrast, the example below uses fixed measurement-error scales known independently of the constitutive fit. Its coverage multipliers cannot be transferred directly to the Atlas score without calibrating that score under an appropriate observation model.
+
 If instead each bᵢ is calculated from random measurement errors to obtain a specified confidence level, the calibration must distinguish marginal coverage from simultaneous coverage.
 
 ## A known-response Gaussian example
@@ -56,7 +58,7 @@ Values are rounded from the Gaussian CDF and inverse CDF. For ten observations, 
 
 ## How to use this distinction in an inverse problem
 
-When the correct response belongs to an admissible family, accepting any parameter vector that lies in the simultaneous observation envelope retains the true family whenever the true response passes. Under the example's assumptions, this gives a lower bound of 95% on true-family retention; it is not a probability that an accepted family is correct. With several compatible families, the rule can retain more than one. Model discrepancy, uncertain loading, inappropriate parameter bounds and numerical solver error can invalidate the interpretation.
+When the correct response belongs to an admissible family, accepting a family whenever at least one admissible parameter vector predicts a response inside the simultaneous observation envelope retains the true family whenever the true response passes. Under the example's assumptions, this gives a lower bound of 95% on true-family retention; it is not a probability that an accepted family is correct. With several compatible families, the rule can retain more than one. Model discrepancy, uncertain loading, inappropriate parameter bounds and numerical solver error can invalidate the interpretation.
 
 For dependent errors with valid marginal Gaussian distributions and known scales, Bonferroni gives a conservative simultaneous rule without assuming independence: use the multiplier Φ⁻¹(1 − 0.05/(2n)). For ten observations this is about 2.807. If a validated joint noise model is available, simulate the maximum absolute standardized measurement error using that model and estimate its 95th percentile. Include calibration and preprocessing uncertainty when they materially affect the residual vector. If the design is selected adaptively, reproduce the selection procedure when calibrating coverage.
 
