@@ -1,0 +1,196 @@
+{
+  "audit_date": "2026-12-29",
+  "role": "Search Visibility Auditor",
+  "main_at_audit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "audit_pr": {
+    "number": 190,
+    "expected_head_checked": "ab954f5d63cdf8341934b00e227612d2116610e0",
+    "branch": "discovery-audit-2026-12-23",
+    "comparison": {
+      "ahead": 6,
+      "behind": 20,
+      "changed_files": 6,
+      "all_role_ledgers": true
+    },
+    "state": "open; coordinator integration pending"
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "extracted_urls": 282,
+    "unique_extracted_urls": 282,
+    "duplicate_extracted_urls": 0,
+    "count_basis": "Programmatically split TinyFish extracted sitemap text into URLs and deduplicated; not raw XML validation.",
+    "robots": {
+      "url": "https://amirreza-asadi.com/robots.txt",
+      "reported_allow_all": true,
+      "sitemap_declared": true
+    },
+    "navigation": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/",
+        "listed_descendants": 128,
+        "linked_descendants": 128
+      },
+      {
+        "url": "https://amirreza-asadi.com/fa/research/library/",
+        "listed_descendants": 128,
+        "linked_descendants": 128
+      }
+    ],
+    "scope": "Public extraction; sitemap, both library indexes, six primary landing pages, two presentation pages; no Google interaction."
+  },
+  "primary": [
+    {
+      "key": "PI-UNet",
+      "doi": "10.1007/s10439-026-04321-4",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "year": 2026,
+      "status": "Published online; PubMed ahead of print",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "landing_pages": [
+        {
+          "url": "https://amirreza-asadi.com/publications/pi-unet/",
+          "language": "en",
+          "self_canonical": true,
+          "robots": "index, follow",
+          "sitemap_listed": true,
+          "direct_doi_link": true,
+          "google_indexing": "not inspected today"
+        },
+        {
+          "url": "https://amirreza-asadi.com/fa/publications/pi-unet/",
+          "language": "fa",
+          "self_canonical": true,
+          "robots": "index, follow",
+          "sitemap_listed": true,
+          "direct_doi_link": true,
+          "google_indexing": "not inspected today"
+        }
+      ]
+    },
+    {
+      "key": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "title": "Optimal Experimental Design for Repeatable Hyperelastic Material Characterization",
+      "year": 2025,
+      "status": "Published journal article, 170:107104",
+      "source": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "landing_pages": [
+        {
+          "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+          "language": "en",
+          "self_canonical": true,
+          "robots": "index, follow",
+          "sitemap_listed": true,
+          "direct_doi_link": true,
+          "google_indexing": "not inspected today"
+        },
+        {
+          "url": "https://amirreza-asadi.com/fa/publications/optimal-experimental-design/",
+          "language": "fa",
+          "self_canonical": true,
+          "robots": "index, follow",
+          "sitemap_listed": true,
+          "direct_doi_link": true,
+          "google_indexing": "not inspected today"
+        }
+      ]
+    },
+    {
+      "key": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "year": 2026,
+      "status": "bioRxiv preprint; no subsequent publication verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "authors": [
+        "Amirreza Asadi",
+        "Kaveh Laksari"
+      ],
+      "landing_pages": [
+        {
+          "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+          "language": "en",
+          "self_canonical": true,
+          "robots": "index, follow",
+          "sitemap_listed": true,
+          "direct_doi_link": true,
+          "google_indexing": "not inspected today"
+        },
+        {
+          "url": "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/",
+          "language": "fa",
+          "self_canonical": true,
+          "robots": "index, follow",
+          "sitemap_listed": true,
+          "direct_doi_link": true,
+          "google_indexing": "not inspected today"
+        }
+      ]
+    }
+  ],
+  "scholarly_observations": [
+    {
+      "paper": "PI-UNet",
+      "url": "https://conductscience.org/library/papers/42542989",
+      "observed": "Existing secondary bibliographic mirror explicitly sourced from PubMed, dated release 2026-11-12; DOI, PMID and authors match. No deposit, evaluation, independent citation or current citation count inferred.",
+      "action": "Reconcile with scholarly discovery lead; no duplicate deposit or promotional linking."
+    },
+    {
+      "paper": "PI-UNet",
+      "url": "https://ouci.dntb.gov.ua/en/works/73Nz2Aq9/",
+      "observed": "OUCI lists PI-UNet as a work citing the hidden-elasticity UNets article. This is an apparent OUTBOUND reference relationship, not a citation received by PI-UNet; primary reference list not checked.",
+      "action": "Do not count toward incoming citations or assert Scopus/WoS indexing from this listing."
+    }
+  ],
+  "queue_updates": [
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "state": "Live, self-canonical, index/follow, sitemap listed, both authors in text, direct related OED DOI and official program link. Still old text; PR #218 open draft.",
+      "request_status": "history not reconciled; no attempt"
+    },
+    {
+      "url": "https://amirreza-asadi.com/fa/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "state": "PR #218 draft/open, absent from extracted sitemap; Dec 28 404 carried forward, not refetched today.",
+      "request_status": "ineligible until deployed and validated"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "priority": "secondary",
+      "state": "Live, self-canonical, index/follow, both authors, event link, related OED and PI-UNet DOI links, sitemap listed. Poster record; award presenter-reported; no separate DOI verified.",
+      "request_status": "history not reconciled; no attempt"
+    }
+  ],
+  "coordinator_handoff": {
+    "viewer": "Persian query alias /piunet/?lang=fa remains in sitemap. Carry forward December 28 correction and acceptance tests; no fresh viewer fetch today.",
+    "primary": "Preserve all six live pages and links; extraction returns one citation_author for English pages but previous source inspection confirmed repeated authors; no correction inferred. Persian pages not emitting citation metadata in extraction; do not create duplicate scholarly records.",
+    "release": "No new pages since prior count; integrate existing validated PRs with coordinator before expanding or queueing drafts."
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "last_restriction": "2026-12-15 historical reauthentication challenge; no evidence restored; exact text unavailable",
+    "last_successful_request": "2026-12-08 historical",
+    "last_confirmed_indexed": 46,
+    "aggregate_date": "2026-12-06 historical",
+    "historical_accepted_requests": 28,
+    "new_attempts": 0,
+    "new_confirmed_indexed": 0,
+    "pending_queue_total": null,
+    "next": "After normal user authorization restored, confirm property and sitemap processing; inspect primary pages and reconcile requests before any new submission; do not retry access challenge."
+  },
+  "limitations": "Public extraction and cached scholarly records, not raw XML, origin HTTP headers, rendered hreflang, Google's chosen canonicals, full article review, independent project portfolio audit or exact queue total. No new scientific claims, new pages, independent deployment, purchases or schedule changes. Contents API lacks atomic expected-parent SHA; unique file path and immediately checked PR head."
+}

@@ -1,0 +1,110 @@
+{
+  "audit_date": "2026-12-25",
+  "observed_at_utc": "2026-12-25T19:00:53Z",
+  "time_note": "Run start; individual fetch times not supplied.",
+  "main_at_audit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior_audit_pr": {
+    "number": 190,
+    "state": "open",
+    "mergeable_at_check": true,
+    "head": "ce292968a3b56b38e4abbbee763d4fdde43f3ded"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_extracted_urls": 282,
+    "delta_from_2026_12_24": 0,
+    "english_library_descendants": 128,
+    "persian_library_descendants": 128,
+    "unpaired_library_paths": 0,
+    "missing_library_navigation_links": {
+      "en": 0,
+      "fa": 0
+    },
+    "robots": "Public extraction allows crawling and references sitemap",
+    "primary_publication_sitemap_urls": 6,
+    "secondary_presentation_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "method": "TinyFish fetch_content public extraction; URL lines deduplicated, navigation link sets compared; initial TTL 0 and subsequent cached extraction for aggregation. Not raw XML or HTTP-header validation. No new canonical library paths identified relative to prior count; exact full previous URL set not compared."
+  },
+  "publication_status": [
+    {
+      "paper": "OED",
+      "authors": "Amirreza Asadi and Kaveh Laksari",
+      "title": "Optimal experimental design for repeatable hyperelastic material characterization",
+      "year": 2025,
+      "doi": "https://doi.org/10.1016/j.jmbbm.2025.107104",
+      "status": "Published journal article; institutional record",
+      "source": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/"
+    },
+    {
+      "paper": "PI-UNet",
+      "authors": "Amirreza Asadi and Kaveh Laksari",
+      "title": "Stress-Constrained Physics-Informed UNet for Voxel-Wise Multiparameter Hyperelastic Inversion in Volumetric Medical Imaging",
+      "year": 2026,
+      "doi": "https://doi.org/10.1007/s10439-026-04321-4",
+      "status": "Published online 2026-08-02; PubMed ahead of print",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/"
+    },
+    {
+      "paper": "Atlas",
+      "authors": "Amirreza Asadi and Kaveh Laksari",
+      "title": "Noise-Aware Constitutive Compatibility Atlas for Hyperelastic Material Characterization",
+      "year": 2026,
+      "doi": "https://doi.org/10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint; no later journal version verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+    }
+  ],
+  "coordinator_findings": [
+    {
+      "priority": "technical",
+      "url": "https://amirreza-asadi.com/piunet/?lang=fa",
+      "sitemap_listed": true,
+      "extracted_canonical": "https://amirreza-asadi.com/piunet/",
+      "source_path": "piunet/index.html",
+      "source_blob": "6db7d58e0d4dcbab1b05e11ffe89c3fcff662703",
+      "sitemap_source_blob": "cc936d16a84a91c89a90b0712dd5afe977451392",
+      "new_evidence": "Source initially emits English canonical, lang=en, and fa alternate; inline JavaScript rewrites canonical, lang, dir, description and title when lang=fa query parameter is present. Sitemap separately emits the query variant. Extracted canonical remains English, but fully executed browser and Google-rendered canonical not verified. This qualifies Dec 24 finding: not evidence of a confirmed Google canonical conflict.",
+      "recommendation": "Prefer stable localized self-canonical HTML route with reciprocal alternates in initial markup, or retain UI-only language toggle and exclude query URL from sitemap and hreflang. Preserve demo assets and UI. Do not request indexing of current query variant until resolved.",
+      "status": "coordinator action pending"
+    },
+    {
+      "priority": "primary-paper discovery",
+      "url": "https://amirreza-asadi.com/piunet/",
+      "observed": "TinyFish public extraction returned self-canonical English demo, no author metadata or direct DOI link in extracted anchors. Source head excerpt lacks author meta. The demo is a primary-paper associated tool, not a scholarly publication.",
+      "recommendation": "Add persistent accessible study attribution and direct original DOI https://doi.org/10.1007/s10439-026-04321-4 alongside a localized link to the publication landing page; keep viewer interaction unchanged. Verify existing dynamic links before adding, avoid duplicating any already present.",
+      "status": "proposed; coordinator owns viewer"
+    },
+    {
+      "priority": "low",
+      "urls": [
+        "https://amirreza-asadi.com/mechanical-atlas/",
+        "https://amirreza-asadi.com/fa/mechanical-atlas/"
+      ],
+      "observed": "Both public extractions self-canonical, index/follow, correct languages and author. Separate video mechanics tool; no direct primary DOI link observed.",
+      "recommendation": "Only add primary-study attribution if actual scientific connection warrants it; do not imply stress or constitutive inference validation from video kinematics."
+    }
+  ],
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Historical December 15 reauthentication challenge; restoration not evidenced; no Google session opened.",
+    "last_successful_request": "2026-12-08 (prior ledger)",
+    "last_confirmed_aggregate": {
+      "indexed": 46,
+      "report_date": "2026-12-06",
+      "historical": true
+    },
+    "historical_accepted_requests": 28,
+    "new_attempts": 0,
+    "new_confirmed_indexed": 0,
+    "pending_queue_count": null,
+    "next_action": "After normal authorization restored, reconcile accepted history and inspect primary landing pages before any requests; check sitemap processing, then prioritize eligible Persian primary pages; no duplicate requests. Existing candidates carried forward; no new entries today."
+  },
+  "limits": "No scientific content or benchmark claims evaluated, no new resource production in technical audit role, no independent deployment or sitemap submission. Search results demonstrate retrieval by public search service only, not current Google Search or Scholar indexing."
+}

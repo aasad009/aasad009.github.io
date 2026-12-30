@@ -1,0 +1,207 @@
+{
+  "audit_date": "2026-12-23",
+  "main_at_audit": "9c346b52834fb6e89df3a4d2d413d43efb1249df",
+  "prior_audit_pr": {
+    "number": 182,
+    "merged": true,
+    "merge_commit": "440104f9fc21dcc3db91d8fd2af1b9c5f6da8a35"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "open_pr_titles_observed": [
+    "Atlas: trace original external data and clarify preprint citation",
+    "OED: diagnose high-leverage stress errors with deleted residuals",
+    "OED: clarify rectangular Jacobian metrics on primary publication page"
+  ],
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_extracted_urls": 144,
+    "prior_extracted_urls": 139,
+    "duplicates_in_nonroot_extraction": 0,
+    "library_descendants": 128,
+    "library_descendants_without_library_link": 0,
+    "robots": "Public extraction allows crawling and references sitemap",
+    "method": "TinyFish public fetch_content TTL 0; cached extraction deduplicated 143 non-root URLs; first extraction explicitly included homepage and reported 144 total. Not raw XML or HTTP headers.",
+    "primary_landing_pages": [
+      {
+        "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+        "sitemap_listed": true,
+        "metadata": "verified in previous audit; not individually re-fetched today",
+        "indexed_status": "unknown current"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/pi-unet/",
+        "sitemap_listed": true,
+        "metadata": "verified in previous audit; not individually re-fetched today",
+        "indexed_status": "historically confirmed 2026-12-02; not rechecked"
+      },
+      {
+        "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+        "sitemap_listed": true,
+        "metadata": "verified in previous audit; not individually re-fetched today",
+        "indexed_status": "unknown current"
+      }
+    ],
+    "secondary_sitemap_urls": [
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+        "sitemap_listed": true,
+        "indexed_status": "unknown",
+        "priority": "secondary; carry forward prior queue entries"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+        "sitemap_listed": true,
+        "indexed_status": "unknown",
+        "priority": "secondary; carry forward prior queue entries"
+      }
+    ],
+    "public_search": {
+      "observed": [
+        "https://amirreza-asadi.com/research/library/",
+        "https://amirreza-asadi.com/",
+        "https://amirreza-asadi.com/publications/pi-unet/",
+        "https://amirreza-asadi.com/research/library/fisher-information-hyperelasticity/"
+      ],
+      "qualification": "Public web search results with older crawl dates; not Google Search Console or Scholar evidence."
+    }
+  },
+  "publication_status": {
+    "OED": {
+      "status": "published journal article",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+    },
+    "PI-UNet": {
+      "status": "published online ahead of print in retrieved PubMed record",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/"
+    },
+    "Atlas": {
+      "status": "bioRxiv preprint; no later journal publication verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+    }
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "Not attempted; no evidence of normal reauthorization",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "run_id": "65c6d7a9-ee2e-420a-9d9d-b199aad40ed2",
+      "message": "Verify it's you. To help keep your account secure, Google needs to verify it's you. Please sign in again to continue to Google Search Console."
+    },
+    "last_verified_report": {
+      "observed_date": "2026-12-13",
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "Normal user reauthentication; reconcile historic requests, inspect primary publication pages and verify sitemap processing before new requests."
+  },
+  "pending_queue_delta": {
+    "validated_live_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/research/library/bulk-modulus-volumetric-energy-choice/",
+        "paper": "PI-UNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-23",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "adjacent supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/interface-excluded-material-map-validation/",
+        "paper": "PI-UNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-23",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/joint-infeasibility-three-hyperelastic-tests/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "observed_date": "2026-12-23",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/out-of-plane-optical-stretch-bias/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "observed_date": "2026-12-23",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/research/library/pressure-offset-face-reaction-benchmark/",
+        "paper": "PI-UNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "observed_date": "2026-12-23",
+        "public_fetch_success": true,
+        "sitemap_listed": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "library_link": true,
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary-paper supporting resource; runnable benchmark not executed",
+        "next_review": "after normal authorization restored"
+      }
+    ],
+    "active_total": null,
+    "carry_forward": "Preserve historical requests and presentation entries. No assertion new candidates are unindexed or previously unrequested."
+  },
+  "limitations": [
+    "Technical audit only: no scientific content review, new literature assessment, benchmark execution or fresh full-text claims.",
+    "Raw XML and HTTP headers not independently verified; pending total unreconciled.",
+    "No Google interactions, independent deployment, sitemap submission or schedule changes."
+  ]
+}

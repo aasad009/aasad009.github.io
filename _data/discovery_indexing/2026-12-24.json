@@ -1,0 +1,231 @@
+{
+  "audit_date": "2026-12-24",
+  "main_at_audit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior_audit_pr": {
+    "number": 190,
+    "state": "open",
+    "head_at_audit": "b66d3b707d73a8e7602143163db0d69fc4a11b6c"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_extracted_urls": 282,
+    "prior_extracted_urls": 144,
+    "english_urls": 144,
+    "persian_routes_including_query_variant": 138,
+    "english_library_descendants": 128,
+    "persian_library_descendants": 128,
+    "missing_library_navigation_links": {
+      "en": 0,
+      "fa": 0
+    },
+    "unpaired_library_paths": 0,
+    "method": "TinyFish public fetch_content, TTL 0 initial extraction and TTL 300 bilingual navigation check; deduplicated extracted URL lines; raw XML and headers not independently inspected. Main sitemap source inspected for explicit query variant and hreflang template.",
+    "robots": "Public extraction allows crawling and references sitemap",
+    "primary_landing_pages": [
+      {
+        "paper": "OED",
+        "url": "https://amirreza-asadi.com/publications/optimal-experimental-design/",
+        "language_observed": "en",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap_listed": true,
+        "public_fetch_success": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary; preserve existing request history",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "paper": "OED",
+        "url": "https://amirreza-asadi.com/fa/publications/optimal-experimental-design/",
+        "language_observed": "fa",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "sitemap_listed": true,
+        "public_fetch_success": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary translated landing page; inspect after English originals",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "paper": "PI-UNet",
+        "url": "https://amirreza-asadi.com/publications/pi-unet/",
+        "language_observed": "en",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap_listed": true,
+        "public_fetch_success": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "historically confirmed 2026-12-02; not rechecked",
+        "request_history": "reconcile before request",
+        "priority": "primary; preserve existing request history",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "paper": "PI-UNet",
+        "url": "https://amirreza-asadi.com/fa/publications/pi-unet/",
+        "language_observed": "fa",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "sitemap_listed": true,
+        "public_fetch_success": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary translated landing page; inspect after English originals",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "paper": "Atlas",
+        "url": "https://amirreza-asadi.com/publications/constitutive-compatibility-atlas/",
+        "language_observed": "en",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap_listed": true,
+        "public_fetch_success": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary; preserve existing request history",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "paper": "Atlas",
+        "url": "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/",
+        "language_observed": "fa",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "sitemap_listed": true,
+        "public_fetch_success": true,
+        "self_canonical": true,
+        "meta_robots": "index, follow",
+        "author_observed": "Amirreza Asadi",
+        "direct_doi_link": true,
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary translated landing page; inspect after English originals",
+        "next_review": "after normal authorization restored"
+      }
+    ],
+    "sample_translation": {
+      "urls": [
+        "https://amirreza-asadi.com/research/library/pressure-offset-face-reaction-benchmark/",
+        "https://amirreza-asadi.com/fa/research/library/pressure-offset-face-reaction-benchmark/"
+      ],
+      "both_self_canonical": true,
+      "both_index_follow": true,
+      "both_author_and_primary_doi": true,
+      "benchmark_executed": false
+    },
+    "secondary_sitemap_urls": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "secondary_status": "carry forward; current indexing unknown"
+  },
+  "coordinator_findings": [
+    {
+      "priority": "technical",
+      "url": "https://amirreza-asadi.com/piunet/?lang=fa",
+      "observed_canonical": "https://amirreza-asadi.com/piunet/",
+      "observed_language": "en",
+      "sitemap_listed": true,
+      "source": "sitemap.xml explicitly adds query variant",
+      "recommendation": "Exclude non-self-canonical query variant from sitemap and remove it from sitemap hreflang alternates if it remains a UI language toggle; preserve working demo and UI links. Alternatively establish a genuinely distinct localized self-canonical crawlable route with reciprocal hreflang before sitemap inclusion. Do not submit the current variant for indexing. Coordinator owns changes.",
+      "status": "proposed; no shared file modified"
+    }
+  ],
+  "publication_status": {
+    "OED": {
+      "status": "published journal article",
+      "source": "https://experts.azregents.edu/en/publications/optimal-experimental-design-for-repeatable-hyperelastic-material-/"
+    },
+    "PI_UNet": {
+      "status": "prior verified published record; today's DOI lookup inaccessible; no change asserted",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/"
+    },
+    "Atlas": {
+      "status": "site correctly labels preprint; prior verified public record carried forward; PMC browser verification challenge encountered, stopped without bypass; later publication not verified",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13742692/"
+    }
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "not attempted; no evidence of normal reauthorization",
+    "last_restriction": {
+      "date": "2026-12-15",
+      "message": "Verify it's you. Please sign in again to continue to Google Search Console."
+    },
+    "last_verified_report": {
+      "report_date": "2026-12-06",
+      "indexed": 46,
+      "not_indexed": 20
+    },
+    "last_verified_sitemap": {
+      "last_read": "2026-12-05",
+      "status": "Success",
+      "discovered": 42
+    },
+    "last_successful_request_date": "2026-12-08",
+    "historical_accepted": 28,
+    "new_requests": 0,
+    "new_confirmed_indexed": 0,
+    "resubmitted": false,
+    "next_eligible_action": "Normal user reauthentication; inspect original publication pages and sitemap processing, reconcile historical requests, then prioritize eligible localized landing pages only within shared request budget."
+  },
+  "pending_queue_delta": {
+    "newly_observed_translation_routes": 138,
+    "validated_live_translation_candidates": [
+      {
+        "url": "https://amirreza-asadi.com/fa/publications/optimal-experimental-design/",
+        "paper": "OED",
+        "primary_doi": "10.1016/j.jmbbm.2025.107104",
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary translated landing page",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/fa/publications/pi-unet/",
+        "paper": "PI-UNet",
+        "primary_doi": "10.1007/s10439-026-04321-4",
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary translated landing page",
+        "next_review": "after normal authorization restored"
+      },
+      {
+        "url": "https://amirreza-asadi.com/fa/publications/constitutive-compatibility-atlas/",
+        "paper": "Atlas",
+        "primary_doi": "10.64898/2026.10.12.758616",
+        "indexed_status": "unknown",
+        "request_history": "reconcile before request",
+        "priority": "primary translated landing page",
+        "next_review": "after normal authorization restored"
+      }
+    ],
+    "active_total": null,
+    "carry_forward": "Other translated routes sitemap-listed only, not individually validated; use bulk sitemap discovery rather than individual requests. Preserve Dec 23 and prior queues."
+  },
+  "limitations": [
+    "No new scientific claims, no full-text review or benchmark execution. No fresh Google or Scholar evidence.",
+    "Hreflang actual rendered XML and HTTP headers not independently verified; exact queue total unreconciled.",
+    "No independent deployment, sitemap submission, or schedule change."
+  ]
+}

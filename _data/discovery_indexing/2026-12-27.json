@@ -1,0 +1,93 @@
+{
+  "audit_date": "2026-12-27",
+  "role": "Search Visibility Auditor",
+  "main_at_audit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "audit_pr": {
+    "number": 190,
+    "expected_head_checked": "a80387d1d3e0135b2506853e3976ebcc070a2858",
+    "state": "open; coordinator integration pending"
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "extracted_urls": 282,
+    "unique_urls": 282,
+    "english_library_descendants": 128,
+    "persian_library_descendants": 128,
+    "unmatched_language_paths": 0,
+    "primary_publications_passed": 6,
+    "presentations_passed": 2,
+    "checks": "TinyFish public extraction: exact URL, self canonical, index/follow, author field and primary DOI hyperlink; sitemap extracted URL membership. robots.txt permits crawling and lists sitemap. No raw XML or header verification; no full navigation recheck."
+  },
+  "primary": [
+    {
+      "paper": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "Published 2025; volume 170, 107104",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "additional_verified_search_record": "https://openalex.org/W4411507806",
+      "note": "OpenAlex record matches DOI, PMID, both authors, UCR affiliations; lists open access links; link destinations and rights not verified."
+    },
+    {
+      "paper": "PI-UNet",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published online 2026-08-02, ahead of print in available record",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "additional_verified_search_record": "https://openalex.org/W7172208141",
+      "note": "OpenAlex matches DOI, PMID, both authors and UCR affiliation. No new deposit or Google indexing claim."
+    },
+    {
+      "paper": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint; no journal publication verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/",
+      "additional_verified_search_record": "https://sciety.org/articles/activity/10.64898/2026.10.12.758616",
+      "note": "Search returned an existing Sciety activity record with matching title and authors; do not infer evaluation, peer review or scholarly citation."
+    }
+  ],
+  "source_limitations": "Public web search returned cached scholarly metadata crawled approximately four weeks ago for PubMed records and four days ago for OpenAlex. Direct PubMed opens returned 'Checking your browser...' / reCAPTCHA; stopped direct PubMed interactions. Direct DOI opens inaccessible via web tool; no new full-text scientific claims or publication change asserted. No journal rankings or fresh journal-content survey in this technical unit.",
+  "queue_updates": [
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary; below original manuscripts",
+      "property": "sc-domain:amirreza-asadi.com",
+      "state": "existing live canonical, sitemap listed; request status not independently reconfirmed; existing ledger must be reconciled",
+      "change": "Official extended abstract link staged in draft PR #218, not live update",
+      "source": "https://sbc.secure-platform.com/a/solicitations/257/sessiongallery/19627/application/162330",
+      "evidence": "Producer ledger _data/discovery_sb3c/2026-12-26.json on head 5e3c83ad2190dbc25479485c4aa3ea76a1a89396 reports original two-page PDF recovered, title and both authors checked; auditor did not independently open abstract. Proceedings DOI unverified.",
+      "next": "After coordinator merge and deploy, verify stable official link, self canonical, alternate pairing and sitemap; reconcile request history first; no automatic re-request."
+    },
+    {
+      "url": "https://amirreza-asadi.com/fa/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "property": "sc-domain:amirreza-asadi.com",
+      "state": "staged only; absent from extracted live sitemap; producer reports pre-release 404, not retested",
+      "pr": 218,
+      "next": "Hold until deployment, verify accessibility, self-canonical, reciprocal hreflang and sitemap, then reconcile history. Not eligible for request now."
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "priority": "secondary",
+      "property": "sc-domain:amirreza-asadi.com",
+      "state": "existing live self canonical, index/follow, sitemap listed; DOI links to OED and PI-UNet; not a publication",
+      "next": "Carry forward existing queue entry; do not duplicate or request without history reconciliation."
+    }
+  ],
+  "coordinator_handoff": "Existing OpenAlex and Sciety identifiers to scholarly lead for ledger reconciliation, not new records. PR #218 is draft and its new Persian conference URL is not yet sitemap listed; validate build and reciprocal alternates before publishing. Prior viewer correction still pending: piunet/index.html (blob 6db7d58e0d4dcbab1b05e11ffe89c3fcff662703) emits English canonical server-side, rewrites to query variant only in JavaScript; sitemap.xml (blob cc936d16a84a91c89a90b0712dd5afe977451392) lists both. Prefer static self-canonical language-specific metadata or exclude noncanonical alias; preserve viewer and translations. Sitemap template does not emit lastmod; do not invent it.",
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "last_restriction": "2026-12-15 historical reauthentication challenge; no evidence of restoration",
+    "last_successful_request": "2026-12-08 historical",
+    "last_confirmed_indexed": 46,
+    "aggregate_date": "2026-12-06 historical",
+    "historical_accepted_requests": 28,
+    "new_attempts": 0,
+    "new_confirmed_indexed": 0,
+    "pending_queue_total": null,
+    "access": "no session opened; next eligible action after normal authorization restored: verify property, sitemap processing and original paper statuses, reconcile histories before eligible requests"
+  },
+  "scope": "Data-only audit, no content creation or independent deployment; no private manuscript text, no purchases, no schedule changes. Unique dated file; expected head checked, contents API does not offer atomic expected-parent SHA."
+}

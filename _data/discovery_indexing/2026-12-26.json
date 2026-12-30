@@ -1,0 +1,79 @@
+{
+  "audit_date": "2026-12-26",
+  "main_at_audit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "prior_audit_pr": {
+    "number": 190,
+    "state": "open",
+    "expected_head_checked": "11571b41a5f8f7a9c300db842f96e1d7815c2eed"
+  },
+  "historical_pr_2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "public_site": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "unique_extracted_urls": 282,
+    "duplicates_in_extraction": 0,
+    "library_descendants_total": 256,
+    "primary_publication_urls": 6,
+    "primary_publication_self_canonical_and_indexable_with_direct_doi": 6,
+    "presentations": [
+      "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/"
+    ],
+    "robots": "Public extraction permits crawling and lists sitemap",
+    "method": "TinyFish public extraction, initial TTL 0, compact follow-up TTL 3600; not raw XML or HTTP headers; no full navigation recheck."
+  },
+  "publication_status": [
+    {
+      "paper": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "Published, volume 170 article 107104, 2025",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40614648/",
+      "pmcid": "PMC13128257"
+    },
+    {
+      "paper": "PI-UNet",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "Published online 2026-08-02, ahead of print",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/"
+    },
+    {
+      "paper": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint, 2026-10-14; no later journal version verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+    }
+  ],
+  "new_evidence": [
+    {
+      "topic": "Avoid erroneous coauthor metadata correction",
+      "observed": "TinyFish page_metadata.other reports only Amirreza Asadi for citation_author on each English paper page; PubMed lists both authors for all three. Main source _includes/seo.html (blob 4783a41c769a388bed22e1e332b9a47d160a6e0c) iterates page.authors to emit distinct citation_author tags; all three active _publications/*.md sources include Kaveh Laksari and their BibTeX. _config.yml explicitly excludes legacy OED and PI-UNet static HTML paths, so do not patch those instead of the active collection. Persian summaries intentionally omit citation_* tags per template. This is evidence of a likely extraction limitation, not verified missing coauthor tags. Verify generated raw HTML before any change; no duplicate metadata or extra scholarly records for translations."
+    },
+    {
+      "topic": "Author identity disambiguation",
+      "observed": "Public search for Amirreza Asadi mechanics research retrieved both the English and Persian homepages alongside unrelated Texas A&M Amir Asadi profiles. Preserve full name, UCR affiliation, ORCID 0009-0004-6941-8808 and DOI-linked authorship; no ranking or Google index inference."
+    },
+    {
+      "topic": "OED public access",
+      "observed": "PubMed record explicitly lists PMC13128257 and NIHMS2148083. Share with scholarly-discovery lead for existing-record reconciliation, not a new deposit. Full text/access status and whether the open OED source-correction PR already adds this link not verified."
+    }
+  ],
+  "carried_forward": "Dec 25 viewer canonical/attribution recommendations remain pending; no new viewer correction or duplicate queue entries.",
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "access": "December 15 historical reauthentication challenge; no evidence of restoration; no session opened",
+    "last_successful_request": "2026-12-08 (prior ledger)",
+    "last_confirmed_aggregate": {
+      "indexed": 46,
+      "report_date": "2026-12-06",
+      "historical": true
+    },
+    "historical_accepted_requests": 28,
+    "new_attempts": 0,
+    "new_confirmed_indexed": 0,
+    "pending_queue_count": null,
+    "next_action": "Once normal authorization is restored, reconcile accepted history and inspect original publication URLs and sitemap processing before any eligible new requests; no repeat of unchanged URLs."
+  },
+  "limits": "Technical and bibliographic audit only; no manuscript scientific claims, no raw HTML or XML/HTTP headers, no journal ranking, no deployment, no indexing or sitemap submission. Existing audit PR reused; branch head checked before creating a unique dated file; contents API does not expose atomic expected-parent SHA."
+}
