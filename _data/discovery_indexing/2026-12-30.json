@@ -1,0 +1,121 @@
+{
+  "audit_date": "2026-12-30",
+  "role": "Search Visibility Auditor",
+  "main_at_audit": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "pr2": {
+    "merged": true,
+    "merge_commit": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07"
+  },
+  "audit_pr": {
+    "number": 190,
+    "expected_head_checked": "1dca9aed878f313cf6e69476904635b235c8ee6e",
+    "branch": "discovery-audit-2026-12-23",
+    "state": "open; mergeable=false as reported; no merge attempted",
+    "comparison": {
+      "ahead": 7,
+      "behind": 20,
+      "files": 7,
+      "all_role_ledgers": true
+    }
+  },
+  "live": {
+    "sitemap": "https://amirreza-asadi.com/sitemap.xml",
+    "extracted_urls": 282,
+    "unique_extracted_urls": 282,
+    "raw_xml_verified": false,
+    "robots_allow_all": true,
+    "robots_sitemap_declared": true,
+    "primary_bilingual_sitemap_members": 6,
+    "viewer_alias_listed": true,
+    "persian_sb3c_listed": false,
+    "scope": "TinyFish public extraction; fresh request and cached follow-up for compact extraction. No Google browser."
+  },
+  "primary": [
+    {
+      "paper": "OED",
+      "doi": "10.1016/j.jmbbm.2025.107104",
+      "status": "published",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40614648/"
+    },
+    {
+      "paper": "PI-UNet",
+      "doi": "10.1007/s10439-026-04321-4",
+      "status": "published online; PubMed ahead of print",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42542989/",
+      "live_page": "https://amirreza-asadi.com/publications/pi-unet/",
+      "self_canonical": true,
+      "direct_doi": true,
+      "robots": "index, follow"
+    },
+    {
+      "paper": "Atlas",
+      "doi": "10.64898/2026.10.12.758616",
+      "status": "bioRxiv preprint; subsequent publication not verified",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/42999324/"
+    }
+  ],
+  "scholarly_observations": [
+    {
+      "url": "https://www.laksarilab.com/publications",
+      "paper": "PI-UNet and OED",
+      "observed": "Public search snapshot lists PI-UNet as peer-reviewed item 51 with Springer link; older opened snapshot lists OED as item 46 with ScienceDirect link. Both titles and authors match bibliographic records. Different crawl dates; do not infer current absence of either paper or Atlas from these extracts.",
+      "action": "Record existing coauthor-lab discovery route; no backlink request, deposit, or citation increase inferred."
+    }
+  ],
+  "queue_updates": [
+    {
+      "url": "https://amirreza-asadi.com/fa/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "state": "TinyFish 404 and absent from sitemap; PR 218 open, mergeable reported true; no indexing request; recheck after coordinator deploys"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/sb3c-2025-optimal-experiment/",
+      "priority": "secondary",
+      "state": "Prior Dec 29 public validation carried forward; current updated text not verified deployed",
+      "request_status": "history not reconciled"
+    },
+    {
+      "url": "https://amirreza-asadi.com/research/presentations/ucr-2026-voxel-wise-hyperelastic-characterization/",
+      "priority": "secondary",
+      "state": "Prior Dec 29 public validation carried forward; not refetched",
+      "request_status": "history not reconciled"
+    }
+  ],
+  "coordinator_handoff": {
+    "viewer": {
+      "source_path": "piunet/index.html",
+      "source_blob_sha": "6db7d58e0d4dcbab1b05e11ffe89c3fcff662703",
+      "source_lines": [
+        3,
+        13,
+        14,
+        15,
+        16,
+        20,
+        46,
+        137,
+        138
+      ],
+      "observed": "Both /piunet/ and /piunet/?lang=fa extraction reports English canonical and language en; query alias is in sitemap. Source changes canonical by JavaScript and uses alternate_url query alias. Footer has an existing internal View study link; no direct DOI link in source or extraction.",
+      "proposed_minimal_patch": {
+        "anchor": "<a href=\"../publications/pi-unet/\" id=\"study\" data-fa=\"مقالهٔ پژوهشی ←\" target=\"_top\">View study →</a></footer>",
+        "replacement": "<a href=\"../publications/pi-unet/\" id=\"study\" data-fa=\"مقالهٔ پژوهشی ←\" target=\"_top\">View study →</a> <a href=\"https://doi.org/10.1007/s10439-026-04321-4\" data-fa=\"شناسهٔ مقاله (DOI)\" target=\"_top\">Paper DOI</a></footer>",
+        "status": "Proposed source-anchored patch, not applied; recheck blob SHA against latest coordinator branch and test layout and localization before merge."
+      },
+      "canonical_decision": "If query alias remains UI-only, remove alias from sitemap and alternate indexing declarations (preserve language switch and links); if independently indexable Persian viewer desired, create stable server-rendered language route with reciprocal alternates and self-canonical; do not combine both. Coordinator owns shared routing and sitemap. Verify raw and rendered metadata, mobile layout, existing viewer controls and assets before deployment."
+    }
+  },
+  "search_console": {
+    "property": "sc-domain:amirreza-asadi.com",
+    "last_restriction": "2026-12-15 historical reauthentication; no evidence restored; exact text unavailable",
+    "last_successful_request": "2026-12-08 historical",
+    "last_confirmed_indexed": 46,
+    "aggregate_date": "2026-12-06 historical",
+    "historical_accepted_requests": 28,
+    "new_attempts": 0,
+    "new_confirmed_indexed": 0,
+    "pending_queue_total": null,
+    "next": "Normal user authorization restoration first; verify selected property and sitemap processing, inspect primary pages and reconcile request history; no duplicate submissions."
+  },
+  "limitations": "Metadata-only audit, no new scientific claims or full-text review. Raw XML/headers/hreflang and current Google metrics not verified. Existing PR diverged; no site edit or deployment. Unique ledger file path and checked head; contents create_file has no atomic parent lease."
+}
