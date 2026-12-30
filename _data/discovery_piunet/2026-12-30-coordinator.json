@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-30",
+  "main": "d464b757ba5e21dda164efbc29bc5ebeb545bacb",
+  "previous_head": "fbc8a5077b9c8f5ea2fbe0159d2f3680ce6f1d18",
+  "pr": 210,
+  "pr2_merge": "df324dec3ff0b48a64ce5a2bb75fe57254c0ce07",
+  "decision": "Prioritize rendered validation repair and producer bilingual corrections; no new pages.",
+  "ci": {
+    "run": 52559440284,
+    "job": 162622449963,
+    "build": "success",
+    "checker": "failure",
+    "failure": "biaxial-apron-force-bias EN/FA counts [5,0,1,5,0] vs [5,0,1,5,3]"
+  },
+  "integrated": [
+    {
+      "pr": 221,
+      "head": "e94344115e8ac2e9520e8d4120cb77f56ba83ec0"
+    },
+    {
+      "pr": 222,
+      "head": "303657c83492b471c82abb2ba3295010339d5f3c"
+    },
+    {
+      "pr": 223,
+      "head": "2a0f721850e44d25b2691e98626942a50e27b957"
+    },
+    {
+      "pr": 224,
+      "head": "78002750fb196eb5c391586acfa5241a41d736e1"
+    }
+  ],
+  "sitemap_reported": 282,
+  "finite_ramp_en_http": 404,
+  "finite_ramp_fa_http": 404,
+  "publication_dates": "provisional; reconcile with actual first main UTC date before release",
+  "status": "staged, not deployed or indexed",
+  "deferred": [
+    189
+  ],
+  "notes": "Producer revisions on identical base, distinct paths; no changes to checker. Full final CI and publication-page checks required."
+}

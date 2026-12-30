@@ -6,7 +6,7 @@ dir: ltr
 title: "When does gravity bias material calibration in mechanical digital twins?"
 description: "A static self-weight benchmark shows how gravity and hydrostatic buoyancy affect reaction balance and apparent stiffness in soft-material phantom calibration."
 kicker: Mechanics reference library
-lede: "Slow loading removes inertial effects, not necessarily body forces. A stress residual and a reaction measurement must refer to the same loading model."
+lede: "Sufficiently slow loading can make inertial effects negligible, but body forces can remain. A stress residual and a reaction measurement must refer to the same loading model."
 alternate_url: /fa/research/library/gravity-body-force-mechanical-digital-twins/
 library_added: "2026-12-24"
 library_order: 3
@@ -67,7 +67,7 @@ Take L = 0.1 m, A = 100 mm², E = 10 kPa, T = 1 kPa, rho = 1050 kg/m³, rho_flui
 | Apparent modulus if weight is omitted | 6.601 kPa | 9.761 kPa |
 | Relative modulus bias | -33.99% | -2.39% |
 
-The dimensionless ratio rho g L / T is a useful screening scale for this loading arrangement. The numerical illustration has appreciable strain; the expressions are exact only for the assumed linear rod and are not quantitative finite-strain predictions. Fitting displacement increments between two states at unchanged gravity cancels the additive self-weight term in this particular linear model. It does not generally remove prestress, changing geometry or contact effects in nonlinear mechanics.
+The dimensionless ratio rho g L / T is a useful screening scale for this loading arrangement. The numerical illustration gives a mean axial engineering strain of 15.15% in air (10.25% submerged), with a maximum local strain of 20.30% in air at the support. These strains are not necessarily small; the expressions are exact only within the assumed linear rod model and are not quantitative finite-strain predictions. Fitting displacement increments between two states at unchanged gravity cancels the additive self-weight term in this particular linear model. It does not generally remove prestress, changing geometry or contact effects in nonlinear mechanics.
 
 ## Practical simulation-to-measurement checks
 
